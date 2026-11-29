@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "count": 126,
+  "date": "2026-11-29",
+  "count": 124,
   "ids": [
     "aeon-7-gemma-4-12b-it-aeon-abliterated-k4-bf16",
     "aeon-7-qwen3.6-27b-aeon-ultimate-uncensored-bf16",
@@ -22,6 +22,7 @@
     "kisti-koni-koni-llama3.1-8b-instruct",
     "kisti-koni-koni-llama3.1-8b-instruct-20241024",
     "lenalibon-meta-llama-3-8b-instruct-heretic-mlabonne",
+    "lmstudio-community-qwen3-1.7b-mlx-bf16",
     "meta-llama-llama-2-13b-chat-hf",
     "meta-llama-llama-3.1-70b-instruct",
     "meta-llama-llama-3.1-8b-instruct",
@@ -109,8 +110,6 @@
     "unsloth-llama-3.1-8b-instruct",
     "unsloth-llama-3.3-70b-instruct",
     "unsloth-meta-llama-3.1-8b-instruct",
-    "unsloth-mistral-small-24b-instruct",
-    "unsloth-mistral-small-24b-instruct-2501",
     "unsloth-qwen2.5-14b-instruct",
     "unsloth-qwen2.5-7b-instruct",
     "unsloth-qwen2.5-coder-7b-instruct",
@@ -126,7 +125,6 @@
     "zai-org-glm-5",
     "zai-org-glm-5.1",
     "zai-org-glm-5.2",
-    "zai-org-glm-5.3",
-    "zai-org-glm-z1-32b-0414"
+    "zai-org-glm-5.3"
   ]
 }
