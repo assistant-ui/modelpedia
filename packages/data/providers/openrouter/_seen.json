@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "count": 487,
+  "date": "2026-11-30",
+  "count": 486,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -240,7 +240,6 @@
     "nvidia-nemotron-3-super-120b-a12b",
     "nvidia-nemotron-3-ultra-550b-a55b",
     "nvidia-nemotron-3-ultra-550b-a55b-free",
-    "nvidia-nemotron-3.5-content-safety",
     "nvidia-nemotron-3.5-lightning",
     "nvidia-nemotron-3.5-lightning-free",
     "nvidia-nemotron-3.5-super-vl",
