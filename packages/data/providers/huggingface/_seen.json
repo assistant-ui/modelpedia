@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "count": 124,
+  "date": "2026-11-30",
+  "count": 123,
   "ids": [
     "aeon-7-gemma-4-12b-it-aeon-abliterated-k4-bf16",
     "aeon-7-qwen3.6-27b-aeon-ultimate-uncensored-bf16",
@@ -106,6 +106,7 @@
     "swiss-ai-apertus-8b-instruct-2509",
     "tinyllama-tinyllama-1.1b-chat-v1.0",
     "unsloth-gemma-3-1b-it",
+    "unsloth-llama-2-7b-chat",
     "unsloth-llama-3-8b-instruct",
     "unsloth-llama-3.1-8b-instruct",
     "unsloth-llama-3.3-70b-instruct",
@@ -115,8 +116,6 @@
     "unsloth-qwen2.5-coder-7b-instruct",
     "unsloth-qwen3-8b",
     "upstage-solar-10.7b-instruct-v1.0",
-    "vagosolutions-llama-3.1-sauerkrautlm-8b-instruct",
-    "vikhrmodels-vikhr-nemo-12b-instruct-r-21-09-24",
     "xenova-sweep-next-edit-1.5b",
     "zai-org-glm-4-9b-0414",
     "zai-org-glm-4.6",
