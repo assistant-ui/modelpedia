@@ -1,0 +1,27 @@
+{
+  "id": "zylim0702/qr_code_controlnet",
+  "name": "Qr Code Controlnet",
+  "created_by": "zylim0702",
+  "source": "official",
+  "status": "active",
+  "model_type": "code",
+  "page_url": "https://replicate.com/zylim0702/qr_code_controlnet",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "endpoints": ["chat_completions"],
+  "_generated": {
+    "name": "ef2bbcbf",
+    "status": "379ac110",
+    "model_type": "b6cc3ff4",
+    "page_url": "db843d08",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "endpoints": "d8fa1080"
+  },
+  "last_updated": "2026-12-01"
+}

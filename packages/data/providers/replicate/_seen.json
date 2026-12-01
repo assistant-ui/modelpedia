@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "count": 127,
   "ids": [
     "851-labs-background-remover",
@@ -53,12 +53,10 @@
     "flux-kontext-apps-restore-image",
     "fofr-face-swap-with-ideogram",
     "fofr-flux-mona-lisa",
-    "fofr-latent-consistency-model",
     "fofr-prompt-classifier",
     "fofr-sdxl-emoji",
     "google-gemini-3-flash",
     "google-gemini-3.1-pro",
-    "google-gemini-4-carbon",
     "google-nano-banana",
     "google-nano-banana-2",
     "google-nano-banana-2.1",
@@ -70,6 +68,8 @@
     "ideogram-ai-ideogram-character",
     "inworld-realtime-tts-2",
     "kwaivgi-kling-v3-omni-video",
+    "kwaivgi-kling-v4-image",
+    "legeritygobo-kamiexepublic",
     "lucataco-deepseek-ocr",
     "lucataco-gpt-oss-safeguard-20b",
     "lucataco-kontext-realearth",
@@ -112,7 +112,6 @@
     "replicate-train-rvc-model",
     "runwayml-gen4-image",
     "schananas-grounded_sam",
-    "stimqq-minimax-h3-lite",
     "tencent-hunyuan-3d-3.1",
     "thomasmol-whisper-diarization",
     "topazlabs-video-upscale",
@@ -128,6 +127,7 @@
     "xai-grok-imagine-video-1.5",
     "xai-grok-imagine-video-extension",
     "zsxkib-create-rvc-dataset",
-    "zsxkib-realistic-voice-cloning"
+    "zsxkib-realistic-voice-cloning",
+    "zylim0702-qr_code_controlnet"
   ]
 }

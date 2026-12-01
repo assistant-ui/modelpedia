@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-4",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "page_url": "https://replicate.com/google/gemini-4-carbon",
   "capabilities": {
@@ -18,12 +18,12 @@
   "_generated": {
     "name": "3fc8ab3c",
     "family": "bd0f233d",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "page_url": "f566bc42",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-11-11"
+  "last_updated": "2026-12-01"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "bytedance/seed-audio-1.5/stem-separation",
+  "name": "Seed Audio 1.5",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "Seed Audio 1.5 separates an audio recording into stems such as vocals, sound effects, and background music, guided by a text prompt.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "other",
+  "page_url": "https://fal.run/bytedance/seed-audio-1.5/stem-separation",
+  "tagline": "Seed Audio 1.5 separates an audio recording into stems such as vocals, sound effects, and background music, guided by a text prompt.",
+  "last_seen_at": "2026-11-30",
+  "_generated": {
+    "name": "fcbd9b14",
+    "description": "6c35dfff",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "ddb0b7bc",
+    "page_url": "50fbfb7c",
+    "tagline": "6c35dfff",
+    "last_seen_at": "2573f3da"
+  },
+  "last_updated": "2026-12-01"
+}

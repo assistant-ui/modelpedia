@@ -1,0 +1,27 @@
+{
+  "id": "kwaivgi/kling-v4-image",
+  "name": "Kling V4 Image",
+  "created_by": "kwaivgi",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "page_url": "https://replicate.com/kwaivgi/kling-v4-image",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "_generated": {
+    "name": "b762e864",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "page_url": "40ad3711",
+    "capabilities": "d3117eb0",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc"
+  },
+  "last_updated": "2026-12-01"
+}

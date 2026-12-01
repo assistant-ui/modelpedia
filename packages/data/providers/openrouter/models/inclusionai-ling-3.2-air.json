@@ -1,0 +1,38 @@
+{
+  "id": "inclusionai/ling-3.2-air",
+  "name": "inclusionAI: Ling 3.2 Air",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding.",
+  "release_date": "2026-11-25",
+  "context_window": 262144,
+  "max_output_tokens": 32768,
+  "tagline": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understandin",
+  "capabilities": {
+    "tool_call": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.5,
+    "output": 1,
+    "cached_input": 0.05
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "47a52172",
+    "description": "8dcfca79",
+    "release_date": "45c0b2bd",
+    "context_window": "4a1d32eb",
+    "max_output_tokens": "f4376436",
+    "tagline": "f5d7731c",
+    "capabilities": "05723a3e",
+    "modalities": "6399757e",
+    "pricing": "a279a5b9",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-01"
+}

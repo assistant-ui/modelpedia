@@ -1,0 +1,31 @@
+{
+  "id": "seed-audio-1.5",
+  "name": "Seed Audio 1.5",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "Audio creation for professional production.",
+  "status": "active",
+  "model_type": "chat",
+  "page_url": "https://seed.bytedance.com/en/seedaudio1_5",
+  "tagline": "Audio creation for professional production.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "endpoints": ["chat_completions"],
+  "_generated": {
+    "name": "fcbd9b14",
+    "description": "85ead836",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "page_url": "f8dd876e",
+    "tagline": "85ead836",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "endpoints": "d8fa1080"
+  },
+  "last_updated": "2026-12-01"
+}

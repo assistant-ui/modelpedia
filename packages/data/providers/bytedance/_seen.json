@@ -1,10 +1,11 @@
 {
-  "date": "2026-11-10",
-  "count": 23,
+  "date": "2026-12-01",
+  "count": 24,
   "ids": [
     "depth-anything-3",
     "protenix",
     "seed-audio-1.0",
+    "seed-audio-1.5",
     "seed-gr-3",
     "seed-gr-rl",
     "seed-prover-1.5",

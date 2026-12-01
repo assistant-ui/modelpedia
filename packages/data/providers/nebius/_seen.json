@@ -1,10 +1,9 @@
 {
-  "date": "2026-11-22",
-  "count": 20,
+  "date": "2026-12-01",
+  "count": 19,
   "ids": [
     "deepseek-deepseek-v4-flash-0731",
     "deepseek-deepseek-v4-pro-0813",
-    "deepseek-deepseek-v4.1-flash",
     "deepseek-deepseek-v4.1-flash-1017",
     "google-gemma-3-27b-it",
     "meta-muse-spark-open",

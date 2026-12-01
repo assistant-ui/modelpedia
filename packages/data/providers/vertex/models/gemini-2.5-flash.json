@@ -3,9 +3,9 @@
   "name": "gemini-2.5-flash",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-01",
   "family": "gemini-2.5",
-  "status": "active",
+  "status": "deprecated",
   "knowledge_cutoff": "2025-01",
   "context_window": 1048576,
   "max_output_tokens": 65536,
@@ -55,7 +55,7 @@
   "_generated": {
     "name": "3b4524e7",
     "family": "ea6b88bf",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "knowledge_cutoff": "3f358a56",
     "context_window": "7d28a051",
     "max_output_tokens": "297ce0b3",
@@ -68,11 +68,15 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "description": "bb6fc5e7",
-    "tagline": "7a06d9f2"
+    "tagline": "7a06d9f2",
+    "deprecation_date": "a96180df",
+    "successor": "9a3c773f"
   },
   "model_type": "chat",
   "license": "proprietary",
   "open_weight": false,
   "description": "Our best model in terms of price-performance, offering well-rounded capabilities. 2.5 Flash is best for large scale processing, low-latency, high volume tasks that require thinking, and agentic use cases.",
-  "tagline": "Our best model in terms of price-performance, offering well-rounded capabilities."
+  "tagline": "Our best model in terms of price-performance, offering well-rounded capabilities.",
+  "deprecation_date": "2026-12-01",
+  "successor": "gemini-3.5-flash-lite"
 }

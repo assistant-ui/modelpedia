@@ -1,0 +1,24 @@
+{
+  "id": "bytedance/seed-audio-1.5/video-dubbing",
+  "name": "Seed Audio 1.5",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "Seed Audio 1.5 generates a replacement audio performance aligned to a reference video from its complete spoken text.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "other",
+  "page_url": "https://fal.run/bytedance/seed-audio-1.5/video-dubbing",
+  "tagline": "Seed Audio 1.5 generates a replacement audio performance aligned to a reference video from its complete spoken text.",
+  "last_seen_at": "2026-11-30",
+  "_generated": {
+    "name": "fcbd9b14",
+    "description": "b0b398e9",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "ddb0b7bc",
+    "page_url": "0c845fe6",
+    "tagline": "b0b398e9",
+    "last_seen_at": "2573f3da"
+  },
+  "last_updated": "2026-12-01"
+}

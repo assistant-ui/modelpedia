@@ -3,7 +3,7 @@
   "name": "o3-pro-2025-06-10",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-01",
   "family": "o3",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -76,7 +76,7 @@
     "tools": "f0c1dc7e",
     "deprecation_date": "af441ea0",
     "retirement_date": "d0164be5",
-    "successor": "ba9bb2d3"
+    "successor": "8c76b26f"
   },
   "license": "proprietary",
   "release_date": "2025-06-10",
@@ -85,5 +85,5 @@
   "tools": ["function_calling"],
   "deprecation_date": "2026-06-11",
   "retirement_date": "2026-12-11",
-  "successor": "gpt-6.1-sol"
+  "successor": "gpt-6.2-sol"
 }
