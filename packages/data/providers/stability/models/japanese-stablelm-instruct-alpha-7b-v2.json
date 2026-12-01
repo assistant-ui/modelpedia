@@ -21,7 +21,7 @@
     "output": ["text"]
   },
   "endpoints": ["chat_completions"],
-  "huggingface_downloads": 476,
+  "huggingface_downloads": 470,
   "last_modified": "2023-10-06",
   "_generated": {
     "name": "9383bbab",
@@ -37,8 +37,8 @@
     "capabilities": "9c665f5d",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080",
-    "huggingface_downloads": "598b3e71",
+    "huggingface_downloads": "26337353",
     "last_modified": "b713276e"
   },
-  "last_updated": "2026-11-30"
+  "last_updated": "2026-12-01"
 }

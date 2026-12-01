@@ -3,7 +3,7 @@
   "name": "GPT OSS 120B",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-01",
   "family": "gpt-oss",
   "status": "active",
   "context_window": 131072,
@@ -19,8 +19,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.33,
+    "output": 0.71
   },
   "_generated": {
     "name": "7beed575",
@@ -31,7 +31,7 @@
     "model_type": "d669f408",
     "capabilities": "6c301a15",
     "modalities": "68e53d93",
-    "pricing": "89a9c6e2",
+    "pricing": "080dcc31",
     "parameters": "da4fb5c6",
     "speed": "cee63112",
     "page_url": "7f7a9477",

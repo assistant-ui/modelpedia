@@ -1,0 +1,26 @@
+{
+  "id": "step-5",
+  "name": "step-5",
+  "created_by": "stepfun",
+  "source": "official",
+  "description": "推荐优先使用。阶跃星辰面向 Agentic Work 打造的最新旗舰模型，原生支持文本、图片和视频输入，提供 1M tokens 上下文，支持五档推理强度（low/medium/high/xhigh/max）。适合图表分析、截图问答、视频总结和跨文档多模态任务。详见 [Step 5](https://platform.stepfun.com/docs/zh/guides/models/step-5.md)。",
+  "status": "active",
+  "license": "proprietary",
+  "tagline": "推荐优先使用。阶跃星辰面向 Agentic Work 打造的最新旗舰模型，原生支持文本、图片和视频输入，提供 1M tokens 上下文，支持五档推理强度（low/medium/high/xhigh/max）。适合图表分析、截图问答、视频总结和跨文档多模态任务。详见 [Step 5](https://platform.stepfun.com/docs/zh/guides/models/step-5",
+  "pricing": {
+    "input": 0.972,
+    "cached_input": 0.097,
+    "output": 2.778
+  },
+  "open_weight": false,
+  "_generated": {
+    "name": "50707d97",
+    "description": "9171307a",
+    "status": "379ac110",
+    "license": "9186c466",
+    "tagline": "976484a3",
+    "pricing": "9a33c603",
+    "open_weight": "68934a3e"
+  },
+  "last_updated": "2026-12-01"
+}

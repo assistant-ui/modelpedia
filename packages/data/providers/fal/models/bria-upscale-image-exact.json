@@ -1,0 +1,35 @@
+{
+  "id": "bria/upscale/image/exact",
+  "name": "Bria Upscale Exact",
+  "created_by": "bria",
+  "source": "official",
+  "description": "Bria Upscale Exact increases image resolution while preserving original content, facial features, text, and colors.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "image",
+  "page_url": "https://fal.run/bria/upscale/image/exact",
+  "tagline": "Bria Upscale Exact increases image resolution while preserving original content, facial features, text, and colors.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-11-30",
+  "_generated": {
+    "name": "6f12e9bf",
+    "description": "5774d0d0",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "db8857fe",
+    "page_url": "834fa978",
+    "tagline": "5774d0d0",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "2573f3da"
+  },
+  "last_updated": "2026-12-01"
+}

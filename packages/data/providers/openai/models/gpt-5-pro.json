@@ -3,7 +3,7 @@
   "name": "GPT-5 pro",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-01",
   "family": "gpt-5",
   "status": "deprecated",
   "knowledge_cutoff": "2024-09",
@@ -72,7 +72,7 @@
     "tagline": "827b0fb2",
     "retirement_date": "d0164be5",
     "deprecation_date": "af441ea0",
-    "successor": "ba9bb2d3"
+    "successor": "8c76b26f"
   },
   "snapshots": ["gpt-5-pro-2025-10-06"],
   "model_type": "chat",
@@ -85,5 +85,5 @@
   "tagline": "Version of GPT-5 that produces smarter and more precise responses",
   "retirement_date": "2026-12-11",
   "deprecation_date": "2026-06-11",
-  "successor": "gpt-6.1-sol"
+  "successor": "gpt-6.2-sol"
 }

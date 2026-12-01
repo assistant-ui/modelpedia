@@ -1,0 +1,36 @@
+{
+  "id": "ByteDance/Seedream-5.5",
+  "name": "Seedream-5.5",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "ByteDance's next-generation image model: consistent multi-turn edits, realistic images, accurate small and multilingual text, up to 10 reference images and transparent backgrounds, up to 2880x2880.",
+  "status": "active",
+  "model_type": "image",
+  "license": "apache-2.0",
+  "open_weight": false,
+  "tagline": "ByteDance's next-generation image model: consistent multi-turn edits, realistic images, accurate small and multilingual text, up to 10 reference images and transparent backgrounds, up to 2880x2880.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "pricing_notes": ["$0.0230 per image unit (0x0 default)"],
+  "_generated": {
+    "name": "2f7caec3",
+    "description": "4298a1e9",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "license": "60245731",
+    "open_weight": "68934a3e",
+    "tagline": "4298a1e9",
+    "capabilities": "9c665f5d",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc",
+    "pricing_notes": "29b2a2d3"
+  },
+  "last_updated": "2026-12-01"
+}

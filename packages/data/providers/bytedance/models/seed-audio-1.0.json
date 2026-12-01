@@ -3,10 +3,10 @@
   "name": "Seed Audio 1.0",
   "created_by": "bytedance",
   "source": "official",
-  "description": "Designed for full-scene audio generation, it enables end-to-end film-grade audio creation.",
+  "description": "A unified framework for joint modeling of voice, sound effects, ambient sound, and other audio elements.",
   "status": "active",
   "model_type": "chat",
-  "page_url": "https://seed.bytedance.com/en/seedaudio1_0",
+  "page_url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
   "tagline": "Designed for full-scene audio generation, it enables end-to-end film-grade audio creation.",
   "capabilities": {
     "streaming": true
@@ -18,14 +18,14 @@
   "endpoints": ["chat_completions"],
   "_generated": {
     "name": "39ce3d49",
-    "description": "a1d8983b",
+    "description": "b1f7687b",
     "status": "379ac110",
     "model_type": "d669f408",
-    "page_url": "e27dc836",
+    "page_url": "80b34c5f",
     "tagline": "a1d8983b",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-07-24"
+  "last_updated": "2026-12-01"
 }

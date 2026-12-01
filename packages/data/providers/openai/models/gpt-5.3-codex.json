@@ -3,7 +3,7 @@
   "name": "GPT-5.3-Codex",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-01",
   "family": "gpt-5.3",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -76,12 +76,12 @@
     "open_weight": "68934a3e",
     "retirement_date": "94273062",
     "deprecation_date": "00dfb29f",
-    "successor": "5e9d1260"
+    "successor": "8c76b26f"
   },
   "license": "proprietary",
   "page_url": "https://developers.openai.com/api/docs/models/gpt-5.3-codex",
   "open_weight": false,
   "retirement_date": "2027-04-01",
   "deprecation_date": "2026-10-01",
-  "successor": "gpt-6-sol"
+  "successor": "gpt-6.2-sol"
 }

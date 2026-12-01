@@ -5,7 +5,7 @@
   "source": "official",
   "family": "deepseek",
   "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-09-10",
   "context_window": 1048576,
   "max_output_tokens": 943718,
@@ -36,7 +36,7 @@
     "name": "27f662ac",
     "family": "4b81b92d",
     "description": "69d32f7c",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "b057cbf8",
     "context_window": "7d28a051",
     "max_output_tokens": "7843f47e",
@@ -50,5 +50,5 @@
     "quantization": "640679f9",
     "tokenizer": "b26cd0a4"
   },
-  "last_updated": "2026-11-26"
+  "last_updated": "2026-12-01"
 }

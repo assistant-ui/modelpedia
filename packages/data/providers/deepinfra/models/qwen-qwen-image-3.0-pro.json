@@ -1,0 +1,36 @@
+{
+  "id": "Qwen/Qwen-Image-3.0-Pro",
+  "name": "Qwen-Image-3.0-Pro",
+  "created_by": "alibaba",
+  "source": "official",
+  "description": "Qwen's flagship image generation and editing model: dense layouts like posters, menus and storyboards in one pass, precise text down to 10px in 12 languages, and photographic detail.",
+  "status": "active",
+  "model_type": "image",
+  "license": "apache-2.0",
+  "open_weight": false,
+  "tagline": "Qwen's flagship image generation and editing model: dense layouts like posters, menus and storyboards in one pass, precise text down to 10px in 12 languages, and photographic detail.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "pricing_notes": ["$0.0344 per image unit (0x0 default)"],
+  "_generated": {
+    "name": "34af2ccc",
+    "description": "b23a1865",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "license": "60245731",
+    "open_weight": "68934a3e",
+    "tagline": "b23a1865",
+    "capabilities": "9c665f5d",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc",
+    "pricing_notes": "37eb1baa"
+  },
+  "last_updated": "2026-12-01"
+}

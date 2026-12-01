@@ -32,7 +32,9 @@
     "tagline": "431c81ef",
     "capabilities": "7107421f",
     "modalities": "6399757e",
-    "pricing": "8d495dc1"
+    "pricing": "8d495dc1",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-10-16"
+  "last_updated": "2026-12-01",
+  "status": "deprecated"
 }
