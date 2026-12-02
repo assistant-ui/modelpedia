@@ -1,0 +1,31 @@
+{
+  "id": "scaledown/toolcall:free",
+  "name": "ScaleDown: Toolcall (free)",
+  "created_by": "scaledown",
+  "source": "official",
+  "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown.",
+  "release_date": "2026-12-01",
+  "context_window": 1000000,
+  "max_output_tokens": 900000,
+  "tagline": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown.",
+  "capabilities": {
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "93ace7d8",
+    "description": "c1344c3d",
+    "release_date": "a96180df",
+    "context_window": "8155bc54",
+    "max_output_tokens": "c3c4f8c9",
+    "tagline": "c1344c3d",
+    "capabilities": "ce9e2425",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-02"
+}

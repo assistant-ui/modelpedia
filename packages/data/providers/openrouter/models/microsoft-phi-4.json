@@ -3,7 +3,7 @@
   "name": "Microsoft: Phi 4",
   "created_by": "microsoft",
   "source": "official",
-  "last_updated": "2026-08-30",
+  "last_updated": "2026-12-02",
   "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed.",
   "context_window": 16384,
   "max_output_tokens": 14745,
@@ -29,9 +29,13 @@
     "pricing": "6c823e6f",
     "release_date": "aded74a0",
     "tagline": "5a839d84",
-    "model_type": "d669f408"
+    "model_type": "d669f408",
+    "status": "2e2f74dc",
+    "deprecation_date": "e86db669"
   },
   "release_date": "2025-01-10",
   "tagline": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed.",
-  "model_type": "chat"
+  "model_type": "chat",
+  "status": "deprecated",
+  "deprecation_date": "2026-12-31"
 }

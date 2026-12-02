@@ -3,7 +3,7 @@
   "name": "gpt-image-1.5",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-03-21",
+  "last_updated": "2026-12-02",
   "family": "gpt-image-1.5",
   "capabilities": {
     "streaming": true
@@ -15,8 +15,11 @@
   "_generated": {
     "name": "864c34a6",
     "family": "864c34a6",
+    "capabilities": "0fa77dc6",
     "pricing": "d61e38d0",
-    "capabilities": "0fa77dc6"
+    "model_type": "db8857fe",
+    "status": "2e2f74dc"
   },
-  "model_type": "image"
+  "model_type": "image",
+  "status": "deprecated"
 }

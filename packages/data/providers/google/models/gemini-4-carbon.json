@@ -26,11 +26,11 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 2,
-    "output": 10,
-    "cached_input": 0.1,
-    "batch_input": 1,
-    "batch_output": 5,
+    "input": 4,
+    "output": 20,
+    "cached_input": 0.2,
+    "batch_input": 2,
+    "batch_output": 10,
     "tiers": [
       {
         "label": "Text tokens",
@@ -39,11 +39,11 @@
         "rows": [
           {
             "label": "Standard",
-            "values": [2, 0.1, 10]
+            "values": [4, 0.2, 20]
           },
           {
             "label": "Batch",
-            "values": [1, null, 5]
+            "values": [2, null, 10]
           }
         ]
       }
@@ -65,10 +65,10 @@
     "tagline": "cf20a6ac",
     "capabilities": "fdff467b",
     "modalities": "c569b149",
-    "pricing": "42fba2ab",
+    "pricing": "a3b7800f",
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-02"
 }

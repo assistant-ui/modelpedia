@@ -16,7 +16,9 @@
     "name": "76313078",
     "context_window": "b23f4471",
     "capabilities": "8a3b232e",
-    "pricing": "276b4597"
+    "pricing": "276b4597",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-10"
+  "last_updated": "2026-12-02",
+  "status": "deprecated"
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "count": 243,
+  "date": "2026-12-02",
+  "count": 246,
   "ids": [
     "alibaba-hh1-i2v",
     "alibaba-hh1-t2v",
@@ -41,6 +41,7 @@
     "black-forest-labs-flux-2-pro-preview",
     "black-forest-labs-flux-3-image-klein",
     "black-forest-labs-flux-3-video",
+    "black-forest-labs-flux-fill-pro",
     "black-forest-labs-flux-video-upscale",
     "bria-ad-delayer",
     "bria-fibo-edit-1.5",
@@ -87,6 +88,7 @@
     "google-ai-studio-gemini-4-argon",
     "google-ai-studio-gemini-4-carbon",
     "google-ai-studio-gemini-4-hydrogen",
+    "google-ai-studio-gemini-4-neon",
     "google-ai-studio-gemini-decision-1",
     "google-ai-studio-gemini-omni-1.1-flash",
     "google-ai-studio-gemini-omni-1.2-flash",
@@ -244,6 +246,7 @@
     "veed-fabric-1.0-fast",
     "vidu-q3-pro",
     "vidu-q3-turbo",
-    "xiaomi-mimo-v2.6-pro"
+    "xiaomi-mimo-v2.6-pro",
+    "z-ai-glm-5.3"
   ]
 }

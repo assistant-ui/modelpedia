@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "count": 484,
   "ids": [
     "alibaba-qwen-3-14b",
@@ -39,6 +39,7 @@
     "alibaba-wan-v2.7-t2v",
     "alibaba-wan-v3.0-video",
     "alibaba-wan-v3.0-video-prime",
+    "amazon-ergo-1.0",
     "amazon-nova-2-lite",
     "amazon-nova-lite",
     "amazon-nova-micro",
@@ -211,6 +212,7 @@
     "klingai-kling-v3.0-t2v",
     "liquid-d1.2",
     "liquid-d1.2-ultra",
+    "liquid-d1.3-ultra",
     "liquid-lfm2.5-24b-a2b",
     "meituan-longcat-2.5",
     "meta-llama-3.1-70b",
@@ -276,8 +278,6 @@
     "moonshotai-kimi-k3.1-pro-highspeed",
     "morph-morph-v3-fast",
     "morph-morph-v3-large",
-    "nace-ai-drex-max-finance",
-    "nace-ai-drex-max-v1.1",
     "nace-ai-drex-max-v1.2",
     "nvidia-nemotron-3-super-120b-a12b",
     "nvidia-nemotron-3-ultra-550b-a55b",
@@ -345,8 +345,6 @@
     "openai-gpt-6.2-astra-fast",
     "openai-gpt-6.2-sol",
     "openai-gpt-6.2-sol-fast",
-    "openai-gpt-image-1-mini",
-    "openai-gpt-image-1.5",
     "openai-gpt-image-2",
     "openai-gpt-image-2.5-flare",
     "openai-gpt-image-2.5-sunburst",
@@ -403,7 +401,7 @@
     "recraft-recraft-v4.1-utility-pro",
     "recursive-flint-v1.0",
     "reflection-beam",
-    "reflection-beam-free",
+    "reflection-beam-contributor",
     "sakana-fugu-max",
     "sakana-fugu-ultra",
     "sakana-fugu-ultra-v2",
@@ -411,6 +409,7 @@
     "scaledown-extract-1",
     "scaledown-scaledown-classify-1",
     "scaledown-scaledown-summarize-1",
+    "scaledown-toolcall",
     "spacexai-grok-4.20-multi-agent",
     "spacexai-grok-4.20-multi-agent-beta",
     "spacexai-grok-4.20-non-reasoning",
@@ -485,6 +484,7 @@
     "zai-glm-5.3-flash",
     "zai-glm-5.3-flashx",
     "zai-glm-5.3-flashx-legal",
+    "zai-glm-5.4",
     "zai-glm-5v-turbo"
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-10-29",
-  "count": 27,
+  "date": "2026-12-02",
+  "count": 28,
   "ids": [
     "cogvideox-3",
     "cogview-4",
@@ -25,6 +25,7 @@
     "glm-5.3-flash",
     "glm-5.3-flashx",
     "glm-5.3-flashx-legal",
+    "glm-5.4",
     "glm-asr",
     "glm-asr-2512",
     "glm-image",

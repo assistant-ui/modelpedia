@@ -1,0 +1,40 @@
+{
+  "id": "amazon/ergo-1.0",
+  "name": "Amazon Ergo",
+  "created_by": "amazon",
+  "source": "official",
+  "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work.",
+  "release_date": "2026-12-01",
+  "context_window": 1048576,
+  "max_output_tokens": 131072,
+  "tagline": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1,
+    "output": 3,
+    "cached_input": 0.03
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "b6b0bdfe",
+    "description": "b6962ee7",
+    "release_date": "a96180df",
+    "context_window": "7d28a051",
+    "max_output_tokens": "f7de594e",
+    "tagline": "b6962ee7",
+    "capabilities": "03fbefb4",
+    "modalities": "68e53d93",
+    "pricing": "3f811429",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-02"
+}

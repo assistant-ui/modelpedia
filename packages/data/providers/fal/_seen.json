@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "count": 1416,
+  "date": "2026-12-02",
+  "count": 1412,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -371,10 +371,6 @@
     "fal-ai-gemini-tts",
     "fal-ai-glm-image",
     "fal-ai-glm-image-image-to-image",
-    "fal-ai-gpt-image-1-mini",
-    "fal-ai-gpt-image-1-mini-edit",
-    "fal-ai-gpt-image-1.5",
-    "fal-ai-gpt-image-1.5-edit",
     "fal-ai-heygen-avatar3-digital-twin",
     "fal-ai-heygen-avatar4-digital-twin",
     "fal-ai-heygen-avatar4-image-to-video",

@@ -1,0 +1,14 @@
+{
+  "id": "black-forest-labs/flux-fill-pro",
+  "name": "FLUX.1 Fill \\[pro]",
+  "created_by": "black-forest-labs",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "e90a9a80",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-02"
+}

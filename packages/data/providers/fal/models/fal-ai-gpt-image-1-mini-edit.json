@@ -5,7 +5,7 @@
   "source": "official",
   "family": "gpt-image-1",
   "description": "GPT Image 1 mini combines OpenAI's advanced language capabilities, powered by GPT-5, with GPT Image 1 Mini for efficient image generation.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-10-21",
   "model_type": "image",
   "page_url": "https://fal.run/fal-ai/gpt-image-1-mini/edit",
@@ -23,7 +23,7 @@
     "name": "4070c017",
     "family": "480da012",
     "description": "06d9113e",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "323f34c9",
     "model_type": "db8857fe",
     "page_url": "0d3a3cfc",
@@ -33,5 +33,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "d322d85c"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-02"
 }

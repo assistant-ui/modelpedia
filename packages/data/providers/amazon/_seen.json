@@ -1,9 +1,10 @@
 {
-  "date": "2026-11-18",
-  "count": 146,
+  "date": "2026-12-02",
+  "count": 147,
   "ids": [
     "ai21.jamba-1-5-large-v1-0",
     "ai21.jamba-1-5-mini-v1-0",
+    "amazon.ergo-1.0",
     "amazon.nova-2-5-sonic",
     "amazon.nova-2-lite-v1-0",
     "amazon.nova-2-multimodal-embeddings-v1-0",

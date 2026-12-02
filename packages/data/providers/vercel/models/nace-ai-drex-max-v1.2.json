@@ -9,14 +9,14 @@
     "vision": true
   },
   "pricing": {
-    "input": 0.03,
+    "input": 0.04,
     "output": 0
   },
   "_generated": {
     "name": "5e76e246",
     "context_window": "b23f4471",
     "capabilities": "8a3b232e",
-    "pricing": "276b4597"
+    "pricing": "52a74acf"
   },
-  "last_updated": "2026-11-26"
+  "last_updated": "2026-12-02"
 }

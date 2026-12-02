@@ -22,16 +22,16 @@
     "capabilities": "0fa77dc6",
     "open_weight": "68934a3e",
     "modalities": "68e53d93",
-    "pricing": "b413c466",
-    "pricing_notes": "b0c47ca1"
+    "pricing": "d9234945",
+    "pricing_notes": "f2887058"
   },
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-02",
   "pricing": {
-    "input": 4,
-    "output": 20,
-    "cached_input": 0.4
+    "input": 5,
+    "output": 30,
+    "cached_input": 0.5
   },
   "pricing_notes": [
-    "Input: 4.00 (≤272k) 8.00 (>272k); Output: 20.00 (≤272k) 30.00 (>272k) per 1M tokens."
+    "Input: 5.00 (≤272k) 10.00 (>272k); Output: 30.00 (≤272k) 45.00 (>272k) per 1M tokens."
   ]
 }
