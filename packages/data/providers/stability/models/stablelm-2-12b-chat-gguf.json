@@ -23,7 +23,7 @@
   },
   "endpoints": ["chat_completions"],
   "tools": ["function_calling"],
-  "huggingface_downloads": 979,
+  "huggingface_downloads": 984,
   "last_modified": "2024-04-20",
   "_generated": {
     "name": "02178e15",
@@ -40,8 +40,8 @@
     "modalities": "68e53d93",
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e",
-    "huggingface_downloads": "c32d9bf2",
+    "huggingface_downloads": "d93ed5b6",
     "last_modified": "fd79eb8a"
   },
-  "last_updated": "2026-12-01"
+  "last_updated": "2026-12-02"
 }

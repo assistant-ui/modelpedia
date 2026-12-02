@@ -1,0 +1,50 @@
+{
+  "id": "glm-5.4",
+  "name": "GLM-5.4",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-5.4",
+  "description": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models. It marks the start of Generalized Coding, where code becomes the foundation for solving a much wider range of tasks and unlocking new capabilities:",
+  "context_window": 1000000,
+  "license": "mit",
+  "page_url": "https://docs.z.ai/guides/llm/glm-5.4",
+  "model_type": "chat",
+  "tagline": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "prompt_caching": true,
+    "vision": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.26
+  },
+  "open_weight": true,
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "b419a2ca",
+    "family": "98cc017b",
+    "description": "00d707a9",
+    "context_window": "8155bc54",
+    "license": "3c4c3ba5",
+    "page_url": "a8a54a7e",
+    "model_type": "d669f408",
+    "tagline": "f2d0bdcf",
+    "capabilities": "7967938d",
+    "modalities": "3ad4060a",
+    "pricing": "fbb9d87e",
+    "open_weight": "b326b506",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-02"
+}

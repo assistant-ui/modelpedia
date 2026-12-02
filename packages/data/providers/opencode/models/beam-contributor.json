@@ -1,0 +1,16 @@
+{
+  "id": "beam-contributor",
+  "name": "beam-contributor",
+  "created_by": "unknown",
+  "source": "official",
+  "status": "active",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "4af3060e",
+    "status": "379ac110",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-02"
+}

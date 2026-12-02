@@ -3,10 +3,10 @@
   "name": "GPT-Live-1",
   "created_by": "openai",
   "source": "official",
-  "description": "GPT-Live-1 is a full-duplex voice model for real-time conversations. It can listen and speak at the same time, and delegate reasoning and tool use to a backend agent.",
-  "status": "active",
+  "description": "Status: Deprecated",
+  "status": "deprecated",
   "license": "proprietary",
-  "tagline": "Our premier model for natural, expressive voice conversations with smooth interruption handling.",
+  "tagline": "Full-duplex voice model for natural conversations with smooth interruption handling.",
   "page_url": "https://developers.openai.com/api/docs/models/gpt-live-1",
   "open_weight": false,
   "pricing_notes": [
@@ -16,10 +16,10 @@
   "snapshots": ["gpt-live-1"],
   "_generated": {
     "name": "1db543a6",
-    "description": "dbe422cb",
-    "status": "379ac110",
+    "description": "5344a855",
+    "status": "2e2f74dc",
     "license": "9186c466",
-    "tagline": "402c738c",
+    "tagline": "2782f662",
     "page_url": "ce4ae0f7",
     "open_weight": "68934a3e",
     "pricing_notes": "7429189c",
@@ -28,9 +28,12 @@
     "modalities": "aeba3801",
     "pricing": "ac183c5e",
     "tools": "f0c1dc7e",
-    "endpoints": "7468d746"
+    "endpoints": "7468d746",
+    "deprecation_date": "a96180df",
+    "retirement_date": "4c3165a4",
+    "successor": "12842bd3"
   },
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-02",
   "knowledge_cutoff": "2025-07",
   "capabilities": {
     "streaming": true,
@@ -61,5 +64,8 @@
     ]
   },
   "tools": ["function_calling"],
-  "endpoints": ["live"]
+  "endpoints": ["live"],
+  "deprecation_date": "2026-12-01",
+  "retirement_date": "2027-06-01",
+  "successor": "gpt-live-1.1"
 }

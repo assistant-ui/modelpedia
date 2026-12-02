@@ -1,0 +1,23 @@
+{
+  "id": "amazon.ergo-1.0",
+  "name": "Amazon Ergo-1.0",
+  "created_by": "amazon",
+  "source": "official",
+  "release_date": "2026-12-01",
+  "context_window": 1000000,
+  "max_output_tokens": 128000,
+  "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "08c58242",
+    "release_date": "a96180df",
+    "context_window": "8155bc54",
+    "max_output_tokens": "34434798",
+    "page_url": "50d66917",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-02"
+}

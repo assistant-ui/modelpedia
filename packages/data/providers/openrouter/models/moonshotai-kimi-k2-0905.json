@@ -3,7 +3,7 @@
   "name": "MoonshotAI: Kimi K2 0905",
   "created_by": "moonshotai",
   "source": "official",
-  "last_updated": "2026-09-14",
+  "last_updated": "2026-12-02",
   "description": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2).",
   "context_window": 262144,
   "modalities": {
@@ -34,7 +34,7 @@
     "tools": "f0c1dc7e",
     "max_output_tokens": "79cef9cc",
     "status": "2e2f74dc",
-    "deprecation_date": "fc4b2e7f"
+    "deprecation_date": "e86db669"
   },
   "family": "kimi-k2",
   "model_type": "chat",
@@ -43,5 +43,5 @@
   "tools": ["function_calling"],
   "max_output_tokens": 98304,
   "status": "deprecated",
-  "deprecation_date": "2026-05-14"
+  "deprecation_date": "2026-12-31"
 }

@@ -5,7 +5,7 @@
   "source": "official",
   "family": "gpt-image-1.5",
   "description": "GPT Image 1.5 generates high-fidelity images with strong prompt adherence, preserving composition, lighting, and fine-grained detail.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-12-16",
   "model_type": "image",
   "page_url": "https://fal.run/fal-ai/gpt-image-1.5/edit",
@@ -24,7 +24,7 @@
     "name": "a1301641",
     "family": "864c34a6",
     "description": "970b2c53",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "799b50a0",
     "model_type": "db8857fe",
     "page_url": "82856027",
@@ -34,5 +34,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "d322d85c"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-02"
 }

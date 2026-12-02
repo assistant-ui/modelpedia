@@ -28,7 +28,9 @@
     "tagline": "83b31197",
     "capabilities": "03fbefb4",
     "modalities": "6399757e",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-27"
+  "last_updated": "2026-12-02",
+  "status": "deprecated"
 }

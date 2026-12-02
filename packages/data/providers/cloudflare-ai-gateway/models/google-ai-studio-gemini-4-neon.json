@@ -1,0 +1,29 @@
+{
+  "id": "google-ai-studio/gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemini-4",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "pricing": {
+    "input": 3,
+    "output": 15,
+    "cached_input": 0.15
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "98e31baa",
+    "family": "bd0f233d",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "pricing": "48e156c4",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-02"
+}

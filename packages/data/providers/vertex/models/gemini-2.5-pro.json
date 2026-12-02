@@ -3,7 +3,7 @@
   "name": "gemini-2.5-pro",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "family": "gemini-2.5",
   "status": "deprecated",
   "knowledge_cutoff": "2025-01",
@@ -19,7 +19,7 @@
     "json_mode": true
   },
   "modalities": {
-    "input": ["text", "image", "video", "audio"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "pricing": {
@@ -60,7 +60,7 @@
     "context_window": "7d28a051",
     "max_output_tokens": "297ce0b3",
     "capabilities": "fdff467b",
-    "modalities": "c569b149",
+    "modalities": "6399757e",
     "pricing": "549c6805",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "count": 229,
+  "date": "2026-12-02",
+  "count": 225,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -26,7 +26,6 @@
     "black-forest-labs-flux-2-klein-9b",
     "black-forest-labs-flux-2-max",
     "black-forest-labs-flux-2-pro",
-    "bosonai-higgsaudiov2.5",
     "bria-blur_background",
     "bria-bria-3.2",
     "bria-bria-3.2-vector",
@@ -101,8 +100,6 @@
     "intfloat-e5-large-v2",
     "intfloat-multilingual-e5-large",
     "intfloat-multilingual-e5-large-instruct",
-    "inworld-ai-realtime-tts-1.5-max",
-    "inworld-ai-realtime-tts-1.5-mini",
     "inworld-ai-realtime-tts-2",
     "lightricks-ltx-2.3-fast",
     "lightricks-ltx-2.3-pro",
@@ -117,7 +114,6 @@
     "meta-llama-llama-guard-4-12b",
     "meta-llama-meta-llama-3.1-8b-instruct-turbo",
     "meta-models-muse-glimmer-30b",
-    "microsoft-phi-4",
     "minimaxai-minimax-m3",
     "mistralai-mistral-nemo-instruct-2407",
     "mistralai-mistral-small-24b-instruct-2501",

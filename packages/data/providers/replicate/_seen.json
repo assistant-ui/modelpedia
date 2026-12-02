@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "count": 127,
   "ids": [
     "851-labs-background-remover",
@@ -25,7 +25,6 @@
     "black-forest-labs-flux-kontext-pro",
     "bytedance-hyper-flux-8step",
     "bytedance-omni-human",
-    "bytedance-sdxl-lightning-4step",
     "bytedance-seedance-2.0",
     "bytedance-seedance-2.5",
     "bytedance-seedream-4",
@@ -67,6 +66,7 @@
     "ideogram-ai-ideogram-4-6-precise-edit",
     "ideogram-ai-ideogram-character",
     "inworld-realtime-tts-2",
+    "jaaari-kokoro-82m",
     "kwaivgi-kling-v3-omni-video",
     "kwaivgi-kling-v4-image",
     "legeritygobo-kamiexepublic",
