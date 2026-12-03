@@ -1,0 +1,21 @@
+{
+  "id": "s/step-5",
+  "name": "Step 5",
+  "created_by": "unknown",
+  "source": "official",
+  "page_url": "https://www.together.ai/models/step-5",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.1,
+    "output": 2.7
+  },
+  "_generated": {
+    "name": "4668f791",
+    "page_url": "cd89ef2a",
+    "capabilities": "0fa77dc6",
+    "pricing": "fc6bbd30"
+  },
+  "last_updated": "2026-12-03"
+}

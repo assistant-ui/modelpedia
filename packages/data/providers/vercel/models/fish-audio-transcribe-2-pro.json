@@ -1,0 +1,16 @@
+{
+  "id": "fish-audio/transcribe-2-pro",
+  "name": "transcribe-2-pro",
+  "created_by": "fish-audio",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "c44f0652",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-03"
+}

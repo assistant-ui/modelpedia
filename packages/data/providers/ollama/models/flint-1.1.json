@@ -1,0 +1,42 @@
+{
+  "id": "flint-1.1",
+  "name": "flint-1.1",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Recursive&#39;s mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+  "context_window": 262144,
+  "reasoning_tokens": true,
+  "license": "apache-2.0",
+  "parameters": 39.8,
+  "active_parameters": 2.5,
+  "page_url": "https://ollama.com/library/flint-1.1",
+  "open_weight": true,
+  "tagline": "Recursive&#39;s mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "9b00da79",
+    "description": "a2616373",
+    "context_window": "4a1d32eb",
+    "reasoning_tokens": "b326b506",
+    "license": "60245731",
+    "parameters": "90664042",
+    "active_parameters": "8221435b",
+    "page_url": "3439428b",
+    "open_weight": "b326b506",
+    "tagline": "a2616373",
+    "capabilities": "4043afaa",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-03"
+}

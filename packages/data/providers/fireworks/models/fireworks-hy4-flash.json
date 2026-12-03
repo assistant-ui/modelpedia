@@ -1,0 +1,24 @@
+{
+  "id": "fireworks/hy4-flash",
+  "name": "hy4-flash",
+  "created_by": "fireworks",
+  "source": "official",
+  "context_window": 524000,
+  "page_url": "https://fireworks.ai/models/fireworks/hy4-flash",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.07,
+    "output": 0.281,
+    "cached_input": 0.003
+  },
+  "_generated": {
+    "name": "6655ebf6",
+    "context_window": "07ef5620",
+    "page_url": "7aa7a7a7",
+    "capabilities": "0fa77dc6",
+    "pricing": "4fe31521"
+  },
+  "last_updated": "2026-12-03"
+}

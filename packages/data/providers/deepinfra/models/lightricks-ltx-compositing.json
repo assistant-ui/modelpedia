@@ -1,0 +1,29 @@
+{
+  "id": "Lightricks/LTX-Compositing",
+  "name": "LTX-Compositing",
+  "created_by": "lightricks",
+  "source": "official",
+  "description": "LTX Compositing by Lightricks blends an element pasted into a video so it looks filmed there. It matches the element's lighting, color, shadows and reflections to the scene and cleans up its edges, keeping the background, size, frame rate and length, up to 4K.",
+  "status": "active",
+  "model_type": "video",
+  "open_weight": false,
+  "tagline": "LTX Compositing by Lightricks blends an element pasted into a video so it looks filmed there.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "pricing_notes": ["from $0.20 / second"],
+  "_generated": {
+    "name": "9f60736b",
+    "description": "7c11b4f8",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "open_weight": "68934a3e",
+    "tagline": "d7c06975",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070",
+    "pricing_notes": "df7be9a6"
+  },
+  "last_updated": "2026-12-03"
+}

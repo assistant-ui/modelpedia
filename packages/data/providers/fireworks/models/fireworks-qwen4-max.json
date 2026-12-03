@@ -1,0 +1,33 @@
+{
+  "id": "fireworks/qwen4-max",
+  "name": "qwen4-max",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen4",
+  "context_window": 262000,
+  "page_url": "https://fireworks.ai/models/fireworks/qwen4-max",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 1.5,
+    "output": 4.5,
+    "cached_input": 0.075
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "4b7aa791",
+    "family": "ba67260b",
+    "context_window": "4ed74017",
+    "page_url": "926b6471",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "82dfc53b",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-03"
+}

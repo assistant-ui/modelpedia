@@ -4,7 +4,7 @@
   "created_by": "fal",
   "source": "official",
   "description": "Seedance 1.0 Pro, a high quality video generation model developed by Bytedance.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-06-16",
   "model_type": "video",
   "page_url": "https://fal.run/fal-ai/bytedance/seedance/v1/pro/image-to-video",
@@ -21,7 +21,7 @@
   "_generated": {
     "name": "5a96c9e9",
     "description": "c8ec48a0",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "fae15322",
     "model_type": "4d1b75ca",
     "page_url": "2b6eb191",
@@ -31,5 +31,5 @@
     "endpoints": "7a78c070",
     "last_seen_at": "d322d85c"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-03"
 }

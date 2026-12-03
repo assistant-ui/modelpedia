@@ -1,0 +1,22 @@
+{
+  "id": "subquadratic/subq-snap-1.2",
+  "name": "subq-snap-1.2",
+  "created_by": "subquadratic",
+  "source": "official",
+  "context_window": 393200,
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0.04,
+    "output": 0
+  },
+  "_generated": {
+    "name": "fe58066e",
+    "context_window": "aecdc740",
+    "capabilities": "8a3b232e",
+    "pricing": "52a74acf"
+  },
+  "last_updated": "2026-12-03"
+}

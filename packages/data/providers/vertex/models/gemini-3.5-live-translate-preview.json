@@ -40,10 +40,10 @@
     "modalities": "6cda1d58",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "f817be07",
+    "description": "f55fb018",
     "tagline": "9fee8828"
   },
-  "last_updated": "2026-11-22",
-  "description": "Gemini 3.5 Live Translate is our low-latency, audio-to-audio model optimized for real-time translation of spoken conversations. It enables seamless, bidirectional translation with high accuracy and natural voice output.",
+  "last_updated": "2026-12-03",
+  "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is now available with roughly half the initial wait time, over 2,000 selectable preset voices, and improved echo handling. See the migration guide. Gemini 3.5 Live Translate is our low-latency, audio-to-audio model optimized for real-time translation of spoken conversations. It enables seamless, bidirectional translation with high accuracy and natural voice output.",
   "tagline": "The Interactions API is now generally available."
 }

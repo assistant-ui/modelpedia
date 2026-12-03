@@ -1,0 +1,24 @@
+{
+  "id": "veed/reframe",
+  "name": "Veed Reframe",
+  "created_by": "veed",
+  "source": "official",
+  "description": "Turn a landscape video into a vertical 9:16 video that follows the action shot by shot, with optional captions.",
+  "status": "active",
+  "release_date": "2026-12-02",
+  "model_type": "other",
+  "page_url": "https://fal.run/veed/reframe",
+  "tagline": "Turn a landscape video into a vertical 9:16 video that follows the action shot by shot, with optional captions.",
+  "last_seen_at": "2026-12-02",
+  "_generated": {
+    "name": "782081d4",
+    "description": "c02388b2",
+    "status": "379ac110",
+    "release_date": "2cfcc5f2",
+    "model_type": "ddb0b7bc",
+    "page_url": "5e814f48",
+    "tagline": "c02388b2",
+    "last_seen_at": "2cfcc5f2"
+  },
+  "last_updated": "2026-12-03"
+}

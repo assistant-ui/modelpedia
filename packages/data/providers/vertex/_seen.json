@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-22",
-  "count": 103,
+  "date": "2026-12-03",
+  "count": 105,
   "ids": [
     "antigravity-preview-05-2026",
     "antigravity-preview-09-2026",
@@ -63,6 +63,8 @@
     "gemini-4-argon",
     "gemini-4-carbon",
     "gemini-4-hydrogen",
+    "gemini-4-live",
+    "gemini-4-live-translate",
     "gemini-4-neon",
     "gemini-decision-1",
     "gemini-embedding-001",

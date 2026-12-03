@@ -1,0 +1,48 @@
+{
+  "id": "ergo",
+  "name": "ergo",
+  "created_by": "reka",
+  "source": "official",
+  "description": "Amazon Ergo is an open-weight 1.1T mixture-of-experts reasoning model (55B active) with a 1M context window, hosted by Reka. It is served as an OpenAI-compatible passthrough with native tool calling, structured outputs, reasoning, logprobs, and streaming.",
+  "status": "active",
+  "context_window": 1048576,
+  "max_output_tokens": 131072,
+  "model_type": "reasoning",
+  "page_url": "https://developer.reka.ai/models/ergo",
+  "tagline": "Amazon Ergo is an open-weight 1.1T mixture-of-experts reasoning model (55B active) with a 1M context window, hosted by Reka.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "vision": false,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1,
+    "output": 3,
+    "cached_input": 0.1
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "6ab0a060",
+    "description": "aa091f53",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "max_output_tokens": "f7de594e",
+    "model_type": "17475f7f",
+    "page_url": "7e3d0291",
+    "tagline": "5e30911c",
+    "capabilities": "07e15387",
+    "modalities": "68e53d93",
+    "pricing": "055450c1",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-03"
+}

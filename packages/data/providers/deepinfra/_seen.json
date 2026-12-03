@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "count": 225,
+  "date": "2026-12-03",
+  "count": 226,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -106,6 +106,7 @@
     "lightricks-ltx-2.5-fast",
     "lightricks-ltx-2.5-pro",
     "lightricks-ltx-alphagen",
+    "lightricks-ltx-compositing",
     "lightricks-ltx-hdr",
     "lightricks-ltx-reframe",
     "lightricks-ltx-upscale",
