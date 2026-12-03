@@ -38,10 +38,10 @@
     "modalities": "d78a8420",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "087b0094",
+    "description": "3c4d9f23",
     "tagline": "862363a7"
   },
-  "last_updated": "2026-11-22",
-  "description": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
+  "last_updated": "2026-12-03",
+  "description": "Gemini 4 Live (`gemini-4-live`) is now available, unifying fast default mode and configurable thinking levels (`LOW`, `MEDIUM`, `HIGH`) on a single endpoint. See the migration guide. Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
   "tagline": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions."
 }

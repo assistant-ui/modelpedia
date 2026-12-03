@@ -1,0 +1,43 @@
+{
+  "id": "glm-5.4",
+  "name": "glm-5.4",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-5.4",
+  "description": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
+  "release_date": "2026-12-01",
+  "reasoning_tokens": true,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/glm-5.4",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "98cc017b",
+    "family": "98cc017b",
+    "description": "175b32b4",
+    "release_date": "a96180df",
+    "reasoning_tokens": "b326b506",
+    "license": "6327aaea",
+    "page_url": "f5e4d1bd",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "175b32b4",
+    "capabilities": "f7041f91",
+    "modalities": "6399757e",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-03"
+}

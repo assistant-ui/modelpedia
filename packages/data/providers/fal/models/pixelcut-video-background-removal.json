@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/pixelcut/video-background-removal",
   "tagline": "Pixelcut's Video Background Remover is an AI segmentation model that erases backgrounds frame by frame, with seamless temporal consistency.",
-  "last_seen_at": "2026-08-14",
+  "last_seen_at": "2026-12-02",
   "_generated": {
     "name": "dbbdcbe2",
     "description": "fdd95ec1",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "076725dd",
     "tagline": "fdd95ec1",
-    "last_seen_at": "16d713cd"
+    "last_seen_at": "2cfcc5f2"
   },
-  "last_updated": "2026-08-16"
+  "last_updated": "2026-12-03"
 }

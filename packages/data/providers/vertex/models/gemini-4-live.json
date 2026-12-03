@@ -1,0 +1,44 @@
+{
+  "id": "gemini-4-live",
+  "name": "gemini-4-live",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemini-4",
+  "description": "Gemini 4 Live (`gemini-4-live`) is a unified real-time audio model on the Gemini Live API. It runs fast voice conversations by default and adds deeper reasoning on the same endpoint when you set `thinking_level`. * **Fast default mode** (omit `thinking_level` or set `MINIMAL`): Cuts Time to First Audio by over 3x compared to Gemini 3.8 Live. Supports both asynchronous (`NON_BLOCKING`) and synchronous (`BLOCKING`) function calls, as well as function response scheduling. * **Deeper thinking mode** (`thinking_level` set to `LOW`, `MEDIUM`, or `HIGH`): Runs background reasoning for multi-step tasks while speaking updates. Requires `NON_BLOCKING` function declarations and `server_content.interaction_status` tracking. Does not support `BLOCKING` calls or function response scheduling. Gemini 4 Live also adds the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects, Proactive Video, mid-session instruction and tool updates (`send_context_update`), and upgraded telephony Voice Activity Detection (VAD). Designed voices are not supported.",
+  "status": "active",
+  "context_window": 131072,
+  "max_output_tokens": 65536,
+  "model_type": "chat",
+  "license": "proprietary",
+  "tagline": "Gemini 4 Live (`gemini-4-live`) is a unified real-time audio model on the Gemini Live API.",
+  "open_weight": false,
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video", "audio"],
+    "output": ["text", "audio"]
+  },
+  "tools": ["function_calling"],
+  "endpoints": ["generateContent", "streamGenerateContent"],
+  "_generated": {
+    "name": "3f3dbdda",
+    "family": "bd0f233d",
+    "description": "a3f61e50",
+    "status": "379ac110",
+    "context_window": "f7de594e",
+    "max_output_tokens": "297ce0b3",
+    "model_type": "d669f408",
+    "license": "9186c466",
+    "tagline": "fb78b859",
+    "open_weight": "68934a3e",
+    "capabilities": "45192957",
+    "modalities": "939d1ceb",
+    "tools": "f0c1dc7e",
+    "endpoints": "20e16908"
+  },
+  "last_updated": "2026-12-03"
+}

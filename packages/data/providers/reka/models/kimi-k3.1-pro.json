@@ -1,0 +1,50 @@
+{
+  "id": "kimi-k3.1-pro",
+  "name": "Kimi K3.1 Pro",
+  "created_by": "reka",
+  "source": "official",
+  "family": "kimi-k3.1",
+  "description": "Kimi K3.1 Pro is an open-weight reasoning model with a 1M context window, hosted by Reka. It is served as an OpenAI-compatible passthrough with native tool calling, structured outputs, reasoning, logprobs, image input, and streaming.",
+  "status": "active",
+  "context_window": 1048576,
+  "max_output_tokens": 1048576,
+  "model_type": "reasoning",
+  "page_url": "https://developer.reka.ai/models/kimi-k3.1-pro",
+  "tagline": "Kimi K3.1 Pro is an open-weight reasoning model with a 1M context window, hosted by Reka.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "vision": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 10,
+    "cached_input": 0.2
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "1515394b",
+    "family": "90fce409",
+    "description": "b010be82",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "max_output_tokens": "7d28a051",
+    "model_type": "17475f7f",
+    "page_url": "5f24d760",
+    "tagline": "10e1a1a2",
+    "capabilities": "d1034176",
+    "modalities": "6399757e",
+    "pricing": "76ce7a5a",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-03"
+}

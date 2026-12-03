@@ -1,0 +1,34 @@
+{
+  "id": "~recursive/flint-latest:free",
+  "name": "Recursive: Flint Latest (free)",
+  "created_by": "~recursive",
+  "source": "official",
+  "description": "This model always redirects to the latest model in the Flint family.",
+  "release_date": "2026-12-02",
+  "context_window": 262144,
+  "max_output_tokens": 235929,
+  "tagline": "This model always redirects to the latest model in the Flint family.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "f99e0b0b",
+    "description": "ae70db0f",
+    "release_date": "2cfcc5f2",
+    "context_window": "4a1d32eb",
+    "max_output_tokens": "7ad80673",
+    "tagline": "ae70db0f",
+    "capabilities": "03fbefb4",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-03"
+}

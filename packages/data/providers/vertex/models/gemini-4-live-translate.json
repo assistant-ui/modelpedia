@@ -1,0 +1,40 @@
+{
+  "id": "gemini-4-live-translate",
+  "name": "gemini-4-live-translate",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemini-4",
+  "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables.",
+  "status": "active",
+  "context_window": 16384,
+  "max_output_tokens": 32768,
+  "model_type": "translation",
+  "license": "proprietary",
+  "tagline": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API.",
+  "open_weight": false,
+  "capabilities": {
+    "streaming": true,
+    "vision": false
+  },
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text", "audio"]
+  },
+  "endpoints": ["generateContent", "streamGenerateContent"],
+  "_generated": {
+    "name": "9f322d08",
+    "family": "bd0f233d",
+    "description": "98829988",
+    "status": "379ac110",
+    "context_window": "c76fe1d8",
+    "max_output_tokens": "f4376436",
+    "model_type": "5c212ca7",
+    "license": "9186c466",
+    "tagline": "532d55be",
+    "open_weight": "68934a3e",
+    "capabilities": "ead202d9",
+    "modalities": "6cda1d58",
+    "endpoints": "20e16908"
+  },
+  "last_updated": "2026-12-03"
+}

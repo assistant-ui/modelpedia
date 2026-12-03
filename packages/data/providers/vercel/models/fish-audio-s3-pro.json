@@ -1,0 +1,14 @@
+{
+  "id": "fish-audio/s3-pro",
+  "name": "s3-pro",
+  "created_by": "fish-audio",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "8721a258",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-03"
+}

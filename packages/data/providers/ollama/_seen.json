@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-12-03",
   "count": 37,
   "ids": [
     "autotrust-jev",
@@ -9,11 +9,12 @@
     "d3",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
-    "embeddinggemma-2",
+    "flint-1.1",
     "gemma4",
     "glm-5.2",
     "glm-5.3",
     "glm-5.3-flash",
+    "glm-5.4",
     "gpt-oss",
     "hy4",
     "inkling-2-mini",
@@ -33,7 +34,6 @@
     "nemotron-3-super",
     "nemotron-3-ultra",
     "nemotron-3.5-lightning",
-    "ornith",
     "ornith-1.5",
     "phonon",
     "pplx-decider-flash",

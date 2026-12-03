@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "count": 246,
+  "date": "2026-12-03",
+  "count": 248,
   "ids": [
     "alibaba-hh1-i2v",
     "alibaba-hh1-t2v",
@@ -134,9 +134,11 @@
     "krea-krea-2-medium-turbo",
     "krea-krea-3",
     "kwaivgi-kling-v2.6",
+    "lightricks-audio-to-video",
     "lightricks-ltx-2-3-fast",
     "lightricks-ltx-2-3-pro",
     "lightricks-ltx-2-5-fast",
+    "lightricks-ltx-2-retake",
     "meta-muse-ember-1.0",
     "meta-muse-spark-1.1",
     "meta-muse-spark-1.2",

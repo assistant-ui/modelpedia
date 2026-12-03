@@ -1,10 +1,13 @@
 {
-  "date": "2026-11-27",
-  "count": 7,
+  "date": "2026-12-03",
+  "count": 10,
   "ids": [
-    "deepseek4-flash",
     "deepseek41-flash",
+    "deepseek41-flash-20261017",
+    "ergo",
+    "glm5.3",
     "glm5.3-flash",
+    "kimi-k3.1-pro",
     "qwen3.6-27b",
     "qwen3.8-27b",
     "reka-edge-2603",

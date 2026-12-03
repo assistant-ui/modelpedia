@@ -1,0 +1,44 @@
+{
+  "id": "~z-ai/glm-flash-latest:tee",
+  "name": "Z.ai: GLM Flash Latest (TEE)",
+  "created_by": "~z-ai",
+  "source": "official",
+  "family": "glm",
+  "description": "This model always redirects to the latest model in the GLM Flash family.",
+  "release_date": "2026-08-27",
+  "context_window": 1048576,
+  "max_output_tokens": 943718,
+  "model_type": "chat",
+  "tagline": "This model always redirects to the latest model in the GLM Flash family.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.08,
+    "output": 0.5,
+    "cached_input": 0.012
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "2a6ac4e5",
+    "family": "cb6bfc11",
+    "description": "8378ee8e",
+    "release_date": "0890bbf8",
+    "context_window": "7d28a051",
+    "max_output_tokens": "7843f47e",
+    "model_type": "d669f408",
+    "tagline": "8378ee8e",
+    "capabilities": "03fbefb4",
+    "modalities": "3ad4060a",
+    "pricing": "f9e0174e",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-03"
+}

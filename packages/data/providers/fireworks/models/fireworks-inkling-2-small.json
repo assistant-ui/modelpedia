@@ -1,0 +1,24 @@
+{
+  "id": "fireworks/inkling-2-small",
+  "name": "inkling-2-small",
+  "created_by": "fireworks",
+  "source": "official",
+  "context_window": 1040000,
+  "page_url": "https://fireworks.ai/models/fireworks/inkling-2-small",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1,
+    "cached_input": 0.03
+  },
+  "_generated": {
+    "name": "24255150",
+    "context_window": "1bf8ad8b",
+    "page_url": "cd639d09",
+    "capabilities": "0fa77dc6",
+    "pricing": "3db3c527"
+  },
+  "last_updated": "2026-12-03"
+}

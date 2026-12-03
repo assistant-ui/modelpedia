@@ -1,0 +1,14 @@
+{
+  "id": "thinkingmachines/inkling-2-small",
+  "name": "inkling-2-small",
+  "created_by": "thinkingmachines",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "24255150",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-03"
+}

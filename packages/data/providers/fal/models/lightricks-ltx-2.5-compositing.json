@@ -1,0 +1,24 @@
+{
+  "id": "lightricks/ltx-2.5/compositing",
+  "name": "LTX 2.5 Compositing",
+  "created_by": "lightricks",
+  "source": "official",
+  "description": "LTX 2.5 Compositing refines a rough composite video into a seamless shot while preserving its timing and audio.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "other",
+  "page_url": "https://fal.run/lightricks/ltx-2.5/compositing",
+  "tagline": "LTX 2.5 Compositing refines a rough composite video into a seamless shot while preserving its timing and audio.",
+  "last_seen_at": "2026-12-02",
+  "_generated": {
+    "name": "573f9709",
+    "description": "248a7679",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "ddb0b7bc",
+    "page_url": "33b3423d",
+    "tagline": "248a7679",
+    "last_seen_at": "2cfcc5f2"
+  },
+  "last_updated": "2026-12-03"
+}
