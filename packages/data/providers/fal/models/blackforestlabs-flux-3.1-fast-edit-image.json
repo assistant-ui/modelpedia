@@ -1,0 +1,35 @@
+{
+  "id": "blackforestlabs/flux-3.1/fast/edit-image",
+  "name": "Flux 3.1 Image Fast",
+  "created_by": "blackforestlabs",
+  "source": "official",
+  "description": "FLUX 3.1 Image Fast Edit is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume edits.",
+  "status": "active",
+  "release_date": "2026-12-03",
+  "model_type": "image",
+  "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/edit-image",
+  "tagline": "FLUX 3.1 Image Fast Edit is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume edits.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-03",
+  "_generated": {
+    "name": "e0287e34",
+    "description": "51e8044c",
+    "status": "379ac110",
+    "release_date": "a85c1c12",
+    "model_type": "db8857fe",
+    "page_url": "9a0ea96b",
+    "tagline": "51e8044c",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "a85c1c12"
+  },
+  "last_updated": "2026-12-04"
+}

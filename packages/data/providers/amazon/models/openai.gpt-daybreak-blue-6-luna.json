@@ -1,0 +1,27 @@
+{
+  "id": "openai.gpt-daybreak-blue-6-luna",
+  "name": "Daybreak Blue: GPT-6 Luna",
+  "created_by": "openai",
+  "source": "official",
+  "release_date": "2026-12-01",
+  "context_window": 1050000,
+  "max_output_tokens": 128000,
+  "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["image", "text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "271d59a1",
+    "release_date": "a96180df",
+    "context_window": "f170ebb2",
+    "max_output_tokens": "34434798",
+    "page_url": "5211dce4",
+    "capabilities": "d3117eb0",
+    "modalities": "8b8b28d1"
+  },
+  "last_updated": "2026-12-04"
+}

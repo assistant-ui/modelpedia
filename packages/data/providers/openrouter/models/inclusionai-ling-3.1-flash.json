@@ -29,12 +29,12 @@
     "capabilities": "9346c8a7",
     "modalities": "68e53d93",
     "tools": "f0c1dc7e",
-    "pricing": "8f83a570"
+    "pricing": "a4b96923"
   },
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-04",
   "pricing": {
-    "input": 0.075,
-    "output": 0.225,
-    "cached_input": 0.015
+    "input": 0.3,
+    "output": 0.9,
+    "cached_input": 0.06
   }
 }

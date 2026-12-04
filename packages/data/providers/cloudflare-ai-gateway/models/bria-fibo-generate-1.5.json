@@ -3,12 +3,12 @@
   "name": "FIBO Generate 1.5",
   "created_by": "bria",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "image",
   "_generated": {
     "name": "fa1b76c7",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "db8857fe"
   },
-  "last_updated": "2026-11-21"
+  "last_updated": "2026-12-04"
 }

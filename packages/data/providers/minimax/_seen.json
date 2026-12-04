@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "count": 22,
+  "date": "2026-12-04",
+  "count": 23,
   "ids": [
     "image-01",
     "image-01-live",
@@ -18,6 +18,7 @@
     "minimax-hailuo-2.3-fast",
     "minimax-m3",
     "minimax-m3.1-flash",
+    "minimax-m4",
     "speech-02-hd",
     "speech-02-turbo",
     "speech-2.6-hd",

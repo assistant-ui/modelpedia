@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "count": 126,
+  "date": "2026-12-04",
+  "count": 128,
   "ids": [
     "beam-contributor",
     "bge-m3",
@@ -43,6 +43,7 @@
     "gemini-omni-1.2-flash",
     "glm-5.3",
     "glm-5.3-flash",
+    "glm-5.4",
     "gpt-5",
     "gpt-5-codex",
     "gpt-5-nano",
@@ -104,6 +105,7 @@
     "minimax-m2.7",
     "minimax-m3",
     "minimax-m3.1-flash",
+    "minimax-m4",
     "mistral-embed",
     "mistral-large-4",
     "muse-ember-1.0",

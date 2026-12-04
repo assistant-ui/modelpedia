@@ -65,10 +65,10 @@
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "cbbb476e",
+    "description": "0b8fb6f5",
     "tagline": "31d9f568"
   },
-  "last_updated": "2026-11-22",
-  "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+  "last_updated": "2026-12-04",
+  "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
   "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl"
 }

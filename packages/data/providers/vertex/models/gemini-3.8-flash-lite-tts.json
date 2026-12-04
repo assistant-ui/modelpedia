@@ -38,12 +38,12 @@
     "modalities": "601e776d",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "f4b3d8ab",
+    "description": "ae78f482",
     "tagline": "eb051e0c",
     "pricing": "f1778ee6"
   },
-  "last_updated": "2026-11-22",
-  "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
+  "last_updated": "2026-12-04",
+  "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
   "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
   "pricing": {
     "input": 0.75,

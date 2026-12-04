@@ -1,0 +1,35 @@
+{
+  "id": "minimax/minimax-m4",
+  "name": "minimax-m4",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "pricing": {
+    "input": 0.8,
+    "output": 3.1
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "1a5cb2bd",
+    "family": "c85916f0",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "capabilities": "a19166f1",
+    "pricing": "51e5c174",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-04"
+}

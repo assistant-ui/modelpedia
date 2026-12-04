@@ -1,0 +1,16 @@
+{
+  "id": "minimax/hailuo-2.3-fast",
+  "name": "Hailuo 2.3 Fast",
+  "created_by": "minimax",
+  "source": "official",
+  "status": "active",
+  "model_type": "other",
+  "page_url": "https://replicate.com/minimax/hailuo-2.3-fast",
+  "_generated": {
+    "name": "b10cddb4",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "page_url": "9e9a9eb6"
+  },
+  "last_updated": "2026-12-04"
+}

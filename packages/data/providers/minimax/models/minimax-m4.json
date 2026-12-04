@@ -1,0 +1,40 @@
+{
+  "id": "minimax-m4",
+  "name": "MiniMax-M4",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "description": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding",
+  "status": "active",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "tagline": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.8,
+    "output": 3.1,
+    "cached_input": 0.05
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "e9b2378b",
+    "family": "c85916f0",
+    "description": "61bfbcea",
+    "status": "379ac110",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "tagline": "61bfbcea",
+    "capabilities": "48995a4e",
+    "modalities": "3ad4060a",
+    "pricing": "d594aad3",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-04"
+}

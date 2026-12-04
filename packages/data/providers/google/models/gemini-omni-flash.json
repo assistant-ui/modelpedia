@@ -3,7 +3,7 @@
   "name": "gemini-omni-flash",
   "created_by": "google",
   "source": "official",
-  "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation.",
+  "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation. Use your coding agent to migrate to Gemini Omni 1.2 Flash: ```prompt Migrate this project's video generation code to gemini-omni-1.2-flash using https://aistudio.google.com/docs/models/gemini-omni-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
   "status": "active",
   "context_window": 131072,
   "license": "proprietary",
@@ -22,7 +22,7 @@
   "endpoints": ["generateContent", "streamGenerateContent"],
   "_generated": {
     "name": "2af64791",
-    "description": "b67e6867",
+    "description": "6d3c988c",
     "status": "379ac110",
     "context_window": "f7de594e",
     "license": "9186c466",
@@ -36,7 +36,7 @@
     "max_output_tokens": "297ce0b3",
     "pricing": "eb961e11"
   },
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-04",
   "max_output_tokens": 65536,
   "pricing": {
     "input": 1.5,

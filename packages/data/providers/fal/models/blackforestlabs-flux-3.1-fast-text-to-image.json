@@ -1,0 +1,35 @@
+{
+  "id": "blackforestlabs/flux-3.1/fast/text-to-image",
+  "name": "Flux 3.1 Image Fast",
+  "created_by": "blackforestlabs",
+  "source": "official",
+  "description": "FLUX 3.1 Image Fast is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume work.",
+  "status": "active",
+  "release_date": "2026-12-03",
+  "model_type": "image",
+  "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/text-to-image",
+  "tagline": "FLUX 3.1 Image Fast is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume work.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-03",
+  "_generated": {
+    "name": "e0287e34",
+    "description": "df45ac65",
+    "status": "379ac110",
+    "release_date": "a85c1c12",
+    "model_type": "db8857fe",
+    "page_url": "9bd570e1",
+    "tagline": "df45ac65",
+    "capabilities": "d3117eb0",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "a85c1c12"
+  },
+  "last_updated": "2026-12-04"
+}

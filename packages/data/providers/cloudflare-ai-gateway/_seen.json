@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "count": 248,
+  "date": "2026-12-04",
+  "count": 243,
   "ids": [
     "alibaba-hh1-i2v",
     "alibaba-hh1-t2v",
@@ -44,11 +44,7 @@
     "black-forest-labs-flux-fill-pro",
     "black-forest-labs-flux-video-upscale",
     "bria-ad-delayer",
-    "bria-fibo-edit-1.5",
-    "bria-fibo-generate-1.5",
-    "bria-remove-background",
     "bria-rmbg-3.0",
-    "bria-v-rmbg-3.0",
     "bytedance-seedance-1-pro",
     "bytedance-seedance-1-pro-fast",
     "bytedance-seedance-1.5-pro",
@@ -243,7 +239,6 @@
     "topaz-starlight-precise-2-6",
     "typesafe-jev",
     "typesafe-jev-1.14.0",
-    "unbiased-pareto",
     "veed-fabric-1.0",
     "veed-fabric-1.0-fast",
     "vidu-q3-pro",

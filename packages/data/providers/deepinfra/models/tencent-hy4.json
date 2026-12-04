@@ -29,7 +29,7 @@
   },
   "tools": ["function_calling"],
   "endpoints": ["chat_completions"],
-  "quantization": "fp4",
+  "quantization": "fp8",
   "_generated": {
     "name": "ccf5827c",
     "description": "bea09bff",
@@ -44,7 +44,7 @@
     "pricing": "46ee453c",
     "tools": "f0c1dc7e",
     "endpoints": "d8fa1080",
-    "quantization": "0e8a48ee"
+    "quantization": "640679f9"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-04"
 }

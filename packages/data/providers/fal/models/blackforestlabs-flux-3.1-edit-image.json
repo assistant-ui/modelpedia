@@ -1,0 +1,35 @@
+{
+  "id": "blackforestlabs/flux-3.1/edit-image",
+  "name": "Flux 3.1 Image",
+  "created_by": "blackforestlabs",
+  "source": "official",
+  "description": "FLUX 3.1 Image Edit from Black Forest Labs makes precise local edits without changing the rest of the image, and keeps people and objects consistent across up to 10 reference images.",
+  "status": "active",
+  "release_date": "2026-12-01",
+  "model_type": "image",
+  "page_url": "https://fal.run/blackforestlabs/flux-3.1/edit-image",
+  "tagline": "FLUX 3.1 Image Edit from Black Forest Labs makes precise local edits without changing the rest of the image, and keeps people and objects consistent across up to 10 reference images.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-03",
+  "_generated": {
+    "name": "28e2b045",
+    "description": "82dca2b0",
+    "status": "379ac110",
+    "release_date": "a96180df",
+    "model_type": "db8857fe",
+    "page_url": "af4f65ad",
+    "tagline": "82dca2b0",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "a85c1c12"
+  },
+  "last_updated": "2026-12-04"
+}
