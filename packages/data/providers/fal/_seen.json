@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "count": 1410,
+  "date": "2026-12-04",
+  "count": 1414,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -45,6 +45,10 @@
     "blackforestlabs-flux-3-text-to-image",
     "blackforestlabs-flux-3-text-to-video",
     "blackforestlabs-flux-3-text-to-video-draft",
+    "blackforestlabs-flux-3.1-edit-image",
+    "blackforestlabs-flux-3.1-fast-edit-image",
+    "blackforestlabs-flux-3.1-fast-text-to-image",
+    "blackforestlabs-flux-3.1-text-to-image",
     "blackforestlabs-flux-video-upscale",
     "bria-ad-delayer",
     "bria-bria_video_eraser-erase-keypoints",

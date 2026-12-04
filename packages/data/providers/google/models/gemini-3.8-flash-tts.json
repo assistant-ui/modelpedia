@@ -65,10 +65,10 @@
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "42b39171",
+    "description": "2f8394a0",
     "tagline": "fa3400a8"
   },
-  "last_updated": "2026-11-22",
-  "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
+  "last_updated": "2026-12-04",
+  "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
   "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so"
 }

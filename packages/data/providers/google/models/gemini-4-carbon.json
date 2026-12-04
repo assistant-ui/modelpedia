@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-4",
-  "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+  "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
   "status": "active",
   "context_window": 1048576,
   "max_output_tokens": 65536,
@@ -55,7 +55,7 @@
   "_generated": {
     "name": "395b512d",
     "family": "bd0f233d",
-    "description": "76794df1",
+    "description": "8f59745b",
     "status": "379ac110",
     "context_window": "7d28a051",
     "max_output_tokens": "297ce0b3",
@@ -70,5 +70,5 @@
     "tools": "f0c1dc7e",
     "endpoints": "20e16908"
   },
-  "last_updated": "2026-12-02"
+  "last_updated": "2026-12-04"
 }

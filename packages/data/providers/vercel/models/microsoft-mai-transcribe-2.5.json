@@ -1,0 +1,16 @@
+{
+  "id": "microsoft/mai-transcribe-2.5",
+  "name": "mai-transcribe-2.5",
+  "created_by": "microsoft",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "a6a2eeaf",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-04"
+}

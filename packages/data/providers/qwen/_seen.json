@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "count": 248,
+  "date": "2026-12-04",
+  "count": 249,
   "ids": [
     "cosyvoice-v2",
     "cosyvoice-v3-flash",
@@ -187,6 +187,7 @@
     "qwen3.8-max-0902",
     "qwen3.8-omni-flash",
     "qwen3.8-omni-flash-realtime",
+    "qwen4-35b-a3b",
     "qwen4-max",
     "qwen4-max-preview",
     "qwq-32b",

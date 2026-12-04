@@ -6040,6 +6040,32 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-11-03"
       },
       {
+        "id": "qwen4-35b-a3b",
+        "name": "qwen4-35b-a3b",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen4",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 35,
+        "active_parameters": 3,
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": true,
+        "last_updated": "2026-12-04"
+      },
+      {
         "id": "qwen4-max-preview",
         "name": "qwen4-max-preview",
         "created_by": "qwen",
@@ -10396,6 +10422,31 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-09-09"
       },
       {
+        "id": "openai.gpt-6-cyber",
+        "name": "Daybreak Red: GPT-6 Cyber",
+        "created_by": "openai",
+        "source": "official",
+        "release_date": "2026-12-01",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "model_type": "chat",
+        "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber",
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-04"
+      },
+      {
         "id": "openai.gpt-6-luna",
         "name": "GPT-6 Luna",
         "created_by": "openai",
@@ -10566,6 +10617,52 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-10-18"
+      },
+      {
+        "id": "openai.gpt-daybreak-blue-6-luna",
+        "name": "Daybreak Blue: GPT-6 Luna",
+        "created_by": "openai",
+        "source": "official",
+        "release_date": "2026-12-01",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-04"
+      },
+      {
+        "id": "openai.gpt-daybreak-blue-6-sol",
+        "name": "Daybreak Blue: GPT-6 Sol",
+        "created_by": "openai",
+        "source": "official",
+        "release_date": "2026-12-01",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-04"
       },
       {
         "id": "openai.gpt-oss-120b-1:0",
@@ -24094,27 +24191,27 @@ export const providers: ProviderWithModels[] = [
         "name": "FIBO Edit 1.5",
         "created_by": "bria",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "bria/fibo-generate-1.5",
         "name": "FIBO Generate 1.5",
         "created_by": "bria",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "bria/remove-background",
         "name": "Remove Background",
         "created_by": "bria",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "bria/rmbg-3.0",
@@ -24130,9 +24227,9 @@ export const providers: ProviderWithModels[] = [
         "name": "Video Remove Background 3.0",
         "created_by": "bria",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "video",
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "bytedance/seedance-1-pro-fast",
@@ -24820,7 +24917,7 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.125
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -24856,7 +24953,7 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.125
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -24902,7 +24999,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -24978,7 +25075,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25016,7 +25113,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25054,7 +25151,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-02",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25140,7 +25237,7 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "video",
         "last_updated": "2026-11-21",
-        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation.",
+        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation. Use your coding agent to migrate to Gemini Omni 1.2 Flash: ```prompt Migrate this project's video generation code to gemini-omni-1.2-flash using https://aistudio.google.com/docs/models/gemini-omni-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "The Interactions API is now generally available.",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -28353,7 +28450,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Pareto",
         "created_by": "unbiased",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "pricing": {
           "input": 2.5,
@@ -28368,7 +28465,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "veed/fabric-1.0-fast",
@@ -45332,8 +45429,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "quantization": "fp4",
-        "last_updated": "2026-11-26"
+        "quantization": "fp8",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "tencent/Hy4-preview",
@@ -45416,8 +45513,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "quantization": "fp4",
-        "last_updated": "2026-11-22"
+        "quantization": "fp8",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "thenlper/gte-base",
@@ -49063,6 +49160,120 @@ export const providers: ProviderWithModels[] = [
         ],
         "last_seen_at": "2026-10-20",
         "last_updated": "2026-10-21"
+      },
+      {
+        "id": "blackforestlabs/flux-3.1/edit-image",
+        "name": "Flux 3.1 Image",
+        "created_by": "blackforestlabs",
+        "source": "official",
+        "description": "FLUX 3.1 Image Edit from Black Forest Labs makes precise local edits without changing the rest of the image, and keeps people and objects consistent across up to 10 reference images.",
+        "status": "active",
+        "release_date": "2026-12-01",
+        "model_type": "image",
+        "page_url": "https://fal.run/blackforestlabs/flux-3.1/edit-image",
+        "tagline": "FLUX 3.1 Image Edit from Black Forest Labs makes precise local edits without changing the rest of the image, and keeps people and objects consistent across up to 10 reference images.",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "endpoints": [
+          "images"
+        ],
+        "last_seen_at": "2026-12-03",
+        "last_updated": "2026-12-04"
+      },
+      {
+        "id": "blackforestlabs/flux-3.1/fast/edit-image",
+        "name": "Flux 3.1 Image Fast",
+        "created_by": "blackforestlabs",
+        "source": "official",
+        "description": "FLUX 3.1 Image Fast Edit is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume edits.",
+        "status": "active",
+        "release_date": "2026-12-03",
+        "model_type": "image",
+        "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/edit-image",
+        "tagline": "FLUX 3.1 Image Fast Edit is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume edits.",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "endpoints": [
+          "images"
+        ],
+        "last_seen_at": "2026-12-03",
+        "last_updated": "2026-12-04"
+      },
+      {
+        "id": "blackforestlabs/flux-3.1/fast/text-to-image",
+        "name": "Flux 3.1 Image Fast",
+        "created_by": "blackforestlabs",
+        "source": "official",
+        "description": "FLUX 3.1 Image Fast is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume work.",
+        "status": "active",
+        "release_date": "2026-12-03",
+        "model_type": "image",
+        "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/text-to-image",
+        "tagline": "FLUX 3.1 Image Fast is the fast mode of Black Forest Labs' newest image model, at a lower price for high-volume work.",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "endpoints": [
+          "images"
+        ],
+        "last_seen_at": "2026-12-03",
+        "last_updated": "2026-12-04"
+      },
+      {
+        "id": "blackforestlabs/flux-3.1/text-to-image",
+        "name": "Flux 3.1 Image",
+        "created_by": "blackforestlabs",
+        "source": "official",
+        "description": "FLUX 3.1 Image is Black Forest Labs' newest image model.",
+        "status": "active",
+        "release_date": "2026-12-01",
+        "model_type": "image",
+        "page_url": "https://fal.run/blackforestlabs/flux-3.1/text-to-image",
+        "tagline": "FLUX 3.1 Image is Black Forest Labs' newest image model.",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "endpoints": [
+          "images"
+        ],
+        "last_seen_at": "2026-12-03",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "blackforestlabs/flux-video-upscale",
@@ -70334,8 +70545,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/a2a",
         "tagline": "Train a LoRA that transforms one audio clip into another, learning a reference→target mapping from paired audio examples.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/a2v",
@@ -70351,8 +70562,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/audio-extend-prefix",
@@ -70365,8 +70576,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/audio-extend-prefix",
         "tagline": "Train a LoRA that continues an audio clip forward in time, generating the audio that follows a short clean prefix.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/audio-extend-suffix",
@@ -70379,8 +70590,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/audio-extend-suffix",
         "tagline": "Train a LoRA that generates the lead-in to an audio clip, extending audio backward in time from its ending.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/audio-inpaint",
@@ -70393,8 +70604,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/audio-inpaint",
         "tagline": "Train a LoRA that regenerates masked time spans of an audio clip while keeping the rest unchanged.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/av2av-masked",
@@ -70407,8 +70618,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/av2av-masked",
         "tagline": "Train a LoRA that regenerates a masked video region (guided by kept pixels and a video reference) while jointly generating audio from an audio reference.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/av2av",
@@ -70421,8 +70632,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/av2av",
         "tagline": "Train a LoRA for a joint audio+video transformation, conditioned on a reference clip (its video and audio) to produce a matching target clip.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/extend-prefix",
@@ -70435,8 +70646,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/extend-prefix",
         "tagline": "Train a LoRA that continues a video forward in time — supply an opening clip at inference and the model generates what comes next.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/extend-suffix",
@@ -70449,8 +70660,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/extend-suffix",
         "tagline": "Train a LoRA that generates the lead-in to a video, extending a clip backward in time from its ending.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/i2v",
@@ -70466,8 +70677,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/ic-lora/a2a",
@@ -70480,8 +70691,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/ic-lora/a2a",
         "tagline": "Train an IC-LoRA that transforms one audio clip into another, conditioned at inference on a reference audio clip.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/ic-lora/av2av-masked",
@@ -70494,8 +70705,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/ic-lora/av2av-masked",
         "tagline": "Train an IC-LoRA that regenerates a masked video region (guided by kept pixels and a video reference) while jointly generating audio from an audio reference.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/ic-lora/av2av",
@@ -70508,8 +70719,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/ic-lora/av2av",
         "tagline": "Train an IC-LoRA for a joint audio+video transformation, conditioned on a reference clip's video and audio to produce a matching target.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/ic-lora/v2v-masked",
@@ -70522,8 +70733,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/ic-lora/v2v-masked",
         "tagline": "Train an IC-LoRA that regenerates only the masked region of a video, guided by the kept pixels and a separate reference/control video.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/ic-lora/v2v",
@@ -70536,8 +70747,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/ic-lora/v2v",
         "tagline": "Train an IC-LoRA that learns a video-to-video transformation from paired before/after clips, conditioned at inference on a reference (control) video.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/inpaint",
@@ -70550,8 +70761,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/inpaint",
         "tagline": "Train a LoRA that regenerates a masked region of a video while keeping the rest unchanged, blending the new content with its surroundings.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/interpolate",
@@ -70564,8 +70775,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/interpolate",
         "tagline": "Train a LoRA that generates the video between keyframes — supply first/last (and optional middle) frames at inference and the model fills the in-between motion.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/outpaint",
@@ -70578,8 +70789,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/outpaint",
         "tagline": "Train a LoRA that expands the video frame outward, keeping an inner rectangle fixed and generating the surrounding region.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/t2a",
@@ -70592,8 +70803,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/t2a",
         "tagline": "Train a LoRA that generates audio from a text prompt — the audio counterpart of text-to-video — learning a sound or style from your clips.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/t2v",
@@ -70606,8 +70817,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/t2v",
         "tagline": "Fine-tune LTX 2.3 on your own clips to teach it a new subject, character, object, or visual style, then generate full videos from a text prompt.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/v2a",
@@ -70620,8 +70831,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/v2a",
         "tagline": "Train a LoRA that generates audio (foley / sound design) for a silent video, learning a soundtrack that matches the on-screen action.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/v2v-masked",
@@ -70634,8 +70845,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/v2v-masked",
         "tagline": "Train a LoRA that regenerates only the masked region of a video, guided by both the kept pixels and a separate reference/control video.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-trainer-v2/v2v",
@@ -70648,8 +70859,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-trainer-v2/v2v",
         "tagline": "Train a LoRA that learns a video-to-video transformation from paired before/after clips, steered at inference by a reference (control) video.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltx23-v2v-trainer",
@@ -70676,8 +70887,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/ltx23-video-trainer",
         "tagline": "Train LTX-2.3 22B for custom styles and effects.",
-        "last_seen_at": "2026-07-13",
-        "last_updated": "2026-07-17"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "fal-ai/ltxv-13b-098-distilled/extend",
@@ -91173,8 +91384,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-04",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "speridlabs/iris-z/depth-to-image",
@@ -105211,8 +105422,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w"
       },
       {
@@ -105288,8 +105499,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so"
       },
       {
@@ -105368,8 +105579,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl"
       },
       {
@@ -105506,8 +105717,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking. Use your coding agent to migrate to Gemini 3.8 Live: ```prompt Migrate this project's Live API code to gemini-3.8-live using https://aistudio.google.com/docs/models/gemini-3.8-live.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays."
       },
       {
@@ -105596,7 +105807,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -105668,7 +105879,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "gemini-4-hydrogen",
@@ -105676,7 +105887,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -105748,7 +105959,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "gemini-4-live-translate",
@@ -105882,7 +106093,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -105954,7 +106165,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "gemini-decision-1",
@@ -106252,7 +106463,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-nano-banana-2.1",
         "created_by": "google",
         "source": "official",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -106323,7 +106534,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "gemini-omni-1.1-flash",
@@ -106432,7 +106643,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-omni-flash",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation.",
+        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation. Use your coding agent to migrate to Gemini Omni 1.2 Flash: ```prompt Migrate this project's video generation code to gemini-omni-1.2-flash using https://aistudio.google.com/docs/models/gemini-omni-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 131072,
         "license": "proprietary",
@@ -106460,7 +106671,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-04",
         "max_output_tokens": 65536,
         "pricing": {
           "input": 1.5,
@@ -117057,7 +117268,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "mercury",
         "description": "Mercury 2.5",
-        "status": "deprecated",
+        "status": "active",
         "context_window": 260000,
         "max_output_tokens": 65536,
         "model_type": "chat",
@@ -117089,18 +117300,18 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "mercury-2",
         "name": "Mercury 2",
         "created_by": "inception",
         "source": "official",
-        "last_updated": "2026-12-03",
+        "last_updated": "2026-12-04",
         "family": "mercury",
         "description": "Mercury is the first diffusion large language model (dLLM). Applying a breakthrough discrete diffusion approach, the model runs 5-10x faster than even speed optimized models like Claude 3.5 Haiku and GPT-4o Mini while matching their performance. Mercury's speed means that users can stay in the flow, enjoying rapid chat-based iteration and responsive completion suggestions. On Copilot Arena, Mercury ranks 1st in speed and ties for 2nd in quality.",
         "tagline": "The fastest reasoning dLLM.",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "reasoning",
         "context_window": 128000,
         "max_output_tokens": 50000,
@@ -120503,6 +120714,41 @@ export const providers: ProviderWithModels[] = [
         ],
         "last_updated": "2026-10-29",
         "status": "active"
+      },
+      {
+        "id": "minimax-m4",
+        "name": "MiniMax-M4",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding",
+        "status": "active",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "tagline": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.8,
+          "output": 3.1,
+          "cached_input": 0.05
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04"
       },
       {
         "id": "speech-02-hd",
@@ -127225,6 +127471,44 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true
       },
       {
+        "id": "deepseek/deepseek-v4-pro-0813-byteplus",
+        "name": "DeepSeek V4 Pro 0813",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "status": "active",
+        "release_date": "2026-12-03",
+        "context_window": 1048576,
+        "max_output_tokens": 393216,
+        "model_type": "chat",
+        "capabilities": {
+          "tool_call": true,
+          "reasoning": true,
+          "structured_output": true,
+          "streaming": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.32,
+          "output": 3.96
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04"
+      },
+      {
         "id": "deepseek/deepseek-v4-pro-0813-p",
         "name": "deepseek/deepseek-v4-pro-0813-p",
         "created_by": "deepseek",
@@ -127836,7 +128120,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-11-20",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "license": "proprietary",
         "open_weight": false
@@ -132166,7 +132450,7 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "release_date": "2026-11-16",
         "context_window": 1000000,
-        "max_output_tokens": 262144,
+        "max_output_tokens": 131072,
         "model_type": "chat",
         "tagline": "Qwen4‑max is the new‑generation MoE flagship model of the Qwen4 family, with 2.4T total parameters and 71B activated parameters.",
         "capabilities": {
@@ -132196,7 +132480,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sao10k/l3-70b-euryale-v2.1",
@@ -133443,6 +133727,48 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-06-18",
         "license": "mit",
         "open_weight": true
+      },
+      {
+        "id": "zai-org/glm-5.3-flash-z-ai",
+        "name": "GLM 5.3 Flash Z Ai",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-5.3",
+        "description": "GLM-5.3-Flash is a native multimodal model from Z.ai.",
+        "status": "active",
+        "release_date": "2026-12-03",
+        "context_window": 1048576,
+        "max_output_tokens": 131072,
+        "model_type": "chat",
+        "tagline": "GLM-5.3-Flash is a native multimodal model from Z.ai.",
+        "capabilities": {
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true,
+          "structured_output": true,
+          "streaming": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.5
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04"
       },
       {
         "id": "zai-org/glm-5.3-flash",
@@ -139586,6 +139912,37 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
+        "id": "ergo",
+        "name": "ergo",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Amazon&#39;s frontier open-weights model for software engineering and agentic workflows.",
+        "release_date": "2026-12-01",
+        "reasoning_tokens": true,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/ergo",
+        "open_weight": true,
+        "tagline": "Amazon&#39;s frontier open-weights model for software engineering and agentic workflows.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04"
+      },
+      {
         "id": "flint-1.1",
         "name": "flint-1.1",
         "created_by": "unknown",
@@ -140967,7 +141324,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-04",
+        "status": "deprecated"
       },
       {
         "id": "medgemma",
@@ -141026,6 +141384,39 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-07-31",
         "status": "deprecated"
+      },
+      {
+        "id": "medgemma2",
+        "name": "medgemma2",
+        "created_by": "google",
+        "source": "official",
+        "description": "Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.",
+        "context_window": 131072,
+        "reasoning_tokens": true,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/medgemma2",
+        "open_weight": true,
+        "tagline": "Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04"
       },
       {
         "id": "mimo-v2.6-flash",
@@ -141530,6 +141921,34 @@ export const providers: ProviderWithModels[] = [
         ],
         "last_updated": "2026-07-31",
         "status": "deprecated"
+      },
+      {
+        "id": "molmo3",
+        "name": "molmo3",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Ai2&#39;s fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+        "context_window": 16384,
+        "license": "apache-2.0",
+        "parameters": 4,
+        "page_url": "https://ollama.com/library/molmo3",
+        "open_weight": true,
+        "tagline": "Ai2&#39;s fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-04"
       },
       {
         "id": "muse-glimmer",
@@ -142122,7 +142541,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-04"
+        "last_updated": "2026-12-04",
+        "status": "deprecated"
       },
       {
         "id": "pplx-decider",
@@ -160136,7 +160556,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-10",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -160212,7 +160632,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-11",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -160250,7 +160670,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-14",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -160288,7 +160708,7 @@ export const providers: ProviderWithModels[] = [
           "output": 15,
           "cached_input": 0.15
         },
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -160407,7 +160827,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-18",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "An update to Nano Banana 2 ( Gemini 3.1 Flash Image ), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering.",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -160612,6 +161032,39 @@ export const providers: ProviderWithModels[] = [
         "tagline": "GLM-5.3 is Z.ai's latest flagship model, delivering major advances in complex software engineering and agent tasks.",
         "context_window": 1000000,
         "max_output_tokens": 128000,
+        "license": "mit",
+        "open_weight": true
+      },
+      {
+        "id": "glm-5.4",
+        "name": "glm-5.4",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-5.4",
+        "status": "active",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "prompt_caching": true,
+          "vision": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-04",
+        "description": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models. It marks the start of Generalized Coding, where code becomes the foundation for solving a much wider range of tasks and unlocking new capabilities:",
+        "tagline": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
+        "context_window": 1000000,
         "license": "mit",
         "open_weight": true
       },
@@ -163402,6 +163855,31 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false
       },
       {
+        "id": "minimax-m4",
+        "name": "minimax-m4",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "status": "active",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-04",
+        "description": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding",
+        "tagline": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding",
+        "context_window": 1000000
+      },
+      {
         "id": "mistral-embed",
         "name": "Mistral Embed",
         "created_by": "mistral",
@@ -164433,14 +164911,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.248,
+          "input": 0.295,
           "output": 4.4,
-          "cached_input": 0.25
+          "cached_input": 0.29
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "~deepseek/deepseek-v4-flash-latest",
@@ -165163,12 +165641,12 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "input": 1.2,
           "output": 4,
-          "cached_input": 0.1
+          "cached_input": 0.22
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "ai21/jamba-large-1.7",
@@ -169538,14 +170016,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.248,
+          "input": 0.295,
           "output": 4.4,
-          "cached_input": 0.25
+          "cached_input": 0.29
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -169576,14 +170054,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.888,
-          "output": 1.508,
+          "input": 0.89,
+          "output": 1.507,
           "cached_input": 0.2
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-04",
         "license": "mit",
         "open_weight": true
       },
@@ -173320,11 +173798,11 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-26",
+        "last_updated": "2026-12-04",
         "pricing": {
-          "input": 0.075,
-          "output": 0.225,
-          "cached_input": 0.015
+          "input": 0.3,
+          "output": 0.9,
+          "cached_input": 0.06
         }
       },
       {
@@ -174826,15 +175304,15 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.25,
-          "output": 1.1,
-          "cached_input": 0.03
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.04
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-03",
-        "max_output_tokens": 117964,
+        "last_updated": "2026-12-04",
+        "max_output_tokens": 16384,
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -175691,6 +176169,45 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-07-17",
         "license": "proprietary",
         "open_weight": false
+      },
+      {
+        "id": "minimax/minimax-m4",
+        "name": "MiniMax: MiniMax M4",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters.",
+        "release_date": "2026-12-03",
+        "context_window": 1000000,
+        "max_output_tokens": 524288,
+        "model_type": "chat",
+        "tagline": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters.",
+        "capabilities": {
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "json_mode": true,
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.8,
+          "output": 3.1,
+          "cached_input": 0.05
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04"
       },
       {
         "id": "mistralai/codestral-2508:batch",
@@ -176576,7 +177093,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-08"
+        "last_updated": "2026-12-04",
+        "status": "deprecated",
+        "deprecation_date": "2027-01-31"
       },
       {
         "id": "mistralai/mistral-medium-3-5",
@@ -179075,8 +179594,8 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total.",
         "release_date": "2026-08-11",
-        "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "context_window": 262144,
+        "max_output_tokens": 32768,
         "model_type": "chat",
         "tagline": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total.",
         "capabilities": {
@@ -179094,14 +179613,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.05,
+          "input": 0.06,
           "output": 0.16,
-          "cached_input": 0.01
+          "cached_input": 0.03
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -188049,11 +188568,11 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.12,
-          "output": 0.9,
-          "cached_input": 0.108
+          "input": 0.116,
+          "output": 0.867,
+          "cached_input": 0.104
         },
-        "last_updated": "2026-12-03",
+        "last_updated": "2026-12-04",
         "tools": [
           "function_calling"
         ],
@@ -189036,7 +189555,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.",
         "release_date": "2026-10-16",
         "context_window": 1048576,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 943718,
         "parameters": 501,
         "active_parameters": 23,
         "tagline": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.",
@@ -189055,14 +189574,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.25,
+          "input": 0.3,
           "output": 1,
-          "cached_input": 0.05
+          "cached_input": 0.04
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-01"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "reka/reka-edge",
@@ -189230,8 +189749,8 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
         "release_date": "2026-11-04",
-        "context_window": 1048576,
-        "max_output_tokens": 131072,
+        "context_window": 131072,
+        "max_output_tokens": 117964,
         "parameters": 65,
         "tagline": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
         "capabilities": {
@@ -189249,14 +189768,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.1,
-          "output": 0.3,
-          "cached_input": 0.025
+          "input": 0.2,
+          "output": 0.6,
+          "cached_input": 0.02
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sakana/fugu-max",
@@ -189389,14 +189908,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.95,
-          "output": 4,
-          "cached_input": 0.15
+          "input": 1.9,
+          "output": 6,
+          "cached_input": 0.3
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sao10k/l3-euryale-70b",
@@ -189879,7 +190398,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters.",
         "release_date": "2026-11-30",
-        "context_window": 1000000,
+        "context_window": 1048576,
         "max_output_tokens": 64000,
         "tagline": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters.",
         "capabilities": {
@@ -189906,7 +190425,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-04",
         "license": "proprietary",
         "open_weight": false
       },
@@ -195997,7 +196516,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-10-29",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -196071,7 +196590,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-02",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -196108,7 +196627,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-22",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -196145,7 +196664,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-26",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -204589,6 +205108,32 @@ export const providers: ProviderWithModels[] = [
         ]
       },
       {
+        "id": "qwen4-35b-a3b",
+        "name": "qwen4-35b-a3b",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen4",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 35,
+        "active_parameters": 3,
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+        "open_weight": true,
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-04"
+      },
+      {
         "id": "qwen4-max-preview",
         "name": "qwen4-max-preview",
         "created_by": "qwen",
@@ -209996,7 +210541,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "audio",
         "page_url": "https://replicate.com/google/gemini-3.8-flash-lite-tts",
         "last_updated": "2026-11-06",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "context_window": 8192,
         "max_output_tokens": 16384,
@@ -210030,7 +210575,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "audio",
         "page_url": "https://replicate.com/google/gemini-3.8-flash-tts",
         "last_updated": "2026-11-11",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "context_window": 8192,
         "max_output_tokens": 16384,
@@ -210084,7 +210629,7 @@ export const providers: ProviderWithModels[] = [
           "chat_completions"
         ],
         "last_updated": "2026-12-01",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -211762,6 +212307,26 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-31"
       },
       {
+        "id": "minimax/hailuo-02",
+        "name": "Hailuo 02",
+        "created_by": "minimax",
+        "source": "official",
+        "status": "active",
+        "model_type": "other",
+        "page_url": "https://replicate.com/minimax/hailuo-02",
+        "last_updated": "2026-12-04"
+      },
+      {
+        "id": "minimax/hailuo-2.3-fast",
+        "name": "Hailuo 2.3 Fast",
+        "created_by": "minimax",
+        "source": "official",
+        "status": "active",
+        "model_type": "other",
+        "page_url": "https://replicate.com/minimax/hailuo-2.3-fast",
+        "last_updated": "2026-12-04"
+      },
+      {
         "id": "minimax/music-1.5",
         "name": "Music 1.5",
         "created_by": "minimax",
@@ -211790,6 +212355,16 @@ export const providers: ProviderWithModels[] = [
         "model_type": "audio",
         "page_url": "https://replicate.com/minimax/music-2.6",
         "last_updated": "2026-11-04"
+      },
+      {
+        "id": "minimax/music-cover",
+        "name": "Music Cover",
+        "created_by": "minimax",
+        "source": "official",
+        "status": "active",
+        "model_type": "audio",
+        "page_url": "https://replicate.com/minimax/music-cover",
+        "last_updated": "2026-12-04"
       },
       {
         "id": "minimax/speech-2.8-hd",
@@ -212451,7 +213026,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-image-1.5",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://replicate.com/openai/gpt-image-1.5",
         "capabilities": {
@@ -212475,7 +213050,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-06",
+        "last_updated": "2026-12-04",
         "description": "Status: Shut down",
         "tagline": "Retired image generation model",
         "license": "proprietary",
@@ -213118,7 +213693,7 @@ export const providers: ProviderWithModels[] = [
         "name": "P Video 2 Pro Replace",
         "created_by": "prunaai",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-2-pro-replace",
         "modalities": {
@@ -213132,7 +213707,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "prunaai/p-video-2-pro",
@@ -214385,7 +214960,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "xai",
         "source": "official",
         "family": "grok-imagine",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/xai/grok-imagine-image",
         "capabilities": {
@@ -214405,7 +214980,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-20",
+        "last_updated": "2026-12-04",
         "license": "proprietary",
         "open_weight": false
       },
@@ -214415,7 +214990,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "xai",
         "source": "official",
         "family": "grok-imagine",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "video",
         "page_url": "https://replicate.com/xai/grok-imagine-video-1.5",
         "modalities": {
@@ -214429,7 +215004,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-11",
+        "last_updated": "2026-12-04",
         "license": "proprietary",
         "open_weight": false,
         "capabilities": {
@@ -219066,9 +219641,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 7,
+        "huggingface_downloads": 5,
         "last_modified": "2024-12-06",
-        "last_updated": "2026-11-16"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "ar-stablelm-2-chat-gguf",
@@ -219162,9 +219737,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 235,
+        "huggingface_downloads": 233,
         "last_modified": "2023-11-08",
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "control-lora",
@@ -219260,9 +219835,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 298,
+        "huggingface_downloads": 296,
         "last_modified": "2023-11-17",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stable-clip-vit-l-16",
@@ -219293,9 +219868,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 79,
+        "huggingface_downloads": 78,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stable-diffusion-xl",
@@ -219458,9 +220033,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 491,
+        "huggingface_downloads": 481,
         "last_modified": "2024-04-26",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-3b-4e1t-instruct",
@@ -219491,9 +220066,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 504,
+        "huggingface_downloads": 496,
         "last_modified": "2024-04-26",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-base-alpha-7b",
@@ -219524,9 +220099,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 826,
+        "huggingface_downloads": 787,
         "last_modified": "2023-08-22",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-base-beta-70b",
@@ -219557,9 +220132,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 845,
+        "huggingface_downloads": 838,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-base-beta-7b",
@@ -219590,9 +220165,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 847,
+        "huggingface_downloads": 839,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-base-gamma-7b",
@@ -219623,9 +220198,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 567,
+        "huggingface_downloads": 562,
         "last_modified": "2024-01-25",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-base-ja_vocab-beta-7b",
@@ -219656,9 +220231,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 830,
+        "huggingface_downloads": 822,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b-v2",
@@ -219689,9 +220264,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 468,
+        "huggingface_downloads": 456,
         "last_modified": "2023-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b",
@@ -219755,9 +220330,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 901,
+        "huggingface_downloads": 896,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-instruct-beta-7b",
@@ -219788,9 +220363,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 826,
+        "huggingface_downloads": 820,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "japanese-stablelm-instruct-gamma-7b",
@@ -219854,9 +220429,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 804,
+        "huggingface_downloads": 798,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "SAME-L",
@@ -219886,9 +220461,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 6175,
+        "huggingface_downloads": 6218,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "SAME-S",
@@ -219918,9 +220493,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1516,
+        "huggingface_downloads": 1556,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sd-turbo",
@@ -219948,9 +220523,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 339451,
+        "huggingface_downloads": 341435,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sd-vae-ft-ema-original",
@@ -219997,9 +220572,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-ema",
         "open_weight": true,
         "tagline": "Sd Vae Ft Ema is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 24479,
+        "huggingface_downloads": 24359,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sd-vae-ft-mse-original",
@@ -220029,9 +220604,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 3,
+        "huggingface_downloads": 4,
         "last_modified": "2022-12-19",
-        "last_updated": "2026-12-01"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sd-vae-ft-mse",
@@ -220046,9 +220621,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-mse",
         "open_weight": true,
         "tagline": "Sd Vae Ft Mse is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 374057,
+        "huggingface_downloads": 376039,
         "last_modified": "2023-06-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sd-x2-latent-upscaler",
@@ -220063,9 +220638,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-x2-latent-upscaler",
         "open_weight": true,
         "tagline": "Sd X2 Latent Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 2369,
+        "huggingface_downloads": 2345,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sdxl-turbo-ryzen-ai",
@@ -220095,9 +220670,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 244,
+        "huggingface_downloads": 238,
         "last_modified": "2024-12-11",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sdxl-turbo-tensorrt",
@@ -220127,9 +220702,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 72,
+        "huggingface_downloads": 76,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sdxl-turbo",
@@ -220159,9 +220734,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 479874,
+        "huggingface_downloads": 475050,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sdxl-vae",
@@ -220176,9 +220751,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sdxl-vae",
         "open_weight": true,
         "tagline": "Sdxl Vae is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 221831,
+        "huggingface_downloads": 221015,
         "last_modified": "2023-08-04",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sp4d",
@@ -220193,9 +220768,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sp4d",
         "open_weight": true,
         "tagline": "Sp4d is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 74,
+        "huggingface_downloads": 93,
         "last_modified": "2025-11-05",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-3-medium-base",
@@ -220210,9 +220785,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 12955,
+        "huggingface_downloads": 13528,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-3-medium",
@@ -220227,9 +220802,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 147637,
+        "huggingface_downloads": 144742,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-3-optimized",
@@ -220244,9 +220819,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-optimized",
         "open_weight": true,
         "tagline": "Stable Audio 3 Optimized is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 44466,
+        "huggingface_downloads": 46570,
         "last_modified": "2026-10-30",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-3-small-music-base",
@@ -220261,9 +220836,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 6751,
+        "huggingface_downloads": 6781,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-3-small-music",
@@ -220278,9 +220853,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 29142,
+        "huggingface_downloads": 29221,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-3-small-sfx-base",
@@ -220295,9 +220870,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 2812,
+        "huggingface_downloads": 2790,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-3-small-sfx",
@@ -220312,9 +220887,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 83267,
+        "huggingface_downloads": 83303,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-open-1.0",
@@ -220336,9 +220911,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 23465,
+        "huggingface_downloads": 23364,
         "last_modified": "2025-06-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-audio-open-small",
@@ -220360,9 +220935,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 11478,
+        "huggingface_downloads": 11451,
         "last_modified": "2026-11-05",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-cascade-prior",
@@ -220392,9 +220967,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 263,
+        "huggingface_downloads": 268,
         "last_modified": "2024-03-14",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-cascade",
@@ -220424,9 +220999,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 15248,
+        "huggingface_downloads": 15709,
         "last_modified": "2024-03-16",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-code-3b",
@@ -220457,9 +221032,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 10440,
+        "huggingface_downloads": 10636,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-code-instruct-3b",
@@ -220490,9 +221065,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 2090,
+        "huggingface_downloads": 2000,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-codec-speech-16k-base",
@@ -220570,9 +221145,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 59,
+        "huggingface_downloads": 54,
         "last_modified": "2026-11-30",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3-medium-diffusers",
@@ -220602,9 +221177,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 30651,
+        "huggingface_downloads": 26753,
         "last_modified": "2024-06-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3-medium-tensorrt",
@@ -220634,9 +221209,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 6,
+        "huggingface_downloads": 1,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3-medium",
@@ -220666,9 +221241,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1716,
+        "huggingface_downloads": 1674,
         "last_modified": "2024-08-12",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3-medium_amdgpu",
@@ -220730,9 +221305,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 6,
+        "huggingface_downloads": 1,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-controlnets",
@@ -220762,9 +221337,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 3110,
+        "huggingface_downloads": 3109,
         "last_modified": "2024-12-11",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-blur",
@@ -220794,9 +221369,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 113,
+        "huggingface_downloads": 116,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-canny",
@@ -220826,9 +221401,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1737,
+        "huggingface_downloads": 1606,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-depth",
@@ -220858,9 +221433,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 2030,
+        "huggingface_downloads": 1005,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-large-tensorrt",
@@ -220890,9 +221465,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 30,
+        "huggingface_downloads": 22,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-large-turbo",
@@ -220922,9 +221497,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 2925,
+        "huggingface_downloads": 2911,
         "last_modified": "2024-10-22",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-large",
@@ -220954,9 +221529,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 36024,
+        "huggingface_downloads": 36612,
         "last_modified": "2024-10-22",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-medium-tensorrt",
@@ -220986,9 +221561,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 14,
+        "huggingface_downloads": 12,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-3.5-medium",
@@ -221018,9 +221593,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 102126,
+        "huggingface_downloads": 118767,
         "last_modified": "2024-10-31",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-x4-upscaler",
@@ -221035,9 +221610,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler",
         "open_weight": true,
         "tagline": "Stable Diffusion X4 Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 5915,
+        "huggingface_downloads": 6003,
         "last_modified": "2023-07-05",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-xl-1.0-tensorrt",
@@ -221067,9 +221642,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 162,
+        "huggingface_downloads": 147,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-xl-base-0.9",
@@ -221099,9 +221674,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 38,
+        "huggingface_downloads": 35,
         "last_modified": "2023-07-12",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-xl-base-1.0",
@@ -221131,9 +221706,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 4686869,
+        "huggingface_downloads": 4679801,
         "last_modified": "2023-10-30",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-xl-refiner-0.9",
@@ -221164,9 +221739,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 17,
+        "huggingface_downloads": 13,
         "last_modified": "2023-07-12",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-diffusion-xl-refiner-1.0",
@@ -221197,9 +221772,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 110173,
+        "huggingface_downloads": 113552,
         "last_modified": "2023-09-25",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-fast-3d",
@@ -221218,9 +221793,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 109503,
+        "huggingface_downloads": 115805,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-point-aware-3d",
@@ -221239,9 +221814,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 4039,
+        "huggingface_downloads": 3976,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt-1-1-tensorrt",
@@ -221305,9 +221880,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 1984,
+        "huggingface_downloads": 1960,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt",
@@ -221338,9 +221913,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 299468,
+        "huggingface_downloads": 299376,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-video-diffusion-img2vid",
@@ -221371,9 +221946,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 59989,
+        "huggingface_downloads": 60350,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-virtual-camera",
@@ -221404,9 +221979,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 19362,
+        "huggingface_downloads": 18889,
         "last_modified": "2025-06-03",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stable-zero123",
@@ -221452,9 +222027,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 686,
+        "huggingface_downloads": 685,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "StableBeluga-7B",
@@ -221483,9 +222058,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 848,
+        "huggingface_downloads": 849,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "StableBeluga1-Delta",
@@ -221515,9 +222090,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 244,
+        "huggingface_downloads": 243,
         "last_modified": "2023-07-27",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "StableBeluga2",
@@ -221545,9 +222120,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 903,
+        "huggingface_downloads": 897,
         "last_modified": "2023-09-18",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablecode-completion-alpha-3b-4k",
@@ -221578,9 +222153,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1119,
+        "huggingface_downloads": 1037,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablecode-completion-alpha-3b",
@@ -221611,9 +222186,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 792,
+        "huggingface_downloads": 788,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablecode-instruct-alpha-3b",
@@ -221681,9 +222256,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 995,
+        "huggingface_downloads": 994,
         "last_modified": "2024-04-20",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-2-12b-chat",
@@ -221718,9 +222293,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 606,
+        "huggingface_downloads": 590,
         "last_modified": "2024-05-20",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-2-12b",
@@ -221751,9 +222326,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 876,
+        "huggingface_downloads": 871,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-2-1_6b-chat",
@@ -221784,9 +222359,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1540,
+        "huggingface_downloads": 1530,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-2-1_6b",
@@ -221817,9 +222392,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 9484,
+        "huggingface_downloads": 9974,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-2-zephyr-1_6b",
@@ -221850,9 +222425,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 4613,
+        "huggingface_downloads": 4546,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-3b-4e1t",
@@ -221883,9 +222458,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 11730,
+        "huggingface_downloads": 11482,
         "last_modified": "2024-03-07",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-base-alpha-3b-v2",
@@ -221916,9 +222491,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 359,
+        "huggingface_downloads": 354,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-base-alpha-3b",
@@ -221949,9 +222524,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 3033,
+        "huggingface_downloads": 2927,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-base-alpha-7b-v2",
@@ -221982,9 +222557,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 403,
+        "huggingface_downloads": 386,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-base-alpha-7b",
@@ -222015,9 +222590,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 937,
+        "huggingface_downloads": 930,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-tuned-alpha-3b",
@@ -222048,9 +222623,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 3716,
+        "huggingface_downloads": 3687,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-tuned-alpha-7b",
@@ -222081,9 +222656,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1238,
+        "huggingface_downloads": 1191,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "stablelm-zephyr-3b",
@@ -222114,9 +222689,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 17012,
+        "huggingface_downloads": 16237,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "sv3d",
@@ -222181,9 +222756,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sv4d2.0",
         "open_weight": true,
         "tagline": "Sv4d2.0 is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 5797,
+        "huggingface_downloads": 6000,
         "last_modified": "2025-04-04",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "tiny-random-stablelm-2",
@@ -222211,9 +222786,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 4596,
+        "huggingface_downloads": 4599,
         "last_modified": "2024-03-31",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "TripoSR",
@@ -222232,9 +222807,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 351734,
+        "huggingface_downloads": 368131,
         "last_modified": "2024-08-09",
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-04"
       }
     ]
   },
@@ -226851,6 +227426,42 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true
       },
       {
+        "id": "alibaba/qwen4-35b-a3b",
+        "name": "qwen4-35b-a3b",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen4",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "parameters": 35,
+        "active_parameters": 3,
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "pricing": {
+          "input": 0.06,
+          "output": 0.36
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04",
+        "license": "apache-2.0",
+        "open_weight": true
+      },
+      {
         "id": "alibaba/qwen4-max",
         "name": "qwen4-max",
         "created_by": "qwen",
@@ -228516,6 +229127,21 @@ export const providers: ProviderWithModels[] = [
           "output": 0
         },
         "last_updated": "2026-08-13"
+      },
+      {
+        "id": "bfl/flux-3.1-image",
+        "name": "flux-3.1-image",
+        "created_by": "black-forest-labs",
+        "source": "official",
+        "model_type": "image",
+        "capabilities": {
+          "streaming": true
+        },
+        "pricing": {
+          "input": 0,
+          "output": 0
+        },
+        "last_updated": "2026-12-04"
       },
       {
         "id": "bfl/flux-kontext-max",
@@ -231199,7 +231825,7 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-10-02",
         "context_window": 8200,
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -231235,7 +231861,7 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-10-02",
         "context_window": 8200,
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -231282,7 +231908,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-09-03",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -231353,7 +231979,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-09-16",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking.",
+        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking. Use your coding agent to migrate to Gemini 3.8 Live: ```prompt Migrate this project's Live API code to gemini-3.8-live using https://aistudio.google.com/docs/models/gemini-3.8-live.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays.",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -231432,7 +232058,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-12-02",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -231471,7 +232097,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-11-14",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -231541,7 +232167,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-11-19",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -231668,7 +232294,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-10-07",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "An update to Nano Banana 2 ( Gemini 3.1 Flash Image ), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering.",
         "max_output_tokens": 32768,
         "license": "proprietary",
@@ -233708,6 +234334,17 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-02"
       },
       {
+        "id": "microsoft/mai-transcribe-2.5",
+        "name": "mai-transcribe-2.5",
+        "created_by": "microsoft",
+        "source": "official",
+        "model_type": "transcription",
+        "capabilities": {
+          "streaming": true
+        },
+        "last_updated": "2026-12-04"
+      },
+      {
         "id": "microsoft/mai-transcribe-2",
         "name": "mai-transcribe-2",
         "created_by": "microsoft",
@@ -234209,6 +234846,39 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Latest M-series language model for agentic reasoning, tool use, coding, and long-context tasks",
         "license": "proprietary",
         "open_weight": false
+      },
+      {
+        "id": "minimax/minimax-m4",
+        "name": "minimax-m4",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true
+        },
+        "pricing": {
+          "input": 0.8,
+          "output": 3.1
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-04",
+        "description": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding",
+        "tagline": "2.74T natively multimodal open-weight flagship with a 1M token context window and major advances in long-horizon coding"
       },
       {
         "id": "mistral/codestral-embed",
@@ -247836,8 +248506,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "pricing": {
           "input": 0.75,
@@ -247920,8 +248590,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "pricing": {
           "input": 0.75,
@@ -248007,8 +248677,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "pricing": {
           "input": 0.75,
@@ -248137,8 +248807,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking.",
+        "last_updated": "2026-12-04",
+        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking. Use your coding agent to migrate to Gemini 3.8 Live: ```prompt Migrate this project's Live API code to gemini-3.8-live using https://aistudio.google.com/docs/models/gemini-3.8-live.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays."
       },
       {
@@ -248234,7 +248904,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -248313,7 +248983,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-01"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "gemini-4-hydrogen",
@@ -248321,7 +248991,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -248400,7 +249070,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "gemini-4-live-translate",
@@ -248482,7 +249152,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -248561,7 +249231,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-04"
       },
       {
         "id": "gemini-decision-1",
@@ -248765,7 +249435,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-nano-banana-2.1",
         "created_by": "google",
         "source": "official",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -248800,7 +249470,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-04",
         "pricing": {
           "input": 1.5,
           "output": 7.5,
@@ -248903,7 +249573,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-omni-flash",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation.",
+        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation. Use your coding agent to migrate to Gemini Omni 1.2 Flash: ```prompt Migrate this project's video generation code to gemini-omni-1.2-flash using https://aistudio.google.com/docs/models/gemini-omni-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
         "status": "active",
         "context_window": 131072,
         "model_type": "chat",
@@ -248955,7 +249625,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-04",
         "max_output_tokens": 65536
       },
       {

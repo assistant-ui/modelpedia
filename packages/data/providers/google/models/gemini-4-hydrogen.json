@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-4",
-  "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+  "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
   "status": "active",
   "context_window": 1048576,
   "max_output_tokens": 65536,
@@ -55,7 +55,7 @@
   "_generated": {
     "name": "7ec76b3b",
     "family": "bd0f233d",
-    "description": "8b85f977",
+    "description": "028db8ca",
     "status": "379ac110",
     "context_window": "7d28a051",
     "max_output_tokens": "297ce0b3",
@@ -70,5 +70,5 @@
     "tools": "f0c1dc7e",
     "endpoints": "20e16908"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-04"
 }

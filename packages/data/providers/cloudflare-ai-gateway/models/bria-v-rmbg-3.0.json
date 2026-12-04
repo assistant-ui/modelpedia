@@ -3,12 +3,12 @@
   "name": "Video Remove Background 3.0",
   "created_by": "bria",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "video",
   "_generated": {
     "name": "3cb8719e",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "4d1b75ca"
   },
-  "last_updated": "2026-11-21"
+  "last_updated": "2026-12-04"
 }

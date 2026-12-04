@@ -1,0 +1,44 @@
+{
+  "id": "minimax/minimax-m4",
+  "name": "MiniMax: MiniMax M4",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters.",
+  "release_date": "2026-12-03",
+  "context_window": 1000000,
+  "max_output_tokens": 524288,
+  "model_type": "chat",
+  "tagline": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.8,
+    "output": 3.1,
+    "cached_input": 0.05
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "df385aa1",
+    "family": "c85916f0",
+    "description": "ae497910",
+    "release_date": "a85c1c12",
+    "context_window": "8155bc54",
+    "max_output_tokens": "bcabf6a1",
+    "model_type": "d669f408",
+    "tagline": "ae497910",
+    "capabilities": "03fbefb4",
+    "modalities": "3ad4060a",
+    "pricing": "d594aad3",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-04"
+}
