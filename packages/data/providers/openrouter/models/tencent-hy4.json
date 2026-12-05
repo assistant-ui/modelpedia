@@ -6,7 +6,7 @@
   "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-hor",
   "release_date": "2026-11-04",
   "context_window": 1048576,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 943718,
   "tagline": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-hor",
   "capabilities": {
     "tool_call": true,
@@ -19,9 +19,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.417,
-    "output": 1.251,
-    "cached_input": 0.021
+    "input": 0.834,
+    "output": 2.501,
+    "cached_input": 0.042
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -29,12 +29,12 @@
     "description": "d791e424",
     "release_date": "382007fc",
     "context_window": "7d28a051",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "7843f47e",
     "tagline": "d791e424",
     "capabilities": "03fbefb4",
     "modalities": "6399757e",
-    "pricing": "839ee365",
+    "pricing": "46ee453c",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-11-04"
+  "last_updated": "2026-12-05"
 }

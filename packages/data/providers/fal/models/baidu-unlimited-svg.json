@@ -1,0 +1,35 @@
+{
+  "id": "baidu/unlimited-svg",
+  "name": "Unlimited SVG",
+  "created_by": "baidu",
+  "source": "official",
+  "description": "Unlimited SVG converts a raster image into editable SVG, reconstructing shapes, colors, and overlapping elements as vector graphics.",
+  "status": "active",
+  "release_date": "2026-12-02",
+  "model_type": "image",
+  "page_url": "https://fal.run/baidu/unlimited-svg",
+  "tagline": "Unlimited SVG converts a raster image into editable SVG, reconstructing shapes, colors, and overlapping elements as vector graphics.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-04",
+  "_generated": {
+    "name": "b49c05f7",
+    "description": "9d139ae7",
+    "status": "379ac110",
+    "release_date": "2cfcc5f2",
+    "model_type": "db8857fe",
+    "page_url": "7d052e8b",
+    "tagline": "9d139ae7",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "6312ca0f"
+  },
+  "last_updated": "2026-12-05"
+}

@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-04",
-  "count": 37,
+  "date": "2026-12-05",
+  "count": 38,
   "ids": [
-    "autotrust-jev",
     "beam",
     "bonsai-2",
     "clef",
@@ -23,6 +22,7 @@
     "kimi-k2.7-code",
     "kimi-k3",
     "kimi-k3.1-pro",
+    "lfm3",
     "medgemma2",
     "mimo-v2.6",
     "mimo-v2.6-flash",
@@ -38,6 +38,7 @@
     "ornith-1.5",
     "phonon",
     "qwen3.8",
+    "qwen4",
     "ripple-preview"
   ]
 }

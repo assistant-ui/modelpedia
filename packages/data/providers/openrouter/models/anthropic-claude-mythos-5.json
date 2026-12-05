@@ -1,0 +1,44 @@
+{
+  "id": "anthropic/claude-mythos-5",
+  "name": "Anthropic: Claude Mythos 5",
+  "created_by": "anthropic",
+  "source": "official",
+  "family": "claude-mythos",
+  "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecuri",
+  "release_date": "2026-10-29",
+  "context_window": 1000000,
+  "max_output_tokens": 128000,
+  "model_type": "chat",
+  "tagline": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecuri",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 10,
+    "output": 50,
+    "cached_input": 1
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "22a8c53a",
+    "family": "b59a9ff7",
+    "description": "0110bb5d",
+    "release_date": "0eeb85fa",
+    "context_window": "8155bc54",
+    "max_output_tokens": "34434798",
+    "model_type": "d669f408",
+    "tagline": "0110bb5d",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "69490ea7",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "fal-ai/rife/exr",
+  "name": "Rife",
+  "created_by": "fal",
+  "source": "official",
+  "description": "Interpolate videos with RIFE - Real-Time Intermediate Flow Estimation",
+  "status": "active",
+  "release_date": "2026-12-04",
+  "model_type": "other",
+  "page_url": "https://fal.run/fal-ai/rife/exr",
+  "tagline": "Interpolate videos with RIFE - Real-Time Intermediate Flow Estimation",
+  "last_seen_at": "2026-12-04",
+  "_generated": {
+    "name": "2c841c52",
+    "description": "8cc2904b",
+    "status": "379ac110",
+    "release_date": "6312ca0f",
+    "model_type": "ddb0b7bc",
+    "page_url": "87731348",
+    "tagline": "8cc2904b",
+    "last_seen_at": "6312ca0f"
+  },
+  "last_updated": "2026-12-05"
+}

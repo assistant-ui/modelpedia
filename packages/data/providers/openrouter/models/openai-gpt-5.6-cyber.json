@@ -1,0 +1,44 @@
+{
+  "id": "openai/gpt-5.6-cyber",
+  "name": "OpenAI: GPT-5.6 Cyber",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-5.6",
+  "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing.",
+  "release_date": "2026-10-29",
+  "context_window": 400000,
+  "max_output_tokens": 128000,
+  "model_type": "chat",
+  "tagline": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 12.5,
+    "output": 75,
+    "cached_input": 1.25
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "679f4de4",
+    "family": "c9783e4a",
+    "description": "2be3d854",
+    "release_date": "0eeb85fa",
+    "context_window": "2a3a2d28",
+    "max_output_tokens": "34434798",
+    "model_type": "d669f408",
+    "tagline": "2be3d854",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "9b4bf6e6",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-05"
+}

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "count": 226,
+  "date": "2026-12-05",
+  "count": 228,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -96,6 +96,7 @@
     "inclusionai-ling-3.0-flash",
     "inclusionai-ling-3.0-flash-vl",
     "inclusionai-lingsante-3.1-air-vl",
+    "inclusionai-ming-image-0.2-design",
     "intfloat-e5-base-v2",
     "intfloat-e5-large-v2",
     "intfloat-multilingual-e5-large",
@@ -109,6 +110,7 @@
     "lightricks-ltx-compositing",
     "lightricks-ltx-hdr",
     "lightricks-ltx-reframe",
+    "lightricks-ltx-shot-edit",
     "lightricks-ltx-upscale",
     "meta-llama-llama-3.3-70b-instruct-turbo",
     "meta-llama-llama-4-scout-17b-16e-instruct",

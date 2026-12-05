@@ -29,7 +29,9 @@
     "open_weight": "b326b506",
     "tagline": "bea797db",
     "capabilities": "91e36286",
-    "modalities": "6399757e"
+    "modalities": "6399757e",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-05"
+  "last_updated": "2026-12-05",
+  "status": "deprecated"
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "count": 127,
+  "date": "2026-12-05",
+  "count": 126,
   "ids": [
     "851-labs-background-remover",
     "adirik-flux-cinestill",
@@ -85,7 +85,6 @@
     "minimax-hailuo-2.3-fast",
     "minimax-music-1.5",
     "minimax-music-2.5",
-    "minimax-music-cover",
     "minimax-speech-2.8-hd",
     "minimax-speech-2.8-turbo",
     "minimax-video-01",

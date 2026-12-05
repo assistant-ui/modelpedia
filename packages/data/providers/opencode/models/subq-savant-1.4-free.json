@@ -1,0 +1,22 @@
+{
+  "id": "subq-savant-1.4-free",
+  "name": "SubQ Savant 1.4 Free",
+  "created_by": "unknown",
+  "source": "official",
+  "status": "active",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0,
+    "cached_input": 0
+  },
+  "_generated": {
+    "name": "21edd89d",
+    "status": "379ac110",
+    "capabilities": "0fa77dc6",
+    "pricing": "d7e97780"
+  },
+  "last_updated": "2026-12-05"
+}
