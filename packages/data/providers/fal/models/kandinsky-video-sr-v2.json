@@ -1,0 +1,24 @@
+{
+  "id": "kandinsky/video-sr/v2",
+  "name": "Kandinsky Video SR 2.0",
+  "created_by": "kandinsky",
+  "source": "official",
+  "description": "Kandinsky Video SR 2.0 upscales existing videos, reconstructing spatial detail through a video super-resolution pipeline based on Kandinsky 6.0.",
+  "status": "active",
+  "release_date": "2026-12-03",
+  "model_type": "other",
+  "page_url": "https://fal.run/kandinsky/video-sr/v2",
+  "tagline": "Kandinsky Video SR 2.0 upscales existing videos, reconstructing spatial detail through a video super-resolution pipeline based on Kandinsky 6.0.",
+  "last_seen_at": "2026-12-04",
+  "_generated": {
+    "name": "9b0520a7",
+    "description": "cfcd4f44",
+    "status": "379ac110",
+    "release_date": "a85c1c12",
+    "model_type": "ddb0b7bc",
+    "page_url": "96fdb2ef",
+    "tagline": "cfcd4f44",
+    "last_seen_at": "6312ca0f"
+  },
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "inclusionAI/Ming-Image-0.2-Design",
+  "name": "Ming-Image-0.2-Design",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "Open-weight text-to-image model from inclusionAI built for visual design: UI and web drafts, posters, e-commerce hero images and spatial renders, with text rendered exactly as written. #1 open-weight model on Artificial Analysis's text-to-image leaderboard (Nov 2026). 1K images in ~2 s, 2K in 7–9 s. MIT-licensed.",
+  "status": "active",
+  "model_type": "image",
+  "open_weight": true,
+  "tagline": "Open-weight text-to-image model from inclusionAI built for visual design: UI and web drafts, posters, e-commerce hero images and spatial renders, with text rendered exactly as written.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "pricing_notes": ["$0.0100 per image unit (1024x1024 default)"],
+  "_generated": {
+    "name": "ce45e640",
+    "description": "ee7ea903",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "open_weight": "b326b506",
+    "tagline": "3968f2f0",
+    "capabilities": "0fa77dc6",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc",
+    "pricing_notes": "1c097086"
+  },
+  "last_updated": "2026-12-05"
+}

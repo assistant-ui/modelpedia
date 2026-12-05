@@ -3,7 +3,7 @@
   "name": "Amazon: Nova 2 Lite",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-05",
   "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text.",
   "context_window": 1000000,
   "max_output_tokens": 65535,
@@ -16,8 +16,8 @@
     "reasoning": true
   },
   "pricing": {
-    "input": 0.3,
-    "output": 2.5
+    "input": 0.33,
+    "output": 2.75
   },
   "_generated": {
     "name": "d732ac4a",
@@ -26,7 +26,7 @@
     "max_output_tokens": "3c9b5f1c",
     "modalities": "3ad4060a",
     "capabilities": "05723a3e",
-    "pricing": "8d495dc1",
+    "pricing": "bcfb7578",
     "model_type": "d669f408",
     "release_date": "75f289bd",
     "tagline": "aa8b0d71",

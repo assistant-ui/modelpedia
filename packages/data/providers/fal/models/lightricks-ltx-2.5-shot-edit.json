@@ -1,0 +1,24 @@
+{
+  "id": "lightricks/ltx-2.5/shot-edit",
+  "name": "LTX 2.5 Shot Edit",
+  "created_by": "lightricks",
+  "source": "official",
+  "description": "LTX 2.5 Shot Edit propagates changes from edited keyframes across a source video, guided by a text prompt and adjustable effect strength.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "other",
+  "page_url": "https://fal.run/lightricks/ltx-2.5/shot-edit",
+  "tagline": "LTX 2.5 Shot Edit propagates changes from edited keyframes across a source video, guided by a text prompt and adjustable effect strength.",
+  "last_seen_at": "2026-12-05",
+  "_generated": {
+    "name": "5d8fbe5b",
+    "description": "50bc3171",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "ddb0b7bc",
+    "page_url": "f38a9de0",
+    "tagline": "50bc3171",
+    "last_seen_at": "1532600c"
+  },
+  "last_updated": "2026-12-05"
+}

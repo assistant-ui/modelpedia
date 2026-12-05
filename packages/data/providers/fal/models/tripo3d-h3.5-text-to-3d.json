@@ -1,0 +1,24 @@
+{
+  "id": "tripo3d/h3.5/text-to-3d",
+  "name": "Tripo H3.5 Text to 3D",
+  "created_by": "tripo3d",
+  "source": "official",
+  "description": "Tripo H3.5 generates detailed 3D models from text descriptions, with geometric surface detail, crisp edges, clean surfaces, and distinct structural features.",
+  "status": "active",
+  "release_date": "2026-12-04",
+  "model_type": "other",
+  "page_url": "https://fal.run/tripo3d/h3.5/text-to-3d",
+  "tagline": "Tripo H3.5 generates detailed 3D models from text descriptions, with geometric surface detail, crisp edges, clean surfaces, and distinct structural features.",
+  "last_seen_at": "2026-12-04",
+  "_generated": {
+    "name": "9b1d5c53",
+    "description": "b3f400b6",
+    "status": "379ac110",
+    "release_date": "6312ca0f",
+    "model_type": "ddb0b7bc",
+    "page_url": "7b661165",
+    "tagline": "b3f400b6",
+    "last_seen_at": "6312ca0f"
+  },
+  "last_updated": "2026-12-05"
+}

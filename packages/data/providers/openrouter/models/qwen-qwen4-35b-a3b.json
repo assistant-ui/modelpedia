@@ -1,0 +1,48 @@
+{
+  "id": "qwen/qwen4-35b-a3b",
+  "name": "Qwen: Qwen4 35B A3B",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen4",
+  "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
+  "release_date": "2026-12-04",
+  "context_window": 1048576,
+  "max_output_tokens": 65536,
+  "parameters": 35,
+  "active_parameters": 3,
+  "model_type": "chat",
+  "tagline": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.06,
+    "output": 0.36,
+    "cached_input": 0.003
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "47eb413b",
+    "family": "ba67260b",
+    "description": "fe8c5a19",
+    "release_date": "6312ca0f",
+    "context_window": "7d28a051",
+    "max_output_tokens": "297ce0b3",
+    "parameters": "1c383cd3",
+    "active_parameters": "eccbc87e",
+    "model_type": "d669f408",
+    "tagline": "fe8c5a19",
+    "capabilities": "03fbefb4",
+    "modalities": "3ad4060a",
+    "pricing": "e2fb7e1d",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-05"
+}

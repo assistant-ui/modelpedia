@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/fal-ai/ffmpeg-api/merge-audio-video",
   "tagline": "Merge videos with standalone audio files or audio from video files.",
-  "last_seen_at": "2026-04-21",
+  "last_seen_at": "2026-12-05",
   "_generated": {
     "name": "dabcf240",
     "description": "878c521f",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "9c1a8c4e",
     "tagline": "878c521f",
-    "last_seen_at": "5029e96d"
+    "last_seen_at": "1532600c"
   },
-  "last_updated": "2026-05-11"
+  "last_updated": "2026-12-05"
 }

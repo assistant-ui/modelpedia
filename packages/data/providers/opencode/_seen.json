@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "count": 128,
+  "date": "2026-12-05",
+  "count": 130,
   "ids": [
     "beam-contributor",
     "bge-m3",
@@ -125,9 +125,11 @@
     "qwen4-max",
     "seaglass-alpha-free",
     "step-5",
+    "subq-savant-1.4-free",
     "text-embedding-3-large",
     "text-embedding-3-small",
     "tidepool-alpha-free",
+    "tinsel-alpha-free",
     "voyage-4",
     "voyage-code-4"
   ]

@@ -1,0 +1,28 @@
+{
+  "id": "tripo3d/h3.5/multiview-to-3d",
+  "name": "Tripo H3.5 Multiview to 3D",
+  "created_by": "tripo3d",
+  "source": "official",
+  "description": "Tripo H3.5 generates detailed 3D models from multiple reference views, capturing proportions, fine structures, and spatial relationships across different angles.",
+  "status": "active",
+  "release_date": "2026-12-04",
+  "model_type": "other",
+  "page_url": "https://fal.run/tripo3d/h3.5/multiview-to-3d",
+  "tagline": "Tripo H3.5 generates detailed 3D models from multiple reference views, capturing proportions, fine structures, and spatial relationships across different angles.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-04",
+  "_generated": {
+    "name": "5c9493e1",
+    "description": "01eae4a2",
+    "status": "379ac110",
+    "release_date": "6312ca0f",
+    "model_type": "ddb0b7bc",
+    "page_url": "a7a14cfd",
+    "tagline": "01eae4a2",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "6312ca0f"
+  },
+  "last_updated": "2026-12-05"
+}
