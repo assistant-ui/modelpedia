@@ -1,0 +1,32 @@
+{
+  "id": "zai.glm-5.4",
+  "name": "GLM 5.4",
+  "created_by": "zai",
+  "source": "official",
+  "release_date": "2026-12-04",
+  "context_window": 1000000,
+  "max_output_tokens": 128000,
+  "model_type": "chat",
+  "reasoning_tokens": true,
+  "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4",
+  "capabilities": {
+    "streaming": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "6c3b9cfd",
+    "release_date": "6312ca0f",
+    "context_window": "8155bc54",
+    "max_output_tokens": "34434798",
+    "model_type": "d669f408",
+    "reasoning_tokens": "b326b506",
+    "page_url": "339d34a9",
+    "capabilities": "b011c6b4",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-06"
+}

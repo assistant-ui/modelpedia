@@ -3,7 +3,7 @@
   "name": "Mistral: Mixtral 8x22B Instruct",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-08-30",
+  "last_updated": "2026-12-06",
   "family": "mixtral",
   "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b).",
   "context_window": 65536,
@@ -33,11 +33,13 @@
     "release_date": "3413c173",
     "tagline": "49cc5cbc",
     "tools": "f0c1dc7e",
-    "max_output_tokens": "8fc809ec"
+    "max_output_tokens": "8fc809ec",
+    "status": "2e2f74dc"
   },
   "model_type": "chat",
   "release_date": "2024-04-17",
   "tagline": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b).",
   "tools": ["function_calling"],
-  "max_output_tokens": 52428
+  "max_output_tokens": 52428,
+  "status": "deprecated"
 }

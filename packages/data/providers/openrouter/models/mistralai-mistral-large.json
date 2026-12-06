@@ -1,14 +1,14 @@
 {
   "id": "mistralai/mistral-large",
-  "name": "Mistral Large",
+  "name": "Mistral: Mistral Large 3 2512",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-08-30",
+  "last_updated": "2026-12-06",
   "family": "mistral-large",
-  "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`).",
-  "context_window": 128000,
+  "description": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
+  "context_window": 262144,
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "capabilities": {
@@ -17,26 +17,26 @@
     "json_mode": true
   },
   "pricing": {
-    "input": 2,
-    "output": 6,
-    "cached_input": 0.2
+    "input": 0.5,
+    "output": 1.5,
+    "cached_input": 0.05
   },
   "_generated": {
-    "name": "6461b222",
+    "name": "7da2cfb8",
     "family": "70f9d51d",
-    "description": "30aa4dd3",
-    "context_window": "34434798",
-    "modalities": "68e53d93",
+    "description": "d79b05ff",
+    "context_window": "4a1d32eb",
+    "modalities": "6399757e",
     "capabilities": "6c9aa67e",
-    "pricing": "9277b5ca",
+    "pricing": "7eae91c3",
     "model_type": "d669f408",
-    "release_date": "9147cd8c",
+    "release_date": "0452719b",
     "tagline": "d79b05ff",
     "tools": "f0c1dc7e",
-    "max_output_tokens": "c0cae821"
+    "max_output_tokens": "fbae4e32"
   },
   "model_type": "chat",
-  "release_date": "2024-02-26",
+  "release_date": "2025-12-01",
   "tagline": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
   "tools": ["function_calling"],
   "snapshots": [
@@ -44,5 +44,5 @@
     "mistralai/mistral-large-2411",
     "mistralai/mistral-large-2407"
   ],
-  "max_output_tokens": 102400
+  "max_output_tokens": 209715
 }

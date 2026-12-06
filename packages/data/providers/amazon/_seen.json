@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "count": 150,
+  "date": "2026-12-06",
+  "count": 151,
   "ids": [
     "ai21.jamba-1-5-large-v1-0",
     "ai21.jamba-1-5-mini-v1-0",
@@ -151,6 +151,7 @@
     "zai.glm-4.7",
     "zai.glm-4.7-flash",
     "zai.glm-5",
-    "zai.glm-5.3"
+    "zai.glm-5.3",
+    "zai.glm-5.4"
   ]
 }
