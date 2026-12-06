@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-4",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-04-07",
+  "last_updated": "2026-12-06",
   "family": "gpt-4",
   "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and adva",
   "context_window": 8191,
@@ -33,10 +33,12 @@
     "model_type": "d669f408",
     "release_date": "a7ed5393",
     "tagline": "f2a1962e",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc"
   },
   "model_type": "chat",
   "release_date": "2023-05-28",
   "tagline": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and adva",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "status": "deprecated"
 }

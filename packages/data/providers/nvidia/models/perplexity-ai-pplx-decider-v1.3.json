@@ -1,0 +1,14 @@
+{
+  "id": "perplexity-ai/pplx-decider-v1.3",
+  "name": "pplx-decider-v1.3",
+  "created_by": "perplexity-ai",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "40504fef",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-06"
+}
