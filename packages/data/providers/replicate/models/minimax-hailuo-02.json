@@ -3,14 +3,14 @@
   "name": "Hailuo 02",
   "created_by": "minimax",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "other",
   "page_url": "https://replicate.com/minimax/hailuo-02",
   "_generated": {
     "name": "2f531a94",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "ddb0b7bc",
     "page_url": "d13d3d3f"
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-07"
 }

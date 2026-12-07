@@ -1,0 +1,23 @@
+{
+  "id": "bria/video-increase-resolution",
+  "name": "Video Increase Resolution",
+  "created_by": "bria",
+  "source": "official",
+  "status": "active",
+  "model_type": "video",
+  "page_url": "https://replicate.com/bria/video-increase-resolution",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "_generated": {
+    "name": "98ac014f",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "page_url": "1d399590",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070"
+  },
+  "last_updated": "2026-12-07"
+}
