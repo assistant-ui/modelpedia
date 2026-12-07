@@ -6,7 +6,7 @@
   "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total.",
   "release_date": "2026-08-28",
   "context_window": 1048576,
-  "max_output_tokens": 64000,
+  "max_output_tokens": 262144,
   "tagline": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total.",
   "capabilities": {
     "tool_call": true,
@@ -29,12 +29,12 @@
     "description": "962f2fbd",
     "release_date": "2ed0cbfa",
     "context_window": "7d28a051",
-    "max_output_tokens": "762e98db",
+    "max_output_tokens": "4a1d32eb",
     "tagline": "962f2fbd",
     "capabilities": "03fbefb4",
     "modalities": "68e53d93",
     "pricing": "46ee453c",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-08-30"
+  "last_updated": "2026-12-07"
 }

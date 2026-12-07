@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "count": 476,
   "ids": [
     "-anthropic-claude-fable-latest",
@@ -74,7 +74,7 @@
     "anthropic-claude-sonnet-5-batch",
     "anthropic-claude-sonnet-5.5",
     "anthropic-claude-sonnet-5.5-batch",
-    "baidu-ernie-5.5-flash-preview-free",
+    "baidu-ernie-5.5-flash-preview",
     "baidu-ernie-light-dt-1.0-intl",
     "bytedance-seed-seed-2-1-turbo",
     "bytedance-seed-seed-2.0-lite",

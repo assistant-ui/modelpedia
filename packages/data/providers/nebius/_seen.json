@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "count": 19,
+  "date": "2026-12-07",
+  "count": 20,
   "ids": [
     "deepseek-deepseek-v4-flash-0731",
     "deepseek-deepseek-v4-pro-0813",
@@ -20,6 +20,7 @@
     "thinkingmachines-inkling-2-small",
     "z-ai-glm-5.2",
     "z-ai-glm-5.3",
-    "z-ai-glm-5.3-flash"
+    "z-ai-glm-5.3-flash",
+    "z-ai-glm-5.4"
   ]
 }
