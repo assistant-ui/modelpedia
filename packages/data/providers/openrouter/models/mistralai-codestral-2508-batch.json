@@ -38,8 +38,10 @@
     "modalities": "68e53d93",
     "pricing": "8d39adaf",
     "tools": "f0c1dc7e",
-    "status": "2e2f74dc"
+    "status": "2e2f74dc",
+    "deprecation_date": "e86db669"
   },
-  "last_updated": "2026-09-10",
-  "status": "deprecated"
+  "last_updated": "2026-12-08",
+  "status": "deprecated",
+  "deprecation_date": "2026-12-31"
 }

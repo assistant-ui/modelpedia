@@ -1,0 +1,23 @@
+{
+  "id": "amazon-ergo-1.0",
+  "name": "Amazon Ergo 1.0",
+  "created_by": "unknown",
+  "source": "official",
+  "status": "active",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 1.1,
+    "output": 3.3,
+    "cached_input": 0.033,
+    "cache_write": 1.375
+  },
+  "_generated": {
+    "name": "e64e2803",
+    "status": "379ac110",
+    "capabilities": "0fa77dc6",
+    "pricing": "186c9fb6"
+  },
+  "last_updated": "2026-12-08"
+}

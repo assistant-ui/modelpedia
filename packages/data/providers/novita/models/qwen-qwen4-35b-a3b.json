@@ -1,0 +1,52 @@
+{
+  "id": "qwen/qwen4-35b-a3b",
+  "name": "Qwen4 35B A3B",
+  "created_by": "alibaba",
+  "source": "official",
+  "family": "qwen4",
+  "description": "Qwen4-35B-A3B is the open-source version from the latest flagship series of the Qwen (Tongyi Qianwen) family, released in December 2026.",
+  "status": "active",
+  "release_date": "2026-12-04",
+  "context_window": 1000000,
+  "max_output_tokens": 128000,
+  "model_type": "chat",
+  "parameters": 35,
+  "active_parameters": 3,
+  "tagline": "Qwen4-35B-A3B is the open-source version from the latest flagship series of the Qwen (Tongyi Qianwen) family, released in December 2026.",
+  "capabilities": {
+    "tool_call": true,
+    "reasoning": true,
+    "structured_output": true,
+    "streaming": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.057,
+    "output": 0.339
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "69a583b4",
+    "family": "ba67260b",
+    "description": "253b59cd",
+    "status": "379ac110",
+    "release_date": "6312ca0f",
+    "context_window": "8155bc54",
+    "max_output_tokens": "34434798",
+    "model_type": "d669f408",
+    "parameters": "1c383cd3",
+    "active_parameters": "eccbc87e",
+    "tagline": "253b59cd",
+    "capabilities": "052b054b",
+    "modalities": "68e53d93",
+    "pricing": "e009909f",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-08"
+}

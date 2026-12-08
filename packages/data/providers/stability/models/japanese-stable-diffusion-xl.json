@@ -4,7 +4,7 @@
   "created_by": "stability",
   "source": "official",
   "description": "Japanese Stable Diffusion Xl is a Stability AI model published on the official Stability AI Hugging Face organization.",
-  "status": "deprecated",
+  "status": "active",
   "release_date": "2023-11-01",
   "model_type": "image",
   "license": "other",
@@ -20,12 +20,12 @@
     "output": ["image"]
   },
   "endpoints": ["images"],
-  "huggingface_downloads": 6,
+  "huggingface_downloads": 2,
   "last_modified": "2024-07-10",
   "_generated": {
     "name": "0821c247",
     "description": "57287670",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "release_date": "6f11c837",
     "model_type": "db8857fe",
     "license": "ddb0b7bc",
@@ -35,8 +35,8 @@
     "capabilities": "ea60b262",
     "modalities": "814867b9",
     "endpoints": "9a7c17cc",
-    "huggingface_downloads": "1679091c",
+    "huggingface_downloads": "c81e728d",
     "last_modified": "2d84b9f9"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-08"
 }

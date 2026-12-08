@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "count": 38,
   "ids": [
     "beam",
@@ -7,6 +7,7 @@
     "clef",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
+    "embeddinggemma-2",
     "ergo",
     "flint-1.1",
     "gemma4",
@@ -22,7 +23,6 @@
     "kimi-k2.7-code",
     "kimi-k3",
     "kimi-k3.1-pro",
-    "lfm3",
     "medgemma2",
     "mimo-v2.6",
     "mimo-v2.6-flash",

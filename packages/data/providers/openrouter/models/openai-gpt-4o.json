@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-4o (2024-05-13)",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-07-17",
+  "last_updated": "2026-12-08",
   "family": "gpt-4o",
   "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs.",
   "context_window": 128000,
@@ -34,7 +34,9 @@
     "model_type": "d669f408",
     "release_date": "836378f5",
     "tagline": "8630e402",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc",
+    "deprecation_date": "5bd437ff"
   },
   "model_type": "chat",
   "release_date": "2024-05-13",
@@ -44,5 +46,7 @@
     "openai/gpt-4o-2024-11-20",
     "openai/gpt-4o-2024-08-06",
     "openai/gpt-4o-2024-05-13"
-  ]
+  ],
+  "status": "deprecated",
+  "deprecation_date": "2027-01-13"
 }

@@ -28,7 +28,11 @@
     "tagline": "ad774297",
     "capabilities": "03fbefb4",
     "modalities": "c569b149",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc",
+    "deprecation_date": "64a9cde2"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-08",
+  "status": "deprecated",
+  "deprecation_date": "2026-12-08"
 }

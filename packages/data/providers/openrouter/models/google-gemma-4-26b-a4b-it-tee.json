@@ -1,0 +1,48 @@
+{
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Google: Gemma 4 26B A4B  (TEE)",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemma-4",
+  "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind.",
+  "release_date": "2026-04-03",
+  "context_window": 262144,
+  "max_output_tokens": 65536,
+  "parameters": 26,
+  "active_parameters": 4,
+  "model_type": "chat",
+  "tagline": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["image", "text", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.045,
+    "output": 0.165,
+    "cached_input": 0.005
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "2a3e351f",
+    "family": "811b6704",
+    "description": "b4d695e8",
+    "release_date": "18e99417",
+    "context_window": "4a1d32eb",
+    "max_output_tokens": "297ce0b3",
+    "parameters": "4e732ced",
+    "active_parameters": "a87ff679",
+    "model_type": "d669f408",
+    "tagline": "b4d695e8",
+    "capabilities": "03fbefb4",
+    "modalities": "1e916c3b",
+    "pricing": "a9ff6a44",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-08"
+}

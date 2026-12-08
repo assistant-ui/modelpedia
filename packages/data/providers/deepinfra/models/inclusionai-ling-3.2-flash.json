@@ -1,0 +1,48 @@
+{
+  "id": "inclusionAI/Ling-3.2-flash",
+  "name": "Ling-3.2-flash",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "inclusionAI's native multimodal MoE (560B total, 25B active) for agentic coding, long documents, and image and video understanding, with a 262k-token context.",
+  "status": "active",
+  "context_window": 262144,
+  "model_type": "chat",
+  "reasoning_tokens": true,
+  "open_weight": true,
+  "tagline": "inclusionAI's native multimodal MoE (560B total, 25B active) for agentic coding, long documents, and image and video understanding, with a 262k-token context.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true,
+    "reasoning": true,
+    "vision": true,
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 0.9,
+    "cached_input": 0.06
+  },
+  "tools": ["function_calling"],
+  "endpoints": ["chat_completions"],
+  "_generated": {
+    "name": "ff70eaed",
+    "description": "3da4e3f2",
+    "status": "379ac110",
+    "context_window": "4a1d32eb",
+    "model_type": "d669f408",
+    "reasoning_tokens": "b326b506",
+    "open_weight": "b326b506",
+    "tagline": "3da4e3f2",
+    "capabilities": "d0cb1dc1",
+    "modalities": "6399757e",
+    "pricing": "a4b96923",
+    "tools": "f0c1dc7e",
+    "endpoints": "d8fa1080"
+  },
+  "last_updated": "2026-12-08"
+}

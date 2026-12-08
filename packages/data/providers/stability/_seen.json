@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "count": 100,
   "ids": [
     "ar-stablelm-2-base",
@@ -7,6 +7,7 @@
     "codellama13b_instruct_260k_synthesis",
     "japanese-instructblip-alpha",
     "japanese-stable-clip-vit-l-16",
+    "japanese-stable-diffusion-xl",
     "japanese-stablelm-2-base-1_6b",
     "japanese-stablelm-2-instruct-1_6b",
     "japanese-stablelm-3b-4e1t-base",
@@ -26,7 +27,6 @@
     "same-s",
     "sd-turbo",
     "sd-vae-ft-ema",
-    "sd-vae-ft-ema-original",
     "sd-vae-ft-mse",
     "sd-vae-ft-mse-original",
     "sd-x2-latent-upscaler",

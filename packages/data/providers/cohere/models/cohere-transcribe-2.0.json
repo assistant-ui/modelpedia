@@ -1,0 +1,29 @@
+{
+  "id": "cohere-transcribe-2.0",
+  "name": "cohere-transcribe-2.0",
+  "created_by": "cohere",
+  "source": "official",
+  "description": "Open-weight 2B model, our most accurate for multilingual speech transcription. Supports word-level timestamps, automatic language detection, and verbatim or clean transcripts.",
+  "status": "active",
+  "license": "proprietary",
+  "page_url": "https://docs.cohere.com/docs/models#cohere-transcribe-2.0",
+  "model_type": "transcription",
+  "tagline": "Open-weight 2B model, our most accurate for multilingual speech transcription.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "open_weight": false,
+  "_generated": {
+    "name": "6c5fd9a8",
+    "description": "3c78bef0",
+    "status": "379ac110",
+    "license": "9186c466",
+    "page_url": "2c7a0b72",
+    "model_type": "5e12d29a",
+    "tagline": "a10dcb4e",
+    "modalities": "68e53d93",
+    "open_weight": "68934a3e"
+  },
+  "last_updated": "2026-12-08"
+}

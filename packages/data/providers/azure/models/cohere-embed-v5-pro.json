@@ -1,6 +1,6 @@
 {
   "id": "cohere-embed-v5-pro",
-  "name": "Cohere-Embed-V5-Pro Preview",
+  "name": "Cohere-Embed-V5-Pro",
   "created_by": "cohere",
   "source": "official",
   "model_type": "embed",
@@ -13,12 +13,12 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "569be5ae",
+    "name": "fb5855aa",
     "model_type": "764cb3de",
     "capabilities": "8a3b232e",
     "modalities": "6399757e",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-08",
   "status": "deprecated"
 }

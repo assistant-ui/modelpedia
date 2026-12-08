@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-07",
-  "count": 129,
+  "date": "2026-12-08",
+  "count": 130,
   "ids": [
+    "amazon-ergo-1.0",
     "beam-contributor",
     "bge-m3",
     "big-pickle",
@@ -26,6 +27,7 @@
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
     "deepseek-v4.1-flash-free",
+    "deepseek-v4.1-flash-ultra-fast",
     "flint-40b-free",
     "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
@@ -83,7 +85,6 @@
     "grok-imagine-video-1.5",
     "grok-imagine-video-1.5-lite",
     "grok-voice-transcribe-2.0",
-    "hy3",
     "hy4",
     "hy4-flash",
     "hy4-flash-free",
