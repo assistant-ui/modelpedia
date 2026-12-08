@@ -1,0 +1,29 @@
+{
+  "id": "cohere-transcribe-2.0-nano",
+  "name": "cohere-transcribe-2.0-nano",
+  "created_by": "cohere",
+  "source": "official",
+  "description": "Open-weight 450M version of Transcribe 2, for edge devices and high-throughput workloads. Supports the same features as cohere-transcribe-2.0 .",
+  "status": "active",
+  "license": "proprietary",
+  "page_url": "https://docs.cohere.com/docs/models#cohere-transcribe-2.0-nano",
+  "model_type": "transcription",
+  "tagline": "Open-weight 450M version of Transcribe 2, for edge devices and high-throughput workloads.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "open_weight": false,
+  "_generated": {
+    "name": "77c3b6ec",
+    "description": "09178f9b",
+    "status": "379ac110",
+    "license": "9186c466",
+    "page_url": "287ef8af",
+    "model_type": "5e12d29a",
+    "tagline": "227d2b6c",
+    "modalities": "68e53d93",
+    "open_weight": "68934a3e"
+  },
+  "last_updated": "2026-12-08"
+}

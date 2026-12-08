@@ -1,0 +1,33 @@
+{
+  "id": "alibaba/qwen-audio-3.1-tts/plus",
+  "name": "Qwen Audio 3.1 TTS Plus",
+  "created_by": "alibaba",
+  "source": "official",
+  "family": "qwen",
+  "description": "Generate natural multilingual speech from text with voice and language control using Qwen Audio 3.1 TTS Plus.",
+  "status": "active",
+  "release_date": "2026-12-08",
+  "model_type": "tts",
+  "page_url": "https://fal.run/alibaba/qwen-audio-3.1-tts/plus",
+  "tagline": "Generate natural multilingual speech from text with voice and language control using Qwen Audio 3.1 TTS Plus.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["audio"]
+  },
+  "endpoints": ["audio_speech"],
+  "last_seen_at": "2026-12-08",
+  "_generated": {
+    "name": "fdb4967a",
+    "family": "a3af76f3",
+    "description": "17d13d4f",
+    "status": "379ac110",
+    "release_date": "64a9cde2",
+    "model_type": "4e16a2cf",
+    "page_url": "de432b16",
+    "tagline": "17d13d4f",
+    "modalities": "601e776d",
+    "endpoints": "0d745ead",
+    "last_seen_at": "64a9cde2"
+  },
+  "last_updated": "2026-12-08"
+}

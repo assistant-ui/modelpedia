@@ -1,6 +1,6 @@
 {
   "id": "cohere-embed-v5-fast",
-  "name": "Cohere-Embed-V5-Fast Preview",
+  "name": "Cohere-Embed-V5-Fast",
   "created_by": "cohere",
   "source": "official",
   "model_type": "embed",
@@ -13,12 +13,12 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "e89d620b",
+    "name": "3cf0d7a6",
     "model_type": "764cb3de",
     "capabilities": "8a3b232e",
     "modalities": "6399757e",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-08",
   "status": "deprecated"
 }

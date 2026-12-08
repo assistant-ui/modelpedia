@@ -3,7 +3,7 @@
   "name": "Amazon: Nova Premier 1.0",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-08",
   "description": "Amazon Nova Premier is the most capable of Amazon’s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models.",
   "context_window": 1000000,
   "max_output_tokens": 32000,
@@ -30,10 +30,12 @@
     "model_type": "d669f408",
     "release_date": "2bddea11",
     "tagline": "998c36c3",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc"
   },
   "model_type": "chat",
   "release_date": "2025-10-31",
   "tagline": "Amazon Nova Premier is the most capable of Amazon’s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "status": "deprecated"
 }

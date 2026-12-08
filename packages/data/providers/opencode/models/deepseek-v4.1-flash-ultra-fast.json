@@ -1,0 +1,31 @@
+{
+  "id": "deepseek-v4.1-flash-ultra-fast",
+  "name": "DeepSeek V4.1 Flash Ultra Fast",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "status": "active",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 1.2,
+    "output": 4.8,
+    "cached_input": 0.024
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "ecdd4443",
+    "family": "4b81b92d",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "758622bd",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-08"
+}

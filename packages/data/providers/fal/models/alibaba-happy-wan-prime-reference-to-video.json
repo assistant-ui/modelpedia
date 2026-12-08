@@ -1,0 +1,35 @@
+{
+  "id": "alibaba/happy-wan/prime/reference-to-video",
+  "name": "HappyWan Prime",
+  "created_by": "alibaba",
+  "source": "official",
+  "description": "HappyWan Prime generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
+  "status": "active",
+  "release_date": "2026-12-07",
+  "model_type": "video",
+  "page_url": "https://fal.run/alibaba/happy-wan/prime/reference-to-video",
+  "tagline": "HappyWan Prime generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-07",
+  "_generated": {
+    "name": "816be546",
+    "description": "c2424eaf",
+    "status": "379ac110",
+    "release_date": "c043bc0c",
+    "model_type": "4d1b75ca",
+    "page_url": "008e75e9",
+    "tagline": "c2424eaf",
+    "capabilities": "d3117eb0",
+    "modalities": "8ff0f40b",
+    "endpoints": "7a78c070",
+    "last_seen_at": "c043bc0c"
+  },
+  "last_updated": "2026-12-08"
+}

@@ -6,7 +6,7 @@
   "description": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,...",
   "release_date": "2026-11-09",
   "context_window": 1048576,
-  "max_output_tokens": 524288,
+  "max_output_tokens": 943718,
   "tagline": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,...",
   "capabilities": {
     "tool_call": true,
@@ -29,12 +29,12 @@
     "description": "2b57238d",
     "release_date": "01461164",
     "context_window": "7d28a051",
-    "max_output_tokens": "bcabf6a1",
+    "max_output_tokens": "7843f47e",
     "tagline": "2b57238d",
     "capabilities": "03fbefb4",
     "modalities": "c569b149",
     "pricing": "041bd4a8",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-03"
+  "last_updated": "2026-12-08"
 }

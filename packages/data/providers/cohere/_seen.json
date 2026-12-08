@@ -1,12 +1,14 @@
 {
-  "date": "2026-10-29",
-  "count": 42,
+  "date": "2026-12-08",
+  "count": 44,
   "ids": [
     "c4ai-aya-expanse-32b",
     "c4ai-aya-expanse-8b",
     "c4ai-aya-vision-32b",
     "c4ai-aya-vision-8b",
     "cohere-transcribe-03-2026",
+    "cohere-transcribe-2.0",
+    "cohere-transcribe-2.0-nano",
     "cohere-transcribe-arabic-07-2026",
     "command-a-03-2025",
     "command-a-plus-05-2026",
