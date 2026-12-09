@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "count": 494,
+  "date": "2026-12-09",
+  "count": 495,
   "ids": [
     "alibaba-qwen-3-14b",
     "alibaba-qwen-3-30b",
@@ -184,6 +184,7 @@
     "google-gemini-embedding-001",
     "google-gemini-embedding-2",
     "google-gemini-nano-banana-2.1",
+    "google-gemini-nano-banana-3",
     "google-gemini-omni-1.2-flash",
     "google-gemini-omni-flash-preview",
     "google-gemma-4-26b-a4b-it",
@@ -226,6 +227,7 @@
     "meta-llama-4-maverick",
     "meta-llama-4-scout",
     "meta-muse-ember",
+    "meta-muse-ember-1.1",
     "meta-muse-glimmer-30b",
     "meta-muse-image-1.0",
     "meta-muse-spark-1.1",
@@ -436,7 +438,6 @@
     "spacexai-grok-tts",
     "spacexai-grok-voice-3.0",
     "stealth-glyph-cluster",
-    "stealth-tinsel-alpha",
     "stepfun-step-3.7-flash",
     "stepfun-step-5",
     "stepfun-step-5-preview",

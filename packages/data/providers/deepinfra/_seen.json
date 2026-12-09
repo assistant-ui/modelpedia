@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "count": 222,
+  "date": "2026-12-09",
+  "count": 220,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -127,8 +127,6 @@
     "moonshotai-kimi-k3.1-pro",
     "nace-ai-drex-max",
     "nace-ai-drex-max-finance",
-    "nace-ai-drex-v1.5",
-    "nace-ai-drex-v2.0",
     "nvidia-llama-nemotron-embed-vl-1b-v2",
     "nvidia-llama-nemotron-rerank-vl-1b-v2",
     "nvidia-nemo3-asr-streaming",

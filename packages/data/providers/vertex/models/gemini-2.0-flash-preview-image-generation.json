@@ -3,11 +3,11 @@
   "name": "gemini-2.0-flash-preview-image-generation",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-09",
   "family": "gemini-2.0",
   "status": "deprecated",
   "deprecation_date": "2025-11-14",
-  "successor": "gemini-nano-banana-2.1",
+  "successor": "gemini-nano-banana-3",
   "capabilities": {
     "streaming": true,
     "vision": true
@@ -38,7 +38,7 @@
     "family": "dc4aadf6",
     "status": "2e2f74dc",
     "deprecation_date": "f42724e5",
-    "successor": "061ea1f0",
+    "successor": "3c6265e5",
     "capabilities": "8a3b232e",
     "modalities": "6399757e",
     "pricing": "78cf4206",

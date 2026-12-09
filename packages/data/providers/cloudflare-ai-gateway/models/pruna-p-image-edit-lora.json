@@ -1,0 +1,14 @@
+{
+  "id": "pruna/p-image-edit-lora",
+  "name": "P-Image-Edit-LoRA",
+  "created_by": "pruna",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "6ce50ebe",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-09"
+}

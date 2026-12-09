@@ -1,0 +1,21 @@
+{
+  "id": "minimax/m4",
+  "name": "MiniMax M4",
+  "created_by": "minimax",
+  "source": "official",
+  "status": "active",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "0786fb95",
+    "status": "379ac110",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-09"
+}

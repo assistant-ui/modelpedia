@@ -1,0 +1,25 @@
+{
+  "id": "qwen3.8-omni-flash",
+  "name": "qwen3.8-omni-flash",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen3.8",
+  "status": "active",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "079721bc",
+    "family": "e102ad6a",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-09"
+}

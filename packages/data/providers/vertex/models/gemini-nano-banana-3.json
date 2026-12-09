@@ -1,0 +1,69 @@
+{
+  "id": "gemini-nano-banana-3",
+  "name": "gemini-nano-banana-3",
+  "created_by": "google",
+  "source": "official",
+  "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API. * Native alpha transparency for RGBA PNG generation and alpha-preserving edits with the `response_format.background` field (`\"auto\"`, `\"opaque\"`, or `\"transparent\"`) in the Interactions API or the `imageConfig.background` field in the `generateContent` API * Layer decomposition that splits an image into 3 to 6 full-canvas raster layers in one request * Object segmentation for single-object, multi-object, and visual-markup cutouts onto transparent backgrounds * Promptable dense visual perception for pixel-aligned RGB maps, including dense instance segmentation, steerable monocular metric depth, and camera-space 3D surface normals * Direct upsampling to `2K`, `4K`, or `8K` while preserving composition and aspect ratio with `generation_config.image_config.task: \"upscale\"` in the Interactions API or `imageConfig.task: \"UPSCALE\"` in the `generateContent` API * Layered SVG generation returning self-contained editable `image/svg+xml` (with live `<text>` and `<g>` groups) plus a flattened PNG preview with `generation_config.image_config.task: \"svg_layering\"` in the Interactions API or `imageConfig.task: \"SVG_LAYERING\"` in the `generateContent` API * Hard mask-based editing that preserves unmasked pixels using binary PNG masks with `ImageMetadata` (`reference_type: \"base_image\"` and `\"mask\"` in the Interactions API, or `Part.image_metadata.reference_type: \"BASE_IMAGE\"` and `\"MASK\"` in the `generateContent` API) * `1K` (default), `2K`, `4K`, and `8K` output resolutions * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+  "status": "active",
+  "context_window": 131072,
+  "max_output_tokens": 65536,
+  "model_type": "chat",
+  "license": "proprietary",
+  "tagline": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation.",
+  "open_weight": false,
+  "capabilities": {
+    "streaming": true,
+    "reasoning": true,
+    "batch": true,
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text", "image"]
+  },
+  "pricing": {
+    "input": 1.5,
+    "output": 7.5,
+    "cached_input": 0.15,
+    "batch_input": 0.75,
+    "batch_output": 3.75,
+    "tiers": [
+      {
+        "label": "Text tokens",
+        "unit": "Per 1M tokens",
+        "columns": ["Input", "Cached input", "Output"],
+        "rows": [
+          {
+            "label": "Standard",
+            "values": [1.5, 0.15, 7.5]
+          },
+          {
+            "label": "Priority",
+            "values": [2.7, 0.27, 13.5]
+          },
+          {
+            "label": "Flex",
+            "values": [0.75, 0.075, 3.75]
+          }
+        ]
+      }
+    ]
+  },
+  "endpoints": ["generateContent", "streamGenerateContent"],
+  "_generated": {
+    "name": "3c6265e5",
+    "description": "3c622044",
+    "status": "379ac110",
+    "context_window": "f7de594e",
+    "max_output_tokens": "297ce0b3",
+    "model_type": "d669f408",
+    "license": "9186c466",
+    "tagline": "8df7d30b",
+    "open_weight": "68934a3e",
+    "capabilities": "10fb33c9",
+    "modalities": "78793ec0",
+    "pricing": "4cd13113",
+    "endpoints": "20e16908"
+  },
+  "last_updated": "2026-12-09"
+}

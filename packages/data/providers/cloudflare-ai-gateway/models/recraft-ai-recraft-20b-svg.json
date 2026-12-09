@@ -1,0 +1,16 @@
+{
+  "id": "recraft-ai/recraft-20b-svg",
+  "name": "Recraft 20B SVG",
+  "created_by": "recraft-ai",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "parameters": 20,
+  "_generated": {
+    "name": "581f4cfe",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "parameters": "98f13708"
+  },
+  "last_updated": "2026-12-09"
+}

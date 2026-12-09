@@ -3,7 +3,7 @@
   "name": "imagen-4.0-ultra-generate-001",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-10-07",
+  "last_updated": "2026-12-09",
   "status": "deprecated",
   "model_type": "image",
   "modalities": {
@@ -19,11 +19,11 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "deprecation_date": "98abbfc2",
-    "successor": "061ea1f0"
+    "successor": "3c6265e5"
   },
   "family": "imagen-4.0",
   "license": "proprietary",
   "open_weight": false,
   "deprecation_date": "2026-08-17",
-  "successor": "gemini-nano-banana-2.1"
+  "successor": "gemini-nano-banana-3"
 }

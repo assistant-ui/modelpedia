@@ -3,7 +3,7 @@
   "name": "Tinsel Alpha Free",
   "created_by": "unknown",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "capabilities": {
     "streaming": true
   },
@@ -14,9 +14,9 @@
   },
   "_generated": {
     "name": "3f44db7b",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "capabilities": "0fa77dc6",
     "pricing": "d7e97780"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-09"
 }

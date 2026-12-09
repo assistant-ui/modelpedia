@@ -1,0 +1,23 @@
+{
+  "id": "google/nano-banana-3",
+  "name": "Nano Banana 3",
+  "created_by": "google",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "page_url": "https://replicate.com/google/nano-banana-3",
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "_generated": {
+    "name": "66a6db0c",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "page_url": "98a226b1",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc"
+  },
+  "last_updated": "2026-12-09"
+}

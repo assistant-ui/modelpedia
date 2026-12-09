@@ -1,0 +1,24 @@
+{
+  "id": "fal-ai/recast-pro",
+  "name": "Recast Pro",
+  "created_by": "fal",
+  "source": "official",
+  "description": "Replace one or two people in a video with the people in your reference photos.",
+  "status": "active",
+  "release_date": "2026-12-07",
+  "model_type": "other",
+  "page_url": "https://fal.run/fal-ai/recast-pro",
+  "tagline": "Replace one or two people in a video with the people in your reference photos.",
+  "last_seen_at": "2026-12-09",
+  "_generated": {
+    "name": "305aede8",
+    "description": "ed7537ed",
+    "status": "379ac110",
+    "release_date": "c043bc0c",
+    "model_type": "ddb0b7bc",
+    "page_url": "46f3a1a1",
+    "tagline": "ed7537ed",
+    "last_seen_at": "6898c818"
+  },
+  "last_updated": "2026-12-09"
+}

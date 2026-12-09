@@ -14,7 +14,7 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-12-07",
+  "last_seen_at": "2026-12-08",
   "_generated": {
     "name": "816be546",
     "description": "5f5f25cb",
@@ -25,7 +25,7 @@
     "tagline": "5f5f25cb",
     "modalities": "135102b7",
     "endpoints": "7a78c070",
-    "last_seen_at": "c043bc0c"
+    "last_seen_at": "64a9cde2"
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-09"
 }

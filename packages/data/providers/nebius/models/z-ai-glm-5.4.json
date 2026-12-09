@@ -5,7 +5,7 @@
   "source": "official",
   "family": "glm-5.4",
   "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-12-02",
   "context_window": 1048576,
   "max_output_tokens": 943718,
@@ -36,7 +36,7 @@
     "name": "3309b43e",
     "family": "98cc017b",
     "description": "92fe7732",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "2cfcc5f2",
     "context_window": "7d28a051",
     "max_output_tokens": "7843f47e",
@@ -50,5 +50,5 @@
     "quantization": "640679f9",
     "tokenizer": "51d8121b"
   },
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-09"
 }

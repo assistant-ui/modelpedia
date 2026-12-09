@@ -1,0 +1,18 @@
+{
+  "id": "seedance-2.5-flash",
+  "name": "seedance-2.5-flash",
+  "created_by": "unknown",
+  "source": "official",
+  "status": "active",
+  "model_type": "video",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "f1cbaa3d",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-09"
+}
