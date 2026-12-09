@@ -1,0 +1,20 @@
+{
+  "id": "veo-3.1",
+  "name": "veo-3.1",
+  "created_by": "unknown",
+  "source": "official",
+  "family": "veo-3.1",
+  "status": "active",
+  "model_type": "video",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "0fa3bcca",
+    "family": "0fa3bcca",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-09"
+}

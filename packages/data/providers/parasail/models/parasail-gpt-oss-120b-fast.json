@@ -24,7 +24,7 @@
   },
   "pricing": {
     "input": 0.15,
-    "output": 0.6
+    "output": 0.75
   },
   "open_weight": true,
   "endpoints": ["chat_completions"],
@@ -42,9 +42,9 @@
     "tagline": "12b034de",
     "capabilities": "b3549d2c",
     "modalities": "68e53d93",
-    "pricing": "89a9c6e2",
+    "pricing": "2876afb3",
     "open_weight": "b326b506",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-09"
 }

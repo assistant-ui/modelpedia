@@ -1,0 +1,19 @@
+{
+  "id": "meta/muse-ember-1.1",
+  "name": "Muse Ember 1.1",
+  "created_by": "meta",
+  "source": "official",
+  "status": "active",
+  "model_type": "chat",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9f884e80",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-09"
+}

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "count": 88,
+  "date": "2026-12-09",
+  "count": 89,
   "ids": [
     "antigravity-preview-09-2026",
     "deep-research-max-preview-04-2026",
@@ -65,6 +65,7 @@
     "gemini-embedding-exp-03-07",
     "gemini-live-2.5-flash-preview",
     "gemini-nano-banana-2.1",
+    "gemini-nano-banana-3",
     "gemini-omni-1.1-flash",
     "gemini-omni-flash",
     "gemini-omni-flash-preview",

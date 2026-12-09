@@ -3,7 +3,7 @@
   "name": "lyria-realtime-exp",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-09",
   "status": "active",
   "model_type": "tts",
   "capabilities": {
@@ -31,11 +31,11 @@
     "endpoints": "20e16908",
     "license": "9186c466",
     "open_weight": "68934a3e",
-    "description": "f5b1a1b5",
+    "description": "522e73e8",
     "tagline": "2c5b2556"
   },
   "license": "proprietary",
   "open_weight": false,
-  "description": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content. Lyria RealTime is best for AI-assisted songwriting, unique instrumental generation, and creative audio workflows that require deep control over melody and rhythm, with no vocals.",
+  "description": "The Live Music API (`BidiGenerateMusic` endpoint) supports only the `lyria-realtime-exp` model. Real-time streaming music generation will end, and the Google GenAI SDK `live.music.connect` methods will no longer work on the same date. Remove or disable calls to `lyria-realtime-exp` before December 15, 2026. For non-real-time music generation, use the `lyria-3.5` or `lyria-3-clip-preview` models. See Generate music with Lyria 3.5.",
   "tagline": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content."
 }

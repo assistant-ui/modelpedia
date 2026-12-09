@@ -1,0 +1,14 @@
+{
+  "id": "recraft-ai/recraft-v3-svg",
+  "name": "Recraft V3 SVG",
+  "created_by": "recraft-ai",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "6faad9ca",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-09"
+}

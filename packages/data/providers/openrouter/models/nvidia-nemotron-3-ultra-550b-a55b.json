@@ -22,9 +22,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.25,
-    "output": 2,
-    "cached_input": 0.1
+    "input": 0.6,
+    "output": 2.4,
+    "cached_input": 0.12
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -39,8 +39,8 @@
     "tagline": "3975a265",
     "capabilities": "03fbefb4",
     "modalities": "68e53d93",
-    "pricing": "e51101d2",
+    "pricing": "b2c589a7",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-09"
 }

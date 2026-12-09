@@ -4,7 +4,7 @@
   "created_by": "openai",
   "source": "official",
   "family": "gpt-oss",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "parameters": 120,
   "page_url": "https://replicate.com/openai/gpt-oss-120b",
@@ -19,7 +19,7 @@
   "_generated": {
     "name": "14df27cd",
     "family": "82d0cb0b",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "parameters": "da4fb5c6",
     "page_url": "d70f6c0b",
@@ -27,5 +27,5 @@
     "modalities": "68e53d93",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-09"
 }

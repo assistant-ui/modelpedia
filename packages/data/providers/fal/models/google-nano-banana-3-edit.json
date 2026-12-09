@@ -1,0 +1,35 @@
+{
+  "id": "google/nano-banana-3/edit",
+  "name": "Nano Banana 3 Edit",
+  "created_by": "google",
+  "source": "official",
+  "description": "Nano Banana 3 Edit by Google edits reference images with text instructions, keeping multi-turn edits consistent, with editable SVG layers, transparent backgrounds, adaptive scene effects and output up",
+  "status": "active",
+  "release_date": "2026-12-08",
+  "model_type": "image",
+  "page_url": "https://fal.run/google/nano-banana-3/edit",
+  "tagline": "Nano Banana 3 Edit by Google edits reference images with text instructions, keeping multi-turn edits consistent, with editable SVG layers, transparent backgrounds, adaptive scene effects and output up",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-08",
+  "_generated": {
+    "name": "86d7e016",
+    "description": "717df1b6",
+    "status": "379ac110",
+    "release_date": "64a9cde2",
+    "model_type": "db8857fe",
+    "page_url": "1708b147",
+    "tagline": "717df1b6",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "64a9cde2"
+  },
+  "last_updated": "2026-12-09"
+}

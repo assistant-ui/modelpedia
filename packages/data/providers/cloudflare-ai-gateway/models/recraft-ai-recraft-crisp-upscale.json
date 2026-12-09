@@ -1,0 +1,14 @@
+{
+  "id": "recraft-ai/recraft-crisp-upscale",
+  "name": "Recraft Crisp Upscale",
+  "created_by": "recraft-ai",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "4b7029c2",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-09"
+}

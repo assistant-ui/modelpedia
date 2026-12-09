@@ -1,0 +1,16 @@
+{
+  "id": "alibaba/happywan",
+  "name": "Happywan",
+  "created_by": "alibaba",
+  "source": "official",
+  "status": "active",
+  "model_type": "other",
+  "page_url": "https://replicate.com/alibaba/happywan",
+  "_generated": {
+    "name": "e348b41d",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "page_url": "c8416886"
+  },
+  "last_updated": "2026-12-09"
+}

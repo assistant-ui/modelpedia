@@ -23,8 +23,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.04,
-    "output": 0.2,
+    "input": 0.03,
+    "output": 0.15,
     "cached_input": 0.02
   },
   "open_weight": true,
@@ -43,9 +43,9 @@
     "tagline": "dccfcab5",
     "capabilities": "b3549d2c",
     "modalities": "68e53d93",
-    "pricing": "a3d4dc09",
+    "pricing": "ab574426",
     "open_weight": "b326b506",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-09"
 }

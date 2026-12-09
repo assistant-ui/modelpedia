@@ -3,7 +3,7 @@
   "name": "gemini-3.1-flash-image-preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-10-07",
+  "last_updated": "2026-12-09",
   "family": "gemini-3.1",
   "status": "deprecated",
   "knowledge_cutoff": "2025-01",
@@ -64,12 +64,12 @@
     "page_url": "cefa90c7",
     "open_weight": "68934a3e",
     "deprecation_date": "247162b6",
-    "successor": "061ea1f0"
+    "successor": "3c6265e5"
   },
   "model_type": "chat",
   "license": "proprietary",
   "page_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image-preview",
   "open_weight": false,
   "deprecation_date": "2026-06-25",
-  "successor": "gemini-nano-banana-2.1"
+  "successor": "gemini-nano-banana-3"
 }

@@ -1,0 +1,34 @@
+{
+  "id": "meta/muse-ember-1.1:free",
+  "name": "Meta: Muse Ember 1.1 (free)",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember).",
+  "release_date": "2026-12-08",
+  "context_window": 1048576,
+  "max_output_tokens": 524288,
+  "tagline": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember).",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video", "audio"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "bb20259f",
+    "description": "4111853f",
+    "release_date": "64a9cde2",
+    "context_window": "7d28a051",
+    "max_output_tokens": "bcabf6a1",
+    "tagline": "4111853f",
+    "capabilities": "03fbefb4",
+    "modalities": "c569b149",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-09"
+}

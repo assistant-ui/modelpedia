@@ -1,0 +1,41 @@
+{
+  "id": "google/gemini-nano-banana-3",
+  "name": "Google: Nano Banana 3",
+  "created_by": "google",
+  "source": "official",
+  "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1.",
+  "release_date": "2026-12-08",
+  "context_window": 131072,
+  "max_output_tokens": 65536,
+  "model_type": "chat",
+  "tagline": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["image", "text"],
+    "output": ["image", "text"]
+  },
+  "pricing": {
+    "input": 1.5,
+    "output": 7.5
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "0067b998",
+    "description": "83952880",
+    "release_date": "64a9cde2",
+    "context_window": "f7de594e",
+    "max_output_tokens": "297ce0b3",
+    "model_type": "d669f408",
+    "tagline": "83952880",
+    "capabilities": "03fbefb4",
+    "modalities": "f5e0517a",
+    "pricing": "c99e0f75",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-09"
+}

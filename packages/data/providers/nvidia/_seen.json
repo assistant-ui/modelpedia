@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "count": 32,
+  "date": "2026-12-09",
+  "count": 33,
   "ids": [
     "bigcode-starcoder2-15b",
     "fastino-gliner2-pii",
@@ -32,6 +32,7 @@
     "poolside-laguna-xs-2.1",
     "snowflake-arctic-embed-l",
     "stepfun-ai-step-5-preview",
+    "thinkingmachines-inkling-2-mini",
     "thinkingmachines-inkling-2-small",
     "z-ai-glm-5.3-flash"
   ]
