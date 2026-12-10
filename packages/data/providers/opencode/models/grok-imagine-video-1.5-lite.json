@@ -1,6 +1,6 @@
 {
   "id": "grok-imagine-video-1.5-lite",
-  "name": "grok-imagine-video-1.5-lite",
+  "name": "Grok Imagine Video 1.5 Lite",
   "created_by": "xai",
   "source": "official",
   "family": "grok-imagine",
@@ -10,11 +10,11 @@
     "streaming": true
   },
   "_generated": {
-    "name": "e813f647",
+    "name": "5f198c92",
     "family": "a4576b5e",
     "status": "379ac110",
     "model_type": "db8857fe",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-11-26"
+  "last_updated": "2026-12-10"
 }

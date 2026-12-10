@@ -1,0 +1,23 @@
+{
+  "id": "replicate/ideogram-v4.6-community-lora",
+  "name": "Ideogram V4.6 Community Lora",
+  "created_by": "replicate",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "page_url": "https://replicate.com/replicate/ideogram-v4.6-community-lora",
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "_generated": {
+    "name": "c1b38ea9",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "page_url": "0107b5f9",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc"
+  },
+  "last_updated": "2026-12-10"
+}

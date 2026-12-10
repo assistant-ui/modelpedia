@@ -1,0 +1,20 @@
+{
+  "id": "alibaba/happywan-prime",
+  "name": "happywan-prime",
+  "created_by": "qwen",
+  "source": "official",
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0
+  },
+  "_generated": {
+    "name": "36ead7f1",
+    "capabilities": "8a3b232e",
+    "pricing": "9a7a9781"
+  },
+  "last_updated": "2026-12-10"
+}

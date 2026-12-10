@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-3",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "page_url": "https://replicate.com/google/gemini-3-flash",
   "capabilities": {
@@ -18,12 +18,12 @@
   "_generated": {
     "name": "3693a991",
     "family": "eb14e598",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "page_url": "8c4a678e",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-05-11"
+  "last_updated": "2026-12-10"
 }

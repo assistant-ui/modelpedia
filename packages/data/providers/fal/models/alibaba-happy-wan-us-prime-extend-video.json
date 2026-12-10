@@ -1,0 +1,28 @@
+{
+  "id": "alibaba/happy-wan/us/prime/extend-video",
+  "name": "HappyWan Prime US",
+  "created_by": "alibaba",
+  "source": "official",
+  "description": "HappyWan Prime US continues an existing video from a text prompt and optional image, video, and audio references.",
+  "status": "active",
+  "release_date": "2026-12-08",
+  "model_type": "other",
+  "page_url": "https://fal.run/alibaba/happy-wan/us/prime/extend-video",
+  "tagline": "HappyWan Prime US continues an existing video from a text prompt and optional image, video, and audio references.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-10",
+  "_generated": {
+    "name": "bc01f44c",
+    "description": "d04fee4c",
+    "status": "379ac110",
+    "release_date": "64a9cde2",
+    "model_type": "ddb0b7bc",
+    "page_url": "b38a7433",
+    "tagline": "d04fee4c",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "be9f3d9f"
+  },
+  "last_updated": "2026-12-10"
+}

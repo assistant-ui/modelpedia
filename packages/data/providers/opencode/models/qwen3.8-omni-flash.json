@@ -1,6 +1,6 @@
 {
   "id": "qwen3.8-omni-flash",
-  "name": "qwen3.8-omni-flash",
+  "name": "Qwen3.8 Omni Flash",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen3.8",
@@ -14,12 +14,19 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "079721bc",
+    "name": "b0c9abed",
     "family": "e102ad6a",
     "status": "379ac110",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "pricing": "37a5388f"
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-10",
+  "pricing": {
+    "input": 0.113,
+    "output": 0.382,
+    "cached_input": 0.014,
+    "cache_write": 0.113
+  }
 }

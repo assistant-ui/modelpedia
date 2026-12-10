@@ -17,7 +17,7 @@
     "output": ["image"]
   },
   "endpoints": ["images"],
-  "last_seen_at": "2026-11-11",
+  "last_seen_at": "2026-12-10",
   "_generated": {
     "name": "fdcdaf63",
     "description": "99868f82",
@@ -29,7 +29,7 @@
     "capabilities": "d3117eb0",
     "modalities": "814867b9",
     "endpoints": "9a7c17cc",
-    "last_seen_at": "7914a035"
+    "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-11-12"
+  "last_updated": "2026-12-10"
 }

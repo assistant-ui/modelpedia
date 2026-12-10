@@ -1,0 +1,35 @@
+{
+  "id": "alibaba/happy-wan/us/prime/image-to-video",
+  "name": "HappyWan Prime US",
+  "created_by": "alibaba",
+  "source": "official",
+  "description": "HappyWan Prime US generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
+  "status": "active",
+  "release_date": "2026-12-08",
+  "model_type": "video",
+  "page_url": "https://fal.run/alibaba/happy-wan/us/prime/image-to-video",
+  "tagline": "HappyWan Prime US generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-10",
+  "_generated": {
+    "name": "bc01f44c",
+    "description": "4791328f",
+    "status": "379ac110",
+    "release_date": "64a9cde2",
+    "model_type": "4d1b75ca",
+    "page_url": "3424b874",
+    "tagline": "4791328f",
+    "capabilities": "d3117eb0",
+    "modalities": "8ff0f40b",
+    "endpoints": "7a78c070",
+    "last_seen_at": "be9f3d9f"
+  },
+  "last_updated": "2026-12-10"
+}

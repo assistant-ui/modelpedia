@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "count": 134,
   "ids": [
     "amazon-ergo-1.0",
@@ -27,7 +27,7 @@
     "deepseek-v4.1-flash",
     "deepseek-v4.1-flash-free",
     "deepseek-v4.1-flash-ultra-fast",
-    "flint-40b-free",
+    "flint-v1.1-free",
     "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
     "gemini-3.6-flash",
