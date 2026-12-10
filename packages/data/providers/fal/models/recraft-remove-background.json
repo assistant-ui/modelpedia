@@ -1,0 +1,35 @@
+{
+  "id": "recraft/remove-background",
+  "name": "Recraft Remove Background",
+  "created_by": "recraft",
+  "source": "official",
+  "description": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
+  "status": "active",
+  "release_date": "2026-12-09",
+  "model_type": "image",
+  "page_url": "https://fal.run/recraft/remove-background",
+  "tagline": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-09",
+  "_generated": {
+    "name": "460e5e67",
+    "description": "c6c089b7",
+    "status": "379ac110",
+    "release_date": "6898c818",
+    "model_type": "db8857fe",
+    "page_url": "60897234",
+    "tagline": "c6c089b7",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "6898c818"
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,7 +1,9 @@
 {
-  "date": "2026-12-09",
-  "count": 495,
+  "date": "2026-12-10",
+  "count": 498,
   "ids": [
+    "alibaba-happywan",
+    "alibaba-happywan-prime",
     "alibaba-qwen-3-14b",
     "alibaba-qwen-3-30b",
     "alibaba-qwen-3-32b",
@@ -82,6 +84,7 @@
     "bfl-flux-3-image-klein",
     "bfl-flux-3-video",
     "bfl-flux-3.1-image",
+    "bfl-flux-3.1-video",
     "bfl-flux-kontext-max",
     "bfl-flux-kontext-pro",
     "bfl-flux-pro-1.0-fill",

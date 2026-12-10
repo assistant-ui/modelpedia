@@ -3,14 +3,14 @@
   "name": "Tiktok Short Captions",
   "created_by": "shreejalmaharjan-27",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "other",
   "page_url": "https://replicate.com/shreejalmaharjan-27/tiktok-short-captions",
   "_generated": {
     "name": "f34a2332",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "ddb0b7bc",
     "page_url": "209cd231"
   },
-  "last_updated": "2026-08-05"
+  "last_updated": "2026-12-10"
 }

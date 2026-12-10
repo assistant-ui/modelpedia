@@ -1,0 +1,31 @@
+{
+  "id": "sand-ai/magi-2/text-to-video",
+  "name": "Magi 2 Text to Video",
+  "created_by": "sand-ai",
+  "source": "official",
+  "description": "Generates 1080p video from a text prompt with optional synchronized audio, durations of 4–30 seconds, and six aspect ratios.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "video",
+  "page_url": "https://fal.run/sand-ai/magi-2/text-to-video",
+  "tagline": "Generates 1080p video from a text prompt with optional synchronized audio, durations of 4–30 seconds, and six aspect ratios.",
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-09",
+  "_generated": {
+    "name": "4be39052",
+    "description": "786824d3",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "4d1b75ca",
+    "page_url": "c916af48",
+    "tagline": "786824d3",
+    "modalities": "135102b7",
+    "endpoints": "7a78c070",
+    "last_seen_at": "6898c818"
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "bfl/flux-3.1-video",
+  "name": "flux-3.1-video",
+  "created_by": "black-forest-labs",
+  "source": "official",
+  "model_type": "image",
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0
+  },
+  "_generated": {
+    "name": "53c2bdf8",
+    "model_type": "db8857fe",
+    "capabilities": "8a3b232e",
+    "pricing": "9a7a9781"
+  },
+  "last_updated": "2026-12-10"
+}
