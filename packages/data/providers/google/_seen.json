@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "count": 89,
+  "date": "2026-12-11",
+  "count": 91,
   "ids": [
     "antigravity-preview-09-2026",
     "deep-research-max-preview-04-2026",
@@ -71,6 +71,8 @@
     "gemini-omni-flash-preview",
     "gemini-robotics-er-1.5-preview",
     "gemini-robotics-er-1.6-preview",
+    "gemini-transcribe-1",
+    "gemini-transcribe-live-1",
     "genie-4",
     "imagen-3.0-generate-002",
     "imagen-4.0-fast-generate-001",

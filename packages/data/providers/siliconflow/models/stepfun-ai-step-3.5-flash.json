@@ -4,7 +4,7 @@
   "created_by": "stepfun-ai",
   "source": "official",
   "description": "Step 3.5 Flash is StepFun's most capable open-source foundation model, built on a sparse Mixture of Experts (MoE) architecture with 196B total parameters and only 11B activated per token.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-02-11",
   "context_window": 262144,
   "max_output_tokens": 65536,
@@ -36,7 +36,7 @@
   "_generated": {
     "name": "c8a44fe2",
     "description": "4031202a",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "d8edba92",
     "context_window": "4a1d32eb",
     "max_output_tokens": "297ce0b3",
@@ -53,5 +53,5 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-11"
 }

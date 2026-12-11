@@ -1,0 +1,58 @@
+{
+  "id": "gemini-transcribe-1",
+  "name": "gemini-transcribe-1",
+  "created_by": "google",
+  "source": "official",
+  "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages. It supports word-level timestamps, speaker diarization (up to 8 speakers), custom vocabulary (up to 1,000 terms), and Smart transcription with voice editing. For real-time streaming over WebSockets, use Gemini Transcribe Live 1 (`gemini-transcribe-live-1`).",
+  "status": "active",
+  "context_window": 1048576,
+  "max_output_tokens": 262144,
+  "license": "proprietary",
+  "page_url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+  "model_type": "transcription",
+  "tagline": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages.",
+  "capabilities": {
+    "streaming": true,
+    "vision": false
+  },
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.25,
+    "output": 7.5,
+    "tiers": [
+      {
+        "label": "Text tokens",
+        "unit": "Per 1M tokens",
+        "columns": ["Input", "Cached input", "Output"],
+        "rows": [
+          {
+            "label": "Standard",
+            "values": [1.25, null, 7.5]
+          }
+        ]
+      }
+    ]
+  },
+  "open_weight": false,
+  "endpoints": ["generateContent", "streamGenerateContent"],
+  "_generated": {
+    "name": "0a98d07c",
+    "description": "77427956",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "max_output_tokens": "4a1d32eb",
+    "license": "9186c466",
+    "page_url": "9c7c9ab4",
+    "model_type": "5e12d29a",
+    "tagline": "e4607157",
+    "capabilities": "ead202d9",
+    "modalities": "b8e84832",
+    "pricing": "04e15593",
+    "open_weight": "68934a3e",
+    "endpoints": "20e16908"
+  },
+  "last_updated": "2026-12-11"
+}

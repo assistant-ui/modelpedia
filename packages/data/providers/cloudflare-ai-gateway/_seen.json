@@ -1,7 +1,9 @@
 {
-  "date": "2026-12-09",
-  "count": 251,
+  "date": "2026-12-11",
+  "count": 254,
   "ids": [
+    "alibaba-happywan",
+    "alibaba-happywan-prime",
     "alibaba-hh1-i2v",
     "alibaba-hh1-t2v",
     "alibaba-hh1.1-i2v",
@@ -41,6 +43,7 @@
     "black-forest-labs-flux-2-pro-preview",
     "black-forest-labs-flux-3-image-klein",
     "black-forest-labs-flux-3-video",
+    "black-forest-labs-flux-3.1-image",
     "black-forest-labs-flux-fill-pro",
     "black-forest-labs-flux-video-upscale",
     "bria-ad-delayer",

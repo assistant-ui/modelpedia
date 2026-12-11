@@ -4,7 +4,7 @@
   "created_by": "indexteam",
   "source": "official",
   "description": "IndexTTS2 is a breakthrough auto-regressive zero-shot Text-to-Speech (TTS) model designed to address the challenge of precise duration control in large-scale TTS systems, which is a significant limitation in applications like video dubbing.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-09-10",
   "model_type": "tts",
   "license": "APACHE-2.0",
@@ -35,7 +35,7 @@
   "_generated": {
     "name": "7e4b0382",
     "description": "86f16665",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "6b120f3c",
     "model_type": "4e16a2cf",
     "license": "98ac2124",
@@ -47,5 +47,5 @@
     "open_weight": "b326b506",
     "endpoints": "0d745ead"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-11"
 }

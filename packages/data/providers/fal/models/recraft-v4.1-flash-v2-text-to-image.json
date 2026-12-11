@@ -6,23 +6,30 @@
   "description": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, and background color.",
   "status": "active",
   "release_date": "2026-11-14",
-  "model_type": "other",
+  "model_type": "image",
   "page_url": "https://fal.run/recraft/v4.1/flash/v2/text-to-image",
   "tagline": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, and background color.",
   "capabilities": {
     "vision": true
   },
-  "last_seen_at": "2026-11-23",
+  "last_seen_at": "2026-12-10",
   "_generated": {
     "name": "2ae5bd7e",
     "description": "6f05b09f",
     "status": "379ac110",
     "release_date": "2a189e02",
-    "model_type": "ddb0b7bc",
+    "model_type": "db8857fe",
     "page_url": "6ee446ae",
     "tagline": "6f05b09f",
     "capabilities": "d3117eb0",
-    "last_seen_at": "a26e6340"
+    "last_seen_at": "be9f3d9f",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc"
   },
-  "last_updated": "2026-11-26"
+  "last_updated": "2026-12-11",
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"]
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "count": 106,
+  "date": "2026-12-11",
+  "count": 108,
   "ids": [
     "antigravity-preview-05-2026",
     "antigravity-preview-09-2026",
@@ -82,6 +82,8 @@
     "gemini-robotics-er-1.6-preview",
     "gemini-robotics-er-2-preview",
     "gemini-robotics-er-2-streaming-preview",
+    "gemini-transcribe-1",
+    "gemini-transcribe-live-1",
     "genie-4",
     "imagen",
     "imagen-3.0-generate-002",

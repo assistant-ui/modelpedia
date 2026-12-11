@@ -1,0 +1,23 @@
+{
+  "id": "flux-kontext-apps/text-removal",
+  "name": "Text Removal",
+  "created_by": "flux-kontext-apps",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "page_url": "https://replicate.com/flux-kontext-apps/text-removal",
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "_generated": {
+    "name": "44eebbe3",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "page_url": "8d3db9fe",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc"
+  },
+  "last_updated": "2026-12-11"
+}

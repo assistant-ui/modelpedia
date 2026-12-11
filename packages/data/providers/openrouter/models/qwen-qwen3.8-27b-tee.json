@@ -22,7 +22,7 @@
   },
   "pricing": {
     "input": 0.034,
-    "output": 1.44,
+    "output": 1.25,
     "cached_input": 0.016
   },
   "tools": ["function_calling"],
@@ -37,8 +37,8 @@
     "tagline": "e630bf35",
     "capabilities": "03fbefb4",
     "modalities": "3ad4060a",
-    "pricing": "1790af25",
+    "pricing": "4a0e88dd",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

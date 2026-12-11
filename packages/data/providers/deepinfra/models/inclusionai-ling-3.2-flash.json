@@ -42,7 +42,9 @@
     "modalities": "6399757e",
     "pricing": "a4b96923",
     "tools": "f0c1dc7e",
-    "endpoints": "d8fa1080"
+    "endpoints": "d8fa1080",
+    "quantization": "0e8a48ee"
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-11",
+  "quantization": "fp4"
 }

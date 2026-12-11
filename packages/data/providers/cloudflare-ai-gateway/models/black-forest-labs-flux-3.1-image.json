@@ -1,0 +1,14 @@
+{
+  "id": "black-forest-labs/flux-3.1-image",
+  "name": "FLUX 3.1 Image",
+  "created_by": "black-forest-labs",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "81d119d5",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-11"
+}

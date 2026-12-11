@@ -1,6 +1,6 @@
 {
   "id": "google/nano-banana-3/segment",
-  "name": "Nano Banana 3",
+  "name": "Nano Banana 3 Segment",
   "created_by": "google",
   "source": "official",
   "description": "Nano Banana 3 by Google extracts objects from images as transparent PNG cutouts, using text descriptions or visual markup to select subjects and control their placement.",
@@ -19,7 +19,7 @@
   "endpoints": ["images"],
   "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "66a6db0c",
+    "name": "f35892f5",
     "description": "43c6b4d7",
     "status": "379ac110",
     "release_date": "64a9cde2",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

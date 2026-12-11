@@ -1,6 +1,6 @@
 {
   "id": "google/nano-banana-3/dense-perception",
-  "name": "Nano Banana 3",
+  "name": "Nano Banana 3 Dense Perception",
   "created_by": "google",
   "source": "official",
   "description": "Nano Banana 3 by Google turns images into pixel-aligned PNG maps for instance segmentation, metric depth estimation, and surface normals, guided by text instructions.",
@@ -19,7 +19,7 @@
   "endpoints": ["images"],
   "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "66a6db0c",
+    "name": "decc070c",
     "description": "6a031250",
     "status": "379ac110",
     "release_date": "64a9cde2",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

@@ -5,7 +5,7 @@
   "source": "official",
   "family": "glm",
   "description": "Create high-quality images with accurate text rendering and rich knowledge details—supports editing, style transfer, and maintaining consistent characters across multiple images.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-01-14",
   "model_type": "image",
   "page_url": "https://fal.run/fal-ai/glm-image",
@@ -23,7 +23,7 @@
     "name": "be1735fa",
     "family": "cb6bfc11",
     "description": "71139189",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "d72531e7",
     "model_type": "db8857fe",
     "page_url": "b5e6e89c",
@@ -33,5 +33,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "7914a035"
   },
-  "last_updated": "2026-11-11"
+  "last_updated": "2026-12-11"
 }

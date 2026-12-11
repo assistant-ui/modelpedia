@@ -4,7 +4,7 @@
   "created_by": "tencent",
   "source": "official",
   "description": "Hy4 preview is Tencent Hy's new-generation productivity flagship model, built on Gated DeepSeek Sparse Attention with iHC residual design, with approximately 770B total and 49B activated parameters per token.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-09-14",
   "context_window": 1048576,
   "max_output_tokens": 262144,
@@ -34,7 +34,7 @@
   "_generated": {
     "name": "a56e166a",
     "description": "014a76b2",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "d5789345",
     "context_window": "7d28a051",
     "max_output_tokens": "4a1d32eb",
@@ -51,7 +51,7 @@
     "active_parameters": "f457c545",
     "open_weight": "b326b506"
   },
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-11",
   "license": "APACHE-2.0",
   "active_parameters": 49,
   "open_weight": true

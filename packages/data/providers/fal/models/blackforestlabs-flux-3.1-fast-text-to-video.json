@@ -1,0 +1,31 @@
+{
+  "id": "blackforestlabs/flux-3.1/fast/text-to-video",
+  "name": "Flux 3.1 Video Fast",
+  "created_by": "blackforestlabs",
+  "source": "official",
+  "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+  "status": "active",
+  "release_date": "2026-12-09",
+  "model_type": "video",
+  "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/text-to-video",
+  "tagline": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-10",
+  "_generated": {
+    "name": "f3955340",
+    "description": "d78fd50d",
+    "status": "379ac110",
+    "release_date": "6898c818",
+    "model_type": "4d1b75ca",
+    "page_url": "1fef2d27",
+    "tagline": "d78fd50d",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070",
+    "last_seen_at": "be9f3d9f"
+  },
+  "last_updated": "2026-12-11"
+}

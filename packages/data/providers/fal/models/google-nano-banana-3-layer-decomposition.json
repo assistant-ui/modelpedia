@@ -1,6 +1,6 @@
 {
   "id": "google/nano-banana-3/layer-decomposition",
-  "name": "Nano Banana 3",
+  "name": "Nano Banana 3 Layer Decomposition",
   "created_by": "google",
   "source": "official",
   "description": "Nano Banana 3 by Google decomposes an image into 3 to 6 aligned PNG layers, with an inpainted background and transparent foreground objects for compositing.",
@@ -19,7 +19,7 @@
   "endpoints": ["images"],
   "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "66a6db0c",
+    "name": "7509489d",
     "description": "f7a82ce2",
     "status": "379ac110",
     "release_date": "64a9cde2",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }
