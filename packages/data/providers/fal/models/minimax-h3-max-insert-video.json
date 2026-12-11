@@ -1,6 +1,6 @@
 {
   "id": "minimax/h3-max/insert-video",
-  "name": "H3 Max",
+  "name": "H3 Max Insert Video",
   "created_by": "minimax",
   "source": "official",
   "description": "Insert a new scene into an existing video with H3 Max.",
@@ -12,9 +12,9 @@
   "capabilities": {
     "vision": true
   },
-  "last_seen_at": "2026-12-08",
+  "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "ff0911e2",
+    "name": "647cb9e3",
     "description": "9b2c1fb9",
     "status": "379ac110",
     "release_date": "1ec3c8a2",
@@ -22,7 +22,7 @@
     "page_url": "5174dea2",
     "tagline": "9b2c1fb9",
     "capabilities": "d3117eb0",
-    "last_seen_at": "64a9cde2"
+    "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-11"
 }

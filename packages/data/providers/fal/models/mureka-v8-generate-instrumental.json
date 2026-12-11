@@ -12,7 +12,7 @@
   "capabilities": {
     "streaming": true
   },
-  "last_seen_at": "2026-10-30",
+  "last_seen_at": "2026-12-11",
   "_generated": {
     "name": "bb9203f1",
     "description": "9c50a2c5",
@@ -22,7 +22,7 @@
     "page_url": "1a8e5b50",
     "tagline": "9c50a2c5",
     "capabilities": "0fa77dc6",
-    "last_seen_at": "5f779969"
+    "last_seen_at": "d0164be5"
   },
-  "last_updated": "2026-10-31"
+  "last_updated": "2026-12-11"
 }

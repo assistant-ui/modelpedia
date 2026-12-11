@@ -40,8 +40,10 @@
     "pricing": "5bc11bc2",
     "tools": "f0c1dc7e",
     "endpoints": "d8fa1080",
-    "reasoning_tokens": "b326b506"
+    "reasoning_tokens": "b326b506",
+    "quantization": "0e8a48ee"
   },
-  "last_updated": "2026-09-29",
-  "reasoning_tokens": true
+  "last_updated": "2026-12-11",
+  "reasoning_tokens": true,
+  "quantization": "fp4"
 }

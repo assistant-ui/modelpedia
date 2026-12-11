@@ -23466,6 +23466,24 @@ export const providers: ProviderWithModels[] = [
     "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" fill-rule=\"evenodd\">\n  <path d=\"M16.493 17.4c.135-.52.08-.983-.161-1.338-.215-.328-.592-.519-1.05-.519l-8.663-.109a.148.148 0 01-.135-.082c-.027-.054-.027-.109-.027-.163.027-.082.108-.164.189-.164l8.744-.11c1.05-.054 2.153-.9 2.556-1.937l.511-1.31c.027-.055.027-.11.027-.164C17.92 8.91 15.66 7 12.942 7c-2.503 0-4.628 1.638-5.381 3.903a2.432 2.432 0 00-1.803-.491c-1.21.109-2.153 1.092-2.287 2.32-.027.328 0 .628.054.9C1.56 13.688 0 15.326 0 17.319c0 .19.027.355.027.545 0 .082.08.137.161.137h15.983c.08 0 .188-.055.215-.164l.107-.437\"/>\n  <path d=\"M19.238 11.75h-.242c-.054 0-.108.054-.135.109l-.35 1.2c-.134.52-.08.983.162 1.338.215.328.592.518 1.05.518l1.855.11c.054 0 .108.027.135.082.027.054.027.109.027.163-.027.082-.108.164-.188.164l-1.91.11c-1.05.054-2.153.9-2.557 1.937l-.134.355c-.027.055.026.137.107.137h6.592c.081 0 .162-.055.162-.137.107-.41.188-.846.188-1.31-.027-2.62-2.153-4.777-4.762-4.777\"/>\n</svg>",
     "models": [
       {
+        "id": "alibaba/happywan-prime",
+        "name": "HappyWan Prime",
+        "created_by": "alibaba",
+        "source": "official",
+        "status": "active",
+        "model_type": "video",
+        "last_updated": "2026-12-11"
+      },
+      {
+        "id": "alibaba/happywan",
+        "name": "HappyWan",
+        "created_by": "alibaba",
+        "source": "official",
+        "status": "active",
+        "model_type": "video",
+        "last_updated": "2026-12-11"
+      },
+      {
         "id": "alibaba/hh1-i2v",
         "name": "HappyHorse 1.0 I2V",
         "created_by": "alibaba",
@@ -24209,6 +24227,15 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "video",
         "last_updated": "2026-11-21"
+      },
+      {
+        "id": "black-forest-labs/flux-3.1-image",
+        "name": "FLUX 3.1 Image",
+        "created_by": "black-forest-labs",
+        "source": "official",
+        "status": "active",
+        "model_type": "image",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "black-forest-labs/flux-fill-pro",
@@ -26826,7 +26853,7 @@ export const providers: ProviderWithModels[] = [
         },
         "status": "active",
         "context_window": 128000,
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Strong intelligence for cost sensitive, low latency, high volume workloads",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -26867,7 +26894,7 @@ export const providers: ProviderWithModels[] = [
         },
         "status": "active",
         "context_window": 128000,
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Fastest, most cost-efficient version of GPT-5",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -27294,7 +27321,7 @@ export const providers: ProviderWithModels[] = [
         },
         "status": "active",
         "context_window": 128000,
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -27832,7 +27859,7 @@ export const providers: ProviderWithModels[] = [
         },
         "status": "active",
         "context_window": 200000,
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Reasoning model for complex tasks, succeeded by GPT-5",
         "max_output_tokens": 100000,
         "knowledge_cutoff": "2024-06",
@@ -34161,7 +34188,7 @@ export const providers: ProviderWithModels[] = [
           "Hidden by default"
         ],
         "status": "deprecated",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Strong intelligence for cost sensitive, low latency, high volume workloads",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -34870,7 +34897,7 @@ export const providers: ProviderWithModels[] = [
           "Hidden by default; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5-high"
         ],
         "status": "deprecated",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -39893,7 +39920,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-12-08"
+        "last_updated": "2026-12-11",
+        "quantization": "fp4"
       },
       {
         "id": "inclusionAI/LingSante-3.1-air-VL",
@@ -42601,8 +42629,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-29",
-        "reasoning_tokens": true
+        "last_updated": "2026-12-11",
+        "reasoning_tokens": true,
+        "quantization": "fp4"
       },
       {
         "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
@@ -48505,7 +48534,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "alibaba/happy-wan/edit-video",
-        "name": "Happy Wan",
+        "name": "HappyWan Edit Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "Happy Wan edits an existing video using text instructions and optional image, video, and audio references, producing an edited clip that follows the source length.",
@@ -48517,12 +48546,12 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-08"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/extend-video",
-        "name": "Happy Wan",
+        "name": "HappyWan Extend Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "Happy Wan continues an existing video from a text prompt and optional image, video, and audio references, returning only the newly generated segment.",
@@ -48534,12 +48563,12 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-08"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/image-to-video",
-        "name": "Happy Wan",
+        "name": "HappyWan Image to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "Happy Wan generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
@@ -48564,12 +48593,12 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-08"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/prime/edit-video",
-        "name": "HappyWan Prime",
+        "name": "HappyWan Prime Edit Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime edits an existing video using text instructions and optional image, video, and audio references.",
@@ -48582,11 +48611,11 @@ export const providers: ProviderWithModels[] = [
           "vision": true
         },
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/prime/extend-video",
-        "name": "HappyWan Prime",
+        "name": "HappyWan Prime Extend Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime continues an existing video from a text prompt and optional image, video, and audio references.",
@@ -48599,11 +48628,11 @@ export const providers: ProviderWithModels[] = [
           "vision": true
         },
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/prime/image-to-video",
-        "name": "HappyWan Prime",
+        "name": "HappyWan Prime Image to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
@@ -48629,11 +48658,11 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/prime/reference-to-video",
-        "name": "HappyWan Prime",
+        "name": "HappyWan Prime Reference to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
@@ -48659,11 +48688,11 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/prime/text-to-video",
-        "name": "HappyWan Prime",
+        "name": "HappyWan Prime Text to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
@@ -48685,11 +48714,11 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/reference-to-video",
-        "name": "Happy Wan",
+        "name": "HappyWan Reference to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "Happy Wan generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
@@ -48714,12 +48743,12 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/text-to-video",
-        "name": "Happy Wan",
+        "name": "HappyWan Text to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "Happy Wan generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
@@ -48740,12 +48769,12 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/us/prime/extend-video",
-        "name": "HappyWan Prime US",
+        "name": "HappyWan Prime US Extend Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime US continues an existing video from a text prompt and optional image, video, and audio references.",
@@ -48758,11 +48787,11 @@ export const providers: ProviderWithModels[] = [
           "vision": true
         },
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/us/prime/image-to-video",
-        "name": "HappyWan Prime US",
+        "name": "HappyWan Prime US Image to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime US generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
@@ -48788,11 +48817,11 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/us/prime/reference-to-video",
-        "name": "HappyWan Prime US",
+        "name": "HappyWan Prime US Reference to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime US generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
@@ -48818,11 +48847,11 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/happy-wan/us/prime/text-to-video",
-        "name": "HappyWan Prime US",
+        "name": "HappyWan Prime US Text to Video",
         "created_by": "alibaba",
         "source": "official",
         "description": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
@@ -48844,7 +48873,7 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "alibaba/qwen-audio-3-tts",
@@ -49525,8 +49554,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-19",
-        "last_updated": "2026-11-20"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "blackforestlabs/flux-3/klein/base/text-to-image/lora",
@@ -49553,8 +49582,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-19",
-        "last_updated": "2026-11-20"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "blackforestlabs/flux-3/klein/base/trainer/edit",
@@ -49616,8 +49645,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-19",
-        "last_updated": "2026-11-20"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "blackforestlabs/flux-3/klein/edit-image",
@@ -49673,8 +49702,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-19",
-        "last_updated": "2026-11-20"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "blackforestlabs/flux-3/klein/text-to-image",
@@ -49927,6 +49956,65 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-10"
       },
       {
+        "id": "blackforestlabs/flux-3.1/fast/image-to-video",
+        "name": "Flux 3.1 Video Fast",
+        "created_by": "blackforestlabs",
+        "source": "official",
+        "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+        "status": "active",
+        "release_date": "2026-12-09",
+        "model_type": "video",
+        "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/image-to-video",
+        "tagline": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "endpoints": [
+          "video"
+        ],
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
+      },
+      {
+        "id": "blackforestlabs/flux-3.1/fast/reference-to-video",
+        "name": "Flux 3.1 Video Fast",
+        "created_by": "blackforestlabs",
+        "source": "official",
+        "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+        "status": "active",
+        "release_date": "2026-12-09",
+        "model_type": "video",
+        "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/reference-to-video",
+        "tagline": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+        "capabilities": {
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "endpoints": [
+          "video"
+        ],
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
+      },
+      {
         "id": "blackforestlabs/flux-3.1/fast/text-to-image",
         "name": "Flux 3.1 Image Fast",
         "created_by": "blackforestlabs",
@@ -49955,6 +50043,31 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-05"
       },
       {
+        "id": "blackforestlabs/flux-3.1/fast/text-to-video",
+        "name": "Flux 3.1 Video Fast",
+        "created_by": "blackforestlabs",
+        "source": "official",
+        "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+        "status": "active",
+        "release_date": "2026-12-09",
+        "model_type": "video",
+        "page_url": "https://fal.run/blackforestlabs/flux-3.1/fast/text-to-video",
+        "tagline": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "endpoints": [
+          "video"
+        ],
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
+      },
+      {
         "id": "blackforestlabs/flux-3.1/image-to-video",
         "name": "Flux 3.1 Video",
         "created_by": "blackforestlabs",
@@ -49980,8 +50093,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "blackforestlabs/flux-3.1/reference-to-video",
@@ -50010,8 +50123,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "blackforestlabs/flux-3.1/text-to-image",
@@ -50063,8 +50176,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "blackforestlabs/flux-video-upscale",
@@ -51418,7 +51531,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "bytedance/seed-audio-1.5/stem-separation",
-        "name": "Seed Audio 1.5",
+        "name": "Seed Audio 1.5 Stem Separation",
         "created_by": "bytedance",
         "source": "official",
         "description": "Seed Audio 1.5 separates an audio recording into stems such as vocals, sound effects, and background music, guided by a text prompt.",
@@ -51427,12 +51540,12 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/bytedance/seed-audio-1.5/stem-separation",
         "tagline": "Seed Audio 1.5 separates an audio recording into stems such as vocals, sound effects, and background music, guided by a text prompt.",
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "bytedance/seed-audio-1.5/text-to-audio",
-        "name": "Seed Audio 1.5",
+        "name": "Seed Audio 1.5 Text to Audio",
         "created_by": "bytedance",
         "source": "official",
         "description": "Seed Audio 1.5 generates speech, music, and sound effects from text, with optional audio or image references.",
@@ -51444,12 +51557,12 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-04",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "bytedance/seed-audio-1.5/video-dubbing",
-        "name": "Seed Audio 1.5",
+        "name": "Seed Audio 1.5 Video Dubbing",
         "created_by": "bytedance",
         "source": "official",
         "description": "Seed Audio 1.5 generates a replacement audio performance aligned to a reference video from its complete spoken text.",
@@ -51458,12 +51571,12 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/bytedance/seed-audio-1.5/video-dubbing",
         "tagline": "Seed Audio 1.5 generates a replacement audio performance aligned to a reference video from its complete spoken text.",
-        "last_seen_at": "2026-12-03",
-        "last_updated": "2026-12-03"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "bytedance/seed-audio-1.5/video-translation",
-        "name": "Seed Audio 1.5",
+        "name": "Seed Audio 1.5 Video Translation",
         "created_by": "bytedance",
         "source": "official",
         "description": "Seed Audio 1.5 translates Chinese or English speech into 30 target languages and returns a dubbed video and audio track, with subtitle outputs.",
@@ -51472,8 +51585,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/bytedance/seed-audio-1.5/video-translation",
         "tagline": "Seed Audio 1.5 translates Chinese or English speech into 30 target languages and returns a dubbed video and audio track, with subtitle outputs.",
-        "last_seen_at": "2026-11-30",
-        "last_updated": "2026-12-01"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "bytedance/seed-tts/v3",
@@ -51486,8 +51599,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/bytedance/seed-tts/v3",
         "tagline": "Seed TTS 3.0 generates multilingual speech from text with selectable voices and natural-language delivery instructions, plus controls for speaking speed, pitch, and volume.",
-        "last_seen_at": "2026-11-24",
-        "last_updated": "2026-11-26"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "bytedance/seedance-2.0/fast/image-to-video",
@@ -51935,8 +52048,8 @@ export const providers: ProviderWithModels[] = [
         "name": "Seedance 2.5 Image to Video",
         "created_by": "bytedance",
         "source": "official",
-        "description": "Dreamina Seedance 2.5 animates a single still into a native 30-second clip at up to 720p, extending one frame into continuous, coherent motion without the drift or stitching of shorter multi-clip work",
-        "status": "deprecated",
+        "description": "Dreamina Seedance 2.5 animates a single still into a native 30-second clip at up to 4K, extending one frame into continuous, coherent motion without the drift or stitching of shorter multi-clip workfl",
+        "status": "active",
         "release_date": "2026-07-20",
         "model_type": "video",
         "page_url": "https://fal.run/bytedance/seedance-2.5/image-to-video",
@@ -51956,8 +52069,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-08-28",
-        "last_updated": "2026-10-18"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "bytedance/seedance-2.5/reference-to-video",
@@ -51965,7 +52078,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "bytedance",
         "source": "official",
         "description": "Dreamina Seedance 2.5 generates video from up to 50 multimodal references images, video, audio, and style inputs, locking a character, set, and palette across a full 30-second take for production-grad",
-        "status": "deprecated",
+        "status": "active",
         "release_date": "2026-07-20",
         "model_type": "video",
         "page_url": "https://fal.run/bytedance/seedance-2.5/reference-to-video",
@@ -51986,8 +52099,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-09-09",
-        "last_updated": "2026-10-18"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "bytedance/seedance-2.5/text-to-video",
@@ -52493,8 +52606,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-12-01",
-        "last_updated": "2026-12-02"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "cassetteai/music-generator",
@@ -55777,8 +55890,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-11-18",
-        "last_updated": "2026-11-19"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "fal-ai/elevenlabs/speech-to-text/scribe-v2",
@@ -61468,7 +61581,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm",
         "description": "Create high-quality images with accurate text rendering and rich knowledge details—supports editing, style transfer, and maintaining consistent characters across multiple images.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-01-14",
         "model_type": "image",
         "page_url": "https://fal.run/fal-ai/glm-image/image-to-image",
@@ -61489,7 +61602,7 @@ export const providers: ProviderWithModels[] = [
           "images"
         ],
         "last_seen_at": "2026-11-11",
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "fal-ai/glm-image",
@@ -61498,7 +61611,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm",
         "description": "Create high-quality images with accurate text rendering and rich knowledge details—supports editing, style transfer, and maintaining consistent characters across multiple images.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-01-14",
         "model_type": "image",
         "page_url": "https://fal.run/fal-ai/glm-image",
@@ -61518,7 +61631,7 @@ export const providers: ProviderWithModels[] = [
           "images"
         ],
         "last_seen_at": "2026-11-11",
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "fal-ai/goal-force",
@@ -78736,8 +78849,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/recast-pro",
         "tagline": "Replace one or two people in a video with the people in your reference photos.",
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "fal-ai/reconviagen-0.5",
@@ -79276,8 +79389,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/fal-ai/rife/exr",
         "tagline": "Interpolate videos with RIFE - Real-Time Intermediate Flow Estimation",
-        "last_seen_at": "2026-12-04",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "fal-ai/rife/video",
@@ -86031,7 +86144,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "google/nano-banana-3/dense-perception",
-        "name": "Nano Banana 3",
+        "name": "Nano Banana 3 Dense Perception",
         "created_by": "google",
         "source": "official",
         "description": "Nano Banana 3 by Google turns images into pixel-aligned PNG maps for instance segmentation, metric depth estimation, and surface normals, guided by text instructions.",
@@ -86056,7 +86169,7 @@ export const providers: ProviderWithModels[] = [
           "images"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/nano-banana-3/edit",
@@ -86089,7 +86202,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "google/nano-banana-3/layer-decomposition",
-        "name": "Nano Banana 3",
+        "name": "Nano Banana 3 Layer Decomposition",
         "created_by": "google",
         "source": "official",
         "description": "Nano Banana 3 by Google decomposes an image into 3 to 6 aligned PNG layers, with an inpainted background and transparent foreground objects for compositing.",
@@ -86114,11 +86227,11 @@ export const providers: ProviderWithModels[] = [
           "images"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/nano-banana-3/segment",
-        "name": "Nano Banana 3",
+        "name": "Nano Banana 3 Segment",
         "created_by": "google",
         "source": "official",
         "description": "Nano Banana 3 by Google extracts objects from images as transparent PNG cutouts, using text descriptions or visual markup to select subjects and control their placement.",
@@ -86143,7 +86256,7 @@ export const providers: ProviderWithModels[] = [
           "images"
         ],
         "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/nano-banana-3/svg-layering",
@@ -86766,8 +86879,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-11-27",
-        "last_updated": "2026-11-28"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "hunyuan-3d/v3.6/text-to-3d",
@@ -86780,8 +86893,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/hunyuan-3d/v3.6/text-to-3d",
         "tagline": "Hunyuan 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
-        "last_seen_at": "2026-11-27",
-        "last_updated": "2026-11-28"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "hyper3d/lowpoly/image-to-3d",
@@ -87162,8 +87275,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "ideogram/v4.6",
@@ -87898,8 +88011,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-25",
-        "last_updated": "2026-11-26"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "krea/v3/edit",
@@ -87927,8 +88040,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-19",
-        "last_updated": "2026-11-19"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "krea/v3/realtime",
@@ -87984,8 +88097,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-25",
-        "last_updated": "2026-11-26"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "krea/v3/text-to-image",
@@ -88012,8 +88125,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-19",
-        "last_updated": "2026-11-19"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "krea/v3/trainer/edit",
@@ -88102,8 +88215,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/lightricks/ltx-2.5/compositing",
         "tagline": "LTX 2.5 Compositing refines a rough composite video into a seamless shot while preserving its timing and audio.",
-        "last_seen_at": "2026-12-02",
-        "last_updated": "2026-12-03"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "lightricks/ltx-2.5/hdr",
@@ -88757,8 +88870,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "meshy/v7.5/multi-image-to-3d",
@@ -88774,8 +88887,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "meshy/v7.5/text-to-3d",
@@ -88788,8 +88901,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/meshy/v7.5/text-to-3d",
         "tagline": "Meshy 7.5 generates detailed 3D models from text descriptions, translating object shapes, structural details, and surface ornamentation into geometry.",
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "meta/muse-image/edit",
@@ -89124,8 +89237,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-05",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3/i2v/trainer",
@@ -89141,8 +89254,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-05",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3-image/edit",
@@ -89285,8 +89398,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-11-11",
-        "last_updated": "2026-11-11"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3/image-to-video",
@@ -89314,8 +89427,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3-max/3d-to-video",
@@ -89433,7 +89546,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "minimax/h3-max/insert-video",
-        "name": "H3 Max",
+        "name": "H3 Max Insert Video",
         "created_by": "minimax",
         "source": "official",
         "description": "Insert a new scene into an existing video with H3 Max.",
@@ -89445,8 +89558,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3-max/lip-sync/image-to-video",
@@ -89745,7 +89858,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "minimax/h3-max/text-to-video",
-        "name": "MiniMax H3 Max Text to Video",
+        "name": "H3 Max Text to Video",
         "created_by": "minimax",
         "source": "official",
         "description": "fal's H3 Max is a post-trained variant of MiniMax H3, tuned for stronger prompt adherence and better aesthetics while co-optimized with our custom inference stack for higher throughput with no comprom",
@@ -89765,8 +89878,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3-max-turbo/extend-video",
@@ -89838,8 +89951,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3-max-turbo/text-to-video",
@@ -89877,8 +89990,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/minimax/h3/ref2va/trainer",
         "tagline": "Train a MiniMax H3 LoRA with reference conditioning, so different modalities animate into video with audio; captions optional.",
-        "last_seen_at": "2026-12-05",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3/reference-to-video/lora",
@@ -89891,8 +90004,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/minimax/h3/reference-to-video/lora",
         "tagline": "References into video with synchronized audio using MiniMax H3",
-        "last_seen_at": "2026-11-07",
-        "last_updated": "2026-11-07"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3/reference-to-video",
@@ -89921,8 +90034,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-11-07",
-        "last_updated": "2026-11-07"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3/t2v/trainer",
@@ -89935,8 +90048,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/minimax/h3/t2v/trainer",
         "tagline": "Train a MiniMax H3 LoRA on your own captioned clips for pure text-to-video generation with matching audio.",
-        "last_seen_at": "2026-12-05",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3/text-to-video/lora",
@@ -89961,8 +90074,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-09-01",
-        "last_updated": "2026-09-02"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/h3/text-to-video",
@@ -89986,8 +90099,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-08-26",
-        "last_updated": "2026-08-30"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "minimax/hailuo-03/image-to-video",
@@ -90626,8 +90739,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "mureka/v8/generate/song",
@@ -90643,8 +90756,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "mureka/v8/generate/soundtrack",
@@ -90719,8 +90832,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "mureka/v9/generate/song",
@@ -90736,8 +90849,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "mureka/v9/generate/soundtrack",
@@ -90770,8 +90883,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "mureka/v9.5/generate/song",
@@ -90787,8 +90900,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "mureka/v9.5/generate/soundtrack",
@@ -91935,14 +92048,25 @@ export const providers: ProviderWithModels[] = [
         "description": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, and background color.",
         "status": "active",
         "release_date": "2026-11-14",
-        "model_type": "other",
+        "model_type": "image",
         "page_url": "https://fal.run/recraft/v4.1/flash/v2/text-to-image",
         "tagline": "Recraft V4.1 Flash V2 generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, and background color.",
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-11-23",
-        "last_updated": "2026-11-26"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "endpoints": [
+          "images"
+        ]
       },
       {
         "id": "recraft/vectorize/pro",
@@ -92366,8 +92490,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sand-ai/magi-2/reference-to-video",
@@ -92396,8 +92520,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sand-ai/magi-2/text-to-video",
@@ -92422,8 +92546,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-12-09",
-        "last_updated": "2026-12-10"
+        "last_seen_at": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "smoretalk-ai/rembg-enhance",
@@ -106489,8 +106613,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
+        "last_updated": "2026-12-11",
+        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) and Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) are now available. See the Gemini Transcribe 1 and Gemini Transcribe Live 1 migration guides to upgrade. Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
         "tagline": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities."
       },
       {
@@ -107273,7 +107397,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables.",
+        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables. **Live API (WebSocket) and audio-only input:** `gemini-4-live-translate` is only available through the Live API (`BidiGenerateContent` / `BidiGenerateContentConstrained` over WebSockets) and accepts **audio input only**. Unary `generateContent`, `streamGenerateContent`, and the Interactions API are **not supported** and return `400`.",
         "status": "active",
         "context_window": 16384,
         "max_output_tokens": 32768,
@@ -107324,7 +107448,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "gemini-4-live",
@@ -107961,8 +108085,8 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": false,
-        "last_updated": "2026-12-03",
-        "deprecation_date": "2026-12-03",
+        "last_updated": "2026-12-11",
+        "deprecation_date": "2026-12-10",
         "successor": "gemini-omni-1.2-flash"
       },
       {
@@ -108262,6 +108386,120 @@ export const providers: ProviderWithModels[] = [
           "streamGenerateContent"
         ],
         "last_updated": "2026-11-22"
+      },
+      {
+        "id": "gemini-transcribe-1",
+        "name": "gemini-transcribe-1",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages. It supports word-level timestamps, speaker diarization (up to 8 speakers), custom vocabulary (up to 1,000 terms), and Smart transcription with voice editing. For real-time streaming over WebSockets, use Gemini Transcribe Live 1 (`gemini-transcribe-live-1`).",
+        "status": "active",
+        "context_window": 1048576,
+        "max_output_tokens": 262144,
+        "license": "proprietary",
+        "page_url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+        "model_type": "transcription",
+        "tagline": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages.",
+        "capabilities": {
+          "streaming": true,
+          "vision": false
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 7.5,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    1.25,
+                    null,
+                    7.5
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "open_weight": false,
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-11"
+      },
+      {
+        "id": "gemini-transcribe-live-1",
+        "name": "gemini-transcribe-live-1",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) provides real-time streaming speech-to-text over the Gemini Live API. It streams interim and finalized transcripts across 88 languages, supports 8 kHz and 16 kHz PCM audio, and includes custom vocabulary, Smart transcription, and multi-turn voice editing. For pre-recorded audio up to 8 hours, word-level timestamps, and speaker diarization, use Gemini Transcribe 1 (`gemini-transcribe-1`).",
+        "status": "active",
+        "context_window": 32768,
+        "max_output_tokens": 8192,
+        "license": "proprietary",
+        "page_url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+        "model_type": "transcription",
+        "tagline": "Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) provides real-time streaming speech-to-text over the Gemini Live API.",
+        "capabilities": {
+          "streaming": true,
+          "vision": false
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2.5,
+          "output": 15,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    2.5,
+                    null,
+                    15
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "open_weight": false,
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-11"
       },
       {
         "id": "genie-4",
@@ -126624,7 +126862,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "deepseek",
         "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total.",
-        "status": "deprecated",
+        "status": "active",
         "release_date": "2026-07-31",
         "context_window": 1048576,
         "max_output_tokens": 943718,
@@ -126659,7 +126897,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp8",
         "tokenizer": "DeepSeek",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "deepseek/deepseek-v4-pro-0813",
@@ -126889,7 +127127,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "minimax",
         "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-10-19",
         "context_window": 1048576,
         "max_output_tokens": 943718,
@@ -126926,7 +127164,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp4",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-11",
         "license": "proprietary",
         "open_weight": false
       },
@@ -150302,9 +150540,9 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5 mini",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-11",
         "family": "gpt-5",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "status": "deprecated",
         "knowledge_cutoff": "2024-05",
         "context_window": 400000,
@@ -150472,9 +150710,9 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5 nano",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-11",
         "family": "gpt-5",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "status": "deprecated",
         "knowledge_cutoff": "2024-05",
         "context_window": 400000,
@@ -150637,7 +150875,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5 pro",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-11",
         "family": "gpt-5",
         "status": "deprecated",
         "knowledge_cutoff": "2024-09",
@@ -150708,7 +150946,7 @@ export const providers: ProviderWithModels[] = [
           "web_search"
         ],
         "release_date": "2025-10-06",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Version of GPT-5 that produces smarter and more precise responses",
         "retirement_date": "2026-12-11",
         "deprecation_date": "2026-06-11",
@@ -153534,9 +153772,9 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-11",
         "family": "gpt-5",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "status": "deprecated",
         "knowledge_cutoff": "2024-09",
         "context_window": 400000,
@@ -159356,9 +159594,9 @@ export const providers: ProviderWithModels[] = [
         "name": "o3-pro",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-11",
         "family": "o3",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "status": "deprecated",
         "knowledge_cutoff": "2024-06",
         "context_window": 200000,
@@ -159438,9 +159676,9 @@ export const providers: ProviderWithModels[] = [
         "name": "o3",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-11",
         "family": "o3",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "status": "deprecated",
         "knowledge_cutoff": "2024-06",
         "context_window": 200000,
@@ -162468,6 +162706,35 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false
       },
       {
+        "id": "gemini-nano-banana-3",
+        "name": "gemini-nano-banana-3",
+        "created_by": "google",
+        "source": "official",
+        "status": "active",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "reasoning": true,
+          "batch": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-11",
+        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API. * Native alpha transparency for RGBA PNG generation and alpha-preserving edits with the `response_format.background` field (`\"auto\"`, `\"opaque\"`, or `\"transparent\"`) in the Interactions API or the `imageConfig.background` field in the `generateContent` API * Layer decomposition that splits an image into 3 to 6 full-canvas raster layers in one request * Object segmentation for single-object, multi-object, and visual-markup cutouts onto transparent backgrounds * Promptable dense visual perception for pixel-aligned RGB maps, including dense instance segmentation, steerable monocular metric depth, and camera-space 3D surface normals * Direct upsampling to `2K`, `4K`, or `8K` while preserving composition and aspect ratio with `generation_config.image_config.task: \"upscale\"` in the Interactions API or `imageConfig.task: \"UPSCALE\"` in the `generateContent` API * Layered SVG generation returning self-contained editable `image/svg+xml` (with live `<text>` and `<g>` groups) plus a flattened PNG preview with `generation_config.image_config.task: \"svg_layering\"` in the Interactions API or `imageConfig.task: \"SVG_LAYERING\"` in the `generateContent` API * Hard mask-based editing that preserves unmasked pixels using binary PNG masks with `ImageMetadata` (`reference_type: \"base_image\"` and `\"mask\"` in the Interactions API, or `Part.image_metadata.reference_type: \"BASE_IMAGE\"` and `\"MASK\"` in the `generateContent` API) * `1K` (default), `2K`, `4K`, and `8K` output resolutions * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "tagline": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation.",
+        "context_window": 131072,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
         "id": "gemini-omni-1.2-flash",
         "name": "gemini-omni-1.2-flash",
         "created_by": "google",
@@ -162815,7 +163082,7 @@ export const providers: ProviderWithModels[] = [
           "output": 0.4,
           "cached_input": 0.005
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Fastest, most cost-efficient version of GPT-5",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -163690,7 +163957,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -166219,6 +166486,17 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-09"
       },
       {
+        "id": "seedream-5.5",
+        "name": "seedream-5.5",
+        "created_by": "unknown",
+        "source": "official",
+        "status": "active",
+        "capabilities": {
+          "streaming": true
+        },
+        "last_updated": "2026-12-11"
+      },
+      {
         "id": "space-bunny-free",
         "name": "Space Bunny Free",
         "created_by": "unknown",
@@ -166640,14 +166918,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.02,
-          "output": 0.2,
+          "input": 0.026,
+          "output": 0.26,
           "cached_input": 0.001
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-01"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "~deepseek/deepseek-pro-latest",
@@ -166675,14 +166953,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.129,
-          "output": 4.4,
-          "cached_input": 0.13
+          "input": 0.139,
+          "output": 0.416,
+          "cached_input": 0.004
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "~deepseek/deepseek-v4-flash-latest",
@@ -166939,14 +167217,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.145,
-          "output": 12.289,
-          "cached_input": 0.14
+          "input": 0.192,
+          "output": 15.9,
+          "cached_input": 0.182
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-28"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "~moonshotai/kimi-pro-latest",
@@ -166957,7 +167235,7 @@ export const providers: ProviderWithModels[] = [
         "description": "This model always redirects to the latest model in the Kimi Pro family.",
         "release_date": "2026-11-30",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 693000,
         "model_type": "chat",
         "tagline": "This model always redirects to the latest model in the Kimi Pro family.",
         "capabilities": {
@@ -166977,14 +167255,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.24,
-          "output": 8.152,
-          "cached_input": 0.2
+          "input": 0.253,
+          "output": 8.1,
+          "cached_input": 0.18
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-01"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "~openai/gpt-astra-latest",
@@ -168029,12 +168307,12 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "input": 0.765,
           "output": 2.385,
-          "cached_input": 0.029
+          "cached_input": 0.026
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "amazon/ergo-1.0",
@@ -171935,14 +172213,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.129,
-          "output": 4.4,
-          "cached_input": 0.13
+          "input": 0.55,
+          "output": 2,
+          "cached_input": 0.3
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -171973,14 +172251,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.443,
-          "output": 1.536,
+          "input": 0.391,
+          "output": 1.572,
           "cached_input": 0.23
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10",
+        "last_updated": "2026-12-11",
         "license": "mit",
         "open_weight": true
       },
@@ -172160,14 +172438,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.12,
-          "output": 0.48,
-          "cached_input": 0.002
+          "input": 0.05,
+          "output": 0.199,
+          "cached_input": 0.001
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "dots-studio/dots-3-note-preview:free",
@@ -174849,14 +175127,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.09,
-          "output": 0.27,
-          "cached_input": 0.045
+          "input": 0.033,
+          "output": 0.121,
+          "cached_input": 0.009
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/gemma-4-31b-it:batch",
@@ -189891,7 +190169,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Qwen: Qwen3 Next 80B A3B Instruct",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-11-18",
+        "last_updated": "2026-12-11",
         "family": "qwen3",
         "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces.",
         "context_window": 262144,
@@ -189913,7 +190191,7 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true
         },
         "pricing": {
-          "input": 0.1,
+          "input": 0.09,
           "output": 1.1,
           "cached_input": 0.07
         },
@@ -189925,7 +190203,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "max_output_tokens": 235929,
+        "max_output_tokens": 16384,
         "status": "deprecated",
         "deprecation_date": "2026-10-08",
         "license": "apache-2.0",
@@ -190359,13 +190637,13 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.18,
-          "output": 1.725,
+          "output": 1.5,
           "cached_input": 0.018
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "qwen/qwen3.5-27b",
@@ -190461,11 +190739,11 @@ export const providers: ProviderWithModels[] = [
         "name": "Qwen: Qwen3.5 397B A17B",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-11-26",
+        "last_updated": "2026-12-11",
         "family": "qwen3.5",
         "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency.",
         "context_window": 262144,
-        "max_output_tokens": 235929,
+        "max_output_tokens": 81920,
         "modalities": {
           "input": [
             "text",
@@ -190486,9 +190764,9 @@ export const providers: ProviderWithModels[] = [
           "batch": true
         },
         "pricing": {
-          "input": 0.5,
-          "output": 3.6,
-          "cached_input": 0.3
+          "input": 0.45,
+          "output": 3,
+          "cached_input": 0.22
         },
         "model_type": "chat",
         "parameters": 397,
@@ -191393,13 +191671,13 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.034,
-          "output": 1.44,
+          "output": 1.25,
           "cached_input": 0.016
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "qwen/qwen3.8-27b",
@@ -192837,7 +193115,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters.",
         "release_date": "2026-11-30",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 64000,
         "tagline": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters.",
         "capabilities": {
           "tool_call": true,
@@ -192863,7 +193141,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-05",
+        "last_updated": "2026-12-11",
         "license": "proprietary",
         "open_weight": false
       },
@@ -193217,7 +193495,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-hor",
         "release_date": "2026-11-04",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 65536,
         "tagline": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-hor",
         "capabilities": {
           "tool_call": true,
@@ -193235,14 +193513,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.834,
-          "output": 2.501,
-          "cached_input": 0.042
+          "input": 0.417,
+          "output": 1.251,
+          "cached_input": 0.021
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-05"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "thedrummer/cydonia-24b-v4.1",
@@ -199280,7 +199558,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Strong intelligence for cost sensitive, low latency, high volume workloads",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -199697,7 +199975,7 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.125
         },
         "status": "deprecated",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -210639,6 +210917,48 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-08"
       },
       {
+        "id": "inkling-2-small",
+        "name": "inkling-2-small",
+        "created_by": "reka",
+        "source": "official",
+        "description": "Inkling 2 Small is an open-weight 594B mixture-of-experts reasoning model (17B active) from Thinking Machines Lab with a 1M context window, hosted by Reka. It is served as an OpenAI-compatible passthrough with native tool calling, structured outputs, reasoning, logprobs, image input, and streaming.",
+        "status": "active",
+        "context_window": 1048576,
+        "max_output_tokens": 131072,
+        "model_type": "reasoning",
+        "page_url": "https://developer.reka.ai/models/inkling-2-small",
+        "tagline": "Inkling 2 Small is an open-weight 594B mixture-of-experts reasoning model (17B active) from Thinking Machines Lab with a 1M context window, hosted by Reka.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "vision": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1,
+          "cached_input": 0.03
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-11"
+      },
+      {
         "id": "kimi-k3.1-pro",
         "name": "Kimi K3.1 Pro",
         "created_by": "reka",
@@ -211848,7 +212168,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux 2 Max",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://replicate.com/black-forest-labs/flux-2-max",
         "modalities": {
@@ -211862,7 +212182,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-05-11",
+        "last_updated": "2026-12-11",
         "description": "Highest-quality FLUX.2 model with web grounding search, up to 8 references via API and 10 in playground.",
         "tagline": "Highest quality FLUX.2.",
         "license": "proprietary",
@@ -212009,7 +212329,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux Dev",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://replicate.com/black-forest-labs/flux-dev",
         "modalities": {
@@ -212023,7 +212343,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-07",
+        "last_updated": "2026-12-11",
         "description": "12B-parameter FLUX.1 [dev] model for text-to-image generation. Open weights for non-commercial use; also exposed via BFL API for hosted inference.",
         "tagline": "FLUX.1 12B open-weight dev model.",
         "license": "flux-1-dev-non-commercial",
@@ -212976,6 +213296,27 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-05-11"
       },
       {
+        "id": "flux-kontext-apps/text-removal",
+        "name": "Text Removal",
+        "created_by": "flux-kontext-apps",
+        "source": "official",
+        "status": "active",
+        "model_type": "image",
+        "page_url": "https://replicate.com/flux-kontext-apps/text-removal",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "endpoints": [
+          "images"
+        ],
+        "last_updated": "2026-12-11"
+      },
+      {
         "id": "fofr/expression-editor",
         "name": "Expression Editor",
         "created_by": "fofr",
@@ -213333,7 +213674,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Gemini Omni 1.1",
         "created_by": "google",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://replicate.com/google/gemini-omni-1.1",
         "capabilities": {
@@ -213350,14 +213691,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/gemini-omni-1.2-flash",
         "name": "Gemini Omni 1.2 Flash",
         "created_by": "google",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://replicate.com/google/gemini-omni-1.2-flash",
         "capabilities": {
@@ -213374,7 +213715,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/imagen-4-fast",
@@ -213476,10 +213817,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Lyria 3.5",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/google/lyria-3.5",
-        "last_updated": "2026-11-26",
+        "last_updated": "2026-12-11",
         "description": "Lyria 3.5 is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 44.1 kHz stereo audio from text prompts or image inputs.",
         "tagline": "Lyria 3.5 is Google's flagship music generation model.",
         "context_window": 131072,
@@ -213541,7 +213882,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Nano Banana 2.1",
         "created_by": "google",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://replicate.com/google/nano-banana-2.1",
         "modalities": {
@@ -213555,14 +213896,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-07"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/nano-banana-2",
         "name": "Nano Banana 2",
         "created_by": "google",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://replicate.com/google/nano-banana-2",
         "modalities": {
@@ -213576,7 +213917,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-18"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/nano-banana-3",
@@ -213668,7 +214009,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "veo-3.1",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "video",
         "page_url": "https://replicate.com/google/veo-3.1-fast",
         "modalities": {
@@ -213682,7 +214023,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-18"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "google/veo-3.1-lite",
@@ -213866,7 +214207,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Ideogram 4 6",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-4-6",
         "modalities": {
@@ -213880,7 +214221,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "ideogram-ai/ideogram-character",
@@ -214290,7 +214631,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Kling V4 Flash",
         "created_by": "kwaivgi",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/kwaivgi/kling-v4-flash",
         "modalities": {
@@ -214304,7 +214645,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "kwaivgi/kling-v4-image",
@@ -215108,10 +215449,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Speech 2.8 Turbo",
         "created_by": "minimax",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "other",
         "page_url": "https://replicate.com/minimax/speech-2.8-turbo",
-        "last_updated": "2026-11-11",
+        "last_updated": "2026-12-11",
         "description": "Seamless speed meets natural flow",
         "tagline": "Seamless speed meets natural flow",
         "modalities": {
@@ -215486,7 +215827,7 @@ export const providers: ProviderWithModels[] = [
           "chat_completions"
         ],
         "last_updated": "2026-11-07",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Fastest, most cost-efficient version of GPT-5",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -215724,7 +216065,7 @@ export const providers: ProviderWithModels[] = [
           "chat_completions"
         ],
         "last_updated": "2026-05-11",
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -215876,7 +216217,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-image-2.6",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/openai/gpt-image-2.6-sunburst",
         "capabilities": {
@@ -215893,7 +216234,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-21",
+        "last_updated": "2026-12-11",
         "description": "GPT-Image-2.6 Sunburst generates and edits images from text and image inputs. Use it for detailed compositions and image editing workflows. Learn about the complexity setting, markup-guided edits, SVG output, and animated GIF output in the image generation guide.",
         "tagline": "Image generation and editing for detailed visual work",
         "license": "proprietary",
@@ -219925,7 +220266,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "indexteam",
         "source": "official",
         "description": "IndexTTS2 is a breakthrough auto-regressive zero-shot Text-to-Speech (TTS) model designed to address the challenge of precise duration control in large-scale TTS systems, which is a significant limitation in applications like video dubbing.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-09-10",
         "model_type": "tts",
         "license": "APACHE-2.0",
@@ -219963,7 +220304,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "audio_speech"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "meituan-longcat/LongCat-2.0",
@@ -221133,7 +221474,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "alibaba",
         "source": "official",
         "description": "Qwen3-VL series delivers superior text understanding & generation, deeper visual perception & reasoning, extended context length, enhanced spatial and video dynamics comprehension, and stronger agent interaction capabilities.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-10-11",
         "context_window": 262144,
         "max_output_tokens": 262144,
@@ -221172,7 +221513,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "Qwen/Qwen3-VL-32B-Instruct",
@@ -221687,7 +222028,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "stepfun-ai",
         "source": "official",
         "description": "Step 3.5 Flash is StepFun's most capable open-source foundation model, built on a sparse Mixture of Experts (MoE) architecture with 196B total parameters and only 11B activated per token.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-02-11",
         "context_window": 262144,
         "max_output_tokens": 65536,
@@ -221724,7 +222065,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "tencent/Hunyuan-A13B-Instruct",
@@ -221732,7 +222073,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "tencent",
         "source": "official",
         "description": "Hunyuan-A13B-Instruct activates only 13 B of its 80 B parameters, yet matches much larger LLMs on mainstream benchmarks.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-06-30",
         "context_window": 131072,
         "max_output_tokens": 131072,
@@ -221764,7 +222105,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "tencent/Hy3",
@@ -221772,7 +222113,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "tencent",
         "source": "official",
         "description": "Built for real-world business scenarios, Hy3 features a 295B/21B active MoE architecture, native 256K context support, and three reasoning modes.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-06-26",
         "context_window": 262144,
         "max_output_tokens": 262144,
@@ -221811,7 +222152,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "tencent/Hy4-preview",
@@ -221819,7 +222160,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "tencent",
         "source": "official",
         "description": "Hy4 preview is Tencent Hy's new-generation productivity flagship model, built on Gated DeepSeek Sparse Attention with iHC residual design, with approximately 770B total and 49B activated parameters per token.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-09-14",
         "context_window": 1048576,
         "max_output_tokens": 262144,
@@ -221854,7 +222195,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-26",
+        "last_updated": "2026-12-11",
         "license": "APACHE-2.0",
         "active_parameters": 49,
         "open_weight": true
@@ -222001,6 +222342,51 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_updated": "2026-11-26"
+      },
+      {
+        "id": "XingChenAGI/Xing4.1-Preview",
+        "name": "Xing4.1-Preview",
+        "created_by": "xingchenagi",
+        "source": "official",
+        "description": "Xing4.1-Preview adopts a MoE (Mixture of Experts) architecture, with a total of 285B parameters and 17B parameters activated per inference.",
+        "status": "active",
+        "release_date": "2026-12-03",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "license": "APACHE-2.0",
+        "parameters": 285,
+        "active_parameters": 17,
+        "page_url": "https://www.siliconflow.com/models/xing4-1-preview",
+        "tagline": "Xing4.1-Preview adopts a MoE (Mixture of Experts) architecture, with a total of 285B parameters and 17B parameters activated per inference.",
+        "capabilities": {
+          "vision": false,
+          "tool_call": true,
+          "json_mode": true,
+          "structured_output": false,
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0,
+          "output": 0,
+          "cached_input": 0
+        },
+        "open_weight": true,
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-11"
       },
       {
         "id": "zai-org/GLM-4.5-Air",
@@ -222533,9 +222919,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 267,
+        "huggingface_downloads": 264,
         "last_modified": "2023-11-08",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "control-lora",
@@ -222631,9 +223017,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 343,
+        "huggingface_downloads": 341,
         "last_modified": "2023-11-17",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stable-clip-vit-l-16",
@@ -222664,9 +223050,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 73,
+        "huggingface_downloads": 71,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stable-diffusion-xl",
@@ -222696,9 +223082,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 5,
+        "huggingface_downloads": 6,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stable-vlm",
@@ -222829,9 +223215,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 542,
+        "huggingface_downloads": 537,
         "last_modified": "2024-04-26",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-3b-4e1t-instruct",
@@ -222895,9 +223281,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 851,
+        "huggingface_downloads": 842,
         "last_modified": "2023-08-22",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-base-beta-70b",
@@ -222928,9 +223314,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 890,
+        "huggingface_downloads": 885,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-base-beta-7b",
@@ -222961,9 +223347,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 919,
+        "huggingface_downloads": 915,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-base-gamma-7b",
@@ -222994,9 +223380,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 600,
+        "huggingface_downloads": 604,
         "last_modified": "2024-01-25",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-base-ja_vocab-beta-7b",
@@ -223027,9 +223413,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 882,
+        "huggingface_downloads": 880,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b-v2",
@@ -223060,9 +223446,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 501,
+        "huggingface_downloads": 496,
         "last_modified": "2023-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b",
@@ -223093,9 +223479,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 9,
+        "huggingface_downloads": 11,
         "last_modified": "2023-08-22",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-instruct-beta-70b",
@@ -223126,9 +223512,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 930,
+        "huggingface_downloads": 923,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-instruct-beta-7b",
@@ -223159,9 +223545,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 890,
+        "huggingface_downloads": 885,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-instruct-gamma-7b",
@@ -223192,9 +223578,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 592,
+        "huggingface_downloads": 596,
         "last_modified": "2024-01-24",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "japanese-stablelm-instruct-ja_vocab-beta-7b",
@@ -223225,9 +223611,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 865,
+        "huggingface_downloads": 867,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "SAME-L",
@@ -223257,9 +223643,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 5836,
+        "huggingface_downloads": 5655,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "SAME-S",
@@ -223289,9 +223675,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1762,
+        "huggingface_downloads": 1753,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sd-turbo",
@@ -223319,9 +223705,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 339768,
+        "huggingface_downloads": 338818,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sd-vae-ft-ema-original",
@@ -223368,9 +223754,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-ema",
         "open_weight": true,
         "tagline": "Sd Vae Ft Ema is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 20435,
+        "huggingface_downloads": 18859,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sd-vae-ft-mse-original",
@@ -223417,9 +223803,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-mse",
         "open_weight": true,
         "tagline": "Sd Vae Ft Mse is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 380843,
+        "huggingface_downloads": 381103,
         "last_modified": "2023-06-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sd-x2-latent-upscaler",
@@ -223434,9 +223820,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-x2-latent-upscaler",
         "open_weight": true,
         "tagline": "Sd X2 Latent Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 2322,
+        "huggingface_downloads": 2344,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sdxl-turbo-ryzen-ai",
@@ -223466,9 +223852,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 231,
+        "huggingface_downloads": 232,
         "last_modified": "2024-12-11",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sdxl-turbo-tensorrt",
@@ -223498,9 +223884,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 61,
+        "huggingface_downloads": 62,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sdxl-turbo",
@@ -223530,9 +223916,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 500594,
+        "huggingface_downloads": 502510,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sdxl-vae",
@@ -223547,9 +223933,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sdxl-vae",
         "open_weight": true,
         "tagline": "Sdxl Vae is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 227363,
+        "huggingface_downloads": 226171,
         "last_modified": "2023-08-04",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sp4d",
@@ -223564,9 +223950,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sp4d",
         "open_weight": true,
         "tagline": "Sp4d is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 98,
+        "huggingface_downloads": 102,
         "last_modified": "2025-11-05",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-3-medium-base",
@@ -223581,9 +223967,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 12577,
+        "huggingface_downloads": 12727,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-3-medium",
@@ -223598,9 +223984,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 123883,
+        "huggingface_downloads": 119036,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-3-optimized",
@@ -223615,9 +224001,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-optimized",
         "open_weight": true,
         "tagline": "Stable Audio 3 Optimized is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 53197,
+        "huggingface_downloads": 53841,
         "last_modified": "2026-10-30",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-3-small-music-base",
@@ -223632,9 +224018,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 6519,
+        "huggingface_downloads": 6466,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-3-small-music",
@@ -223649,9 +224035,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 30273,
+        "huggingface_downloads": 30083,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-3-small-sfx-base",
@@ -223666,9 +224052,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 2783,
+        "huggingface_downloads": 2719,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-3-small-sfx",
@@ -223683,9 +224069,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 80140,
+        "huggingface_downloads": 79260,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-open-1.0",
@@ -223707,9 +224093,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 27489,
+        "huggingface_downloads": 22501,
         "last_modified": "2025-06-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-audio-open-small",
@@ -223731,9 +224117,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 12482,
+        "huggingface_downloads": 18621,
         "last_modified": "2026-11-05",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-cascade-prior",
@@ -223763,9 +224149,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 267,
+        "huggingface_downloads": 265,
         "last_modified": "2024-03-14",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-cascade",
@@ -223795,9 +224181,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 15489,
+        "huggingface_downloads": 15383,
         "last_modified": "2024-03-16",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-code-3b",
@@ -223828,9 +224214,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 18586,
+        "huggingface_downloads": 18529,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-code-instruct-3b",
@@ -223861,9 +224247,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 2125,
+        "huggingface_downloads": 2104,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-codec-speech-16k-base",
@@ -223909,9 +224295,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 32,
+        "huggingface_downloads": 35,
         "last_modified": "2025-01-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3-medium-amdnpu",
@@ -223941,9 +224327,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 69,
+        "huggingface_downloads": 68,
         "last_modified": "2026-11-30",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3-medium-diffusers",
@@ -223973,9 +224359,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 15970,
-        "last_modified": "2024-06-19",
-        "last_updated": "2026-12-10"
+        "huggingface_downloads": 16951,
+        "last_modified": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3-medium-tensorrt",
@@ -224037,9 +224423,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1477,
-        "last_modified": "2024-08-12",
-        "last_updated": "2026-12-10"
+        "huggingface_downloads": 1485,
+        "last_modified": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3-medium_amdgpu",
@@ -224133,9 +224519,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1464,
+        "huggingface_downloads": 5,
         "last_modified": "2024-12-11",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-blur",
@@ -224165,9 +224551,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 92,
+        "huggingface_downloads": 88,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-canny",
@@ -224197,9 +224583,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1145,
+        "huggingface_downloads": 1142,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-depth",
@@ -224229,9 +224615,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1014,
+        "huggingface_downloads": 1017,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3.5-large-tensorrt",
@@ -224294,8 +224680,8 @@ export const providers: ProviderWithModels[] = [
           "images"
         ],
         "huggingface_downloads": 2889,
-        "last_modified": "2024-10-22",
-        "last_updated": "2026-12-10"
+        "last_modified": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3.5-large",
@@ -224325,9 +224711,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 43725,
-        "last_modified": "2024-10-22",
-        "last_updated": "2026-12-10"
+        "huggingface_downloads": 43590,
+        "last_modified": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-3.5-medium-tensorrt",
@@ -224389,9 +224775,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 128978,
-        "last_modified": "2024-10-31",
-        "last_updated": "2026-12-10"
+        "huggingface_downloads": 129354,
+        "last_modified": "2026-12-10",
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-x4-upscaler",
@@ -224406,9 +224792,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler",
         "open_weight": true,
         "tagline": "Stable Diffusion X4 Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 5694,
+        "huggingface_downloads": 5644,
         "last_modified": "2023-07-05",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-xl-1.0-tensorrt",
@@ -224438,9 +224824,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 193,
+        "huggingface_downloads": 244,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-xl-base-0.9",
@@ -224470,9 +224856,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 32,
+        "huggingface_downloads": 34,
         "last_modified": "2023-07-12",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-xl-base-1.0",
@@ -224502,9 +224888,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 4732934,
+        "huggingface_downloads": 4707621,
         "last_modified": "2023-10-30",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-xl-refiner-0.9",
@@ -224535,9 +224921,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 12,
+        "huggingface_downloads": 15,
         "last_modified": "2023-07-12",
-        "last_updated": "2026-12-05"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-diffusion-xl-refiner-1.0",
@@ -224568,9 +224954,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 115189,
+        "huggingface_downloads": 118344,
         "last_modified": "2023-09-25",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-fast-3d",
@@ -224589,9 +224975,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 1695365,
+        "huggingface_downloads": 1778412,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-point-aware-3d",
@@ -224610,9 +224996,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 4079,
+        "huggingface_downloads": 4206,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt-1-1-tensorrt",
@@ -224643,9 +225029,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 28,
+        "huggingface_downloads": 27,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt-1-1",
@@ -224676,9 +225062,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 1920,
+        "huggingface_downloads": 1953,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt",
@@ -224709,9 +225095,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 293291,
+        "huggingface_downloads": 290597,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-video-diffusion-img2vid",
@@ -224742,9 +225128,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 61495,
+        "huggingface_downloads": 61975,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-virtual-camera",
@@ -224775,9 +225161,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 10465,
+        "huggingface_downloads": 9551,
         "last_modified": "2025-06-03",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stable-zero123",
@@ -224823,9 +225209,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 665,
+        "huggingface_downloads": 660,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "StableBeluga-7B",
@@ -224854,9 +225240,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 726,
+        "huggingface_downloads": 719,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "StableBeluga1-Delta",
@@ -224886,9 +225272,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 243,
+        "huggingface_downloads": 245,
         "last_modified": "2023-07-27",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "StableBeluga2",
@@ -224916,9 +225302,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 924,
+        "huggingface_downloads": 920,
         "last_modified": "2023-09-18",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablecode-completion-alpha-3b-4k",
@@ -224949,9 +225335,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 999,
+        "huggingface_downloads": 993,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablecode-completion-alpha-3b",
@@ -224982,9 +225368,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 795,
+        "huggingface_downloads": 781,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablecode-instruct-alpha-3b",
@@ -225052,9 +225438,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 1039,
+        "huggingface_downloads": 1046,
         "last_modified": "2024-04-20",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-2-12b-chat",
@@ -225089,9 +225475,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 617,
+        "huggingface_downloads": 649,
         "last_modified": "2024-05-20",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-2-12b",
@@ -225122,9 +225508,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 663,
+        "huggingface_downloads": 662,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-2-1_6b-chat",
@@ -225155,9 +225541,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1612,
+        "huggingface_downloads": 1602,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-2-1_6b",
@@ -225188,9 +225574,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 11835,
+        "huggingface_downloads": 12173,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-2-zephyr-1_6b",
@@ -225221,9 +225607,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 4427,
+        "huggingface_downloads": 4666,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-3b-4e1t",
@@ -225287,9 +225673,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 334,
+        "huggingface_downloads": 325,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-base-alpha-3b",
@@ -225320,9 +225706,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 2699,
+        "huggingface_downloads": 2637,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-base-alpha-7b-v2",
@@ -225353,9 +225739,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 358,
+        "huggingface_downloads": 350,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-base-alpha-7b",
@@ -225386,9 +225772,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 919,
+        "huggingface_downloads": 908,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-tuned-alpha-3b",
@@ -225419,9 +225805,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 3411,
+        "huggingface_downloads": 3305,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-tuned-alpha-7b",
@@ -225452,9 +225838,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1067,
+        "huggingface_downloads": 1063,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "stablelm-zephyr-3b",
@@ -225485,9 +225871,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 14135,
+        "huggingface_downloads": 13900,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "sv3d",
@@ -225552,9 +225938,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sv4d2.0",
         "open_weight": true,
         "tagline": "Sv4d2.0 is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 4194,
+        "huggingface_downloads": 4207,
         "last_modified": "2025-04-04",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "tiny-random-stablelm-2",
@@ -225582,9 +225968,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 4500,
+        "huggingface_downloads": 4491,
         "last_modified": "2024-03-31",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "TripoSR",
@@ -225603,9 +225989,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 449124,
+        "huggingface_downloads": 464839,
         "last_modified": "2024-08-09",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-11"
       }
     ]
   },
@@ -228660,7 +229046,7 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "pricing": {
-          "input": 0.0525,
+          "input": 0.075,
           "output": 4.5
         },
         "modalities": {
@@ -228671,7 +229057,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-26",
+        "last_updated": "2026-12-11",
         "context_window": 1000000,
         "license": "apache-2.0",
         "open_weight": true
@@ -233027,7 +233413,7 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.06,
-          "output": 0.18
+          "output": 0.14
         },
         "modalities": {
           "input": [
@@ -233040,7 +233426,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-08"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -234555,7 +234941,7 @@ export const providers: ProviderWithModels[] = [
           "output": 12
         },
         "last_updated": "2026-08-30",
-        "description": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
+        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) and Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) are now available. See the Gemini Transcribe 1 and Gemini Transcribe Live 1 migration guides to upgrade. Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
         "tagline": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities.",
         "license": "proprietary",
         "open_weight": false,
@@ -235228,6 +235614,62 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-07-09",
         "license": "proprietary",
         "open_weight": false
+      },
+      {
+        "id": "google/gemini-transcribe-1",
+        "name": "gemini-transcribe-1",
+        "created_by": "google",
+        "source": "official",
+        "model_type": "transcription",
+        "capabilities": {
+          "streaming": true,
+          "vision": false
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 7.5
+        },
+        "last_updated": "2026-12-11",
+        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages. It supports word-level timestamps, speaker diarization (up to 8 speakers), custom vocabulary (up to 1,000 terms), and Smart transcription with voice editing. For real-time streaming over WebSockets, use Gemini Transcribe Live 1 (`gemini-transcribe-live-1`).",
+        "tagline": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages.",
+        "context_window": 1048576,
+        "max_output_tokens": 262144,
+        "license": "proprietary",
+        "open_weight": false,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      {
+        "id": "google/gemini-transcribe-live-1",
+        "name": "gemini-transcribe-live-1",
+        "created_by": "google",
+        "source": "official",
+        "model_type": "transcription",
+        "capabilities": {
+          "streaming": true,
+          "vision": false
+        },
+        "last_updated": "2026-12-11",
+        "description": "Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) provides real-time streaming speech-to-text over the Gemini Live API. It streams interim and finalized transcripts across 88 languages, supports 8 kHz and 16 kHz PCM audio, and includes custom vocabulary, Smart transcription, and multi-turn voice editing. For pre-recorded audio up to 8 hours, word-level timestamps, and speaker diarization, use Gemini Transcribe 1 (`gemini-transcribe-1`).",
+        "tagline": "Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) provides real-time streaming speech-to-text over the Gemini Live API.",
+        "context_window": 32768,
+        "max_output_tokens": 8192,
+        "license": "proprietary",
+        "open_weight": false,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       {
         "id": "google/gemma-4-26b-a4b-it",
@@ -238920,7 +239362,7 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true
         },
         "pricing": {
-          "input": 0.24,
+          "input": 0.9,
           "output": 4.5
         },
         "modalities": {
@@ -238934,7 +239376,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-08",
+        "last_updated": "2026-12-11",
         "license": "proprietary",
         "open_weight": false
       },
@@ -238953,7 +239395,7 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true
         },
         "pricing": {
-          "input": 0.15,
+          "input": 0.45,
           "output": 12
         },
         "modalities": {
@@ -238967,7 +239409,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-28",
+        "last_updated": "2026-12-11",
         "license": "proprietary",
         "open_weight": false
       },
@@ -240047,7 +240489,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Strong intelligence for cost sensitive, low latency, high volume workloads",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -240089,7 +240531,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Fastest, most cost-efficient version of GPT-5",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -240131,7 +240573,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Version of GPT-5 that produces smarter and more precise responses",
         "max_output_tokens": 272000,
         "knowledge_cutoff": "2024-09",
@@ -241234,7 +241676,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -242719,7 +243161,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Version of o3 with more compute for better responses",
         "max_output_tokens": 100000,
         "knowledge_cutoff": "2024-06",
@@ -242760,7 +243202,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Status: Deprecated",
+        "description": "Status: Shut down",
         "tagline": "Reasoning model for complex tasks, succeeded by GPT-5",
         "max_output_tokens": 100000,
         "knowledge_cutoff": "2024-06",
@@ -247697,7 +248139,7 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "pricing": {
-          "input": 0.07,
+          "input": 0.25,
           "output": 1.32
         },
         "modalities": {
@@ -247711,7 +248153,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-11",
         "description": "GLM-5.3 is Z.ai's flagship model, delivering comprehensive advancements in complex software engineering and agent capabilities. It uses the same base model as GLM-5.2, with all improvements driven by post-training. Compared with GLM-5.2, it delivers significantly stronger performance in complex programming and long-horizon tasks:",
         "tagline": "GLM-5.3 is Z.ai's latest flagship model, delivering major advances in complex software engineering and agent tasks.",
         "max_output_tokens": 128000,
@@ -251218,8 +251660,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
+        "last_updated": "2026-12-11",
+        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) and Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) are now available. See the Gemini Transcribe 1 and Gemini Transcribe Live 1 migration guides to upgrade. Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
         "tagline": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities."
       },
       {
@@ -252006,7 +252448,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables.",
+        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables. **Live API (WebSocket) and audio-only input:** `gemini-4-live-translate` is only available through the Live API (`BidiGenerateContent` / `BidiGenerateContentConstrained` over WebSockets) and accepts **audio input only**. Unary `generateContent`, `streamGenerateContent`, and the Interactions API are **not supported** and return `400`.",
         "status": "active",
         "context_window": 16384,
         "max_output_tokens": 32768,
@@ -252031,7 +252473,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-11"
       },
       {
         "id": "gemini-4-live",
@@ -252546,8 +252988,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-03",
-        "deprecation_date": "2026-12-03",
+        "last_updated": "2026-12-11",
+        "deprecation_date": "2026-12-10",
         "successor": "gemini-omni-1.2-flash"
       },
       {
@@ -252817,6 +253259,68 @@ export const providers: ProviderWithModels[] = [
           "streamGenerateContent"
         ],
         "last_updated": "2026-11-22"
+      },
+      {
+        "id": "gemini-transcribe-1",
+        "name": "gemini-transcribe-1",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages. It supports word-level timestamps, speaker diarization (up to 8 speakers), custom vocabulary (up to 1,000 terms), and Smart transcription with voice editing. For real-time streaming over WebSockets, use Gemini Transcribe Live 1 (`gemini-transcribe-live-1`).",
+        "status": "active",
+        "context_window": 1048576,
+        "max_output_tokens": 262144,
+        "model_type": "transcription",
+        "license": "proprietary",
+        "tagline": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages.",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "vision": false
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-11"
+      },
+      {
+        "id": "gemini-transcribe-live-1",
+        "name": "gemini-transcribe-live-1",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) provides real-time streaming speech-to-text over the Gemini Live API. It streams interim and finalized transcripts across 88 languages, supports 8 kHz and 16 kHz PCM audio, and includes custom vocabulary, Smart transcription, and multi-turn voice editing. For pre-recorded audio up to 8 hours, word-level timestamps, and speaker diarization, use Gemini Transcribe 1 (`gemini-transcribe-1`).",
+        "status": "active",
+        "context_window": 32768,
+        "max_output_tokens": 8192,
+        "model_type": "transcription",
+        "license": "proprietary",
+        "tagline": "Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) provides real-time streaming speech-to-text over the Gemini Live API.",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "vision": false
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-11"
       },
       {
         "id": "genie-4",

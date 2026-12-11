@@ -1,6 +1,6 @@
 {
   "id": "alibaba/happy-wan/reference-to-video",
-  "name": "Happy Wan",
+  "name": "HappyWan Reference to Video",
   "created_by": "alibaba",
   "source": "official",
   "description": "Happy Wan generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
@@ -17,9 +17,9 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-12-09",
+  "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "1aa57ead",
+    "name": "14c8933d",
     "description": "8ef23df9",
     "status": "379ac110",
     "release_date": "2e777828",
@@ -29,7 +29,7 @@
     "capabilities": "d3117eb0",
     "modalities": "8ff0f40b",
     "endpoints": "7a78c070",
-    "last_seen_at": "6898c818"
+    "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

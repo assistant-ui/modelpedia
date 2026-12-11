@@ -10,7 +10,7 @@
     "streaming": true
   },
   "pricing": {
-    "input": 0.0525,
+    "input": 0.075,
     "output": 4.5
   },
   "modalities": {
@@ -23,8 +23,8 @@
     "page_url": "a3fec053",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "pricing": "534d82e1",
+    "pricing": "6e479ab5",
     "modalities": "68e53d93"
   },
-  "last_updated": "2026-11-26"
+  "last_updated": "2026-12-11"
 }

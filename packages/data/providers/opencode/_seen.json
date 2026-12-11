@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "count": 134,
+  "date": "2026-12-11",
+  "count": 136,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -41,6 +41,7 @@
     "gemini-embedding-001",
     "gemini-embedding-2",
     "gemini-nano-banana-2.1",
+    "gemini-nano-banana-3",
     "gemini-omni-1.2-flash",
     "glm-5.3",
     "glm-5.3-flash",
@@ -127,6 +128,7 @@
     "seaglass-alpha-free",
     "seedance-2.5",
     "seedance-2.5-flash",
+    "seedream-5.5",
     "step-5",
     "subq-savant-1.4-free",
     "text-embedding-3-large",

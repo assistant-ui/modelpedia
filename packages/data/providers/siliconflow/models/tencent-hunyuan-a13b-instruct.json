@@ -4,7 +4,7 @@
   "created_by": "tencent",
   "source": "official",
   "description": "Hunyuan-A13B-Instruct activates only 13 B of its 80 B parameters, yet matches much larger LLMs on mainstream benchmarks.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-06-30",
   "context_window": 131072,
   "max_output_tokens": 131072,
@@ -33,7 +33,7 @@
   "_generated": {
     "name": "bda63a12",
     "description": "d9ecbde9",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "98c5c998",
     "context_window": "f7de594e",
     "max_output_tokens": "f7de594e",
@@ -47,5 +47,5 @@
     "pricing": "5990c46b",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-11"
 }

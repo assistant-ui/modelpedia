@@ -1,0 +1,56 @@
+{
+  "id": "XingChenAGI/Xing4.1-Preview",
+  "name": "Xing4.1-Preview",
+  "created_by": "xingchenagi",
+  "source": "official",
+  "description": "Xing4.1-Preview adopts a MoE (Mixture of Experts) architecture, with a total of 285B parameters and 17B parameters activated per inference.",
+  "status": "active",
+  "release_date": "2026-12-03",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "license": "APACHE-2.0",
+  "parameters": 285,
+  "active_parameters": 17,
+  "page_url": "https://www.siliconflow.com/models/xing4-1-preview",
+  "tagline": "Xing4.1-Preview adopts a MoE (Mixture of Experts) architecture, with a total of 285B parameters and 17B parameters activated per inference.",
+  "capabilities": {
+    "vision": false,
+    "tool_call": true,
+    "json_mode": true,
+    "structured_output": false,
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0,
+    "cached_input": 0
+  },
+  "open_weight": true,
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "44a759be",
+    "description": "c4f0491c",
+    "status": "379ac110",
+    "release_date": "a85c1c12",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "license": "98ac2124",
+    "parameters": "0e01938f",
+    "active_parameters": "70efdf2e",
+    "page_url": "8c65b1df",
+    "tagline": "c4f0491c",
+    "capabilities": "322221af",
+    "modalities": "68e53d93",
+    "pricing": "d7e97780",
+    "open_weight": "b326b506",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-11"
+}

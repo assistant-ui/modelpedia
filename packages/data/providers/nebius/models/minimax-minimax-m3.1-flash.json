@@ -5,7 +5,7 @@
   "source": "official",
   "family": "minimax",
   "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-10-19",
   "context_window": 1048576,
   "max_output_tokens": 943718,
@@ -36,7 +36,7 @@
     "name": "a28d3647",
     "family": "c85916f0",
     "description": "cc85ee8a",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "24f81a75",
     "context_window": "7d28a051",
     "max_output_tokens": "7843f47e",
@@ -50,5 +50,5 @@
     "quantization": "0e8a48ee",
     "tokenizer": "51d8121b"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-11"
 }

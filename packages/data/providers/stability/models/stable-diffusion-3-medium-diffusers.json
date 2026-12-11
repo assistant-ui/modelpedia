@@ -20,8 +20,8 @@
     "output": ["image"]
   },
   "endpoints": ["images"],
-  "huggingface_downloads": 15970,
-  "last_modified": "2024-06-19",
+  "huggingface_downloads": 16951,
+  "last_modified": "2026-12-10",
   "_generated": {
     "name": "78aabedd",
     "description": "10012532",
@@ -35,8 +35,8 @@
     "capabilities": "ea60b262",
     "modalities": "814867b9",
     "endpoints": "9a7c17cc",
-    "huggingface_downloads": "71f58dc2",
-    "last_modified": "15de15c0"
+    "huggingface_downloads": "74a14dc6",
+    "last_modified": "be9f3d9f"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

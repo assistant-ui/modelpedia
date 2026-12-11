@@ -41,10 +41,10 @@
     "modalities": "6399757e",
     "pricing": "eb961e11",
     "open_weight": "68934a3e",
-    "deprecation_date": "a85c1c12",
+    "deprecation_date": "be9f3d9f",
     "successor": "18025669"
   },
-  "last_updated": "2026-12-03",
-  "deprecation_date": "2026-12-03",
+  "last_updated": "2026-12-11",
+  "deprecation_date": "2026-12-10",
   "successor": "gemini-omni-1.2-flash"
 }

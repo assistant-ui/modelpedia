@@ -1,6 +1,6 @@
 {
   "id": "bytedance/seed-audio-1.5/text-to-audio",
-  "name": "Seed Audio 1.5",
+  "name": "Seed Audio 1.5 Text to Audio",
   "created_by": "bytedance",
   "source": "official",
   "description": "Seed Audio 1.5 generates speech, music, and sound effects from text, with optional audio or image references.",
@@ -12,9 +12,9 @@
   "capabilities": {
     "vision": true
   },
-  "last_seen_at": "2026-12-04",
+  "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "fcbd9b14",
+    "name": "f20b8a9a",
     "description": "c9bf8d81",
     "status": "379ac110",
     "release_date": "2573f3da",
@@ -22,7 +22,7 @@
     "page_url": "fbf42fca",
     "tagline": "c9bf8d81",
     "capabilities": "d3117eb0",
-    "last_seen_at": "6312ca0f"
+    "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-11"
 }

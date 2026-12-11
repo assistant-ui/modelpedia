@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/meshy/v7.5/text-to-3d",
   "tagline": "Meshy 7.5 generates detailed 3D models from text descriptions, translating object shapes, structural details, and surface ornamentation into geometry.",
-  "last_seen_at": "2026-12-08",
+  "last_seen_at": "2026-12-10",
   "_generated": {
     "name": "eda091f9",
     "description": "78e42375",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "090296ff",
     "tagline": "78e42375",
-    "last_seen_at": "64a9cde2"
+    "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-11"
 }

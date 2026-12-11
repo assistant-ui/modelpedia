@@ -1,6 +1,6 @@
 {
   "id": "alibaba/happy-wan/text-to-video",
-  "name": "Happy Wan",
+  "name": "HappyWan Text to Video",
   "created_by": "alibaba",
   "source": "official",
   "description": "Happy Wan generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
@@ -14,9 +14,9 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-12-09",
+  "last_seen_at": "2026-12-10",
   "_generated": {
-    "name": "1aa57ead",
+    "name": "3e200e7b",
     "description": "31ba9cff",
     "status": "379ac110",
     "release_date": "2e777828",
@@ -25,7 +25,7 @@
     "tagline": "31ba9cff",
     "modalities": "135102b7",
     "endpoints": "7a78c070",
-    "last_seen_at": "6898c818"
+    "last_seen_at": "be9f3d9f"
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }
