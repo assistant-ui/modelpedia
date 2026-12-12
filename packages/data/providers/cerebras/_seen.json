@@ -1,10 +1,11 @@
 {
-  "date": "2026-09-24",
-  "count": 16,
+  "date": "2026-12-12",
+  "count": 17,
   "ids": [
     "deepseek-r1-distill-llama-70b",
     "gemma-4-31b",
     "gpt-oss-120b",
+    "inkling-2-small",
     "llama-3.3-70b",
     "llama-4-maverick-17b-128e-instruct",
     "llama-4-scout-17b-16e-instruct",

@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/mureka/api/generate/podcast",
   "tagline": "Generates podcast audio from an ordered sequence of conversation turns, with text and a voice selection for each turn.",
-  "last_seen_at": "2026-10-30",
+  "last_seen_at": "2026-12-12",
   "_generated": {
     "name": "a103e90a",
     "description": "4b1a4c82",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "5aab49ed",
     "tagline": "4b1a4c82",
-    "last_seen_at": "5f779969"
+    "last_seen_at": "278a0b63"
   },
-  "last_updated": "2026-10-31"
+  "last_updated": "2026-12-12"
 }

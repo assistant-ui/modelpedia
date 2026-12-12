@@ -5,7 +5,7 @@
   "source": "official",
   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request.",
   "release_date": "2026-11-13",
-  "context_window": 1048576,
+  "context_window": 262144,
   "max_output_tokens": 235929,
   "tagline": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request.",
   "capabilities": {
@@ -28,7 +28,7 @@
     "name": "87133f09",
     "description": "e8bd81b1",
     "release_date": "af40eeba",
-    "context_window": "7d28a051",
+    "context_window": "4a1d32eb",
     "max_output_tokens": "7ad80673",
     "tagline": "e8bd81b1",
     "capabilities": "03fbefb4",
@@ -37,6 +37,6 @@
     "tools": "f0c1dc7e",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-12",
   "status": "deprecated"
 }

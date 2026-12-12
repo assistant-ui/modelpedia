@@ -1,0 +1,23 @@
+{
+  "id": "openai/gpt-6.3-astra",
+  "name": "GPT-6.3 Astra",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-6.3",
+  "status": "active",
+  "context_window": 1050000,
+  "model_type": "chat",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "7133c193",
+    "family": "98bf6d83",
+    "status": "379ac110",
+    "context_window": "f170ebb2",
+    "model_type": "d669f408",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-12"
+}

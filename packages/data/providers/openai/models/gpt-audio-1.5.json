@@ -3,7 +3,7 @@
   "name": "GPT-Audio-1.5",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-12",
   "family": "gpt-audio",
   "description": "The gpt-audio model is our first generally available audio model. It accepts audio inputs and outputs, and can be used in the Chat Completions REST API.",
   "status": "active",
@@ -32,24 +32,24 @@
     "output": 10,
     "tiers": [
       {
-        "label": "Audio tokens",
+        "label": "Text tokens",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Cached input", "Output"],
+        "columns": ["Input", "Output"],
         "rows": [
           {
             "label": "Standard",
-            "values": [32, null, 64]
+            "values": [2.5, 10]
           }
         ]
       },
       {
-        "label": "Text tokens",
+        "label": "Audio tokens",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Cached input", "Output"],
+        "columns": ["Input", "Output"],
         "rows": [
           {
             "label": "Standard",
-            "values": [2.5, null, 10]
+            "values": [32, 64]
           }
         ]
       }
@@ -71,7 +71,7 @@
     "tagline": "550f51f9",
     "capabilities": "f3087c93",
     "modalities": "cf05925d",
-    "pricing": "3f532d4a",
+    "pricing": "8be6ac78",
     "endpoints": "d8fa1080",
     "license": "9186c466",
     "page_url": "65b35ecc",

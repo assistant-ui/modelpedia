@@ -56,10 +56,6 @@
           {
             "label": "Batch",
             "values": [15, 90, null, null, null]
-          },
-          {
-            "label": "Flex",
-            "values": [15, 90, null, null, null]
           }
         ]
       }
@@ -85,9 +81,9 @@
     "open_weight": "68934a3e",
     "capabilities": "3c64c7bc",
     "modalities": "6399757e",
-    "pricing": "4625212e",
+    "pricing": "b3b4fe4c",
     "tools": "f0c1dc7e",
     "endpoints": "6f01fd6c"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-12"
 }

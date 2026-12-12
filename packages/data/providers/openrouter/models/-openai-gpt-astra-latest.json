@@ -15,7 +15,7 @@
     "json_mode": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["image", "text", "audio"],
     "output": ["text"]
   },
   "pricing": {
@@ -32,9 +32,9 @@
     "max_output_tokens": "34434798",
     "tagline": "07a31f5f",
     "capabilities": "03fbefb4",
-    "modalities": "8b8b28d1",
+    "modalities": "b1cc57a5",
     "pricing": "8fb45ad9",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-11-18"
+  "last_updated": "2026-12-12"
 }

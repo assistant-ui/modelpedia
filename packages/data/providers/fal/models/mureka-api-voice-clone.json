@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/mureka/api/voice/clone",
   "tagline": "Creates a reusable custom voice from a short vocal recording and returns a voice identifier for supported generation workflows.",
-  "last_seen_at": "2026-10-30",
+  "last_seen_at": "2026-12-11",
   "_generated": {
     "name": "60b267b0",
     "description": "f2f03360",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "7e1c3b37",
     "tagline": "f2f03360",
-    "last_seen_at": "5f779969"
+    "last_seen_at": "d0164be5"
   },
-  "last_updated": "2026-10-31"
+  "last_updated": "2026-12-12"
 }

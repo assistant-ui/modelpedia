@@ -3,14 +3,14 @@
   "name": "Avdsec",
   "created_by": "ahmad-tijjani-garba",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "other",
   "page_url": "https://replicate.com/ahmad-tijjani-garba/avdsec",
   "_generated": {
     "name": "c8c04981",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "ddb0b7bc",
     "page_url": "5a2b09ba"
   },
-  "last_updated": "2026-11-21"
+  "last_updated": "2026-12-12"
 }

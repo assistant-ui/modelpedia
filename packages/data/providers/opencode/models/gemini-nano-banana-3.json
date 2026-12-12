@@ -1,6 +1,6 @@
 {
   "id": "gemini-nano-banana-3",
-  "name": "gemini-nano-banana-3",
+  "name": "Nano Banana 3",
   "created_by": "google",
   "source": "official",
   "status": "active",
@@ -13,11 +13,11 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "3c6265e5",
+    "name": "66a6db0c",
     "status": "379ac110",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

@@ -54,10 +54,6 @@
           {
             "label": "Batch",
             "values": [15, 90, null, null, null]
-          },
-          {
-            "label": "Flex",
-            "values": [15, 90, null, null, null]
           }
         ]
       }
@@ -82,14 +78,14 @@
     "open_weight": "68934a3e",
     "capabilities": "fcdc8ba7",
     "modalities": "6399757e",
-    "pricing": "4625212e",
+    "pricing": "b3b4fe4c",
     "tools": "924384e4",
     "endpoints": "6f01fd6c",
     "release_date": "a87679d0",
     "description": "4bbff3ab",
     "tagline": "7db15905"
   },
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-12",
   "release_date": "2026-04-23",
   "snapshots": ["gpt-5.5-pro-2026-04-23"],
   "description": "GPT-5.5 Pro uses more compute to think harder and provide consistently better answers.",

@@ -1,0 +1,33 @@
+{
+  "id": "meta/llama-guard-4-12b",
+  "name": "llama-guard-4-12b",
+  "created_by": "meta",
+  "source": "official",
+  "family": "llama-guard",
+  "context_window": 163800,
+  "model_type": "chat",
+  "parameters": 12,
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0.18,
+    "output": 0.18
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "813373b9",
+    "family": "3190be28",
+    "context_window": "df026689",
+    "model_type": "d669f408",
+    "parameters": "c20ad4d7",
+    "capabilities": "8a3b232e",
+    "pricing": "bd10cf29",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-12"
+}

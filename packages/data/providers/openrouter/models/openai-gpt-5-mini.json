@@ -3,11 +3,11 @@
   "name": "OpenAI: GPT-5 Mini",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-12",
+  "last_updated": "2026-12-12",
   "family": "gpt-5",
   "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks.",
   "context_window": 400000,
-  "max_output_tokens": 128000,
+  "max_output_tokens": 360000,
   "modalities": {
     "input": ["text", "image"],
     "output": ["text"]
@@ -21,17 +21,17 @@
   "pricing": {
     "input": 0.25,
     "output": 2,
-    "cached_input": 0.025
+    "cached_input": 0.03
   },
   "_generated": {
     "name": "55d2fd01",
     "family": "aa904c16",
     "description": "d15a2da1",
     "context_window": "2a3a2d28",
-    "max_output_tokens": "34434798",
+    "max_output_tokens": "982bb63e",
     "modalities": "6399757e",
     "capabilities": "03fbefb4",
-    "pricing": "930a851a",
+    "pricing": "b5fee9a1",
     "model_type": "d669f408",
     "release_date": "79c30d0c",
     "tagline": "d15a2da1",

@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-19",
-  "count": 76,
+  "date": "2026-12-12",
+  "count": 77,
   "ids": [
     "-cf-ai4bharat-indictrans2-en-indic-1b",
     "-cf-aisingapore-gemma-sea-lion-v4-27b-it",
@@ -17,6 +17,7 @@
     "-cf-cloudflare-clairic",
     "-cf-cloudflare-clairic-flash",
     "-cf-cloudflare-clef",
+    "-cf-cloudflare-clef-2",
     "-cf-cloudflare-clef-flash",
     "-cf-cloudflare-clef-omni",
     "-cf-daily-co-phonellm-mini-alpha-2",

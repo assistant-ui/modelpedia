@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "count": 136,
+  "date": "2026-12-12",
+  "count": 139,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -25,6 +25,7 @@
     "cohere-embed-v5-pro",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-fast",
     "deepseek-v4.1-flash-free",
     "deepseek-v4.1-flash-ultra-fast",
     "flint-v1.1-free",
@@ -73,6 +74,7 @@
     "gpt-6.1-sol",
     "gpt-6.2-astra",
     "gpt-6.2-sol",
+    "gpt-6.3-astra",
     "gpt-image-2.5-sunburst",
     "gpt-live-1",
     "gpt-live-1.1",
@@ -85,6 +87,7 @@
     "grok-imagine-video-1.5",
     "grok-imagine-video-1.5-lite",
     "grok-voice-transcribe-2.0",
+    "grok-voice-tts-1.0",
     "hy4",
     "hy4-flash",
     "hy4-flash-free",

@@ -3,7 +3,7 @@
   "name": "gpt-4o-mini-tts-2025-12-15",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-12",
   "family": "gpt-4o",
   "status": "deprecated",
   "model_type": "tts",
@@ -26,7 +26,7 @@
     "endpoints": "1d7fad2a",
     "description": "5344a855",
     "tagline": "defab719",
-    "pricing": "2935d710",
+    "pricing": "67aa2cc5",
     "license": "9186c466",
     "release_date": "56423574",
     "page_url": "0237c868",
@@ -42,22 +42,22 @@
       {
         "label": "Text tokens",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Cached input", "Output"],
+        "columns": ["Input"],
         "rows": [
           {
             "label": "Standard",
-            "values": [0.6, null, null]
+            "values": [0.6]
           }
         ]
       },
       {
         "label": "Audio tokens",
         "unit": "Per 1M tokens",
-        "columns": ["Output", "Input", "Cached input"],
+        "columns": ["Output"],
         "rows": [
           {
             "label": "Standard",
-            "values": [12, null, null]
+            "values": [12]
           }
         ]
       }

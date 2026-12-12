@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "count": 254,
+  "date": "2026-12-12",
+  "count": 256,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -38,6 +38,7 @@
     "assemblyai-universal-3.5-pro",
     "black-forest-labs-flux-1-kontext-max",
     "black-forest-labs-flux-1-kontext-pro",
+    "black-forest-labs-flux-1.1-pro",
     "black-forest-labs-flux-2-flex",
     "black-forest-labs-flux-2-max",
     "black-forest-labs-flux-2-pro-preview",
@@ -195,6 +196,7 @@
     "openai-gpt-6.1-terra",
     "openai-gpt-6.2-astra",
     "openai-gpt-6.2-sol",
+    "openai-gpt-6.3-astra",
     "openai-gpt-image-1.5",
     "openai-gpt-image-2",
     "openai-gpt-image-2.5-flare",

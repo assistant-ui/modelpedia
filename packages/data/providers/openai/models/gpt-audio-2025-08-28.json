@@ -3,7 +3,7 @@
   "name": "gpt-audio-2025-08-28",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-12",
   "family": "gpt-audio",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -35,22 +35,22 @@
       {
         "label": "Text tokens",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Output", "Cached input"],
+        "columns": ["Input", "Output"],
         "rows": [
           {
             "label": "Standard",
-            "values": [2.5, 10, null]
+            "values": [2.5, 10]
           }
         ]
       },
       {
         "label": "Audio tokens",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Output", "Cached input"],
+        "columns": ["Input", "Output"],
         "rows": [
           {
             "label": "Standard",
-            "values": [32, 64, null]
+            "values": [32, 64]
           }
         ]
       }
@@ -71,7 +71,7 @@
     "tagline": "3fd8480f",
     "capabilities": "f3087c93",
     "modalities": "cf05925d",
-    "pricing": "a478d77b",
+    "pricing": "8be6ac78",
     "endpoints": "d8fa1080",
     "license": "9186c466",
     "release_date": "9e3c5ae9",

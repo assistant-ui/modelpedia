@@ -1,0 +1,38 @@
+{
+  "id": "inkling-2-small",
+  "name": "Inkling 2 Small",
+  "created_by": "unknown",
+  "source": "official",
+  "status": "active",
+  "model_type": "chat",
+  "parameters": 594,
+  "open_weight": true,
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.19,
+    "output": 1.5
+  },
+  "endpoints": ["chat_completions", "completions"],
+  "model_card_url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+  "tokens_per_second": 1500,
+  "_generated": {
+    "name": "78d10642",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "parameters": "076a0c97",
+    "open_weight": "b326b506",
+    "capabilities": "0fa77dc6",
+    "modalities": "6399757e",
+    "pricing": "4e5c4f74",
+    "endpoints": "772bacef",
+    "model_card_url": "504282a0",
+    "tokens_per_second": "cfa53013"
+  },
+  "last_updated": "2026-12-12"
+}

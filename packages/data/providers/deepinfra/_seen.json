@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "count": 220,
+  "date": "2026-12-12",
+  "count": 221,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -94,7 +94,6 @@
     "google-veo-3.1-fast",
     "hexgrad-kokoro-82m",
     "inclusionai-ling-3.2-flash",
-    "inclusionai-lingsante-3.1-air-vl",
     "inclusionai-ming-image-0.2-design",
     "intfloat-e5-base-v2",
     "intfloat-e5-large-v2",
@@ -127,6 +126,7 @@
     "moonshotai-kimi-k3.1-pro",
     "nace-ai-drex-max",
     "nace-ai-drex-max-finance",
+    "nace-ai-drex-max-v2",
     "nvidia-llama-nemotron-embed-vl-1b-v2",
     "nvidia-llama-nemotron-rerank-vl-1b-v2",
     "nvidia-nemo3-asr-streaming",
@@ -188,6 +188,7 @@
     "qwen-qwen3.8-27b",
     "qwen-qwen3.8-flash",
     "qwen-qwen3.8-max",
+    "qwen-qwen4-35b-a3b",
     "qwen-qwen4-max",
     "radixark-daisyrose-27b",
     "resembleai-chatterbox-multilingual",

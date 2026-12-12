@@ -53,16 +53,12 @@
             "values": [5, 30, 0.5, 6.25, 12.5, 6.25]
           },
           {
-            "label": "Batch",
-            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
-          },
-          {
-            "label": "Flex",
-            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
-          },
-          {
             "label": "Fast",
             "values": [10, 60, 1, 12.5, 25, null]
+          },
+          {
+            "label": "Batch",
+            "values": [2.5, 15, 0.25, 3.125, 6.25, null]
           }
         ]
       }
@@ -90,13 +86,13 @@
     "open_weight": "68934a3e",
     "capabilities": "36380241",
     "modalities": "6399757e",
-    "pricing": "3138ea30",
+    "pricing": "be586420",
     "tools": "f0c1dc7e",
     "endpoints": "acb164ea",
     "description": "1fe77ac6",
     "tagline": "b2373111"
   },
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-12",
   "description": "GPT-5.6 Sol is a flagship model in the GPT-5.6 family. It roughly corresponds to the unsuffixed model tier used in earlier GPT-5 families. The `gpt-5.6` alias routes requests to GPT-5.6 Sol. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
   "alias": "gpt-daybreak-blue-latest",
   "tagline": "GPT-5.6 flagship model for complex professional work",

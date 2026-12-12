@@ -3,7 +3,7 @@
   "name": "GPT-5.4",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-12",
   "family": "gpt-5.4",
   "description": "GPT-5.4 is a flagship model for complex professional work. Learn more in our GPT-5.4 model guidance. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
   "status": "active",
@@ -53,16 +53,12 @@
             "values": [2.5, 15, 0.25, null, null]
           },
           {
-            "label": "Batch",
-            "values": [1.25, 7.5, 0.13, null, null]
-          },
-          {
-            "label": "Flex",
-            "values": [1.25, 7.5, 0.13, null, null]
-          },
-          {
             "label": "Fast",
             "values": [5, 30, 0.5, null, null]
+          },
+          {
+            "label": "Batch",
+            "values": [1.25, 7.5, 0.13, null, null]
           }
         ]
       }
@@ -98,7 +94,7 @@
     "tagline": "81e35884",
     "capabilities": "d9c17bc0",
     "modalities": "6399757e",
-    "pricing": "d74f1f54",
+    "pricing": "65ac9366",
     "tools": "b1d1dd8f",
     "endpoints": "ec55a017",
     "pricing_notes": "05914e8c",

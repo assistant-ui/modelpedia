@@ -17,7 +17,7 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-11-18",
+  "last_seen_at": "2026-12-11",
   "_generated": {
     "name": "a9620392",
     "description": "e3c9a390",
@@ -29,7 +29,7 @@
     "capabilities": "d3117eb0",
     "modalities": "85fd0565",
     "endpoints": "7a78c070",
-    "last_seen_at": "1b67f42e"
+    "last_seen_at": "d0164be5"
   },
-  "last_updated": "2026-11-19"
+  "last_updated": "2026-12-12"
 }

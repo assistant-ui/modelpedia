@@ -3,7 +3,7 @@
   "name": "Auto Router",
   "created_by": "openrouter",
   "source": "official",
-  "last_updated": "2026-11-06",
+  "last_updated": "2026-12-12",
   "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage.",
   "context_window": 2000000,
   "modalities": {
@@ -24,9 +24,11 @@
     "capabilities": "03fbefb4",
     "release_date": "0a938750",
     "tagline": "b49f0d12",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "max_output_tokens": "34434798"
   },
   "release_date": "2026-11-05",
   "tagline": "Your prompt will be processed by a meta-model and routed to one of dozens of models (see below), optimizing for the best possible output.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "max_output_tokens": 128000
 }

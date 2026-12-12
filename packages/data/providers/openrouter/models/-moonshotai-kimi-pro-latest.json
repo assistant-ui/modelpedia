@@ -7,7 +7,7 @@
   "description": "This model always redirects to the latest model in the Kimi Pro family.",
   "release_date": "2026-11-30",
   "context_window": 1048576,
-  "max_output_tokens": 693000,
+  "max_output_tokens": 943718,
   "model_type": "chat",
   "tagline": "This model always redirects to the latest model in the Kimi Pro family.",
   "capabilities": {
@@ -21,9 +21,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.253,
-    "output": 8.1,
-    "cached_input": 0.18
+    "input": 0.24,
+    "output": 8.152,
+    "cached_input": 0.2
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -32,13 +32,13 @@
     "description": "ebed445b",
     "release_date": "2573f3da",
     "context_window": "7d28a051",
-    "max_output_tokens": "43d6114b",
+    "max_output_tokens": "7843f47e",
     "model_type": "d669f408",
     "tagline": "ebed445b",
     "capabilities": "03fbefb4",
     "modalities": "3ad4060a",
-    "pricing": "b8b95455",
+    "pricing": "28b83504",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

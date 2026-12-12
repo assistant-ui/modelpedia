@@ -55,16 +55,12 @@
             "values": [0.1, 0.5, 0.01, 0.125, 0.25, 0.125]
           },
           {
-            "label": "Batch",
-            "values": [0.05, 0.25, 0.005, 0.0625, 0.125, null]
-          },
-          {
-            "label": "Flex",
-            "values": [0.05, 0.25, 0.005, 0.0625, 0.125, null]
-          },
-          {
             "label": "Fast",
             "values": [0.2, 1, 0.02, 0.25, 0.5, null]
+          },
+          {
+            "label": "Batch",
+            "values": [0.05, 0.25, 0.005, 0.0625, 0.125, null]
           }
         ]
       }
@@ -91,13 +87,13 @@
     "model_type": "d669f408",
     "capabilities": "36380241",
     "modalities": "6399757e",
-    "pricing": "a167a32c",
+    "pricing": "ea89882e",
     "tools": "a5527a04",
     "endpoints": "ec55a017",
     "family": "16342494",
     "status": "379ac110"
   },
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-12",
   "family": "gpt-6",
   "status": "active"
 }
