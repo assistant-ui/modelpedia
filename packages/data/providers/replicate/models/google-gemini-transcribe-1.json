@@ -1,0 +1,23 @@
+{
+  "id": "google/gemini-transcribe-1",
+  "name": "Gemini Transcribe 1",
+  "created_by": "google",
+  "source": "official",
+  "status": "active",
+  "model_type": "transcription",
+  "page_url": "https://replicate.com/google/gemini-transcribe-1",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "endpoints": ["audio_transcriptions"],
+  "_generated": {
+    "name": "04de1654",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "page_url": "4769edb7",
+    "modalities": "b8e84832",
+    "endpoints": "30248ee0"
+  },
+  "last_updated": "2026-12-12"
+}

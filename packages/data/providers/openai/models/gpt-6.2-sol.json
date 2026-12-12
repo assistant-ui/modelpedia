@@ -57,12 +57,12 @@
             "values": [2, 10, 0.1, 2.5, 5, 2.5]
           },
           {
-            "label": "Batch",
-            "values": [1, 5, 0.05, 1.25, 2.5, null]
-          },
-          {
             "label": "Fast",
             "values": [4, 20, 0.2, 5, 10, null]
+          },
+          {
+            "label": "Batch",
+            "values": [1, 5, 0.05, 1.25, 2.5, null]
           }
         ]
       }
@@ -90,9 +90,9 @@
     "model_type": "d669f408",
     "capabilities": "36380241",
     "modalities": "6399757e",
-    "pricing": "6deb4bbd",
+    "pricing": "478d77ee",
     "tools": "a5527a04",
     "endpoints": "ec55a017"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-12"
 }

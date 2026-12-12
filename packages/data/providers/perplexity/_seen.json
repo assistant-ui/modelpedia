@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "count": 41,
+  "date": "2026-12-12",
+  "count": 42,
   "ids": [
     "anthropic-claude-fable-5-2",
     "anthropic-claude-haiku-5-5",
@@ -23,6 +23,7 @@
     "openai-gpt-6.1-sol",
     "openai-gpt-6.2-astra",
     "openai-gpt-6.2-sol",
+    "openai-gpt-6.3-astra",
     "perplexity-deepseek-v4-pro-0813",
     "perplexity-glm-5.3",
     "perplexity-glm-5.3-flash",

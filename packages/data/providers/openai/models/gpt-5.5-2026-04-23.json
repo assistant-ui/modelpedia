@@ -57,16 +57,12 @@
             "values": [5, 0.5, 30, null, null]
           },
           {
-            "label": "Batch",
-            "values": [2.5, 0.25, 15, null, null]
-          },
-          {
-            "label": "Flex",
-            "values": [2.5, 0.25, 15, null, null]
-          },
-          {
             "label": "Fast",
             "values": [12.5, 1.25, 75, null, null]
+          },
+          {
+            "label": "Batch",
+            "values": [2.5, 0.25, 15, null, null]
           }
         ]
       }
@@ -94,9 +90,9 @@
     "tagline": "a4105091",
     "capabilities": "e168da0f",
     "modalities": "6399757e",
-    "pricing": "02308f12",
+    "pricing": "c6a68138",
     "tools": "f0c1dc7e",
     "endpoints": "ec55a017"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-12"
 }

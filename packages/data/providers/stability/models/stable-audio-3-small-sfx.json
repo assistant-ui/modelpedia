@@ -11,7 +11,7 @@
   "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
   "open_weight": true,
   "tagline": "Stable Audio 3 Small Sfx is a Stability AI model published on the official Stability AI Hugging Face organization.",
-  "huggingface_downloads": 79260,
+  "huggingface_downloads": 77631,
   "last_modified": "2026-10-06",
   "_generated": {
     "name": "86c5e6d0",
@@ -23,8 +23,8 @@
     "page_url": "6a088c2a",
     "open_weight": "b326b506",
     "tagline": "801babc4",
-    "huggingface_downloads": "fb271ce5",
+    "huggingface_downloads": "3b53b536",
     "last_modified": "684e6a7f"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

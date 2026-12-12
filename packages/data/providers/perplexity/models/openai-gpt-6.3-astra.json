@@ -1,0 +1,37 @@
+{
+  "id": "openai/gpt-6.3-astra",
+  "name": "Gpt 6.3 Astra",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-6.3",
+  "license": "proprietary",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 8,
+    "output": 40,
+    "cached_input": 0.4
+  },
+  "open_weight": false,
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing_notes": [
+    "Input: 8.00 (≤272k) 16.00 (>272k); Output: 40.00 (≤272k) 60.00 (>272k) per 1M tokens."
+  ],
+  "_generated": {
+    "name": "f2f33fb7",
+    "family": "98bf6d83",
+    "license": "9186c466",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "8fb45ad9",
+    "open_weight": "68934a3e",
+    "modalities": "68e53d93",
+    "pricing_notes": "2b0777e0"
+  },
+  "last_updated": "2026-12-12"
+}

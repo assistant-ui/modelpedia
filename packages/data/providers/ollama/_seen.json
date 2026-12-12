@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-12",
   "count": 38,
   "ids": [
     "beam",
     "bonsai-2",
     "clef",
+    "d3",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
     "embeddinggemma-2",
@@ -36,7 +37,6 @@
     "nemotron-3-ultra",
     "nemotron-3.5-lightning",
     "ornith-1.5",
-    "phonon",
     "qwen3.8",
     "qwen4",
     "ripple-preview"

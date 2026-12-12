@@ -53,10 +53,10 @@
     "endpoints": "ec55a017",
     "description": "ce1a329f",
     "tagline": "fc1fe15f",
-    "pricing": "49893de2",
+    "pricing": "f59d10bd",
     "family": "16342494"
   },
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-12",
   "description": "Use GPT-6 Astra for complex reasoning, coding, computer use, research, and document creation. `reasoning.effort` supports `low`, `medium`, `high`, `xhigh`, and `max`.",
   "tagline": "A reasoning model for complex coding and professional work.",
   "pricing": {
@@ -83,16 +83,12 @@
             "values": [10, 50, 1, 12.5, 25, 12.5]
           },
           {
-            "label": "Batch",
-            "values": [5, 25, 0.5, 6.25, 12.5, null]
-          },
-          {
-            "label": "Flex",
-            "values": [5, 25, 0.5, 6.25, 12.5, null]
-          },
-          {
             "label": "Fast",
             "values": [20, 100, 2, 25, 50, null]
+          },
+          {
+            "label": "Batch",
+            "values": [5, 25, 0.5, 6.25, 12.5, null]
           }
         ]
       }

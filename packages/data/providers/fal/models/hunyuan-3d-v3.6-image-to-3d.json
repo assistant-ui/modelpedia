@@ -1,9 +1,9 @@
 {
   "id": "hunyuan-3d/v3.6/image-to-3d",
-  "name": "Hunyuan 3D v3.6 Image to 3D",
+  "name": "Hy 3D v3.6 Image to 3D",
   "created_by": "hunyuan-3d",
   "source": "official",
-  "description": "Hunyuan 3D v3.6 generates 3D models from reference images, supporting geometry-only output or textured meshes with optional PBR materials.",
+  "description": "Hy 3D v3.6 generates 3D models from reference images, supporting geometry-only output or textured meshes with optional PBR materials.",
   "status": "active",
   "release_date": "2026-11-25",
   "model_type": "other",
@@ -12,17 +12,17 @@
   "capabilities": {
     "vision": true
   },
-  "last_seen_at": "2026-12-10",
+  "last_seen_at": "2026-12-11",
   "_generated": {
-    "name": "9361f5e5",
-    "description": "249272f5",
+    "name": "f6422b8e",
+    "description": "6f5c9625",
     "status": "379ac110",
     "release_date": "45c0b2bd",
     "model_type": "ddb0b7bc",
     "page_url": "ca667c8c",
     "tagline": "249272f5",
     "capabilities": "d3117eb0",
-    "last_seen_at": "be9f3d9f"
+    "last_seen_at": "d0164be5"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

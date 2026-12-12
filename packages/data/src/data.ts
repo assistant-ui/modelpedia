@@ -22952,6 +22952,39 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0"
       },
       {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small",
+        "created_by": "unknown",
+        "source": "official",
+        "status": "active",
+        "model_type": "chat",
+        "parameters": 594,
+        "open_weight": true,
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.19,
+          "output": 1.5
+        },
+        "endpoints": [
+          "chat_completions",
+          "completions"
+        ],
+        "model_card_url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+        "tokens_per_second": 1500,
+        "last_updated": "2026-12-12"
+      },
+      {
         "id": "llama-3.3-70b",
         "name": "llama-3.3-70b",
         "created_by": "meta",
@@ -24143,6 +24176,15 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "image",
         "last_updated": "2026-11-21"
+      },
+      {
+        "id": "black-forest-labs/flux-1.1-pro",
+        "name": "FLUX1.1 \\[pro]",
+        "created_by": "black-forest-labs",
+        "source": "official",
+        "status": "active",
+        "model_type": "image",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "black-forest-labs/flux-2-flex",
@@ -26975,7 +27017,7 @@ export const providers: ProviderWithModels[] = [
         },
         "status": "active",
         "context_window": 128000,
-        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Learn more in our Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -27538,7 +27580,7 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-11-21",
         "description": "GPT-6.2 Astra can build and revise software, use a computer, and work with documents. It accepts text and images and responds with text. In the Responses API, use the Multi-agent beta to delegate work to subagents.",
-        "tagline": "Our most capable model for your hardest projects, from start to finish.",
+        "tagline": "A reasoning model for coding, computer use, and document editing.",
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
         "knowledge_cutoff": "2026-05",
@@ -27578,6 +27620,42 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
         "knowledge_cutoff": "2026-06",
+        "license": "proprietary",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "reasoning": true,
+          "batch": true
+        }
+      },
+      {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "status": "active",
+        "context_window": 1050000,
+        "model_type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-12",
+        "description": "GPT-6.3 Astra is a reasoning model for complex coding, visual design, and research. It can follow your project’s conventions, check its work, and try a different approach when a check fails.",
+        "tagline": "Our flagship model for your hardest projects",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05",
         "license": "proprietary",
         "open_weight": false,
         "capabilities": {
@@ -28985,6 +29063,28 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-10-20"
+      },
+      {
+        "id": "@cf/cloudflare/clef-2",
+        "name": "clef-2",
+        "created_by": "cloudflare",
+        "source": "official",
+        "status": "active",
+        "model_type": "chat",
+        "page_url": "https://developers.cloudflare.com/workers-ai/models/#clef-2",
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-12"
       },
       {
         "id": "@cf/cloudflare/clef-flash",
@@ -34436,7 +34536,7 @@ export const providers: ProviderWithModels[] = [
           "Hidden by default; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5.2-high"
         ],
         "status": "deprecated",
-        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend using the latest GPT-6.2 Astra. Learn more on the Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Previous flagship model for professional work with configurable reasoning effort",
         "max_output_tokens": 128000,
         "knowledge_cutoff": "2025-08",
@@ -34536,7 +34636,7 @@ export const providers: ProviderWithModels[] = [
           "Hidden by default; Smaller, faster variant of GPT-5.4; 90% discount on cached input tokens"
         ],
         "status": "deprecated",
-        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Learn more in our Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -41733,6 +41833,41 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-11-10"
       },
       {
+        "id": "nace-ai/drex-max-v2",
+        "name": "drex-max-v2",
+        "created_by": "nace-ai",
+        "source": "official",
+        "description": "Drex Max v2 is the latest 27B decision model from Nace.AI, fine-tuned from Drex Max v1.2 for higher decision accuracy: 71.8 on the public Decision Index, up from 67.6 for Drex Max. Given a state (text or JSON, optionally with images) and typed questions (yes/no, multiple choice, or ordinal score), it returns a calibrated probability for every option in a single forward pass, with no text generation. It is TypeSafe System One compatible and handles contexts up to 262K tokens.",
+        "status": "active",
+        "context_window": 262144,
+        "model_type": "chat",
+        "open_weight": true,
+        "tagline": "Drex Max v2 is the latest 27B decision model from Nace.AI, fine-tuned from Drex Max v1.2 for higher decision accuracy: 71.8 on the public Decision Index, up from 67.6 for Drex Max.",
+        "capabilities": {
+          "vision": true,
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.06,
+          "output": 0,
+          "cached_input": 0.06
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "quantization": "fp4",
+        "last_updated": "2026-12-12"
+      },
+      {
         "id": "nace-ai/drex-max",
         "name": "drex-max",
         "created_by": "nace-ai",
@@ -44988,6 +45123,50 @@ export const providers: ProviderWithModels[] = [
           "chat_completions"
         ],
         "last_updated": "2026-08-05"
+      },
+      {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "name": "Qwen4-35B-A3B",
+        "created_by": "alibaba",
+        "source": "official",
+        "description": "Qwen4-35B-A3B is an open-weight mixture-of-experts vision-language model from Qwen, with 35B total and 3B active parameters. It is built for long-horizon agent work such as coding, task automation and professional workflows, reads images alongside text, offers a 1M-token context window, and has thinking that can be tuned or turned off per request.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "reasoning_tokens": true,
+        "license": "apache-2.0",
+        "open_weight": true,
+        "tagline": "Qwen4-35B-A3B is an open-weight mixture-of-experts vision-language model from Qwen, with 35B total and 3B active parameters.",
+        "capabilities": {
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true,
+          "reasoning": true,
+          "vision": true,
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.06,
+          "output": 0.36,
+          "cached_input": 0.003
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "endpoints": [
+          "chat_completions"
+        ],
+        "last_updated": "2026-12-12"
       },
       {
         "id": "Qwen/Qwen4-Max",
@@ -48950,8 +49129,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "audio_speech"
         ],
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-08"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "alibaba/qwen-image-3/edit",
@@ -50654,8 +50833,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-05-20",
-        "last_updated": "2026-06-03"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "bria/fibo-edit/erase_by_text",
@@ -53537,8 +53716,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-04-26",
-        "last_updated": "2026-05-11"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fal-ai/birefnet/v2",
@@ -53566,8 +53745,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-07-10",
-        "last_updated": "2026-07-12"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fal-ai/birefnet",
@@ -55820,8 +55999,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-04-21",
-        "last_updated": "2026-05-11"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fal-ai/elevenlabs/dubbing",
@@ -65910,8 +66089,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "audio_speech"
         ],
-        "last_seen_at": "2026-10-20",
-        "last_updated": "2026-10-21"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fal-ai/infinitalk/single-text",
@@ -83238,8 +83417,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-11-18",
-        "last_updated": "2026-11-19"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fal-ai/vidu/q4/reference-to-video",
@@ -83267,8 +83446,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_seen_at": "2026-11-18",
-        "last_updated": "2026-11-19"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fal-ai/vidu/reference-to-image",
@@ -84966,8 +85145,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "audio_transcriptions"
         ],
-        "last_seen_at": "2026-04-21",
-        "last_updated": "2026-05-11"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fal-ai/workflow-utilities/audio-compressor",
@@ -86387,8 +86566,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-10-20",
-        "last_updated": "2026-10-21"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "google/nano-banana-lite",
@@ -86444,8 +86623,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-10-20",
-        "last_updated": "2026-10-21"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "heygen/avatar-6/identity-to-video",
@@ -86867,10 +87046,10 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "hunyuan-3d/v3.6/image-to-3d",
-        "name": "Hunyuan 3D v3.6 Image to 3D",
+        "name": "Hy 3D v3.6 Image to 3D",
         "created_by": "hunyuan-3d",
         "source": "official",
-        "description": "Hunyuan 3D v3.6 generates 3D models from reference images, supporting geometry-only output or textured meshes with optional PBR materials.",
+        "description": "Hy 3D v3.6 generates 3D models from reference images, supporting geometry-only output or textured meshes with optional PBR materials.",
         "status": "active",
         "release_date": "2026-11-25",
         "model_type": "other",
@@ -86879,22 +87058,22 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "hunyuan-3d/v3.6/text-to-3d",
-        "name": "Hunyuan 3D v3.6 Text to 3D",
+        "name": "Hy 3D v3.6 Text to 3D",
         "created_by": "hunyuan-3d",
         "source": "official",
-        "description": "Hunyuan 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
+        "description": "Hy 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
         "status": "active",
         "release_date": "2026-11-25",
         "model_type": "other",
         "page_url": "https://fal.run/hunyuan-3d/v3.6/text-to-3d",
         "tagline": "Hunyuan 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
-        "last_seen_at": "2026-12-10",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "hyper3d/lowpoly/image-to-3d",
@@ -89444,8 +89623,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-08",
-        "last_updated": "2026-12-09"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "minimax/h3-max/camera-controls",
@@ -90560,8 +90739,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/api/generate/podcast",
         "tagline": "Generates podcast audio from an ordered sequence of conversation turns, with text and a voice selection for each turn.",
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/api/generate/song",
@@ -90591,8 +90770,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/api/generate/speech",
         "tagline": "Synthesizes speech from text using a built-in voice preset or an uploaded custom voice.",
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/api/lyrics/extend",
@@ -90644,8 +90823,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/api/song/edit",
         "tagline": "Rewrites a selected time region of a generated song or uploaded audio using replacement lyrics.",
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/api/song/recognize",
@@ -90722,8 +90901,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/api/voice/clone",
         "tagline": "Creates a reusable custom voice from a short vocal recording and returns a voice identifier for supported generation workflows.",
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v8/generate/instrumental",
@@ -90739,8 +90918,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-12-11",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v8/generate/song",
@@ -90756,8 +90935,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-12-11",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v8/generate/soundtrack",
@@ -90773,8 +90952,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v8/generate/track",
@@ -90787,8 +90966,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/v8/generate/track",
         "tagline": "Generates vocal or instrumental tracks for an existing song or uploaded audio, with controls for track type, musical style, generation region, and optional vocal lyrics.",
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v8/song/extend",
@@ -90801,8 +90980,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/v8/song/extend",
         "tagline": "Extends a generated song or uploaded audio from a specified timestamp using supplied lyrics, with head or tail extension depending on the selected model.",
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v8/song/remix",
@@ -90815,8 +90994,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/v8/song/remix",
         "tagline": "Remixes a generated song or uploaded audio with Mureka 8, using complete lyrics and a prompt that controls genre, mood, instrumentation, and arrangement.",
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v9/generate/instrumental",
@@ -90832,8 +91011,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-12-11",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v9/generate/song",
@@ -90849,8 +91028,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-12-11",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v9/generate/soundtrack",
@@ -90866,8 +91045,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v9.5/generate/instrumental",
@@ -90883,8 +91062,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-12-11",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v9.5/generate/song",
@@ -90900,8 +91079,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "last_seen_at": "2026-12-11",
-        "last_updated": "2026-12-11"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v9.5/generate/soundtrack",
@@ -90917,8 +91096,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-10-30",
-        "last_updated": "2026-10-31"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "mureka/v9.5/song/remix",
@@ -90931,8 +91110,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/mureka/v9.5/song/remix",
         "tagline": "Remixes a generated song or uploaded audio with Mureka 9.5, using complete lyrics and a prompt that controls genre, mood, instrumentation, arrangement, and vocal gender.",
-        "last_seen_at": "2026-11-03",
-        "last_updated": "2026-11-04"
+        "last_seen_at": "2026-12-12",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "nvidia/cosmos-3-super/image-to-video",
@@ -93432,8 +93611,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-04",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "tripo3d/h3.5/multiview-to-3d",
@@ -93449,8 +93628,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-04",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-11",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "tripo3d/h3.5/text-to-3d",
@@ -103313,6 +103492,38 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-08-13"
+      },
+      {
+        "id": "fireworks/qwen4-35b-a3b",
+        "name": "qwen4-35b-a3b",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen4",
+        "context_window": 1040000,
+        "parameters": 35,
+        "active_parameters": 3,
+        "page_url": "https://fireworks.ai/models/fireworks/qwen4-35b-a3b",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "pricing": {
+          "input": 1,
+          "output": 1,
+          "cached_input": 1
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-12",
+        "license": "apache-2.0",
+        "open_weight": true
       },
       {
         "id": "fireworks/qwen4-max",
@@ -132212,7 +132423,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "last_updated": "2026-11-21",
         "description": "GPT-6.2 Astra can build and revise software, use a computer, and work with documents. It accepts text and images and responds with text. In the Responses API, use the Multi-agent beta to delegate work to subagents.",
-        "tagline": "Our most capable model for your hardest projects, from start to finish.",
+        "tagline": "A reasoning model for coding, computer use, and document editing.",
         "max_input_tokens": 922000,
         "knowledge_cutoff": "2026-05",
         "license": "proprietary",
@@ -144291,7 +144502,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-12",
+        "status": "deprecated"
       },
       {
         "id": "pplx-decider-flash",
@@ -144949,7 +145161,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Chat Latest",
         "created_by": "openai",
         "source": "official",
-        "description": "chat-latest points to the latest Instant model currently used in ChatGPT. We recommend leveraging GPT-6.2 Astra for production API usage. Learn more on the Model guidance page. The underlying model snapshot will be regularly updated.",
+        "description": "chat-latest points to the latest Instant model currently used in ChatGPT. The underlying model snapshot will be regularly updated. We recommend GPT-6.3 Astra for production API use. For migration and prompting advice, see Using GPT-6.3.",
         "status": "active",
         "knowledge_cutoff": "2026-04",
         "context_window": 400000,
@@ -145020,7 +145232,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "chat-latest"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "chatgpt-4o-latest",
@@ -149062,7 +149274,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-4o-mini-tts-2025-03-20",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-4o",
         "status": "deprecated",
         "model_type": "tts",
@@ -149088,17 +149300,13 @@ export const providers: ProviderWithModels[] = [
               "label": "Text tokens",
               "unit": "Per 1M tokens",
               "columns": [
-                "Input",
-                "Cached input",
-                "Output"
+                "Input"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    0.6,
-                    null,
-                    null
+                    0.6
                   ]
                 }
               ]
@@ -149107,17 +149315,13 @@ export const providers: ProviderWithModels[] = [
               "label": "Audio tokens",
               "unit": "Per 1M tokens",
               "columns": [
-                "Output",
-                "Input",
-                "Cached input"
+                "Output"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    12,
-                    null,
-                    null
+                    12
                   ]
                 }
               ]
@@ -149138,7 +149342,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-4o-mini-tts-2025-12-15",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-4o",
         "status": "deprecated",
         "model_type": "tts",
@@ -149164,17 +149368,13 @@ export const providers: ProviderWithModels[] = [
               "label": "Text tokens",
               "unit": "Per 1M tokens",
               "columns": [
-                "Input",
-                "Cached input",
-                "Output"
+                "Input"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    0.6,
-                    null,
-                    null
+                    0.6
                   ]
                 }
               ]
@@ -149183,17 +149383,13 @@ export const providers: ProviderWithModels[] = [
               "label": "Audio tokens",
               "unit": "Per 1M tokens",
               "columns": [
-                "Output",
-                "Input",
-                "Cached input"
+                "Output"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    12,
-                    null,
-                    null
+                    12
                   ]
                 }
               ]
@@ -149214,7 +149410,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-4o mini TTS",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-4o",
         "status": "deprecated",
         "model_type": "tts",
@@ -149240,39 +149436,31 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "tiers": [
             {
-              "label": "Audio tokens",
+              "label": "Text tokens",
               "unit": "Per 1M tokens",
               "columns": [
-                "Input",
-                "Cached input",
-                "Output"
+                "Input"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    null,
-                    null,
-                    12
+                    0.6
                   ]
                 }
               ]
             },
             {
-              "label": "Text tokens",
+              "label": "Audio tokens",
               "unit": "Per 1M tokens",
               "columns": [
-                "Input",
-                "Cached input",
                 "Output"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    0.6,
-                    null,
-                    null
+                    12
                   ]
                 }
               ]
@@ -151868,9 +152056,9 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5.2",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-5.2",
-        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend using the latest GPT-6.2 Astra. Learn more on the Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "status": "active",
         "knowledge_cutoff": "2025-08",
         "context_window": 400000,
@@ -152112,7 +152300,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-5.4-2026-03-05",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-5.4",
         "description": "GPT-5.4 is a flagship model for complex professional work.",
         "status": "active",
@@ -152174,31 +152362,21 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    1.25,
-                    0.13,
-                    7.5,
-                    null,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    1.25,
-                    0.13,
-                    7.5,
-                    null,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     5,
                     0.5,
                     30,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    1.25,
+                    0.13,
+                    7.5,
                     null,
                     null
                   ]
@@ -152305,9 +152483,9 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5.4 mini",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-5.4",
-        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Learn more in our Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "status": "active",
         "knowledge_cutoff": "2025-08",
         "context_window": 400000,
@@ -152570,7 +152748,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-5.4-pro-2026-03-05",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-5.4",
         "status": "active",
         "knowledge_cutoff": "2025-08",
@@ -152635,16 +152813,6 @@ export const providers: ProviderWithModels[] = [
                     null,
                     null
                   ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    15,
-                    90,
-                    null,
-                    null,
-                    null
-                  ]
                 }
               ]
             }
@@ -152667,7 +152835,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5.4 Pro",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-5.4",
         "status": "active",
         "knowledge_cutoff": "2025-08",
@@ -152731,16 +152899,6 @@ export const providers: ProviderWithModels[] = [
                     null,
                     null
                   ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    15,
-                    90,
-                    null,
-                    null,
-                    null
-                  ]
                 }
               ]
             }
@@ -152771,7 +152929,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-5.4",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-5.4",
         "description": "GPT-5.4 is a flagship model for complex professional work. Learn more in our GPT-5.4 model guidance. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
         "status": "active",
@@ -152832,31 +152990,21 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    1.25,
-                    7.5,
-                    0.13,
-                    null,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    1.25,
-                    7.5,
-                    0.13,
-                    null,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     5,
                     30,
                     0.5,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    1.25,
+                    7.5,
+                    0.13,
                     null,
                     null
                   ]
@@ -152960,31 +153108,21 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    2.5,
-                    0.25,
-                    15,
-                    null,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    2.5,
-                    0.25,
-                    15,
-                    null,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     12.5,
                     1.25,
                     75,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    2.5,
+                    0.25,
+                    15,
                     null,
                     null
                   ]
@@ -153001,7 +153139,7 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "gpt-5.5-pro-2026-04-23",
@@ -153078,16 +153216,6 @@ export const providers: ProviderWithModels[] = [
                     null,
                     null
                   ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    15,
-                    90,
-                    null,
-                    null,
-                    null
-                  ]
                 }
               ]
             }
@@ -153100,7 +153228,7 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "gpt-5.5-pro",
@@ -153175,16 +153303,6 @@ export const providers: ProviderWithModels[] = [
                     null,
                     null
                   ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    15,
-                    90,
-                    null,
-                    null,
-                    null
-                  ]
                 }
               ]
             }
@@ -153200,7 +153318,7 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "release_date": "2026-04-23",
         "snapshots": [
           "gpt-5.5-pro-2026-04-23"
@@ -153276,31 +153394,21 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    2.5,
-                    15,
-                    0.25,
-                    null,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    2.5,
-                    15,
-                    0.25,
-                    null,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     12.5,
                     75,
                     1.25,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    2.5,
+                    15,
+                    0.25,
                     null,
                     null
                   ]
@@ -153329,7 +153437,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "gpt-5.5-2026-04-23"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "release_date": "2026-04-23"
       },
       {
@@ -153475,26 +153583,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    0.1,
-                    0.6,
-                    0.01,
-                    0.125,
-                    0.25
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    0.1,
-                    0.6,
-                    0.01,
-                    0.125,
-                    0.25
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     0.4,
@@ -153502,6 +153590,16 @@ export const providers: ProviderWithModels[] = [
                     0.04,
                     0.5,
                     1
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    0.1,
+                    0.6,
+                    0.01,
+                    0.125,
+                    0.25
                   ]
                 }
               ]
@@ -153522,7 +153620,7 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "description": "A rate-limit entry for your usage tier does not confirm model access. If GPT-5.6 Luna is missing from Playground or the API model list, check model availability.",
         "tagline": "GPT-5.6 model optimized for cost-sensitive workloads",
         "snapshots": [
@@ -153596,28 +153694,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    2.5,
-                    15,
-                    0.25,
-                    3.125,
-                    6.25,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    2.5,
-                    15,
-                    0.25,
-                    3.125,
-                    6.25,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     10,
@@ -153625,6 +153701,17 @@ export const providers: ProviderWithModels[] = [
                     1,
                     12.5,
                     25,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    2.5,
+                    15,
+                    0.25,
+                    3.125,
+                    6.25,
                     null
                   ]
                 }
@@ -153640,7 +153727,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "responses"
         ],
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-12",
         "description": "GPT-5.6 Sol is a flagship model in the GPT-5.6 family. It roughly corresponds to the unsuffixed model tier used in earlier GPT-5 families. The `gpt-5.6` alias routes requests to GPT-5.6 Sol. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
         "alias": "gpt-daybreak-blue-latest",
         "tagline": "GPT-5.6 flagship model for complex professional work",
@@ -153713,26 +153800,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    1,
-                    6,
-                    0.1,
-                    1.25,
-                    2.5
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    1,
-                    6,
-                    0.1,
-                    1.25,
-                    2.5
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     4,
@@ -153740,6 +153807,16 @@ export const providers: ProviderWithModels[] = [
                     0.4,
                     5,
                     10
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    1,
+                    6,
+                    0.1,
+                    1.25,
+                    2.5
                   ]
                 }
               ]
@@ -153760,7 +153837,7 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "description": "GPT-5.6 Terra is designed for workloads that balance intelligence and cost. It roughly corresponds to the mini model tier used in earlier GPT-5 families. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
         "tagline": "GPT-5.6 model that balances intelligence and cost",
         "snapshots": [
@@ -153903,7 +153980,7 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "description": "Use GPT-6 Astra for complex reasoning, coding, computer use, research, and document creation. `reasoning.effort` supports `low`, `medium`, `high`, `xhigh`, and `max`.",
         "tagline": "A reasoning model for complex coding and professional work.",
         "pricing": {
@@ -153937,28 +154014,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    5,
-                    25,
-                    0.5,
-                    6.25,
-                    12.5,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    5,
-                    25,
-                    0.5,
-                    6.25,
-                    12.5,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     20,
@@ -153966,6 +154021,17 @@ export const providers: ProviderWithModels[] = [
                     2,
                     25,
                     50,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    5,
+                    25,
+                    0.5,
+                    6.25,
+                    12.5,
                     null
                   ]
                 }
@@ -154130,28 +154196,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    0.05,
-                    0.25,
-                    0.005,
-                    0.0625,
-                    0.125,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    0.05,
-                    0.25,
-                    0.005,
-                    0.0625,
-                    0.125,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     0.2,
@@ -154159,6 +154203,17 @@ export const providers: ProviderWithModels[] = [
                     0.02,
                     0.25,
                     0.5,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    0.05,
+                    0.25,
+                    0.005,
+                    0.0625,
+                    0.125,
                     null
                   ]
                 }
@@ -154181,7 +154236,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "gpt-6-luna"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-6",
         "status": "active"
       },
@@ -154254,28 +154309,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    1,
-                    5,
-                    0.1,
-                    1.25,
-                    2.5,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    1,
-                    5,
-                    0.1,
-                    1.25,
-                    2.5,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     4,
@@ -154283,6 +154316,17 @@ export const providers: ProviderWithModels[] = [
                     0.4,
                     5,
                     10,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    1,
+                    5,
+                    0.1,
+                    1.25,
+                    2.5,
                     null
                   ]
                 }
@@ -154305,7 +154349,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "gpt-6-sol"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-6",
         "status": "active"
       },
@@ -154380,28 +154424,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    1,
-                    5,
-                    0.05,
-                    1.25,
-                    2.5,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    1,
-                    5,
-                    0.05,
-                    1.25,
-                    2.5,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     4,
@@ -154409,6 +154431,17 @@ export const providers: ProviderWithModels[] = [
                     0.2,
                     5,
                     10,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    1,
+                    5,
+                    0.05,
+                    1.25,
+                    2.5,
                     null
                   ]
                 }
@@ -154431,7 +154464,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "gpt-6.1-sol"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "gpt-6.1-terra",
@@ -154504,28 +154537,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    0.5,
-                    2.5,
-                    0.025,
-                    0.625,
-                    1.25,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    0.5,
-                    2.5,
-                    0.025,
-                    0.625,
-                    1.25,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     2,
@@ -154533,6 +154544,17 @@ export const providers: ProviderWithModels[] = [
                     0.1,
                     2.5,
                     5,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    0.5,
+                    2.5,
+                    0.025,
+                    0.625,
+                    1.25,
                     null
                   ]
                 }
@@ -154555,7 +154577,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "gpt-6.1-terra"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "gpt-6.2-astra",
@@ -154574,7 +154596,7 @@ export const providers: ProviderWithModels[] = [
         "performance": 5,
         "reasoning": 5,
         "speed": 4,
-        "tagline": "Our most capable model for your hardest projects, from start to finish.",
+        "tagline": "A reasoning model for coding, computer use, and document editing.",
         "page_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
         "open_weight": false,
         "model_type": "chat",
@@ -154628,17 +154650,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    4,
-                    20,
-                    0.2,
-                    5,
-                    10,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     16,
@@ -154646,6 +154657,17 @@ export const providers: ProviderWithModels[] = [
                     0.8,
                     20,
                     40,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    4,
+                    20,
+                    0.2,
+                    5,
+                    10,
                     null
                   ]
                 }
@@ -154665,7 +154687,7 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "gpt-6.2-sol",
@@ -154738,17 +154760,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    1,
-                    5,
-                    0.05,
-                    1.25,
-                    2.5,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     4,
@@ -154756,6 +154767,17 @@ export const providers: ProviderWithModels[] = [
                     0.2,
                     5,
                     10,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    1,
+                    5,
+                    0.05,
+                    1.25,
+                    2.5,
                     null
                   ]
                 }
@@ -154775,14 +154797,142 @@ export const providers: ProviderWithModels[] = [
           "responses",
           "batch"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-12"
+      },
+      {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "description": "GPT-6.3 Astra is a reasoning model for complex coding, visual design, and research. It can follow your project’s conventions, check its work, and try a different approach when a check fails.",
+        "status": "active",
+        "knowledge_cutoff": "2026-05",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "reasoning_tokens": true,
+        "license": "proprietary",
+        "tagline": "Our flagship model for your hardest projects",
+        "page_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "open_weight": false,
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "reasoning": true,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40,
+          "cached_input": 0.4,
+          "batch_input": 4,
+          "batch_output": 20,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Output",
+                "Cached input",
+                "30m write",
+                "12h write",
+                "Cache writes"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    8,
+                    40,
+                    0.4,
+                    10,
+                    20,
+                    10
+                  ]
+                },
+                {
+                  "label": "Fast",
+                  "values": [
+                    16,
+                    80,
+                    0.8,
+                    20,
+                    40,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    4,
+                    20,
+                    0.2,
+                    5,
+                    10,
+                    null
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Audio tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    8,
+                    0.4,
+                    null
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "tools": [
+          "web_search",
+          "file_search",
+          "code_interpreter",
+          "apply_patch",
+          "computer_use",
+          "tool_search"
+        ],
+        "endpoints": [
+          "chat_completions",
+          "responses",
+          "batch"
+        ],
+        "last_updated": "2026-12-12"
       },
       {
         "id": "gpt-audio-1.5",
         "name": "GPT-Audio-1.5",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-audio",
         "description": "The gpt-audio model is our first generally available audio model. It accepts audio inputs and outputs, and can be used in the Chat Completions REST API.",
         "status": "active",
@@ -154817,30 +154967,10 @@ export const providers: ProviderWithModels[] = [
           "output": 10,
           "tiers": [
             {
-              "label": "Audio tokens",
-              "unit": "Per 1M tokens",
-              "columns": [
-                "Input",
-                "Cached input",
-                "Output"
-              ],
-              "rows": [
-                {
-                  "label": "Standard",
-                  "values": [
-                    32,
-                    null,
-                    64
-                  ]
-                }
-              ]
-            },
-            {
               "label": "Text tokens",
               "unit": "Per 1M tokens",
               "columns": [
                 "Input",
-                "Cached input",
                 "Output"
               ],
               "rows": [
@@ -154848,8 +154978,24 @@ export const providers: ProviderWithModels[] = [
                   "label": "Standard",
                   "values": [
                     2.5,
-                    null,
                     10
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Audio tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    32,
+                    64
                   ]
                 }
               ]
@@ -154874,7 +155020,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-audio-2025-08-28",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-audio",
         "description": "Status: Deprecated",
         "status": "deprecated",
@@ -154914,16 +155060,14 @@ export const providers: ProviderWithModels[] = [
               "unit": "Per 1M tokens",
               "columns": [
                 "Input",
-                "Output",
-                "Cached input"
+                "Output"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
                     2.5,
-                    10,
-                    null
+                    10
                   ]
                 }
               ]
@@ -154933,16 +155077,14 @@ export const providers: ProviderWithModels[] = [
               "unit": "Per 1M tokens",
               "columns": [
                 "Input",
-                "Output",
-                "Cached input"
+                "Output"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
                     32,
-                    64,
-                    null
+                    64
                   ]
                 }
               ]
@@ -154968,7 +155110,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-audio-mini-2025-10-06",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-audio",
         "description": "Status: Deprecated",
         "status": "deprecated",
@@ -155008,35 +155150,14 @@ export const providers: ProviderWithModels[] = [
               "unit": "Per 1M tokens",
               "columns": [
                 "Input",
-                "Output",
-                "Cached input"
-              ],
-              "rows": [
-                {
-                  "label": "Standard",
-                  "values": [
-                    0.6,
-                    2.4,
-                    null
-                  ]
-                }
-              ]
-            },
-            {
-              "label": "Audio tokens",
-              "unit": "Per 1M tokens",
-              "columns": [
-                "Input",
-                "Cached input",
                 "Output"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    10,
-                    null,
-                    20
+                    0.6,
+                    2.4
                   ]
                 }
               ]
@@ -155062,7 +155183,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-audio-mini-2025-12-15",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-audio",
         "description": "Status: Deprecated",
         "status": "deprecated",
@@ -155102,35 +155223,14 @@ export const providers: ProviderWithModels[] = [
               "unit": "Per 1M tokens",
               "columns": [
                 "Input",
-                "Output",
-                "Cached input"
-              ],
-              "rows": [
-                {
-                  "label": "Standard",
-                  "values": [
-                    0.6,
-                    2.4,
-                    null
-                  ]
-                }
-              ]
-            },
-            {
-              "label": "Audio tokens",
-              "unit": "Per 1M tokens",
-              "columns": [
-                "Input",
-                "Cached input",
                 "Output"
               ],
               "rows": [
                 {
                   "label": "Standard",
                   "values": [
-                    10,
-                    null,
-                    20
+                    0.6,
+                    2.4
                   ]
                 }
               ]
@@ -155156,7 +155256,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-Audio mini",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-audio",
         "description": "Status: Deprecated",
         "status": "deprecated",
@@ -155191,30 +155291,10 @@ export const providers: ProviderWithModels[] = [
           "output": 2.4,
           "tiers": [
             {
-              "label": "Audio tokens",
-              "unit": "Per 1M tokens",
-              "columns": [
-                "Input",
-                "Cached input",
-                "Output"
-              ],
-              "rows": [
-                {
-                  "label": "Standard",
-                  "values": [
-                    10,
-                    null,
-                    20
-                  ]
-                }
-              ]
-            },
-            {
               "label": "Text tokens",
               "unit": "Per 1M tokens",
               "columns": [
                 "Input",
-                "Cached input",
                 "Output"
               ],
               "rows": [
@@ -155222,7 +155302,6 @@ export const providers: ProviderWithModels[] = [
                   "label": "Standard",
                   "values": [
                     0.6,
-                    null,
                     2.4
                   ]
                 }
@@ -155253,7 +155332,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GPT-Audio",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "family": "gpt-audio",
         "description": "Status: Deprecated",
         "status": "deprecated",
@@ -155288,30 +155367,10 @@ export const providers: ProviderWithModels[] = [
           "output": 10,
           "tiers": [
             {
-              "label": "Audio tokens",
-              "unit": "Per 1M tokens",
-              "columns": [
-                "Input",
-                "Cached input",
-                "Output"
-              ],
-              "rows": [
-                {
-                  "label": "Standard",
-                  "values": [
-                    32,
-                    null,
-                    64
-                  ]
-                }
-              ]
-            },
-            {
               "label": "Text tokens",
               "unit": "Per 1M tokens",
               "columns": [
                 "Input",
-                "Cached input",
                 "Output"
               ],
               "rows": [
@@ -155319,8 +155378,24 @@ export const providers: ProviderWithModels[] = [
                   "label": "Standard",
                   "values": [
                     2.5,
-                    null,
                     10
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Audio tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    32,
+                    64
                   ]
                 }
               ]
@@ -155408,28 +155483,6 @@ export const providers: ProviderWithModels[] = [
                   ]
                 },
                 {
-                  "label": "Batch",
-                  "values": [
-                    2.5,
-                    15,
-                    0.25,
-                    3.125,
-                    6.25,
-                    null
-                  ]
-                },
-                {
-                  "label": "Flex",
-                  "values": [
-                    2.5,
-                    15,
-                    0.25,
-                    3.125,
-                    6.25,
-                    null
-                  ]
-                },
-                {
                   "label": "Fast",
                   "values": [
                     10,
@@ -155437,6 +155490,17 @@ export const providers: ProviderWithModels[] = [
                     1,
                     12.5,
                     25,
+                    null
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    2.5,
+                    15,
+                    0.25,
+                    3.125,
+                    6.25,
                     null
                   ]
                 }
@@ -155457,7 +155521,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "gpt-5.6-sol"
         ],
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-12",
         "status": "active"
       },
       {
@@ -160782,7 +160846,7 @@ export const providers: ProviderWithModels[] = [
         "name": "TTS-1 HD",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "description": "Status: Deprecated",
         "status": "deprecated",
         "model_type": "tts",
@@ -160799,25 +160863,6 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "tiers": [
-            {
-              "label": "Text tokens",
-              "unit": "Per 1M tokens",
-              "columns": [
-                "Input",
-                "Cached input",
-                "Output"
-              ],
-              "rows": [
-                {
-                  "label": "Standard",
-                  "values": [
-                    30,
-                    null,
-                    null
-                  ]
-                }
-              ]
-            },
             {
               "label": "Pricing",
               "unit": "Per 1M tokens",
@@ -160857,7 +160902,7 @@ export const providers: ProviderWithModels[] = [
         "name": "TTS-1",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-12",
         "description": "Status: Deprecated",
         "status": "deprecated",
         "model_type": "tts",
@@ -160874,25 +160919,6 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "tiers": [
-            {
-              "label": "Text tokens",
-              "unit": "Per 1M tokens",
-              "columns": [
-                "Input",
-                "Cached input",
-                "Output"
-              ],
-              "rows": [
-                {
-                  "label": "Standard",
-                  "values": [
-                    15,
-                    null,
-                    null
-                  ]
-                }
-              ]
-            },
             {
               "label": "Pricing",
               "unit": "Per 1M tokens",
@@ -162027,6 +162053,27 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true
       },
       {
+        "id": "deepseek-v4.1-flash-fast",
+        "name": "deepseek-v4.1-flash-fast",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "status": "active",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-12"
+      },
+      {
         "id": "deepseek-v4.1-flash-free",
         "name": "DeepSeek V4.1 Flash Free",
         "created_by": "deepseek",
@@ -162707,7 +162754,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "gemini-nano-banana-3",
-        "name": "gemini-nano-banana-3",
+        "name": "Nano Banana 3",
         "created_by": "google",
         "source": "official",
         "status": "active",
@@ -162726,7 +162773,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-12",
         "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API. * Native alpha transparency for RGBA PNG generation and alpha-preserving edits with the `response_format.background` field (`\"auto\"`, `\"opaque\"`, or `\"transparent\"`) in the Interactions API or the `imageConfig.background` field in the `generateContent` API * Layer decomposition that splits an image into 3 to 6 full-canvas raster layers in one request * Object segmentation for single-object, multi-object, and visual-markup cutouts onto transparent backgrounds * Promptable dense visual perception for pixel-aligned RGB maps, including dense instance segmentation, steerable monocular metric depth, and camera-space 3D surface normals * Direct upsampling to `2K`, `4K`, or `8K` while preserving composition and aspect ratio with `generation_config.image_config.task: \"upscale\"` in the Interactions API or `imageConfig.task: \"UPSCALE\"` in the `generateContent` API * Layered SVG generation returning self-contained editable `image/svg+xml` (with live `<text>` and `<g>` groups) plus a flattened PNG preview with `generation_config.image_config.task: \"svg_layering\"` in the Interactions API or `imageConfig.task: \"SVG_LAYERING\"` in the `generateContent` API * Hard mask-based editing that preserves unmasked pixels using binary PNG masks with `ImageMetadata` (`reference_type: \"base_image\"` and `\"mask\"` in the Interactions API, or `Part.image_metadata.reference_type: \"BASE_IMAGE\"` and `\"MASK\"` in the `generateContent` API) * `1K` (default), `2K`, `4K`, and `8K` output resolutions * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
         "tagline": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation.",
         "context_window": 131072,
@@ -163324,7 +163371,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend using the latest GPT-6.2 Astra. Learn more on the Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Previous flagship model for professional work with configurable reasoning effort",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -163430,7 +163477,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Learn more in our Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -164387,7 +164434,7 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-11-18",
         "description": "GPT-6.2 Astra can build and revise software, use a computer, and work with documents. It accepts text and images and responds with text. In the Responses API, use the Multi-agent beta to delegate work to subagents.",
-        "tagline": "Our most capable model for your hardest projects, from start to finish.",
+        "tagline": "A reasoning model for coding, computer use, and document editing.",
         "context_window": 1050000,
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
@@ -164466,6 +164513,80 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
         "knowledge_cutoff": "2026-06",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6.3-astra",
+        "name": "GPT 6.3 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "status": "active",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "reasoning": true,
+          "batch": true
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40,
+          "cached_input": 0.4,
+          "cache_write": 10,
+          "tiers": [
+            {
+              "label": "Context length",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Output",
+                "Cached Read",
+                "Cached Write"
+              ],
+              "rows": [
+                {
+                  "label": "≤ 272K tokens",
+                  "values": [
+                    8,
+                    40,
+                    0.4,
+                    10
+                  ]
+                },
+                {
+                  "label": "> 272K tokens",
+                  "values": [
+                    16,
+                    60,
+                    0.8,
+                    20
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-12",
+        "description": "GPT-6.3 Astra is a reasoning model for complex coding, visual design, and research. It can follow your project’s conventions, check its work, and try a different approach when a check fails.",
+        "tagline": "Our flagship model for your hardest projects",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05",
         "license": "proprietary",
         "open_weight": false
       },
@@ -164904,6 +165025,18 @@ export const providers: ProviderWithModels[] = [
           "streaming": true
         },
         "last_updated": "2026-11-27"
+      },
+      {
+        "id": "grok-voice-tts-1.0",
+        "name": "grok-voice-tts-1.0",
+        "created_by": "xai",
+        "source": "official",
+        "status": "active",
+        "model_type": "tts",
+        "capabilities": {
+          "streaming": true
+        },
+        "last_updated": "2026-12-12"
       },
       {
         "id": "hungerg-free",
@@ -166487,14 +166620,14 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "seedream-5.5",
-        "name": "seedream-5.5",
+        "name": "Seedream 5.5",
         "created_by": "unknown",
         "source": "official",
         "status": "active",
         "capabilities": {
           "streaming": true
         },
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "space-bunny-free",
@@ -166953,14 +167086,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.139,
-          "output": 0.416,
-          "cached_input": 0.004
+          "input": 0.549,
+          "output": 1.647,
+          "cached_input": 0.017
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "~deepseek/deepseek-v4-flash-latest",
@@ -167235,7 +167368,7 @@ export const providers: ProviderWithModels[] = [
         "description": "This model always redirects to the latest model in the Kimi Pro family.",
         "release_date": "2026-11-30",
         "context_window": 1048576,
-        "max_output_tokens": 693000,
+        "max_output_tokens": 943718,
         "model_type": "chat",
         "tagline": "This model always redirects to the latest model in the Kimi Pro family.",
         "capabilities": {
@@ -167255,14 +167388,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.253,
-          "output": 8.1,
-          "cached_input": 0.18
+          "input": 0.24,
+          "output": 8.152,
+          "cached_input": 0.2
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "~openai/gpt-astra-latest",
@@ -167283,7 +167416,8 @@ export const providers: ProviderWithModels[] = [
         "modalities": {
           "input": [
             "image",
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
             "text"
@@ -167297,7 +167431,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-18"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "~openai/gpt-latest",
@@ -172251,14 +172385,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.391,
-          "output": 1.572,
-          "cached_input": 0.23
+          "input": 0.259,
+          "output": 1.579,
+          "cached_input": 0.24
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-12",
         "license": "mit",
         "open_weight": true
       },
@@ -172345,7 +172479,7 @@ export const providers: ProviderWithModels[] = [
         "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name.",
         "release_date": "2026-10-17",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 393216,
         "model_type": "chat",
         "tagline": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name.",
         "capabilities": {
@@ -172364,14 +172498,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.045,
-          "output": 0.25,
+          "input": 0.15,
+          "output": 0.6,
           "cached_input": 0.003
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -172419,7 +172553,7 @@ export const providers: ProviderWithModels[] = [
         "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture.",
         "release_date": "2026-09-10",
         "context_window": 1048576,
-        "max_output_tokens": 393216,
+        "max_output_tokens": 943718,
         "model_type": "chat",
         "tagline": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture.",
         "capabilities": {
@@ -172439,13 +172573,13 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.05,
-          "output": 0.199,
-          "cached_input": 0.001
+          "output": 0.48,
+          "cached_input": 0.018
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "dots-studio/dots-3-note-preview:free",
@@ -174182,7 +174316,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents.",
         "release_date": "2026-10-13",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 32768,
         "model_type": "chat",
         "tagline": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents.",
         "capabilities": {
@@ -174210,7 +174344,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "google/gemini-4-argon",
@@ -175087,14 +175221,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.043,
-          "output": 0.159,
-          "cached_input": 0.012
+          "input": 0.032,
+          "output": 0.117,
+          "cached_input": 0.009
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "google/gemma-4-26b-a4b-it",
@@ -175127,14 +175261,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.033,
-          "output": 0.121,
-          "cached_input": 0.009
+          "input": 0.068,
+          "output": 0.202,
+          "cached_input": 0.034
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "google/gemma-4-31b-it:batch",
@@ -176266,7 +176400,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request.",
         "release_date": "2026-11-13",
-        "context_window": 1048576,
+        "context_window": 262144,
         "max_output_tokens": 235929,
         "tagline": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request.",
         "capabilities": {
@@ -176292,7 +176426,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10",
+        "last_updated": "2026-12-12",
         "status": "deprecated"
       },
       {
@@ -176328,7 +176462,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-08"
+        "last_updated": "2026-12-12",
+        "status": "deprecated",
+        "deprecation_date": "2027-01-10"
       },
       {
         "id": "inclusionai/ring-2.6-1t:free",
@@ -180647,14 +180783,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.95,
-          "output": 4,
-          "cached_input": 0.16
+          "input": 0.65,
+          "output": 3.41,
+          "cached_input": 0.15
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-05"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "moonshotai/kimi-k2.7-code:batch",
@@ -182027,7 +182163,7 @@ export const providers: ProviderWithModels[] = [
         "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total.",
         "release_date": "2026-08-11",
         "context_window": 1048576,
-        "max_output_tokens": 235929,
+        "max_output_tokens": 943718,
         "model_type": "chat",
         "tagline": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total.",
         "capabilities": {
@@ -182045,14 +182181,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.025,
-          "output": 0.1,
-          "cached_input": 0.005
+          "input": 0.05,
+          "output": 0.16,
+          "cached_input": 0.01
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -183750,11 +183886,11 @@ export const providers: ProviderWithModels[] = [
         "name": "OpenAI: GPT-5 Mini",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-12",
+        "last_updated": "2026-12-12",
         "family": "gpt-5",
         "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks.",
         "context_window": 400000,
-        "max_output_tokens": 128000,
+        "max_output_tokens": 360000,
         "modalities": {
           "input": [
             "text",
@@ -183777,7 +183913,7 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "input": 0.25,
           "output": 2,
-          "cached_input": 0.025
+          "cached_input": 0.03
         },
         "model_type": "chat",
         "release_date": "2025-08-07",
@@ -183836,11 +183972,11 @@ export const providers: ProviderWithModels[] = [
         "name": "OpenAI: GPT-5 Nano",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-11-12",
+        "last_updated": "2026-12-12",
         "family": "gpt-5",
         "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments.",
         "context_window": 400000,
-        "max_output_tokens": 128000,
+        "max_output_tokens": 360000,
         "modalities": {
           "input": [
             "text",
@@ -183863,7 +183999,7 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "input": 0.05,
           "output": 0.4,
-          "cached_input": 0.005
+          "cached_input": 0.01
         },
         "model_type": "chat",
         "release_date": "2025-08-07",
@@ -186718,6 +186854,90 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false
       },
       {
+        "id": "openai/gpt-6.3-astra:batch",
+        "name": "OpenAI: GPT-6.3 Astra (batch)",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
+        "release_date": "2026-12-11",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "model_type": "chat",
+        "tagline": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
+        "capabilities": {
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 20,
+          "cached_input": 0.2
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-12"
+      },
+      {
+        "id": "openai/gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
+        "release_date": "2026-12-11",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "model_type": "chat",
+        "tagline": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
+        "capabilities": {
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "json_mode": true,
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40,
+          "cached_input": 0.4
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-12",
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
         "id": "openai/gpt-audio-mini",
         "name": "OpenAI: GPT Audio Mini",
         "created_by": "openai",
@@ -187891,7 +188111,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Auto Router",
         "created_by": "openrouter",
         "source": "official",
-        "last_updated": "2026-11-06",
+        "last_updated": "2026-12-12",
         "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage.",
         "context_window": 2000000,
         "modalities": {
@@ -187916,7 +188136,8 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Your prompt will be processed by a meta-model and routed to one of dozens of models (see below), optimizing for the best possible output.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "max_output_tokens": 128000
       },
       {
         "id": "openrouter/bodybuilder",
@@ -190638,12 +190859,12 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "input": 0.18,
           "output": 1.5,
-          "cached_input": 0.018
+          "cached_input": 0.045
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "qwen/qwen3.5-27b",
@@ -191128,11 +191349,11 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.12,
-          "output": 0.9,
-          "cached_input": 0.108
+          "input": 0.116,
+          "output": 0.872,
+          "cached_input": 0.105
         },
-        "last_updated": "2026-12-10",
+        "last_updated": "2026-12-12",
         "tools": [
           "function_calling"
         ],
@@ -191670,14 +191891,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.034,
+          "input": 0.06,
           "output": 1.25,
           "cached_input": 0.016
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "qwen/qwen3.8-27b",
@@ -191753,14 +191974,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.113,
-          "output": 0.382,
-          "cached_input": 0.014
+          "input": 0.15,
+          "output": 0.47,
+          "cached_input": 0.016
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-12",
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -193414,7 +193635,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-12",
+        "status": "deprecated"
       },
       {
         "id": "tencent/hy4-flash",
@@ -193677,12 +193899,12 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "input": 0.024,
           "output": 0.097,
-          "cached_input": 0.007
+          "cached_input": 0.011
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "thinkingmachines/inkling-2-mini",
@@ -193775,14 +193997,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.3,
+          "output": 1,
           "cached_input": 0.03
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-28"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "thinkingmachines/inkling:batch",
@@ -193978,15 +194200,15 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 1.25,
-          "output": 5.063,
-          "cached_input": 0.213
+          "input": 1.2,
+          "output": 5,
+          "cached_input": 0.27
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10",
-        "max_output_tokens": 471859
+        "last_updated": "2026-12-12",
+        "max_output_tokens": 262144
       },
       {
         "id": "tngtech/deepseek-r1t2-chimera",
@@ -196026,12 +196248,12 @@ export const providers: ProviderWithModels[] = [
         "pricing": {
           "input": 0.94,
           "output": 2.95,
-          "cached_input": 0.141
+          "cached_input": 0.17
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "z-ai/glm-5.1",
@@ -196356,14 +196578,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.105,
-          "output": 0.34,
+          "input": 0.074,
+          "output": 0.24,
           "cached_input": 0.02
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "z-ai/glm-5.3-flashx-legal",
@@ -199639,7 +199861,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend using the latest GPT-6.2 Astra. Learn more on the Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Previous flagship model for professional work with configurable reasoning effort",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -199679,7 +199901,7 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-09-26",
         "status": "deprecated",
-        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Learn more in our Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -200191,7 +200413,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "last_updated": "2026-11-22",
         "description": "GPT-6.2 Astra can build and revise software, use a computer, and work with documents. It accepts text and images and responds with text. In the Responses API, use the Multi-agent beta to delegate work to subagents.",
-        "tagline": "Our most capable model for your hardest projects, from start to finish.",
+        "tagline": "A reasoning model for coding, computer use, and document editing.",
         "context_window": 1050000,
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
@@ -200239,6 +200461,49 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
         "knowledge_cutoff": "2026-06"
+      },
+      {
+        "id": "openai/gpt-6.3-astra",
+        "name": "Gpt 6.3 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "license": "proprietary",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "reasoning": true,
+          "batch": true
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40,
+          "cached_input": 0.4
+        },
+        "open_weight": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing_notes": [
+          "Input: 8.00 (≤272k) 16.00 (>272k); Output: 40.00 (≤272k) 60.00 (>272k) per 1M tokens."
+        ],
+        "last_updated": "2026-12-12",
+        "description": "GPT-6.3 Astra is a reasoning model for complex coding, visual design, and research. It can follow your project’s conventions, check its work, and try a different approach when a check fails.",
+        "tagline": "Our flagship model for your hardest projects",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05"
       },
       {
         "id": "perplexity/deepseek-v4-flash-0731",
@@ -211473,10 +211738,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Avdsec",
         "created_by": "ahmad-tijjani-garba",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "other",
         "page_url": "https://replicate.com/ahmad-tijjani-garba/avdsec",
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "ahmad-tijjani-garba/dscribe",
@@ -213300,7 +213565,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Text Removal",
         "created_by": "flux-kontext-apps",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://replicate.com/flux-kontext-apps/text-removal",
         "modalities": {
@@ -213314,7 +213579,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "fofr/expression-editor",
@@ -213716,6 +213981,37 @@ export const providers: ProviderWithModels[] = [
           "chat_completions"
         ],
         "last_updated": "2026-12-11"
+      },
+      {
+        "id": "google/gemini-transcribe-1",
+        "name": "Gemini Transcribe 1",
+        "created_by": "google",
+        "source": "official",
+        "status": "active",
+        "model_type": "transcription",
+        "page_url": "https://replicate.com/google/gemini-transcribe-1",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "endpoints": [
+          "audio_transcriptions"
+        ],
+        "last_updated": "2026-12-12",
+        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages. It supports word-level timestamps, speaker diarization (up to 8 speakers), custom vocabulary (up to 1,000 terms), and Smart transcription with voice editing. For real-time streaming over WebSockets, use Gemini Transcribe Live 1 (`gemini-transcribe-live-1`).",
+        "tagline": "Gemini Transcribe 1 (`gemini-transcribe-1`) transcribes pre-recorded audio up to 8 hours long across up to 93 languages.",
+        "context_window": 1048576,
+        "max_output_tokens": 262144,
+        "license": "proprietary",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "vision": false
+        }
       },
       {
         "id": "google/imagen-4-fast",
@@ -214186,7 +214482,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Ideogram 4 6 Precise Edit",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-4-6-precise-edit",
         "modalities": {
@@ -214200,7 +214496,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-20"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "ideogram-ai/ideogram-4-6",
@@ -214831,6 +215127,30 @@ export const providers: ProviderWithModels[] = [
           "video"
         ],
         "last_updated": "2026-10-03"
+      },
+      {
+        "id": "lucataco/codeformer",
+        "name": "Codeformer",
+        "created_by": "lucataco",
+        "source": "official",
+        "status": "active",
+        "model_type": "code",
+        "page_url": "https://replicate.com/lucataco/codeformer",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "last_updated": "2026-12-12"
       },
       {
         "id": "lucataco/deepseek-ocr",
@@ -215867,7 +216187,7 @@ export const providers: ProviderWithModels[] = [
           "chat_completions"
         ],
         "last_updated": "2026-05-11",
-        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend using the latest GPT-6.2 Astra. Learn more on the Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Previous flagship model for professional work with configurable reasoning effort",
         "context_window": 400000,
         "max_output_tokens": 128000,
@@ -216745,7 +217065,7 @@ export const providers: ProviderWithModels[] = [
         "name": "P Video 2 Pro Lipsync",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-2-pro-lipsync",
         "modalities": {
@@ -216759,7 +217079,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-08"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "prunaai/p-video-2-pro-reference",
@@ -217556,6 +217876,16 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://replicate.com/tencent/hunyuan-3d-3.1",
         "last_updated": "2026-05-11"
+      },
+      {
+        "id": "tencent/hunyuan-3d-3.6",
+        "name": "Hunyuan 3d 3.6",
+        "created_by": "tencent",
+        "source": "official",
+        "status": "active",
+        "model_type": "other",
+        "page_url": "https://replicate.com/tencent/hunyuan-3d-3.6",
+        "last_updated": "2026-12-12"
       },
       {
         "id": "thomasmol/whisper-diarization",
@@ -222919,9 +223249,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 264,
+        "huggingface_downloads": 263,
         "last_modified": "2023-11-08",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "control-lora",
@@ -223017,9 +223347,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 341,
+        "huggingface_downloads": 335,
         "last_modified": "2023-11-17",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stable-clip-vit-l-16",
@@ -223050,9 +223380,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 71,
+        "huggingface_downloads": 75,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stable-diffusion-xl",
@@ -223082,9 +223412,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 6,
+        "huggingface_downloads": 10,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stable-vlm",
@@ -223215,9 +223545,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 537,
+        "huggingface_downloads": 542,
         "last_modified": "2024-04-26",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-3b-4e1t-instruct",
@@ -223281,9 +223611,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 842,
+        "huggingface_downloads": 835,
         "last_modified": "2023-08-22",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-base-beta-70b",
@@ -223314,9 +223644,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 885,
+        "huggingface_downloads": 881,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-base-beta-7b",
@@ -223347,9 +223677,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 915,
+        "huggingface_downloads": 907,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-base-gamma-7b",
@@ -223380,9 +223710,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 604,
+        "huggingface_downloads": 619,
         "last_modified": "2024-01-25",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-base-ja_vocab-beta-7b",
@@ -223413,9 +223743,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 880,
+        "huggingface_downloads": 875,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b-v2",
@@ -223446,9 +223776,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 496,
+        "huggingface_downloads": 501,
         "last_modified": "2023-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b",
@@ -223479,9 +223809,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 11,
+        "huggingface_downloads": 14,
         "last_modified": "2023-08-22",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-instruct-beta-70b",
@@ -223512,9 +223842,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 923,
+        "huggingface_downloads": 918,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-instruct-beta-7b",
@@ -223545,9 +223875,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 885,
+        "huggingface_downloads": 877,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-instruct-gamma-7b",
@@ -223578,9 +223908,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 596,
+        "huggingface_downloads": 607,
         "last_modified": "2024-01-24",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "japanese-stablelm-instruct-ja_vocab-beta-7b",
@@ -223611,9 +223941,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 867,
+        "huggingface_downloads": 864,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "SAME-L",
@@ -223643,9 +223973,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 5655,
+        "huggingface_downloads": 5391,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "SAME-S",
@@ -223675,9 +224005,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1753,
+        "huggingface_downloads": 1869,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sd-turbo",
@@ -223705,9 +224035,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 338818,
+        "huggingface_downloads": 338320,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sd-vae-ft-ema-original",
@@ -223754,9 +224084,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-ema",
         "open_weight": true,
         "tagline": "Sd Vae Ft Ema is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 18859,
+        "huggingface_downloads": 18439,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sd-vae-ft-mse-original",
@@ -223786,9 +224116,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 4,
+        "huggingface_downloads": 2,
         "last_modified": "2022-12-19",
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sd-vae-ft-mse",
@@ -223803,9 +224133,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-mse",
         "open_weight": true,
         "tagline": "Sd Vae Ft Mse is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 381103,
+        "huggingface_downloads": 381367,
         "last_modified": "2023-06-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sd-x2-latent-upscaler",
@@ -223820,9 +224150,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-x2-latent-upscaler",
         "open_weight": true,
         "tagline": "Sd X2 Latent Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 2344,
+        "huggingface_downloads": 2294,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sdxl-turbo-ryzen-ai",
@@ -223852,9 +224182,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 232,
+        "huggingface_downloads": 231,
         "last_modified": "2024-12-11",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sdxl-turbo-tensorrt",
@@ -223884,9 +224214,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 62,
+        "huggingface_downloads": 57,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sdxl-turbo",
@@ -223916,9 +224246,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 502510,
+        "huggingface_downloads": 513939,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sdxl-vae",
@@ -223933,9 +224263,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sdxl-vae",
         "open_weight": true,
         "tagline": "Sdxl Vae is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 226171,
+        "huggingface_downloads": 224441,
         "last_modified": "2023-08-04",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sp4d",
@@ -223950,9 +224280,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sp4d",
         "open_weight": true,
         "tagline": "Sp4d is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 102,
+        "huggingface_downloads": 103,
         "last_modified": "2025-11-05",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-3-medium-base",
@@ -223967,9 +224297,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 12727,
+        "huggingface_downloads": 13187,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-3-medium",
@@ -223984,9 +224314,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 119036,
+        "huggingface_downloads": 115096,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-3-optimized",
@@ -224001,9 +224331,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-optimized",
         "open_weight": true,
         "tagline": "Stable Audio 3 Optimized is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 53841,
+        "huggingface_downloads": 54178,
         "last_modified": "2026-10-30",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-3-small-music-base",
@@ -224018,9 +224348,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 6466,
+        "huggingface_downloads": 6426,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-3-small-music",
@@ -224035,9 +224365,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 30083,
+        "huggingface_downloads": 29876,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-3-small-sfx-base",
@@ -224052,9 +224382,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 2719,
+        "huggingface_downloads": 2698,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-3-small-sfx",
@@ -224069,9 +224399,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 79260,
+        "huggingface_downloads": 77631,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-open-1.0",
@@ -224093,9 +224423,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 22501,
+        "huggingface_downloads": 22708,
         "last_modified": "2025-06-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-audio-open-small",
@@ -224117,9 +224447,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 18621,
+        "huggingface_downloads": 19783,
         "last_modified": "2026-11-05",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-cascade-prior",
@@ -224149,9 +224479,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 265,
+        "huggingface_downloads": 257,
         "last_modified": "2024-03-14",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-cascade",
@@ -224181,9 +224511,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 15383,
+        "huggingface_downloads": 15376,
         "last_modified": "2024-03-16",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-code-3b",
@@ -224214,9 +224544,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 18529,
+        "huggingface_downloads": 18503,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-code-instruct-3b",
@@ -224247,9 +224577,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 2104,
+        "huggingface_downloads": 2092,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-codec-speech-16k-base",
@@ -224295,9 +224625,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 35,
+        "huggingface_downloads": 39,
         "last_modified": "2025-01-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3-medium-amdnpu",
@@ -224359,9 +224689,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 16951,
+        "huggingface_downloads": 17315,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3-medium-tensorrt",
@@ -224423,9 +224753,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1485,
+        "huggingface_downloads": 2344,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3-medium_amdgpu",
@@ -224551,9 +224881,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 88,
+        "huggingface_downloads": 85,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-canny",
@@ -224583,9 +224913,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1142,
+        "huggingface_downloads": 1138,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-depth",
@@ -224615,9 +224945,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1017,
+        "huggingface_downloads": 1020,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3.5-large-tensorrt",
@@ -224647,9 +224977,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 48,
+        "huggingface_downloads": 53,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-05"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3.5-large-turbo",
@@ -224679,9 +225009,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 2889,
+        "huggingface_downloads": 2211,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3.5-large",
@@ -224711,9 +225041,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 43590,
+        "huggingface_downloads": 44136,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-3.5-medium-tensorrt",
@@ -224775,9 +225105,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 129354,
+        "huggingface_downloads": 130761,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-x4-upscaler",
@@ -224792,9 +225122,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler",
         "open_weight": true,
         "tagline": "Stable Diffusion X4 Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 5644,
+        "huggingface_downloads": 5715,
         "last_modified": "2023-07-05",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-xl-1.0-tensorrt",
@@ -224824,9 +225154,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 244,
+        "huggingface_downloads": 281,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-xl-base-0.9",
@@ -224888,9 +225218,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 4707621,
+        "huggingface_downloads": 4711760,
         "last_modified": "2023-10-30",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-diffusion-xl-refiner-0.9",
@@ -224954,9 +225284,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 118344,
+        "huggingface_downloads": 120119,
         "last_modified": "2023-09-25",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-fast-3d",
@@ -224975,9 +225305,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 1778412,
+        "huggingface_downloads": 1785544,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-point-aware-3d",
@@ -224996,9 +225326,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 4206,
+        "huggingface_downloads": 4253,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt-1-1-tensorrt",
@@ -225029,9 +225359,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 27,
+        "huggingface_downloads": 26,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt-1-1",
@@ -225062,9 +225392,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 1953,
+        "huggingface_downloads": 1984,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt",
@@ -225095,9 +225425,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 290597,
+        "huggingface_downloads": 289846,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-video-diffusion-img2vid",
@@ -225128,9 +225458,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 61975,
+        "huggingface_downloads": 67849,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-virtual-camera",
@@ -225161,9 +225491,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 9551,
+        "huggingface_downloads": 9179,
         "last_modified": "2025-06-03",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stable-zero123",
@@ -225209,9 +225539,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 660,
+        "huggingface_downloads": 648,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "StableBeluga-7B",
@@ -225240,9 +225570,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 719,
+        "huggingface_downloads": 707,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "StableBeluga1-Delta",
@@ -225272,9 +225602,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 245,
+        "huggingface_downloads": 238,
         "last_modified": "2023-07-27",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "StableBeluga2",
@@ -225302,9 +225632,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 920,
+        "huggingface_downloads": 912,
         "last_modified": "2023-09-18",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablecode-completion-alpha-3b-4k",
@@ -225335,9 +225665,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 993,
+        "huggingface_downloads": 974,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablecode-completion-alpha-3b",
@@ -225368,9 +225698,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 781,
+        "huggingface_downloads": 770,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablecode-instruct-alpha-3b",
@@ -225475,9 +225805,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 649,
+        "huggingface_downloads": 719,
         "last_modified": "2024-05-20",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-2-12b",
@@ -225508,9 +225838,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 662,
+        "huggingface_downloads": 658,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-2-1_6b-chat",
@@ -225541,9 +225871,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1602,
+        "huggingface_downloads": 1589,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-2-1_6b",
@@ -225574,9 +225904,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 12173,
+        "huggingface_downloads": 12276,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-2-zephyr-1_6b",
@@ -225607,9 +225937,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 4666,
+        "huggingface_downloads": 4721,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-3b-4e1t",
@@ -225640,9 +225970,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 10949,
+        "huggingface_downloads": 10934,
         "last_modified": "2024-03-07",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-base-alpha-3b-v2",
@@ -225673,9 +226003,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 325,
+        "huggingface_downloads": 326,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-base-alpha-3b",
@@ -225706,9 +226036,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 2637,
+        "huggingface_downloads": 2548,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-base-alpha-7b-v2",
@@ -225739,9 +226069,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 350,
+        "huggingface_downloads": 333,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-base-alpha-7b",
@@ -225772,9 +226102,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 908,
+        "huggingface_downloads": 890,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-tuned-alpha-3b",
@@ -225805,9 +226135,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 3305,
+        "huggingface_downloads": 3228,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-tuned-alpha-7b",
@@ -225838,9 +226168,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1063,
+        "huggingface_downloads": 1054,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "stablelm-zephyr-3b",
@@ -225871,9 +226201,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 13900,
+        "huggingface_downloads": 13302,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "sv3d",
@@ -225938,9 +226268,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sv4d2.0",
         "open_weight": true,
         "tagline": "Sv4d2.0 is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 4207,
+        "huggingface_downloads": 4476,
         "last_modified": "2025-04-04",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "tiny-random-stablelm-2",
@@ -225968,9 +226298,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 4491,
+        "huggingface_downloads": 4511,
         "last_modified": "2024-03-31",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "TripoSR",
@@ -225989,9 +226319,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 464839,
+        "huggingface_downloads": 479780,
         "last_modified": "2024-08-09",
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-12"
       }
     ]
   },
@@ -237256,6 +237586,37 @@ export const providers: ProviderWithModels[] = [
         }
       },
       {
+        "id": "meta/llama-guard-4-12b",
+        "name": "llama-guard-4-12b",
+        "created_by": "meta",
+        "source": "official",
+        "family": "llama-guard",
+        "context_window": 163800,
+        "model_type": "chat",
+        "parameters": 12,
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "pricing": {
+          "input": 0.18,
+          "output": 0.18
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-12",
+        "license": "llama4",
+        "open_weight": true
+      },
+      {
         "id": "meta/muse-ember-1.1",
         "name": "muse-ember-1.1",
         "created_by": "meta",
@@ -239362,8 +239723,8 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true
         },
         "pricing": {
-          "input": 0.9,
-          "output": 4.5
+          "input": 1.4,
+          "output": 7
         },
         "modalities": {
           "input": [
@@ -239376,7 +239737,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-12",
         "license": "proprietary",
         "open_weight": false
       },
@@ -240422,7 +240783,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-12-12",
+        "status": "deprecated"
       },
       {
         "id": "openai/gpt-5-mini-fast",
@@ -240453,7 +240815,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-12-12",
+        "status": "deprecated"
       },
       {
         "id": "openai/gpt-5-mini",
@@ -240544,7 +240907,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-5-pro",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-12",
         "family": "gpt-5",
         "context_window": 400000,
         "capabilities": {
@@ -240573,6 +240936,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "status": "deprecated",
         "description": "Status: Shut down",
         "tagline": "Version of GPT-5 that produces smarter and more precise responses",
         "max_output_tokens": 272000,
@@ -240972,7 +241336,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend using the latest GPT-6.2 Astra. Learn more on the Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Previous flagship model for professional work with configurable reasoning effort",
         "max_output_tokens": 128000,
         "knowledge_cutoff": "2025-08",
@@ -241179,7 +241543,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Learn more in our Model guidance page. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
         "max_output_tokens": 128000,
         "max_input_tokens": 272000,
@@ -242140,7 +242504,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "last_updated": "2026-11-18",
         "description": "GPT-6.2 Astra can build and revise software, use a computer, and work with documents. It accepts text and images and responds with text. In the Responses API, use the Multi-agent beta to delegate work to subagents.",
-        "tagline": "Our most capable model for your hardest projects, from start to finish.",
+        "tagline": "A reasoning model for coding, computer use, and document editing.",
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
         "knowledge_cutoff": "2026-05",
@@ -242217,6 +242581,79 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 128000,
         "max_input_tokens": 922000,
         "knowledge_cutoff": "2026-06",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "openai/gpt-6.3-astra-fast",
+        "name": "gpt-6.3-astra-fast",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "context_window": 1100000,
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true
+        },
+        "pricing": {
+          "input": 16,
+          "output": 80
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-12"
+      },
+      {
+        "id": "openai/gpt-6.3-astra",
+        "name": "gpt-6.3-astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "context_window": 1100000,
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-12",
+        "description": "GPT-6.3 Astra is a reasoning model for complex coding, visual design, and research. It can follow your project’s conventions, check its work, and try a different approach when a check fails.",
+        "tagline": "Our flagship model for your hardest projects",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05",
         "license": "proprietary",
         "open_weight": false
       },
@@ -243084,7 +243521,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-12-12",
+        "status": "deprecated"
       },
       {
         "id": "openai/o3-mini",
@@ -243132,7 +243570,7 @@ export const providers: ProviderWithModels[] = [
         "name": "o3-pro",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-12",
         "family": "o3",
         "context_window": 200000,
         "capabilities": {
@@ -243161,6 +243599,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "status": "deprecated",
         "description": "Status: Shut down",
         "tagline": "Version of o3 with more compute for better responses",
         "max_output_tokens": 100000,
@@ -243173,7 +243612,7 @@ export const providers: ProviderWithModels[] = [
         "name": "o3",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-12",
         "family": "o3",
         "context_window": 200000,
         "capabilities": {
@@ -243202,6 +243641,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "status": "deprecated",
         "description": "Status: Shut down",
         "tagline": "Reasoning model for complex tasks, succeeded by GPT-5",
         "max_output_tokens": 100000,
@@ -243500,7 +243940,7 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true
         },
         "pricing": {
-          "input": 0.13,
+          "input": 0.07,
           "output": 0.5
         },
         "modalities": {
@@ -243514,7 +243954,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-12"
       },
       {
         "id": "perplexity/pplx-decider-flash-v1.2",

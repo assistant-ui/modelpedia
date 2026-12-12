@@ -1,0 +1,14 @@
+{
+  "id": "black-forest-labs/flux-1.1-pro",
+  "name": "FLUX1.1 \\[pro]",
+  "created_by": "black-forest-labs",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "10ec053c",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-12"
+}

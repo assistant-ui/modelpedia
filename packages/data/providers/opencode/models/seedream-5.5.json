@@ -1,6 +1,6 @@
 {
   "id": "seedream-5.5",
-  "name": "seedream-5.5",
+  "name": "Seedream 5.5",
   "created_by": "unknown",
   "source": "official",
   "status": "active",
@@ -8,9 +8,9 @@
     "streaming": true
   },
   "_generated": {
-    "name": "a3c524ea",
+    "name": "81cd9635",
     "status": "379ac110",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

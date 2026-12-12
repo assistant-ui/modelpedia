@@ -1,0 +1,44 @@
+{
+  "id": "openai/gpt-6.3-astra",
+  "name": "OpenAI: GPT-6.3 Astra",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-6.3",
+  "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
+  "release_date": "2026-12-11",
+  "context_window": 1050000,
+  "max_output_tokens": 128000,
+  "model_type": "chat",
+  "tagline": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["image", "text", "audio"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 8,
+    "output": 40,
+    "cached_input": 0.4
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "2a2947ed",
+    "family": "98bf6d83",
+    "description": "264e9692",
+    "release_date": "d0164be5",
+    "context_window": "f170ebb2",
+    "max_output_tokens": "34434798",
+    "model_type": "d669f408",
+    "tagline": "264e9692",
+    "capabilities": "03fbefb4",
+    "modalities": "b1cc57a5",
+    "pricing": "8fb45ad9",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-12"
+}

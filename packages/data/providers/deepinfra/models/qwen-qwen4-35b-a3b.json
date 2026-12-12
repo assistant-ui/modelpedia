@@ -1,0 +1,51 @@
+{
+  "id": "Qwen/Qwen4-35B-A3B",
+  "name": "Qwen4-35B-A3B",
+  "created_by": "alibaba",
+  "source": "official",
+  "description": "Qwen4-35B-A3B is an open-weight mixture-of-experts vision-language model from Qwen, with 35B total and 3B active parameters. It is built for long-horizon agent work such as coding, task automation and professional workflows, reads images alongside text, offers a 1M-token context window, and has thinking that can be tuned or turned off per request.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "reasoning_tokens": true,
+  "license": "apache-2.0",
+  "open_weight": true,
+  "tagline": "Qwen4-35B-A3B is an open-weight mixture-of-experts vision-language model from Qwen, with 35B total and 3B active parameters.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true,
+    "reasoning": true,
+    "vision": true,
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.06,
+    "output": 0.36,
+    "cached_input": 0.003
+  },
+  "tools": ["function_calling"],
+  "endpoints": ["chat_completions"],
+  "_generated": {
+    "name": "8b919f3f",
+    "description": "50419b91",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "reasoning_tokens": "b326b506",
+    "license": "60245731",
+    "open_weight": "b326b506",
+    "tagline": "890b8dc9",
+    "capabilities": "81e3387c",
+    "modalities": "6399757e",
+    "pricing": "e2fb7e1d",
+    "tools": "f0c1dc7e",
+    "endpoints": "d8fa1080"
+  },
+  "last_updated": "2026-12-12"
+}
