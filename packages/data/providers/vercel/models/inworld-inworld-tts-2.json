@@ -1,0 +1,21 @@
+{
+  "id": "inworld/inworld-tts-2",
+  "name": "inworld-tts-2",
+  "created_by": "inworld",
+  "source": "official",
+  "model_type": "tts",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 25,
+    "output": 0
+  },
+  "_generated": {
+    "name": "56f53040",
+    "model_type": "4e16a2cf",
+    "capabilities": "0fa77dc6",
+    "pricing": "60b9c1ae"
+  },
+  "last_updated": "2026-12-13"
+}

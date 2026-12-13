@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "count": 497,
+  "date": "2026-12-13",
+  "count": 501,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -69,6 +69,7 @@
     "anthropic-claude-sonnet-5.5",
     "assemblyai-stt-3.7",
     "assemblyai-tts-1",
+    "assemblyai-tts-1.1",
     "assemblyai-universal-2",
     "baseten-bison-1",
     "baseten-elephant-1",
@@ -213,6 +214,9 @@
     "inference-net-schematron-v2-small",
     "inference-net-schematron-v2-turbo",
     "interfaze-interfaze-beta",
+    "inworld-inworld-stt-1",
+    "inworld-inworld-tts-2",
+    "inworld-inworld-tts-2-flash",
     "klingai-kling-v2.5-turbo-i2v",
     "klingai-kling-v2.5-turbo-t2v",
     "klingai-kling-v2.6-i2v",

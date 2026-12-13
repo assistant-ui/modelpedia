@@ -3,14 +3,14 @@
   "name": "Green Screen Remover",
   "created_by": "wsmhj",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "other",
   "page_url": "https://replicate.com/wsmhj/green-screen-remover",
   "_generated": {
     "name": "95ccb10f",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "ddb0b7bc",
     "page_url": "b86db1a5"
   },
-  "last_updated": "2026-11-23"
+  "last_updated": "2026-12-13"
 }

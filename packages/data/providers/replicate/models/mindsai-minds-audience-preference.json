@@ -1,0 +1,16 @@
+{
+  "id": "mindsai/minds-audience-preference",
+  "name": "Minds Audience Preference",
+  "created_by": "mindsai",
+  "source": "official",
+  "status": "active",
+  "model_type": "other",
+  "page_url": "https://replicate.com/mindsai/minds-audience-preference",
+  "_generated": {
+    "name": "dd638e40",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "page_url": "ac28125e"
+  },
+  "last_updated": "2026-12-13"
+}
