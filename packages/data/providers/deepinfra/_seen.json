@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "count": 221,
+  "date": "2026-12-13",
+  "count": 218,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -59,7 +59,6 @@
     "clarityai-crystal",
     "clarityai-flux",
     "cloudflare-clef",
-    "cloudflare-clef-flash",
     "deepseek-ai-deepseek-r1-0528",
     "deepseek-ai-deepseek-v3",
     "deepseek-ai-deepseek-v3.1",
@@ -124,8 +123,6 @@
     "moonshotai-kimi-k2.6",
     "moonshotai-kimi-k3",
     "moonshotai-kimi-k3.1-pro",
-    "nace-ai-drex-max",
-    "nace-ai-drex-max-finance",
     "nace-ai-drex-max-v2",
     "nvidia-llama-nemotron-embed-vl-1b-v2",
     "nvidia-llama-nemotron-rerank-vl-1b-v2",
