@@ -1,0 +1,20 @@
+{
+  "id": "whisper-large-v3-turbo",
+  "name": "whisper-large-v3-turbo",
+  "created_by": "unknown",
+  "source": "official",
+  "family": "whisper",
+  "status": "active",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "ae9d9d9e",
+    "family": "7fbc43e3",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-14"
+}

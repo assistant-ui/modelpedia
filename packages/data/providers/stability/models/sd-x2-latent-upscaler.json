@@ -11,7 +11,7 @@
   "page_url": "https://huggingface.co/stabilityai/sd-x2-latent-upscaler",
   "open_weight": true,
   "tagline": "Sd X2 Latent Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-  "huggingface_downloads": 2325,
+  "huggingface_downloads": 2380,
   "last_modified": "2023-06-05",
   "_generated": {
     "name": "b710889b",
@@ -23,8 +23,8 @@
     "page_url": "458fd053",
     "open_weight": "b326b506",
     "tagline": "07563b02",
-    "huggingface_downloads": "6c97cd07",
+    "huggingface_downloads": "da4902cb",
     "last_modified": "03590c01"
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-14"
 }

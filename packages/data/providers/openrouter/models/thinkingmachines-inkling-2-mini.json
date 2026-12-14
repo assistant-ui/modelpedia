@@ -6,7 +6,7 @@
   "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE).",
   "release_date": "2026-11-21",
   "context_window": 1048576,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 943718,
   "tagline": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE).",
   "capabilities": {
     "tool_call": true,
@@ -19,9 +19,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.06,
-    "output": 0.24,
-    "cached_input": 0.012
+    "input": 0.075,
+    "output": 0.3,
+    "cached_input": 0.015
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -29,12 +29,12 @@
     "description": "bf6f65af",
     "release_date": "f40e8beb",
     "context_window": "7d28a051",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "7843f47e",
     "tagline": "bf6f65af",
     "capabilities": "03fbefb4",
     "modalities": "6399757e",
-    "pricing": "ac55b15b",
+    "pricing": "5d810935",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-14"
 }
