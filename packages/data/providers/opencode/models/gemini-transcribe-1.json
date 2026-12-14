@@ -1,0 +1,18 @@
+{
+  "id": "gemini-transcribe-1",
+  "name": "gemini-transcribe-1",
+  "created_by": "google",
+  "source": "official",
+  "status": "active",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "0a98d07c",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-14"
+}

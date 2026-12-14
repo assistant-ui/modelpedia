@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "count": 23,
+  "date": "2026-12-14",
+  "count": 24,
   "ids": [
     "image-01",
     "image-01-live",
@@ -19,6 +19,7 @@
     "minimax-m3",
     "minimax-m3.1-flash",
     "minimax-m4",
+    "minimax-m4-highspeed",
     "speech-02-hd",
     "speech-02-turbo",
     "speech-2.6-hd",

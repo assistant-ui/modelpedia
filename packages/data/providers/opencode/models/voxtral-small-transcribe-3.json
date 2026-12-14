@@ -1,0 +1,20 @@
+{
+  "id": "voxtral-small-transcribe-3",
+  "name": "voxtral-small-transcribe-3",
+  "created_by": "unknown",
+  "source": "official",
+  "family": "voxtral",
+  "status": "active",
+  "model_type": "audio",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "7a719a4f",
+    "family": "88a5dabd",
+    "status": "379ac110",
+    "model_type": "9f84c007",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-14"
+}
