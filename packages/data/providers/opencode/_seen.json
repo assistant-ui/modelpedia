@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "count": 147,
+  "date": "2026-12-15",
+  "count": 148,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -25,6 +25,7 @@
     "cohere-embed-v5-pro",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-fast",
     "deepseek-v4.1-flash-free",
     "deepseek-v4.1-flash-ultra-fast",
     "flint-v1.1-free",

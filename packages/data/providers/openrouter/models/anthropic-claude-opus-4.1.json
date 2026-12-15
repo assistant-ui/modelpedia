@@ -3,7 +3,7 @@
   "name": "Anthropic: Claude Opus 4.1",
   "created_by": "anthropic",
   "source": "official",
-  "last_updated": "2026-03-24",
+  "last_updated": "2026-12-15",
   "family": "claude-opus",
   "description": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks.",
   "context_window": 200000,
@@ -35,10 +35,14 @@
     "model_type": "d669f408",
     "release_date": "67086b15",
     "tagline": "a525e62d",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc",
+    "deprecation_date": "fb4f5dd5"
   },
   "model_type": "chat",
   "release_date": "2025-08-05",
   "tagline": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "status": "deprecated",
+  "deprecation_date": "2027-01-08"
 }

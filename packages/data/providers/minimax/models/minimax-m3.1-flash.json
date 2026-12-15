@@ -31,13 +31,13 @@
     "open_weight": "68934a3e",
     "modalities": "3ad4060a",
     "tools": "f0c1dc7e",
-    "description": "6a4a0731",
+    "description": "3e131780",
     "context_window": "8155bc54",
     "tagline": "6a4a0731",
     "status": "379ac110"
   },
-  "last_updated": "2026-10-29",
-  "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
+  "last_updated": "2026-12-15",
+  "description": "Frontier multimodal coding model with a 1M context window and tunable thinking depth",
   "context_window": 1000000,
   "tagline": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
   "status": "active"

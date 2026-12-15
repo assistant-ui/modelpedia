@@ -4,7 +4,7 @@
   "created_by": "minimax",
   "source": "official",
   "family": "minimax",
-  "description": "High-speed version of MiniMax-M4 with the same performance and \\~2–3x output speed (pay-as-you-go only)",
+  "description": "High-speed version of MiniMax-M4 with the same performance and \\~2–3x output speed. Pay-as-you-go only",
   "status": "active",
   "context_window": 1000000,
   "model_type": "chat",
@@ -26,7 +26,7 @@
   "_generated": {
     "name": "baae8f48",
     "family": "c85916f0",
-    "description": "a20e8db5",
+    "description": "37e85796",
     "status": "379ac110",
     "context_window": "8155bc54",
     "model_type": "d669f408",
@@ -36,5 +36,5 @@
     "pricing": "7be92bb4",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-15"
 }

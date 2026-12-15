@@ -1,0 +1,33 @@
+{
+  "id": "deepseek-ai/deepseek-v4p1-flash-1214",
+  "name": "deepseek-v4p1-flash-1214",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "context_window": 1040000,
+  "page_url": "https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.6,
+    "cached_input": 0.003
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "e9f5a36a",
+    "family": "4b81b92d",
+    "context_window": "1bf8ad8b",
+    "page_url": "7b300c2f",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "56c766bc",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-15"
+}

@@ -4,7 +4,7 @@
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "chat",
   "capabilities": {
     "streaming": true
@@ -16,10 +16,10 @@
   "_generated": {
     "name": "7b22be29",
     "family": "4b81b92d",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93"
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-15"
 }

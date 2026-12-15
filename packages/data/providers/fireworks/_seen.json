@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "count": 356,
+  "date": "2026-12-15",
+  "count": 357,
   "ids": [
     "cogito-cogito-671b-v2-p1",
     "deepseek-ai-deepseek-v3p1-terminus",
@@ -9,6 +9,7 @@
     "deepseek-ai-deepseek-v4-pro-0813",
     "deepseek-ai-deepseek-v4p1-flash",
     "deepseek-ai-deepseek-v4p1-flash-1017",
+    "deepseek-ai-deepseek-v4p1-flash-1214",
     "fireworks-beam-1p0-501b-a23b",
     "fireworks-beam-1p0-501b-a23b-nvfp4",
     "fireworks-bge-m3",

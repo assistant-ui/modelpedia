@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-4.1 Mini",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-03-24",
+  "last_updated": "2026-12-15",
   "family": "gpt-4.1",
   "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost.",
   "context_window": 1047576,
@@ -34,10 +34,14 @@
     "model_type": "d669f408",
     "release_date": "85c7118a",
     "tagline": "090c52e3",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc",
+    "deprecation_date": "b3b7551d"
   },
   "model_type": "chat",
   "release_date": "2025-04-14",
   "tagline": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "status": "deprecated",
+  "deprecation_date": "2027-01-14"
 }

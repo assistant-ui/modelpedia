@@ -3,7 +3,7 @@
   "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-08-30",
+  "last_updated": "2026-12-15",
   "family": "gemini-3.1",
   "description": "Gemini 3.1 Flash Image Preview, a.k.a.",
   "context_window": 65536,
@@ -32,9 +32,13 @@
     "pricing": "ad477c96",
     "model_type": "d669f408",
     "release_date": "8be75473",
-    "tagline": "fb463657"
+    "tagline": "fb463657",
+    "status": "2e2f74dc",
+    "deprecation_date": "ae7cf542"
   },
   "model_type": "chat",
   "release_date": "2026-02-26",
-  "tagline": "Gemini 3.1 Flash Image Preview, a.k.a."
+  "tagline": "Gemini 3.1 Flash Image Preview, a.k.a.",
+  "status": "deprecated",
+  "deprecation_date": "2026-12-28"
 }

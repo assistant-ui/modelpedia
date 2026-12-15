@@ -1,0 +1,16 @@
+{
+  "id": "georgedavila/bart-large-mnli-classifier",
+  "name": "Bart Large Mnli Classifier",
+  "created_by": "georgedavila",
+  "source": "official",
+  "status": "active",
+  "model_type": "other",
+  "page_url": "https://replicate.com/georgedavila/bart-large-mnli-classifier",
+  "_generated": {
+    "name": "40698568",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "page_url": "f123fdb3"
+  },
+  "last_updated": "2026-12-15"
+}

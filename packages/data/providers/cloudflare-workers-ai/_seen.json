@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "count": 77,
+  "date": "2026-12-15",
+  "count": 78,
   "ids": [
     "-cf-ai4bharat-indictrans2-en-indic-1b",
     "-cf-aisingapore-gemma-sea-lion-v4-27b-it",
@@ -30,6 +30,7 @@
     "-cf-deepseek-ai-deepseek-v4-flash-0731",
     "-cf-deepseek-ai-deepseek-v4-pro-0813",
     "-cf-deepseek-ai-deepseek-v4.1-flash-1017",
+    "-cf-deepseek-ai-deepseek-v4.1-flash-1214",
     "-cf-google-embeddinggemma-2",
     "-cf-google-embeddinggemma-300m",
     "-cf-google-gemma-2b-it-lora",

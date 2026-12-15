@@ -1,0 +1,23 @@
+{
+  "id": "lucataco/sdxl-clip-interrogator",
+  "name": "Sdxl Clip Interrogator",
+  "created_by": "lucataco",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "page_url": "https://replicate.com/lucataco/sdxl-clip-interrogator",
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "_generated": {
+    "name": "356f56a9",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "page_url": "7f34953a",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc"
+  },
+  "last_updated": "2026-12-15"
+}

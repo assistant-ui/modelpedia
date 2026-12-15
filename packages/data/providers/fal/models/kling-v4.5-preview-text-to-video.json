@@ -1,0 +1,31 @@
+{
+  "id": "kling/v4.5-preview/text-to-video",
+  "name": "Kling 4.5 Preview Text to Video",
+  "created_by": "kling",
+  "source": "official",
+  "description": "Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p.",
+  "status": "active",
+  "release_date": "2026-12-14",
+  "model_type": "video",
+  "page_url": "https://fal.run/kling/v4.5-preview/text-to-video",
+  "tagline": "Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-15",
+  "_generated": {
+    "name": "decc0677",
+    "description": "5b9cdb8d",
+    "status": "379ac110",
+    "release_date": "4d1909a7",
+    "model_type": "4d1b75ca",
+    "page_url": "e70d78e4",
+    "tagline": "5b9cdb8d",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070",
+    "last_seen_at": "c9809fea"
+  },
+  "last_updated": "2026-12-15"
+}

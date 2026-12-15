@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-12-15",
   "count": 42,
   "ids": [
     "parasail-bge-m3",
     "parasail-cydonia-24-v41",
     "parasail-deepseek-v4-flash",
     "parasail-deepseek-v4-pro",
-    "parasail-deepseek-v41-flash",
+    "parasail-deepseek-v41-flash-1214",
     "parasail-gemma-4-26b-a4b-it",
     "parasail-gemma-4-31b-it",
     "parasail-gemma3-27b-it",

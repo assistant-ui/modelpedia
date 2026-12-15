@@ -4,7 +4,7 @@
   "created_by": "openai",
   "source": "official",
   "family": "gpt-5",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "page_url": "https://replicate.com/openai/gpt-5",
   "capabilities": {
@@ -18,12 +18,12 @@
   "_generated": {
     "name": "5fd3f5bf",
     "family": "aa904c16",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "page_url": "16c9219a",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-05-11"
+  "last_updated": "2026-12-15"
 }

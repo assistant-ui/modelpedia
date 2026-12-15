@@ -3,7 +3,7 @@
   "name": "GPT-4o Mini Transcribe",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-15",
   "family": "gpt-4o",
   "status": "deprecated",
   "knowledge_cutoff": "2024-06",
@@ -35,7 +35,7 @@
     "endpoints": "533bc4ba",
     "description": "5344a855",
     "tagline": "c1727642",
-    "pricing": "1588afbb",
+    "pricing": "5dd302f3",
     "license": "9186c466",
     "release_date": "56423574",
     "page_url": "f4721e5e",
@@ -49,13 +49,13 @@
   "pricing": {
     "tiers": [
       {
-        "label": "Audio tokens",
+        "label": "Transcription",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Output"],
+        "columns": ["Audio input", "Text input", "Text output"],
         "rows": [
           {
             "label": "Standard",
-            "values": [1.25, 5]
+            "values": [3, 1.25, 5]
           }
         ]
       }

@@ -1,0 +1,52 @@
+{
+  "id": "parasail-deepseek-v41-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "Multimodal MoE with 1M-token context, stronger coding and long-horizon computer use, and faster task completion through parallel tool calls.",
+  "status": "active",
+  "release_date": "2026-12",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "license": "MIT",
+  "page_url": "https://www.parasail.io/models/deepseek-v41-flash",
+  "tagline": "Multimodal MoE with 1M-token context, stronger coding and long-horizon computer use, and faster task completion through parallel tool calls.",
+  "capabilities": {
+    "vision": true,
+    "tool_call": true,
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.6,
+    "cached_input": 0.003
+  },
+  "open_weight": true,
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "be4d8bf1",
+    "family": "4b81b92d",
+    "description": "71ffee7c",
+    "status": "379ac110",
+    "release_date": "def8c1bc",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "license": "b4e950cc",
+    "page_url": "6a32f73e",
+    "tagline": "71ffee7c",
+    "capabilities": "e962417c",
+    "modalities": "6399757e",
+    "pricing": "56c766bc",
+    "open_weight": "b326b506",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-15"
+}

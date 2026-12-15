@@ -16,7 +16,9 @@
     "name": "fe58066e",
     "context_window": "aecdc740",
     "capabilities": "8a3b232e",
-    "pricing": "52a74acf"
+    "pricing": "52a74acf",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-12-03"
+  "last_updated": "2026-12-15",
+  "status": "deprecated"
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "count": 218,
+  "date": "2026-12-15",
+  "count": 215,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -18,11 +18,7 @@
     "baai-bge-m3",
     "baai-bge-m3-multi",
     "baai-bge-m3-multi-8k",
-    "black-forest-labs-flux-1-dev",
-    "black-forest-labs-flux-1-schnell",
     "black-forest-labs-flux-1.1-pro",
-    "black-forest-labs-flux-2-dev",
-    "black-forest-labs-flux-2-klein-4b",
     "black-forest-labs-flux-2-klein-9b",
     "black-forest-labs-flux-2-max",
     "black-forest-labs-flux-2-pro",
@@ -70,6 +66,7 @@
     "deepseek-ai-deepseek-v4-pro-0813",
     "deepseek-ai-deepseek-v4.1-flash",
     "deepseek-ai-deepseek-v4.1-flash-1017",
+    "deepseek-ai-deepseek-v4.1-flash-1214",
     "fastvideo-fastwan2.2-ti2v-5b-fullattn-diffusers",
     "google-embeddinggemma-2",
     "google-gemini-2.5-flash",

@@ -3,7 +3,7 @@
   "name": "gpt-audio-mini-2025-12-15",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-15",
   "family": "gpt-audio",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -35,11 +35,22 @@
       {
         "label": "Text tokens",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Output"],
+        "columns": ["Input", "Output", "Cached input"],
         "rows": [
           {
             "label": "Standard",
-            "values": [0.6, 2.4]
+            "values": [0.6, 2.4, null]
+          }
+        ]
+      },
+      {
+        "label": "Audio tokens",
+        "unit": "Per 1M tokens",
+        "columns": ["Input", "Cached input", "Output"],
+        "rows": [
+          {
+            "label": "Standard",
+            "values": [10, null, 20]
           }
         ]
       }
@@ -60,7 +71,7 @@
     "tagline": "24fe34a9",
     "capabilities": "67f48281",
     "modalities": "cf05925d",
-    "pricing": "a59a62ef",
+    "pricing": "69d029f1",
     "endpoints": "d8fa1080",
     "license": "9186c466",
     "release_date": "56423574",

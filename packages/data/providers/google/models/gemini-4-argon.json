@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-4",
-  "status": "active",
+  "status": "deprecated",
   "license": "proprietary",
   "page_url": "https://aistudio.google.com/docs/models/gemini-4-argon",
   "model_type": "chat",
@@ -51,7 +51,7 @@
   "_generated": {
     "name": "6624c085",
     "family": "bd0f233d",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "license": "9186c466",
     "page_url": "e140bc37",
     "model_type": "d669f408",
@@ -64,11 +64,15 @@
     "description": "273cc0d8",
     "context_window": "7d28a051",
     "max_output_tokens": "297ce0b3",
-    "tagline": "3aeb3ac5"
+    "tagline": "3aeb3ac5",
+    "deprecation_date": "c9809fea",
+    "successor": "395b512d"
   },
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-15",
   "description": "Both models share the same API schema, rate limits, and Standard, Batch, Flex, and Priority rates. `gemini-4-carbon` can spend more thinking tokens. Review the Gemini 4 Carbon migration guide or the Gemini 4 Neon migration guide before December 15, 2026. Update your model string to `gemini-4-carbon`, or use Gemini 4 Neon (`gemini-4-neon`) for faster responses.",
   "context_window": 1048576,
   "max_output_tokens": 65536,
-  "tagline": "Gemini 4 Argon (`gemini-4-argon`) is our efficient Gemini 4 frontier reasoning model."
+  "tagline": "Gemini 4 Argon (`gemini-4-argon`) is our efficient Gemini 4 frontier reasoning model.",
+  "deprecation_date": "2026-12-15",
+  "successor": "gemini-4-carbon"
 }

@@ -4,7 +4,7 @@
   "created_by": "minimax",
   "source": "official",
   "family": "minimax",
-  "description": "Frontier multimodal coding model with 1M context window",
+  "description": "Frontier multimodal coding model with a 1M context window",
   "context_window": 1000000,
   "license": "proprietary",
   "model_type": "chat",
@@ -27,7 +27,7 @@
   "_generated": {
     "name": "fdf91d1b",
     "family": "c85916f0",
-    "description": "305deebc",
+    "description": "4427cbe3",
     "context_window": "8155bc54",
     "license": "9186c466",
     "model_type": "d669f408",
@@ -39,6 +39,6 @@
     "tools": "f0c1dc7e",
     "status": "379ac110"
   },
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-15",
   "status": "active"
 }

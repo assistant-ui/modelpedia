@@ -1,0 +1,20 @@
+{
+  "id": "seed3d-3.0",
+  "name": "Seed3D 3.0",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "Choose your geometry detail, guide generation with reference views, and refine individual parts.",
+  "status": "active",
+  "model_type": "other",
+  "page_url": "https://seed.bytedance.com/en/seed3d_3_0",
+  "tagline": "Choose your geometry detail, guide generation with reference views, and refine individual parts.",
+  "_generated": {
+    "name": "fea56f36",
+    "description": "1e3fa11f",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "page_url": "31b695c5",
+    "tagline": "1e3fa11f"
+  },
+  "last_updated": "2026-12-15"
+}
