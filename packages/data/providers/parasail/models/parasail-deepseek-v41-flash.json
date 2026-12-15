@@ -5,7 +5,7 @@
   "source": "official",
   "family": "deepseek",
   "description": "Multimodal 552B-parameter MoE with 1M-token context, compressed KV cache, and efficient agentic reasoning.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-09",
   "context_window": 1048576,
   "model_type": "chat",
@@ -33,7 +33,7 @@
     "name": "b19b4a5a",
     "family": "4b81b92d",
     "description": "13769a84",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "4249c442",
     "context_window": "7d28a051",
     "model_type": "d669f408",
@@ -46,5 +46,5 @@
     "open_weight": "b326b506",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-15"
 }

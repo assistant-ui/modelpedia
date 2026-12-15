@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "count": 26,
+  "date": "2026-12-15",
+  "count": 28,
   "ids": [
     "ibm-granite-granite-4.2-8b",
     "meta-llama-llama-3.1-70b-instruct",
@@ -11,6 +11,7 @@
     "openai-gpt-oss-20b",
     "openai-gpt-oss-safeguard-20b",
     "qwen-qwen2.5-72b-instruct",
+    "qwen-qwen2.5-coder-32b-instruct",
     "qwen-qwen3-14b",
     "qwen-qwen3-235b-a22b-instruct",
     "qwen-qwen3-235b-a22b-instruct-2507",
@@ -25,6 +26,7 @@
     "qwen-qwen3.8-2.4t-a95b",
     "zai-org-glm-4.6",
     "zai-org-glm-4.7",
+    "zai-org-glm-4.7-flash",
     "zai-org-glm-5",
     "zai-org-glm-5.2",
     "zai-org-glm-5.3"

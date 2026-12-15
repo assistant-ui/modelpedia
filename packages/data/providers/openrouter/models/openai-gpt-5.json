@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-5",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-12",
+  "last_updated": "2026-12-15",
   "family": "gpt-5",
   "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience.",
   "context_window": 400000,
@@ -37,12 +37,12 @@
     "tagline": "375d0060",
     "tools": "f0c1dc7e",
     "status": "2e2f74dc",
-    "deprecation_date": "d0164be5"
+    "deprecation_date": "61f27176"
   },
   "model_type": "chat",
   "release_date": "2025-08-07",
   "tagline": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience.",
   "tools": ["function_calling"],
   "status": "deprecated",
-  "deprecation_date": "2026-12-11"
+  "deprecation_date": "2027-02-09"
 }

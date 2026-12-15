@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-5 Nano",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-15",
   "family": "gpt-5",
   "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments.",
   "context_window": 400000,
@@ -37,12 +37,12 @@
     "tagline": "aeab06e6",
     "tools": "f0c1dc7e",
     "status": "2e2f74dc",
-    "deprecation_date": "d0164be5"
+    "deprecation_date": "61f27176"
   },
   "model_type": "chat",
   "release_date": "2025-08-07",
   "tagline": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments.",
   "tools": ["function_calling"],
   "status": "deprecated",
-  "deprecation_date": "2026-12-11"
+  "deprecation_date": "2027-02-09"
 }

@@ -1,0 +1,31 @@
+{
+  "id": "pixverse/v7/text-to-video",
+  "name": "PixVerse V7 Text to Video",
+  "created_by": "pixverse",
+  "source": "official",
+  "description": "PixVerse V7 generates videos from text prompts describing scenes, subject actions, and camera movements, with durations of 3–60 seconds, resolutions up to 2K, and optional audio generation.",
+  "status": "active",
+  "release_date": "2026-12-14",
+  "model_type": "video",
+  "page_url": "https://fal.run/pixverse/v7/text-to-video",
+  "tagline": "PixVerse V7 generates videos from text prompts describing scenes, subject actions, and camera movements, with durations of 3–60 seconds, resolutions up to 2K, and optional audio generation.",
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-15",
+  "_generated": {
+    "name": "574830cf",
+    "description": "2075ae8a",
+    "status": "379ac110",
+    "release_date": "4d1909a7",
+    "model_type": "4d1b75ca",
+    "page_url": "5d22e28c",
+    "tagline": "2075ae8a",
+    "modalities": "135102b7",
+    "endpoints": "7a78c070",
+    "last_seen_at": "c9809fea"
+  },
+  "last_updated": "2026-12-15"
+}

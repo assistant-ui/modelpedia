@@ -1,0 +1,32 @@
+{
+  "id": "deepseek-flash",
+  "name": "DeepSeek-Flash",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "description": "DeepSeek V4.1 Flash (1214) third-party model with 1M context, text/image input, and toggleable thinking",
+  "status": "active",
+  "model_type": "chat",
+  "tagline": "DeepSeek V4.1 Flash (1214) third-party model with 1M context, text/image input, and toggleable thinking",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "842f04a8",
+    "family": "c85916f0",
+    "description": "d4a0ed98",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "tagline": "d4a0ed98",
+    "capabilities": "48995a4e",
+    "modalities": "3ad4060a",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-15"
+}

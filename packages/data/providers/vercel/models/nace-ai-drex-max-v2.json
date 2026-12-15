@@ -1,0 +1,22 @@
+{
+  "id": "nace-ai/drex-max-v2",
+  "name": "drex-max-v2",
+  "created_by": "nace-ai",
+  "source": "official",
+  "context_window": 262100,
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0.04,
+    "output": 0
+  },
+  "_generated": {
+    "name": "b3219228",
+    "context_window": "b23f4471",
+    "capabilities": "8a3b232e",
+    "pricing": "52a74acf"
+  },
+  "last_updated": "2026-12-15"
+}

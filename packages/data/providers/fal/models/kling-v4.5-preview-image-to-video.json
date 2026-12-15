@@ -1,0 +1,35 @@
+{
+  "id": "kling/v4.5-preview/image-to-video",
+  "name": "Kling 4.5 Preview Image to Video",
+  "created_by": "kling",
+  "source": "official",
+  "description": "Kling 4.5 Preview animates a start frame, an end frame or both into 1080p videos of 3 to 45 seconds, with a 480p Draft Mode.",
+  "status": "active",
+  "release_date": "2026-12-14",
+  "model_type": "video",
+  "page_url": "https://fal.run/kling/v4.5-preview/image-to-video",
+  "tagline": "Kling 4.5 Preview animates a start frame, an end frame or both into 1080p videos of 3 to 45 seconds, with a 480p Draft Mode.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-15",
+  "_generated": {
+    "name": "77d3b3d8",
+    "description": "78b92f14",
+    "status": "379ac110",
+    "release_date": "4d1909a7",
+    "model_type": "4d1b75ca",
+    "page_url": "7522d75e",
+    "tagline": "78b92f14",
+    "capabilities": "d3117eb0",
+    "modalities": "85fd0565",
+    "endpoints": "7a78c070",
+    "last_seen_at": "c9809fea"
+  },
+  "last_updated": "2026-12-15"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "pixverse/v7/image-to-video",
+  "name": "PixVerse V7 Image to Video",
+  "created_by": "pixverse",
+  "source": "official",
+  "description": "PixVerse V7 animates a single image with optional text guidance for motion, generating 3–60-second videos at resolutions up to 2K with optional audio generation.",
+  "status": "active",
+  "release_date": "2026-12-14",
+  "model_type": "video",
+  "page_url": "https://fal.run/pixverse/v7/image-to-video",
+  "tagline": "PixVerse V7 animates a single image with optional text guidance for motion, generating 3–60-second videos at resolutions up to 2K with optional audio generation.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-15",
+  "_generated": {
+    "name": "f90af1f2",
+    "description": "17bbd7fa",
+    "status": "379ac110",
+    "release_date": "4d1909a7",
+    "model_type": "4d1b75ca",
+    "page_url": "557062b2",
+    "tagline": "17bbd7fa",
+    "capabilities": "d3117eb0",
+    "modalities": "8ff0f40b",
+    "endpoints": "7a78c070",
+    "last_seen_at": "c9809fea"
+  },
+  "last_updated": "2026-12-15"
+}

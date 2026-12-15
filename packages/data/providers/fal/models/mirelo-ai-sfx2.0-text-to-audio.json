@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/mirelo-ai/sfx2.0/text-to-audio",
   "tagline": "Generates sound effects from text prompts with control over duration, negative prompts, sample count, and output audio format.",
-  "last_seen_at": "2026-10-23",
+  "last_seen_at": "2026-12-14",
   "_generated": {
     "name": "08eb8dd7",
     "description": "13017ba5",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "2c9552b3",
     "tagline": "d77b89dc",
-    "last_seen_at": "68185e3b"
+    "last_seen_at": "4d1909a7"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-15"
 }

@@ -4,7 +4,7 @@
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek-chat",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-10-17",
   "context_window": 1000000,
   "max_output_tokens": 384000,
@@ -34,7 +34,7 @@
   "_generated": {
     "name": "2d6cb9f2",
     "family": "fbd79fd9",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "149591c4",
     "context_window": "8155bc54",
     "max_output_tokens": "c58e26bd",
@@ -46,7 +46,11 @@
     "pricing": "56c766bc",
     "open_weight": "b326b506",
     "endpoints": "772bacef",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "deprecation_date": "4d1909a7",
+    "successor": "f25f2253"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-15",
+  "deprecation_date": "2026-12-14",
+  "successor": "deepseek-flash-2026-12-14"
 }

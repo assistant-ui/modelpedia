@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "count": 478,
+  "date": "2026-12-15",
+  "count": 482,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -28,6 +28,7 @@
     "-z-ai-glm-flash-latest",
     "-z-ai-glm-flash-latest-tee",
     "-z-ai-glm-latest",
+    "-z-ai-glm-latest-free",
     "aion-labs-aion-2.0",
     "aion-labs-aion-3.0",
     "aion-labs-aion-3.0-mini",
@@ -103,6 +104,8 @@
     "deepseek-deepseek-v4.1-flash-1017",
     "deepseek-deepseek-v4.1-flash-1017-batch",
     "deepseek-deepseek-v4.1-flash-1017-tee",
+    "deepseek-deepseek-v4.1-flash-1214",
+    "deepseek-deepseek-v4.1-flash-1214-batch",
     "deepseek-deepseek-v4.1-flash-batch",
     "elorian-glimpse",
     "fireworks-ember-1",
@@ -477,6 +480,7 @@
     "z-ai-glm-5.3-flash-tee",
     "z-ai-glm-5.3-flashx",
     "z-ai-glm-5.3-flashx-legal",
+    "z-ai-glm-5.3-free",
     "z-ai-glm-5.3-prime",
     "z-ai-glm-5.4",
     "z-ai-glm-5v-turbo"

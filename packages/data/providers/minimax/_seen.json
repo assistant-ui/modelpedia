@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-14",
-  "count": 24,
+  "date": "2026-12-15",
+  "count": 25,
   "ids": [
+    "deepseek-flash",
     "image-01",
     "image-01-live",
     "minimax-h3",

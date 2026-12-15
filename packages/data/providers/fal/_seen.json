@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "count": 1460,
+  "date": "2026-12-15",
+  "count": 1466,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -1185,6 +1185,9 @@
     "kling-v4-text-to-image",
     "kling-v4-text-to-video",
     "kling-v4-video-to-video-edit",
+    "kling-v4.5-preview-draft-to-video",
+    "kling-v4.5-preview-image-to-video",
+    "kling-v4.5-preview-text-to-video",
     "kotoba-technologies-kotoba-streaming-stt-v1-realtime",
     "kotoba-technologies-kotoba-sts-v1-realtime_voice",
     "kotoba-technologies-kotoba-stt-v1-speech-to-text",
@@ -1348,6 +1351,9 @@
     "pixverse-music-video-vibemv",
     "pixverse-v6-max-image-to-video",
     "pixverse-v6-max-text-to-video",
+    "pixverse-v7-image-to-video",
+    "pixverse-v7-reference-to-video",
+    "pixverse-v7-text-to-video",
     "recraft-remove-background",
     "recraft-v4-create-style",
     "recraft-v4-pro-create-style",

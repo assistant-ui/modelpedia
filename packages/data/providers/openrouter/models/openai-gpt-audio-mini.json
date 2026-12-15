@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT Audio Mini",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-04-01",
+  "last_updated": "2026-12-15",
   "family": "gpt-audio",
   "description": "A cost-efficient version of GPT Audio.",
   "context_window": 128000,
@@ -33,10 +33,14 @@
     "release_date": "aaadbdbb",
     "tagline": "24fe34a9",
     "model_type": "d669f408",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc",
+    "deprecation_date": "28df5f11"
   },
   "release_date": "2026-01-19",
   "tagline": "A cost-efficient version of GPT Audio.",
   "model_type": "chat",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "status": "deprecated",
+  "deprecation_date": "2027-01-20"
 }

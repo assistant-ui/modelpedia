@@ -1,0 +1,39 @@
+{
+  "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+  "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
+  "release_date": "2026-12-14",
+  "context_window": 1048576,
+  "max_output_tokens": 943718,
+  "model_type": "chat",
+  "tagline": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
+  "capabilities": {
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.05,
+    "output": 0.2,
+    "cached_input": 0.002
+  },
+  "_generated": {
+    "name": "ecfd5a7d",
+    "family": "4b81b92d",
+    "description": "b8950d79",
+    "release_date": "4d1909a7",
+    "context_window": "7d28a051",
+    "max_output_tokens": "7843f47e",
+    "model_type": "d669f408",
+    "tagline": "b8950d79",
+    "capabilities": "7107421f",
+    "modalities": "6399757e",
+    "pricing": "637cdedf"
+  },
+  "last_updated": "2026-12-15"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "s/deepseek-v4-1-flash-1214",
+  "name": "Deepseek V4 1 Flash 1214",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "page_url": "https://www.together.ai/models/deepseek-v4-1-flash-1214",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.6,
+    "output": 3
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "cc4339b5",
+    "family": "4b81b92d",
+    "page_url": "204d30be",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "2209d9dc",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-15"
+}

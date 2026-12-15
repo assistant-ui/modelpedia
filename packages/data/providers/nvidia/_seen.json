@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "count": 33,
+  "date": "2026-12-15",
+  "count": 34,
   "ids": [
     "bigcode-starcoder2-15b",
     "fastino-gliner2-pii",
@@ -30,6 +30,7 @@
     "nvidia-riva-translate-4b-instruct-v2",
     "perplexity-ai-pplx-decider-v1.3",
     "poolside-laguna-xs-2.1",
+    "qwen-qwen4-35b-a3b",
     "snowflake-arctic-embed-l",
     "stepfun-ai-step-5-preview",
     "thinkingmachines-inkling-2-mini",

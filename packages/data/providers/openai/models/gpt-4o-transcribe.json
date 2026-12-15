@@ -3,7 +3,7 @@
   "name": "GPT-4o Transcribe",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-15",
   "family": "gpt-4o",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -21,13 +21,13 @@
   "pricing": {
     "tiers": [
       {
-        "label": "Audio tokens",
+        "label": "Transcription",
         "unit": "Per 1M tokens",
-        "columns": ["Input", "Output"],
+        "columns": ["Audio input", "Text input", "Text output"],
         "rows": [
           {
             "label": "Standard",
-            "values": [2.5, 10]
+            "values": [6, 2.5, 10]
           }
         ]
       }
@@ -50,7 +50,7 @@
     "speed": "eccbc87e",
     "tagline": "08622bab",
     "modalities": "7cee5e0e",
-    "pricing": "3d985acf",
+    "pricing": "8da61164",
     "endpoints": "533bc4ba",
     "license": "9186c466",
     "page_url": "ffdb9314",
