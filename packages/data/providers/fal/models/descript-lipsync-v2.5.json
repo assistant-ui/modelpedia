@@ -1,0 +1,24 @@
+{
+  "id": "descript/lipsync/v2.5",
+  "name": "Descript Lip Sync v2.5",
+  "created_by": "descript",
+  "source": "official",
+  "description": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+  "status": "active",
+  "release_date": "2026-12-08",
+  "model_type": "other",
+  "page_url": "https://fal.run/descript/lipsync/v2.5",
+  "tagline": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+  "last_seen_at": "2026-12-15",
+  "_generated": {
+    "name": "3b1a3cf9",
+    "description": "1f1e627b",
+    "status": "379ac110",
+    "release_date": "64a9cde2",
+    "model_type": "ddb0b7bc",
+    "page_url": "50f89180",
+    "tagline": "1f1e627b",
+    "last_seen_at": "c9809fea"
+  },
+  "last_updated": "2026-12-16"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "qwen/qwen3.8-flash-next",
+  "name": "Qwen: Qwen3.8 Flash Next",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen3.8",
+  "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on.",
+  "release_date": "2026-12-15",
+  "context_window": 262144,
+  "max_output_tokens": 32768,
+  "model_type": "chat",
+  "tagline": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.03
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "6272c8db",
+    "family": "e102ad6a",
+    "description": "174be144",
+    "release_date": "c9809fea",
+    "context_window": "4a1d32eb",
+    "max_output_tokens": "f4376436",
+    "model_type": "d669f408",
+    "tagline": "174be144",
+    "capabilities": "03fbefb4",
+    "modalities": "3ad4060a",
+    "pricing": "bd8fa987",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-16"
+}

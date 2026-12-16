@@ -1,13 +1,15 @@
 {
-  "date": "2026-12-15",
-  "count": 25,
+  "date": "2026-12-16",
+  "count": 30,
   "ids": [
     "deepseek-flash",
+    "i2v-01---i2v-01-live---i2v-01-director",
     "image-01",
     "image-01-live",
     "minimax-h3",
     "minimax-h3-highspeed",
     "minimax-h3-image",
+    "minimax-h3-image-highspeed",
     "minimax-h3-lite",
     "minimax-h3-max",
     "minimax-h3-max-turbo",
@@ -21,11 +23,14 @@
     "minimax-m3.1-flash",
     "minimax-m4",
     "minimax-m4-highspeed",
+    "s2v-01",
+    "speech-01-hd---speech-01-turbo",
     "speech-02-hd",
     "speech-02-turbo",
     "speech-2.6-hd",
     "speech-2.6-turbo",
     "speech-2.8-hd",
-    "speech-2.8-turbo"
+    "speech-2.8-turbo",
+    "t2v-01---t2v-01-director"
   ]
 }

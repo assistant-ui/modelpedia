@@ -1,0 +1,38 @@
+{
+  "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+  "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA Nemotron 3.5 Decision is NVIDIA's first decision model: an open, post-trainable 8B model built for fast, accurate choices from a defined set of options. Instead of generating text, it scores your options in a single pass and returns choices, yes/no probabilities, or rubric scores for classification, routing, triage, and agent action review.",
+  "status": "active",
+  "context_window": 131072,
+  "model_type": "chat",
+  "open_weight": true,
+  "tagline": "NVIDIA Nemotron 3.5 Decision is NVIDIA's first decision model: an open, post-trainable 8B model built for fast, accurate choices from a defined set of options.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.042,
+    "output": 0
+  },
+  "quantization": "bfloat16",
+  "_generated": {
+    "name": "7d2f19d4",
+    "description": "d8c877e6",
+    "status": "379ac110",
+    "context_window": "f7de594e",
+    "model_type": "d669f408",
+    "open_weight": "b326b506",
+    "tagline": "29f19f58",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "pricing": "6786cf99",
+    "quantization": "45ae6e17"
+  },
+  "last_updated": "2026-12-16"
+}

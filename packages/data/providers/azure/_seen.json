@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "count": 139,
+  "date": "2026-12-16",
+  "count": 141,
   "ids": [
     "codex-mini",
     "cohere-command-a",
@@ -71,6 +71,8 @@
     "gpt-6.2",
     "gpt-6.2-astra",
     "gpt-6.2-sol",
+    "gpt-6.3",
+    "gpt-6.3-astra",
     "gpt-audio",
     "gpt-audio-1.5",
     "gpt-chat-latest",

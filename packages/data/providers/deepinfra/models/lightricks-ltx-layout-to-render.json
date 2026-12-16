@@ -1,0 +1,29 @@
+{
+  "id": "Lightricks/LTX-Layout-to-Render",
+  "name": "LTX-Layout-to-Render",
+  "created_by": "lightricks",
+  "source": "official",
+  "description": "LTX Layout to Render by Lightricks turns a 3D layout, such as a clay render or viewport playblast, into a finished shot in the look of a reference image. The layout sets the camera, motion and framing; the look image and a prompt set the lighting, materials and style, up to 1920 px.",
+  "status": "active",
+  "model_type": "video",
+  "open_weight": false,
+  "tagline": "LTX Layout to Render by Lightricks turns a 3D layout, such as a clay render or viewport playblast, into a finished shot in the look of a reference image.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "pricing_notes": ["from $0.15 / second"],
+  "_generated": {
+    "name": "124b1fdc",
+    "description": "4e2531fc",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "open_weight": "68934a3e",
+    "tagline": "7361b2b0",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070",
+    "pricing_notes": "440b26b9"
+  },
+  "last_updated": "2026-12-16"
+}

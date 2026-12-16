@@ -1,0 +1,28 @@
+{
+  "id": "bytedance/seed3d/v3",
+  "name": "Seed3D 3.0 Image to 3D",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "ByteDance Seed3D 3.0 turns one front view, or up to six views, into a textured 3D model with PBR maps, up to 2.5M faces and 8K textures.",
+  "status": "active",
+  "release_date": "2026-12-16",
+  "model_type": "other",
+  "page_url": "https://fal.run/bytedance/seed3d/v3",
+  "tagline": "ByteDance Seed3D 3.0 turns one front view, or up to six views, into a textured 3D model with PBR maps, up to 2.5M faces and 8K textures.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-16",
+  "_generated": {
+    "name": "823784af",
+    "description": "8c513131",
+    "status": "379ac110",
+    "release_date": "bd509c56",
+    "model_type": "ddb0b7bc",
+    "page_url": "eeb4f419",
+    "tagline": "8c513131",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "bd509c56"
+  },
+  "last_updated": "2026-12-16"
+}

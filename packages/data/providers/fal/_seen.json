@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 1466,
+  "date": "2026-12-16",
+  "count": 1470,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -127,6 +127,8 @@
     "bytedance-seed-audio-1.5-video-dubbing",
     "bytedance-seed-audio-1.5-video-translation",
     "bytedance-seed-tts-v3",
+    "bytedance-seed3d-v3",
+    "bytedance-seed3d-v3-texture",
     "bytedance-seedance-2.0-fast-image-to-video",
     "bytedance-seedance-2.0-fast-reference-to-video",
     "bytedance-seedance-2.0-fast-text-to-video",
@@ -167,6 +169,7 @@
     "decart-lucy-2-6-realtime",
     "decart-lucy-restyle",
     "decart-lucy2-vton-realtime",
+    "descript-lipsync-v2.5",
     "elevenlabs-music-v2",
     "elevenlabs-music-v2.5",
     "elevenlabs-sound-effects-v3",
@@ -1209,6 +1212,7 @@
     "lightricks-ltx-2.5-hdr",
     "lightricks-ltx-2.5-image-to-video-fast",
     "lightricks-ltx-2.5-image-to-video-pro",
+    "lightricks-ltx-2.5-layout-to-render",
     "lightricks-ltx-2.5-reframe",
     "lightricks-ltx-2.5-shot-edit",
     "lightricks-ltx-2.5-text-to-video-fast",

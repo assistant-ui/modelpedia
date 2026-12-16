@@ -1,0 +1,28 @@
+{
+  "id": "lightricks/ltx-2.5/layout-to-render",
+  "name": "LTX 2.5 Layout to Render",
+  "created_by": "lightricks",
+  "source": "official",
+  "description": "Renders a 3D layout video in the style of a reference image, preserving camera motion and framing.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "model_type": "other",
+  "page_url": "https://fal.run/lightricks/ltx-2.5/layout-to-render",
+  "tagline": "Renders a 3D layout video in the style of a reference image, preserving camera motion and framing.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-15",
+  "_generated": {
+    "name": "72f48022",
+    "description": "5bf5dc13",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "model_type": "ddb0b7bc",
+    "page_url": "109fa642",
+    "tagline": "5bf5dc13",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "c9809fea"
+  },
+  "last_updated": "2026-12-16"
+}

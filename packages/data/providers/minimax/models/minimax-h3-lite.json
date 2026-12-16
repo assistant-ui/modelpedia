@@ -25,7 +25,11 @@
     "model_type": "4d1b75ca",
     "capabilities": "064e1c4e",
     "modalities": "0529c56f",
-    "pricing": "4ca5d833"
+    "pricing": "4ca5d833",
+    "description": "58b1e72b",
+    "tagline": "ccc44077"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-16",
+  "description": "Lightweight variant supporting text-to-video, image-to-video, first-and-last-frame, and reference-to-video. Supports 480P / 768P output and 4–15s duration",
+  "tagline": "Lightweight variant supporting text-to-video, image-to-video, first-and-last-frame, and reference-to-video."
 }

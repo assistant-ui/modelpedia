@@ -3,7 +3,7 @@
   "name": "drex-max-v2",
   "created_by": "nace-ai",
   "source": "official",
-  "description": "Drex Max v2 is the latest 27B decision model from Nace.AI, fine-tuned from Drex Max v1.2 for higher decision accuracy: 71.8 on the public Decision Index, up from 67.6 for Drex Max. Given a state (text or JSON, optionally with images) and typed questions (yes/no, multiple choice, or ordinal score), it returns a calibrated probability for every option in a single forward pass, with no text generation. It is TypeSafe System One compatible and handles contexts up to 262K tokens.",
+  "description": "Drex Max v2 is a 27B multimodal decision model from Nace.AI, built on Drex Max v1.2 and fine-tuned further for higher accuracy. It evaluates multiple questions against a shared input in a single forward pass, returning calibrated probabilities without generating text. It supports binary decisions, multiple-choice classification, and ordinal scoring across text, JSON, and images, with a context window of 262,144 tokens. Drex Max v2 achieves 77 on the Artificial Analysis Decision Index.",
   "status": "active",
   "context_window": 262144,
   "model_type": "chat",
@@ -26,7 +26,7 @@
   "quantization": "fp4",
   "_generated": {
     "name": "b3219228",
-    "description": "61e411c1",
+    "description": "b3378ff6",
     "status": "379ac110",
     "context_window": "4a1d32eb",
     "model_type": "d669f408",
@@ -38,5 +38,5 @@
     "endpoints": "d8fa1080",
     "quantization": "0e8a48ee"
   },
-  "last_updated": "2026-12-12"
+  "last_updated": "2026-12-16"
 }

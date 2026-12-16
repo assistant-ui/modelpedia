@@ -9,7 +9,7 @@
     "streaming": true
   },
   "pricing": {
-    "input": 2.5,
+    "input": 6,
     "output": 10
   },
   "_generated": {
@@ -17,7 +17,7 @@
     "family": "15249632",
     "model_type": "5e12d29a",
     "capabilities": "0fa77dc6",
-    "pricing": "cf1c6d02"
+    "pricing": "46a6e81d"
   },
-  "last_updated": "2026-06-29"
+  "last_updated": "2026-12-16"
 }

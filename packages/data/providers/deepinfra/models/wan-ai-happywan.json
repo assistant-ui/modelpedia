@@ -1,0 +1,29 @@
+{
+  "id": "Wan-AI/HappyWan",
+  "name": "HappyWan",
+  "created_by": "wan-ai",
+  "source": "official",
+  "description": "HappyWan is Alibaba's all-in-one video model: text-to-video, first/last-frame, reference-to-video with up to 50 images, 10 videos and 10 audio clips, plus video edit and extend, generating 2–45 s videos with native audio at up to 1080P.",
+  "status": "active",
+  "model_type": "video",
+  "open_weight": false,
+  "tagline": "HappyWan is Alibaba's all-in-one video model: text-to-video, first/last-frame, reference-to-video with up to 50 images, 10 videos and 10 audio clips, plus video edit and extend, generating 2–45 s vide",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "pricing_notes": ["$0.28 / second"],
+  "_generated": {
+    "name": "c4015289",
+    "description": "a8a58340",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "open_weight": "68934a3e",
+    "tagline": "be714a84",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070",
+    "pricing_notes": "3bc520e7"
+  },
+  "last_updated": "2026-12-16"
+}
