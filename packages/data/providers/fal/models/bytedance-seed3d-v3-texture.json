@@ -1,0 +1,28 @@
+{
+  "id": "bytedance/seed3d/v3/texture",
+  "name": "Seed3D 3.0 Texture",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "ByteDance Seed3D 3.0 textures an existing 3D mesh from a reference image, with PBR maps up to 8K.",
+  "status": "active",
+  "release_date": "2026-12-16",
+  "model_type": "other",
+  "page_url": "https://fal.run/bytedance/seed3d/v3/texture",
+  "tagline": "ByteDance Seed3D 3.0 textures an existing 3D mesh from a reference image, with PBR maps up to 8K.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-16",
+  "_generated": {
+    "name": "28fbf42c",
+    "description": "92b3e59b",
+    "status": "379ac110",
+    "release_date": "bd509c56",
+    "model_type": "ddb0b7bc",
+    "page_url": "c852818b",
+    "tagline": "92b3e59b",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "bd509c56"
+  },
+  "last_updated": "2026-12-16"
+}

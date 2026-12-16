@@ -1,0 +1,30 @@
+{
+  "id": "juice/juice-1",
+  "name": "MagicPath: Juice 1",
+  "created_by": "juice",
+  "source": "official",
+  "description": "Juice 1 is a design model from MagicPath.",
+  "release_date": "2026-12-15",
+  "context_window": 32000,
+  "max_output_tokens": 28800,
+  "tagline": "Juice 1 is a design model from MagicPath.",
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 4,
+    "output": 22
+  },
+  "_generated": {
+    "name": "4a3ba9cf",
+    "description": "ffdcb1af",
+    "release_date": "c9809fea",
+    "context_window": "10e4d788",
+    "max_output_tokens": "cc83ee3e",
+    "tagline": "ffdcb1af",
+    "modalities": "6399757e",
+    "pricing": "bab7e13a"
+  },
+  "last_updated": "2026-12-16"
+}

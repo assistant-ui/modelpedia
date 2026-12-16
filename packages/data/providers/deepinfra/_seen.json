@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 215,
+  "date": "2026-12-16",
+  "count": 218,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -103,6 +103,7 @@
     "lightricks-ltx-alphagen",
     "lightricks-ltx-compositing",
     "lightricks-ltx-hdr",
+    "lightricks-ltx-layout-to-render",
     "lightricks-ltx-reframe",
     "lightricks-ltx-shot-edit",
     "lightricks-ltx-upscale",
@@ -134,6 +135,7 @@
     "nvidia-nemotron-3.5-rerank-8b-bf16",
     "nvidia-nvidia-nemotron-3-super-120b-a12b",
     "nvidia-nvidia-nemotron-3-ultra-550b-a55b",
+    "nvidia-nvidia-nemotron-3.5-decision-8b-nvfp4",
     "nvidia-nvidia-nemotron-3.5-lightning",
     "nvidia-nvidia-nemotron-3.5-super-vl",
     "nvidia-nvidia-nemotron-3.5-transcribe-30b-a4b",
@@ -203,6 +205,7 @@
     "thinkingmachines-inkling-2-mini",
     "thinkingmachines-inkling-2-small",
     "thinkingmachines-inkling-small",
+    "wan-ai-happywan",
     "wan-ai-wan2.2-t2v-a14b",
     "wan-ai-wan2.7-i2v",
     "wan-ai-wan2.7-image-edit",

@@ -16,7 +16,7 @@
     "fine_tuning": true
   },
   "tools": ["function_calling"],
-  "huggingface_downloads": 22407,
+  "huggingface_downloads": 22110,
   "last_modified": "2025-06-19",
   "_generated": {
     "name": "ff7cb910",
@@ -30,8 +30,8 @@
     "tagline": "0822e325",
     "capabilities": "5de6a2be",
     "tools": "f0c1dc7e",
-    "huggingface_downloads": "a5cd92b1",
+    "huggingface_downloads": "ac1c2b3a",
     "last_modified": "dc9b2bc0"
   },
-  "last_updated": "2026-12-15"
+  "last_updated": "2026-12-16"
 }

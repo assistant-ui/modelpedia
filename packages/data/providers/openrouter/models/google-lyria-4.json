@@ -1,0 +1,32 @@
+{
+  "id": "google/lyria-4",
+  "name": "Google: Lyria 4",
+  "created_by": "google",
+  "source": "official",
+  "description": "Full-length songs are priced at $0.10 per song.",
+  "release_date": "2026-12-15",
+  "context_window": 1048576,
+  "max_output_tokens": 65536,
+  "model_type": "tts",
+  "tagline": "Full-length songs are priced at $0.10 per song.",
+  "capabilities": {
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["text", "audio"]
+  },
+  "_generated": {
+    "name": "9bdfce0e",
+    "description": "65f38fb2",
+    "release_date": "c9809fea",
+    "context_window": "7d28a051",
+    "max_output_tokens": "297ce0b3",
+    "model_type": "4e16a2cf",
+    "tagline": "65f38fb2",
+    "capabilities": "dbb5b7fe",
+    "modalities": "cf05925d"
+  },
+  "last_updated": "2026-12-16"
+}

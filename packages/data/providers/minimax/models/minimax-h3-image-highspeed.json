@@ -1,0 +1,30 @@
+{
+  "id": "minimax-h3-image-highspeed",
+  "name": "MiniMax-H3-Image-Highspeed",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "description": "High-speed version of MiniMax-H3-Image supporting text-to-image and image editing with the same parameters and limits",
+  "status": "active",
+  "model_type": "image",
+  "tagline": "High-speed version of MiniMax-H3-Image supporting text-to-image and image editing with the same parameters and limits",
+  "capabilities": {
+    "streaming": false,
+    "tool_call": false
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "_generated": {
+    "name": "0f07bb60",
+    "family": "c85916f0",
+    "description": "3d72e24f",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "tagline": "3d72e24f",
+    "capabilities": "064e1c4e",
+    "modalities": "bbf9b8bb"
+  },
+  "last_updated": "2026-12-16"
+}

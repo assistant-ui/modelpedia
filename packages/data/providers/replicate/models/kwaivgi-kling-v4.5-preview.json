@@ -1,0 +1,23 @@
+{
+  "id": "kwaivgi/kling-v4.5-preview",
+  "name": "Kling V4.5 Preview",
+  "created_by": "kwaivgi",
+  "source": "official",
+  "status": "active",
+  "model_type": "video",
+  "page_url": "https://replicate.com/kwaivgi/kling-v4.5-preview",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "_generated": {
+    "name": "cfeb3c3f",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "page_url": "66878e4c",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070"
+  },
+  "last_updated": "2026-12-16"
+}

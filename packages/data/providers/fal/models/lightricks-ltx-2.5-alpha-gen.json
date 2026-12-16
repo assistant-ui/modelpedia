@@ -1,24 +1,24 @@
 {
   "id": "lightricks/ltx-2.5/alpha-gen",
-  "name": "LTX 2.5 Alpha Gen",
+  "name": "LTX 2.5 AlphaGen V2",
   "created_by": "lightricks",
   "source": "official",
-  "description": "LTX 2.5 Alpha Gen extracts frame-matched foreground mattes from existing video, preserving partial transparency in hair and soft edges.",
+  "description": "Extracts a foreground matte and a ProRes 4444 cutout with straight alpha from a video.",
   "status": "active",
   "release_date": "2026-11-10",
   "model_type": "other",
   "page_url": "https://fal.run/lightricks/ltx-2.5/alpha-gen",
   "tagline": "LTX 2.5 Alpha Gen extracts frame-matched foreground mattes from existing video, preserving partial transparency in hair and soft edges.",
-  "last_seen_at": "2026-11-10",
+  "last_seen_at": "2026-12-16",
   "_generated": {
-    "name": "1037a361",
-    "description": "f1eaad62",
+    "name": "6d1ba8d6",
+    "description": "a70b837e",
     "status": "379ac110",
     "release_date": "e365aa16",
     "model_type": "ddb0b7bc",
     "page_url": "4b2b75f5",
     "tagline": "f1eaad62",
-    "last_seen_at": "e365aa16"
+    "last_seen_at": "bd509c56"
   },
-  "last_updated": "2026-11-11"
+  "last_updated": "2026-12-16"
 }

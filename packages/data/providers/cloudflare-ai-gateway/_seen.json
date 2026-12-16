@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "count": 256,
+  "date": "2026-12-16",
+  "count": 257,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -128,6 +128,7 @@
     "klingai-kling-v3-motion-control",
     "klingai-kling-v3-omni",
     "klingai-kling-v4",
+    "klingai-kling-v4-5-preview",
     "klingai-kling-v4-flash",
     "klingai-kling-v4-image",
     "krea-krea-2-large",

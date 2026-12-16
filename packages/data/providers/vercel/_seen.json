@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 506,
+  "date": "2026-12-16",
+  "count": 509,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -186,6 +186,7 @@
     "google-gemini-4-neon",
     "google-gemini-4-neon-fast",
     "google-gemini-decision-1",
+    "google-gemini-decision-2",
     "google-gemini-embedding-001",
     "google-gemini-embedding-2",
     "google-gemini-nano-banana-2.1",
@@ -409,6 +410,8 @@
     "perplexity-sonar",
     "quiverai-arrow-2",
     "quiverai-arrow-2-telos",
+    "quiverai-arrow-2.5",
+    "quiverai-arrow-2.5-telos",
     "recraft-recraft-v2",
     "recraft-recraft-v3",
     "recraft-recraft-v4",

@@ -1,0 +1,31 @@
+{
+  "id": "scaledown/toolcall-fast:free",
+  "name": "ScaleDown: Toolcall Fast (free)",
+  "created_by": "scaledown",
+  "source": "official",
+  "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency.",
+  "release_date": "2026-12-15",
+  "context_window": 100000,
+  "max_output_tokens": 90000,
+  "tagline": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency.",
+  "capabilities": {
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "e2ce6dfb",
+    "description": "b889044a",
+    "release_date": "c9809fea",
+    "context_window": "14ee22ea",
+    "max_output_tokens": "e98ff526",
+    "tagline": "b889044a",
+    "capabilities": "ce9e2425",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-16"
+}
