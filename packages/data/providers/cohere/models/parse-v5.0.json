@@ -3,7 +3,7 @@
   "name": "parse-v5.0",
   "created_by": "cohere",
   "source": "official",
-  "description": "For document intelligence workloads that demand accurate, high-volume parsing",
+  "description": "Previous generation. Requests return a deprecation notice. Use parse-v5.1 instead.",
   "status": "active",
   "license": "proprietary",
   "page_url": "https://docs.cohere.com/docs/models#parse-v5.0",
@@ -15,7 +15,7 @@
   "open_weight": false,
   "_generated": {
     "name": "926679cc",
-    "description": "40d42ab2",
+    "description": "c5870b9d",
     "status": "379ac110",
     "license": "9186c466",
     "page_url": "4e43c727",
@@ -23,5 +23,5 @@
     "modalities": "68e53d93",
     "open_weight": "68934a3e"
   },
-  "last_updated": "2026-08-30"
+  "last_updated": "2026-12-17"
 }

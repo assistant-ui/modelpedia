@@ -1,0 +1,28 @@
+{
+  "id": "meta/muse-video-2/continue-video",
+  "name": "Muse Video 2 Continue Video",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Video 2 continues a video from its final frame using text instructions and optional image or audio references, returning a new 4–30-second clip with audio at 720p.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "model_type": "other",
+  "page_url": "https://fal.run/meta/muse-video-2/continue-video",
+  "tagline": "Muse Video 2 continues a video from its final frame using text instructions and optional image or audio references, returning a new 4–30-second clip with audio at 720p.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-16",
+  "_generated": {
+    "name": "4180d906",
+    "description": "5df7f6ea",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "model_type": "ddb0b7bc",
+    "page_url": "6d7f148b",
+    "tagline": "5df7f6ea",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "bd509c56"
+  },
+  "last_updated": "2026-12-17"
+}

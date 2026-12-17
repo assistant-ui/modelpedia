@@ -1,0 +1,14 @@
+{
+  "id": "quiverai/arrow-2-telos",
+  "name": "Arrow 2 Telos",
+  "created_by": "quiverai",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "34e1284a",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-17"
+}

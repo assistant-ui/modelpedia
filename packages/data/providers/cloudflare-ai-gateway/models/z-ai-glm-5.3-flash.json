@@ -1,0 +1,21 @@
+{
+  "id": "z-ai/glm-5.3-flash",
+  "name": "GLM-5.3 Flash",
+  "created_by": "z-ai",
+  "source": "official",
+  "family": "glm-5.3",
+  "status": "active",
+  "model_type": "chat",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "5af9771a",
+    "family": "9f217d9a",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-17"
+}

@@ -1,6 +1,6 @@
 {
   "id": "grok-voice-tts-1.0",
-  "name": "grok-voice-tts-1.0",
+  "name": "Grok Voice TTS 1.0",
   "created_by": "xai",
   "source": "official",
   "status": "active",
@@ -9,10 +9,10 @@
     "streaming": true
   },
   "_generated": {
-    "name": "b50d2910",
+    "name": "8e7f3847",
     "status": "379ac110",
     "model_type": "4e16a2cf",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-12"
+  "last_updated": "2026-12-17"
 }

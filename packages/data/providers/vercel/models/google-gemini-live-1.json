@@ -1,0 +1,28 @@
+{
+  "id": "google/gemini-live-1",
+  "name": "gemini-live-1",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemini-1",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.75,
+    "output": 4.5
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "d4fd3e9e",
+    "family": "fc829fe9",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "0b3f9064",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-17"
+}

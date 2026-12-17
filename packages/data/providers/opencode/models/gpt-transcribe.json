@@ -1,6 +1,6 @@
 {
   "id": "gpt-transcribe",
-  "name": "gpt-transcribe",
+  "name": "GPT-Transcribe",
   "created_by": "openai",
   "source": "official",
   "status": "active",
@@ -9,10 +9,10 @@
     "streaming": true
   },
   "_generated": {
-    "name": "256a852e",
+    "name": "f5b5018f",
     "status": "379ac110",
     "model_type": "5e12d29a",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-11-27"
+  "last_updated": "2026-12-17"
 }

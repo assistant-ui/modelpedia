@@ -1,6 +1,6 @@
 {
   "id": "deepseek-v4.1-flash",
-  "name": "DeepSeek V4.1 Flash",
+  "name": "DeepSeek V4.1 Flash 1214",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
@@ -19,7 +19,7 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "b19b4a5a",
+    "name": "be4d8bf1",
     "family": "4b81b92d",
     "status": "379ac110",
     "model_type": "d669f408",
@@ -27,5 +27,5 @@
     "pricing": "6b724554",
     "modalities": "68e53d93"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-17"
 }

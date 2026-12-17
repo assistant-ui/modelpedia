@@ -1,0 +1,14 @@
+{
+  "id": "quiverai/arrow-2",
+  "name": "Arrow 2",
+  "created_by": "quiverai",
+  "source": "official",
+  "status": "active",
+  "model_type": "image",
+  "_generated": {
+    "name": "df2deb0c",
+    "status": "379ac110",
+    "model_type": "db8857fe"
+  },
+  "last_updated": "2026-12-17"
+}

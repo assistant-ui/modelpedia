@@ -3,7 +3,7 @@
   "name": "HappyWan Prime Edit Video",
   "created_by": "alibaba",
   "source": "official",
-  "description": "HappyWan Prime edits an existing video using text instructions and optional image, video, and audio references.",
+  "description": "HappyWan Prime edits a video using text instructions and optional image, video, and audio references.",
   "status": "active",
   "release_date": "2026-12-07",
   "model_type": "other",
@@ -12,17 +12,17 @@
   "capabilities": {
     "vision": true
   },
-  "last_seen_at": "2026-12-10",
+  "last_seen_at": "2026-12-17",
   "_generated": {
     "name": "4c2c4ca4",
-    "description": "b7ba95f4",
+    "description": "8d05c498",
     "status": "379ac110",
     "release_date": "c043bc0c",
     "model_type": "ddb0b7bc",
     "page_url": "a81e8ef1",
     "tagline": "b7ba95f4",
     "capabilities": "d3117eb0",
-    "last_seen_at": "be9f3d9f"
+    "last_seen_at": "3738564a"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-17"
 }

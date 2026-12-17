@@ -1,6 +1,6 @@
 {
   "id": "voxtral-mini-transcribe-3",
-  "name": "voxtral-mini-transcribe-3",
+  "name": "Voxtral Mini Transcribe 3",
   "created_by": "unknown",
   "source": "official",
   "family": "voxtral",
@@ -10,11 +10,11 @@
     "streaming": true
   },
   "_generated": {
-    "name": "9f8c668f",
+    "name": "3e5b8ee4",
     "family": "88a5dabd",
     "status": "379ac110",
     "model_type": "9f84c007",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-17"
 }

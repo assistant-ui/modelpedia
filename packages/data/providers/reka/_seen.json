@@ -1,9 +1,10 @@
 {
-  "date": "2026-12-11",
-  "count": 11,
+  "date": "2026-12-17",
+  "count": 12,
   "ids": [
     "deepseek41-flash",
     "deepseek41-flash-20261017",
+    "deepseek41-flash-20261214",
     "ergo",
     "glm5.3",
     "glm5.3-flash",

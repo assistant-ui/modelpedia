@@ -1,6 +1,6 @@
 {
   "id": "whisper-large-v3-turbo",
-  "name": "whisper-large-v3-turbo",
+  "name": "Whisper Large v3 Turbo",
   "created_by": "unknown",
   "source": "official",
   "family": "whisper",
@@ -10,11 +10,11 @@
     "streaming": true
   },
   "_generated": {
-    "name": "ae9d9d9e",
+    "name": "b55da6f7",
     "family": "7fbc43e3",
     "status": "379ac110",
     "model_type": "5e12d29a",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-17"
 }

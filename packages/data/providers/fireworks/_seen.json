@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 357,
+  "date": "2026-12-17",
+  "count": 358,
   "ids": [
     "cogito-cogito-671b-v2-p1",
     "deepseek-ai-deepseek-v3p1-terminus",
@@ -169,6 +169,7 @@
     "fireworks-minimax-m2p7",
     "fireworks-minimax-m3",
     "fireworks-minimax-m3p1-flash",
+    "fireworks-minimax-m4",
     "fireworks-ministral-3-14b-instruct",
     "fireworks-ministral-3-14b-instruct-2512",
     "fireworks-ministral-3-3b-instruct",

@@ -1,0 +1,27 @@
+{
+  "id": "parse-v5.1",
+  "name": "parse-v5.1",
+  "created_by": "cohere",
+  "source": "official",
+  "description": "For document intelligence workloads that demand accurate, high-volume parsing. Supports 80 languages.",
+  "status": "active",
+  "license": "proprietary",
+  "page_url": "https://docs.cohere.com/docs/models#parse-v5.1",
+  "tagline": "For document intelligence workloads that demand accurate, high-volume parsing.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "open_weight": false,
+  "_generated": {
+    "name": "975fe090",
+    "description": "6e0a8a14",
+    "status": "379ac110",
+    "license": "9186c466",
+    "page_url": "fb746a51",
+    "tagline": "a5329616",
+    "modalities": "68e53d93",
+    "open_weight": "68934a3e"
+  },
+  "last_updated": "2026-12-17"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "meta/muse-video-2/text-to-video",
+  "name": "Muse Video 2 Text to Video",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Video 2 generates videos with audio from text descriptions of scenes, actions, camera movements, and dialogue, with configurable durations from 4 to 30 seconds.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "model_type": "video",
+  "page_url": "https://fal.run/meta/muse-video-2/text-to-video",
+  "tagline": "Muse Video 2 generates videos with audio from text descriptions of scenes, actions, camera movements, and dialogue, with configurable durations from 4 to 30 seconds.",
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-16",
+  "_generated": {
+    "name": "385983a8",
+    "description": "1b8f5897",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "model_type": "4d1b75ca",
+    "page_url": "86e864fd",
+    "tagline": "1b8f5897",
+    "modalities": "135102b7",
+    "endpoints": "7a78c070",
+    "last_seen_at": "bd509c56"
+  },
+  "last_updated": "2026-12-17"
+}

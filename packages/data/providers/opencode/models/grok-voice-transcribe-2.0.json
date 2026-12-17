@@ -1,6 +1,6 @@
 {
   "id": "grok-voice-transcribe-2.0",
-  "name": "grok-voice-transcribe-2.0",
+  "name": "Grok Voice Transcribe 2.0",
   "created_by": "xai",
   "source": "official",
   "status": "active",
@@ -9,10 +9,10 @@
     "streaming": true
   },
   "_generated": {
-    "name": "af5b16c2",
+    "name": "c5504f57",
     "status": "379ac110",
     "model_type": "5e12d29a",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-11-27"
+  "last_updated": "2026-12-17"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "muse-image-2.0",
+  "name": "muse-image-2.0",
+  "created_by": "meta",
+  "source": "official",
+  "status": "active",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "68a874da",
+    "status": "379ac110",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-17"
+}

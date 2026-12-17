@@ -1,0 +1,33 @@
+{
+  "id": "PrunaAI/p-image-2",
+  "name": "p-image-2",
+  "created_by": "prunaai",
+  "source": "official",
+  "description": "P-Image-2 by Pruna generates images from text and edits or combines up to 10 reference images, with style transfer, pixel-exact precise and masked edits, transparent backgrounds and output up to 8 MP.",
+  "status": "active",
+  "model_type": "image",
+  "open_weight": false,
+  "tagline": "P-Image-2 by Pruna generates images from text and edits or combines up to 10 reference images, with style transfer, pixel-exact precise and masked edits, transparent backgrounds and output up to 8 MP.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "pricing_notes": ["$0.0080 per image unit (0x0 default)"],
+  "_generated": {
+    "name": "50a36fa1",
+    "description": "6a894b28",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "open_weight": "68934a3e",
+    "tagline": "6a894b28",
+    "capabilities": "0fa77dc6",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc",
+    "pricing_notes": "cd7d267e"
+  },
+  "last_updated": "2026-12-17"
+}

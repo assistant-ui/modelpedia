@@ -3,14 +3,14 @@
   "name": "Real Esrgan",
   "created_by": "nightmareai",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "other",
   "page_url": "https://replicate.com/nightmareai/real-esrgan",
   "_generated": {
     "name": "65da45f9",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "ddb0b7bc",
     "page_url": "de9d50e5"
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-17"
 }

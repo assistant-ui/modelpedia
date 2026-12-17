@@ -1,6 +1,6 @@
 {
   "id": "kokoro-82m",
-  "name": "kokoro-82m",
+  "name": "Kokoro 82M",
   "created_by": "unknown",
   "source": "official",
   "status": "active",
@@ -8,9 +8,9 @@
     "streaming": true
   },
   "_generated": {
-    "name": "e512fb1e",
+    "name": "12d79e46",
     "status": "379ac110",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-17"
 }

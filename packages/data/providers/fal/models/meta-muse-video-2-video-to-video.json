@@ -1,0 +1,28 @@
+{
+  "id": "meta/muse-video-2/video-to-video",
+  "name": "Muse Video 2 Video to Video",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Video 2 transforms videos through text instructions for restyling, subject changes, visual or sound effects, camera movement, and motion, with optional image and audio references.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "model_type": "other",
+  "page_url": "https://fal.run/meta/muse-video-2/video-to-video",
+  "tagline": "Muse Video 2 transforms videos through text instructions for restyling, subject changes, visual or sound effects, camera movement, and motion, with optional image and audio references.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-16",
+  "_generated": {
+    "name": "75e591db",
+    "description": "7b7ae88d",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "model_type": "ddb0b7bc",
+    "page_url": "a7cb6e4a",
+    "tagline": "7b7ae88d",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "bd509c56"
+  },
+  "last_updated": "2026-12-17"
+}

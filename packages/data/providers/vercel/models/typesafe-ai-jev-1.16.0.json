@@ -1,0 +1,22 @@
+{
+  "id": "typesafe-ai/jev-1.16.0",
+  "name": "jev-1.16.0",
+  "created_by": "typesafe-ai",
+  "source": "official",
+  "context_window": 32000,
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0.02,
+    "output": 0
+  },
+  "_generated": {
+    "name": "b89a53f7",
+    "context_window": "10e4d788",
+    "capabilities": "8a3b232e",
+    "pricing": "8d85a56c"
+  },
+  "last_updated": "2026-12-17"
+}

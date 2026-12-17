@@ -1,0 +1,35 @@
+{
+  "id": "meta/muse-video-2/image-to-video",
+  "name": "Muse Video 2 Image to Video",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Video 2 animates an input image using text instructions for motion, camera movement, and dialogue, generating 4–30-second videos with audio at 720p.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "model_type": "video",
+  "page_url": "https://fal.run/meta/muse-video-2/image-to-video",
+  "tagline": "Muse Video 2 animates an input image using text instructions for motion, camera movement, and dialogue, generating 4–30-second videos with audio at 720p.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-16",
+  "_generated": {
+    "name": "09f36d01",
+    "description": "177e21de",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "model_type": "4d1b75ca",
+    "page_url": "d26bf513",
+    "tagline": "177e21de",
+    "capabilities": "d3117eb0",
+    "modalities": "8ff0f40b",
+    "endpoints": "7a78c070",
+    "last_seen_at": "bd509c56"
+  },
+  "last_updated": "2026-12-17"
+}
