@@ -4,7 +4,7 @@
   "created_by": "minimax",
   "source": "official",
   "family": "minimax",
-  "description": "Fast generation variant supporting text-to-video, image-to-video, first-and-last-frame, and reference-to-video. Supports 480P / 768P output and 5–15s duration",
+  "description": "Fast generation variant supporting text-to-video, image-to-video, first-and-last-frame, and reference-to-video. Supports 480P / 768P / 1080P output and 5–15s duration",
   "status": "active",
   "model_type": "video",
   "tagline": "High-speed video model post-trained on MiniMax H3, optimized for high-speed generation.",
@@ -23,7 +23,7 @@
   "_generated": {
     "name": "656bd93f",
     "family": "c85916f0",
-    "description": "7481fc03",
+    "description": "10008d0a",
     "status": "379ac110",
     "model_type": "4d1b75ca",
     "tagline": "3a3d305c",
@@ -31,5 +31,5 @@
     "modalities": "0529c56f",
     "pricing": "4ca5d833"
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-17"
 }

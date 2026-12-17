@@ -1,6 +1,6 @@
 {
   "id": "deepseek-v4.1-flash-ultra-fast",
-  "name": "DeepSeek V4.1 Flash Ultra Fast",
+  "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
@@ -19,7 +19,7 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "ecdd4443",
+    "name": "2c72e8da",
     "family": "4b81b92d",
     "status": "379ac110",
     "model_type": "d669f408",
@@ -27,5 +27,5 @@
     "pricing": "758622bd",
     "modalities": "68e53d93"
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-17"
 }

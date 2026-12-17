@@ -1,6 +1,6 @@
 {
   "id": "lightricks/ltx-2.5/text-to-video/pro",
-  "name": "Ltx 2.5 Text to Video Fast",
+  "name": "Ltx 2.5 Text to Video Pro",
   "created_by": "lightricks",
   "source": "official",
   "description": "LTX-2.5 is Lightricks' open-source audio-video model.",
@@ -14,9 +14,9 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-08-14",
+  "last_seen_at": "2026-12-16",
   "_generated": {
-    "name": "da7ecbb3",
+    "name": "1d8156e7",
     "description": "07243452",
     "status": "379ac110",
     "release_date": "c2572fd1",
@@ -25,7 +25,7 @@
     "tagline": "07243452",
     "modalities": "135102b7",
     "endpoints": "7a78c070",
-    "last_seen_at": "16d713cd"
+    "last_seen_at": "bd509c56"
   },
-  "last_updated": "2026-08-16"
+  "last_updated": "2026-12-17"
 }

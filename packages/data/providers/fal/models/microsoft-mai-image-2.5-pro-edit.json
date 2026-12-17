@@ -4,7 +4,7 @@
   "created_by": "microsoft",
   "source": "official",
   "description": "Apply precise, controllable edits to a reference image while preserving composition, typography, identity, and fine visual detail.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-07-28",
   "model_type": "image",
   "page_url": "https://fal.run/microsoft/mai-image-2.5-pro/edit",
@@ -21,7 +21,7 @@
   "_generated": {
     "name": "070e9f7c",
     "description": "083e3cdf",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "b4e99da9",
     "model_type": "db8857fe",
     "page_url": "492e5c5d",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "539967f1"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-17"
 }

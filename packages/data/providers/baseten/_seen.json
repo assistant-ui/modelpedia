@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "count": 67,
+  "date": "2026-12-17",
+  "count": 68,
   "ids": [
     "deepseek-prover-v2-671b",
     "deepseek-r1",
@@ -10,6 +10,7 @@
     "deepseek-v41-flash-1017",
     "deepseek-v41-flash-1017-fast",
     "deepseek-v41-flash-1214",
+    "deepseek-v41-flash-1214-fast",
     "deepseek-v41-flash-fast",
     "gemma-2-26b-a4b-it",
     "gemma-4-26b-a4b-it",

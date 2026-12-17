@@ -1,6 +1,6 @@
 {
   "id": "voxtral-tts-3",
-  "name": "voxtral-tts-3",
+  "name": "Voxtral TTS 3",
   "created_by": "unknown",
   "source": "official",
   "family": "voxtral",
@@ -10,11 +10,11 @@
     "streaming": true
   },
   "_generated": {
-    "name": "47ca1016",
+    "name": "7c404fd1",
     "family": "88a5dabd",
     "status": "379ac110",
     "model_type": "4e16a2cf",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-17"
 }

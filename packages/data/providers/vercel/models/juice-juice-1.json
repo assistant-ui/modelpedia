@@ -1,0 +1,30 @@
+{
+  "id": "juice/juice-1",
+  "name": "juice-1",
+  "created_by": "juice",
+  "source": "official",
+  "context_window": 32000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "pricing": {
+    "input": 4,
+    "output": 22
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "539c5db5",
+    "context_window": "10e4d788",
+    "model_type": "d669f408",
+    "capabilities": "8d009641",
+    "pricing": "bab7e13a",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-17"
+}

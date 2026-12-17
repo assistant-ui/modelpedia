@@ -1,6 +1,6 @@
 {
   "id": "sonic-3",
-  "name": "sonic-3",
+  "name": "Sonic 3",
   "created_by": "unknown",
   "source": "official",
   "status": "active",
@@ -8,9 +8,9 @@
     "streaming": true
   },
   "_generated": {
-    "name": "dc5a7ff2",
+    "name": "43a81f2c",
     "status": "379ac110",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-17"
 }

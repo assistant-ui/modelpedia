@@ -4,7 +4,7 @@
   "created_by": "microsoft",
   "source": "official",
   "description": "MAI-Image-2.5 is Microsoft's photorealistic image generation and editing model that turns text prompts or uploaded images into high-quality, design-ready visuals with fine-grained, pixel-level control",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-06-02",
   "model_type": "image",
   "page_url": "https://fal.run/microsoft/mai-image-2.5",
@@ -21,7 +21,7 @@
   "_generated": {
     "name": "14f5be92",
     "description": "dddddb59",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "61fd683f",
     "model_type": "db8857fe",
     "page_url": "5ac5b334",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "d322d85c"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-17"
 }

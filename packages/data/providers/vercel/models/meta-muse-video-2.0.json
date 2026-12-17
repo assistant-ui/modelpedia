@@ -1,0 +1,20 @@
+{
+  "id": "meta/muse-video-2.0",
+  "name": "muse-video-2.0",
+  "created_by": "meta",
+  "source": "official",
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0
+  },
+  "_generated": {
+    "name": "ec6674ec",
+    "capabilities": "8a3b232e",
+    "pricing": "9a7a9781"
+  },
+  "last_updated": "2026-12-17"
+}

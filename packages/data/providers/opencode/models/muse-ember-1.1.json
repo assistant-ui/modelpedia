@@ -1,0 +1,16 @@
+{
+  "id": "muse-ember-1.1",
+  "name": "muse-ember-1.1",
+  "created_by": "meta",
+  "source": "official",
+  "status": "active",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "e4a4d0b9",
+    "status": "379ac110",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-17"
+}

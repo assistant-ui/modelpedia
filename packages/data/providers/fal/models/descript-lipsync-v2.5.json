@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/descript/lipsync/v2.5",
   "tagline": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
-  "last_seen_at": "2026-12-15",
+  "last_seen_at": "2026-12-16",
   "_generated": {
     "name": "3b1a3cf9",
     "description": "1f1e627b",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "50f89180",
     "tagline": "1f1e627b",
-    "last_seen_at": "c9809fea"
+    "last_seen_at": "bd509c56"
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-17"
 }

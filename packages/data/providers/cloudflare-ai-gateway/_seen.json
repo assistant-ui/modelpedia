@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "count": 257,
+  "date": "2026-12-17",
+  "count": 260,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -222,6 +222,8 @@
     "pruna-p-video-avatar",
     "pruna-p-video-replace",
     "pruna-z-image-turbo",
+    "quiverai-arrow-2",
+    "quiverai-arrow-2-telos",
     "recraft-ai-recraft-20b-svg",
     "recraft-ai-recraft-creative-upscale",
     "recraft-ai-recraft-crisp-upscale",
@@ -258,6 +260,7 @@
     "vidu-q3-pro",
     "vidu-q3-turbo",
     "xiaomi-mimo-v2.6-pro",
-    "z-ai-glm-5.3"
+    "z-ai-glm-5.3",
+    "z-ai-glm-5.3-flash"
   ]
 }

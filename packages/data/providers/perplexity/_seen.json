@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "count": 42,
+  "date": "2026-12-17",
+  "count": 43,
   "ids": [
     "anthropic-claude-fable-5-2",
     "anthropic-claude-haiku-5-5",
@@ -27,6 +27,7 @@
     "perplexity-deepseek-v4-pro-0813",
     "perplexity-glm-5.3",
     "perplexity-glm-5.3-flash",
+    "perplexity-hydra-1-flash",
     "perplexity-kimi-k3",
     "perplexity-nemotron-3.5-super-120b-a12b",
     "perplexity-sonar",

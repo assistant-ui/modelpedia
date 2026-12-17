@@ -1,0 +1,33 @@
+{
+  "id": "fireworks/minimax-m4",
+  "name": "minimax-m4",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "context_window": 1040000,
+  "page_url": "https://fireworks.ai/models/fireworks/minimax-m4",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.8,
+    "output": 3.1,
+    "cached_input": 0.05
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "1a5cb2bd",
+    "family": "c85916f0",
+    "context_window": "1bf8ad8b",
+    "page_url": "f7dd9a19",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "d594aad3",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-17"
+}

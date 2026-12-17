@@ -3,7 +3,7 @@
   "name": "HappyWan Prime Text to Video",
   "created_by": "alibaba",
   "source": "official",
-  "description": "HappyWan Prime generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
+  "description": "HappyWan Prime generates video from a text prompt with optional audio and adjustable duration and aspect ratio.",
   "status": "active",
   "release_date": "2026-12-07",
   "model_type": "video",
@@ -14,10 +14,10 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-12-10",
+  "last_seen_at": "2026-12-17",
   "_generated": {
     "name": "1d3624c1",
-    "description": "5f5f25cb",
+    "description": "6cfdc745",
     "status": "379ac110",
     "release_date": "c043bc0c",
     "model_type": "4d1b75ca",
@@ -25,7 +25,7 @@
     "tagline": "5f5f25cb",
     "modalities": "135102b7",
     "endpoints": "7a78c070",
-    "last_seen_at": "be9f3d9f"
+    "last_seen_at": "3738564a"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-17"
 }

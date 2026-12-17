@@ -1,0 +1,36 @@
+{
+  "id": "nemotron-3.5-decision",
+  "name": "nemotron-3.5-decision",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA&#39;s open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/nemotron-3.5-decision",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "NVIDIA&#39;s open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "0e9dc69c",
+    "description": "a25445a9",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "f4f0e592",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "a25445a9",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-17"
+}

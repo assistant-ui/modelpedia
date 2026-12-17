@@ -1,0 +1,24 @@
+{
+  "id": "perplexity/hydra-1-flash",
+  "name": "Hydra 1 Flash",
+  "created_by": "perplexity",
+  "source": "official",
+  "license": "proprietary",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.03
+  },
+  "open_weight": false,
+  "_generated": {
+    "name": "aebdb68e",
+    "license": "9186c466",
+    "capabilities": "0fa77dc6",
+    "pricing": "bd8fa987",
+    "open_weight": "68934a3e"
+  },
+  "last_updated": "2026-12-17"
+}

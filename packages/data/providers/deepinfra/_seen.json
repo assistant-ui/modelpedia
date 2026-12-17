@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "count": 218,
+  "date": "2026-12-17",
+  "count": 219,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -151,6 +151,7 @@
     "pixverse-pixverse-t2v",
     "pixverse-pixverse-t2v-hd",
     "prunaai-p-image",
+    "prunaai-p-image-2",
     "prunaai-p-image-edit",
     "prunaai-p-video",
     "prunaai-p-video-avatar",

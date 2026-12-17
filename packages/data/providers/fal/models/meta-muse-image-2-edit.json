@@ -1,0 +1,35 @@
+{
+  "id": "meta/muse-image-2/edit",
+  "name": "Muse Image 2 Edit ",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Image 2 edits images through text instructions and combines elements from up to ten reference images, supporting changes to subjects, settings, lighting, and composition.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "model_type": "image",
+  "page_url": "https://fal.run/meta/muse-image-2/edit",
+  "tagline": "Muse Image 2 edits images through text instructions and combines elements from up to ten reference images, supporting changes to subjects, settings, lighting, and composition.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-16",
+  "_generated": {
+    "name": "13257e5f",
+    "description": "c9ff4a4c",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "model_type": "db8857fe",
+    "page_url": "754d2506",
+    "tagline": "c9ff4a4c",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "bd509c56"
+  },
+  "last_updated": "2026-12-17"
+}

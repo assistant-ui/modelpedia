@@ -1,6 +1,6 @@
 {
   "id": "gemini-3.8-flash-lite-tts",
-  "name": "gemini-3.8-flash-lite-tts",
+  "name": "Gemini 3.8 Flash Lite TTS",
   "created_by": "google",
   "source": "official",
   "family": "gemini-3.8",
@@ -10,11 +10,11 @@
     "streaming": true
   },
   "_generated": {
-    "name": "72843016",
+    "name": "bce8f626",
     "family": "d937426a",
     "status": "379ac110",
     "model_type": "4e16a2cf",
     "capabilities": "0fa77dc6"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-17"
 }

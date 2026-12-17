@@ -13,8 +13,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 4,
-    "output": 22
+    "input": 3.2,
+    "output": 17.6
   },
   "_generated": {
     "name": "4a3ba9cf",
@@ -24,7 +24,7 @@
     "max_output_tokens": "cc83ee3e",
     "tagline": "ffdcb1af",
     "modalities": "6399757e",
-    "pricing": "bab7e13a"
+    "pricing": "f45a70be"
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-17"
 }

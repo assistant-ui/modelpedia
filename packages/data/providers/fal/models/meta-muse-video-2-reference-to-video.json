@@ -1,0 +1,35 @@
+{
+  "id": "meta/muse-video-2/reference-to-video",
+  "name": "Muse Video 2 Reference to Video",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Video 2 generates videos with audio, guided by text, reference images of characters, products, or locations, and optional voice or music references.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "model_type": "video",
+  "page_url": "https://fal.run/meta/muse-video-2/reference-to-video",
+  "tagline": "Muse Video 2 generates videos with audio, guided by text, reference images of characters, products, or locations, and optional voice or music references.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "audio"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-17",
+  "_generated": {
+    "name": "55789a97",
+    "description": "69997273",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "model_type": "4d1b75ca",
+    "page_url": "0cba1d8a",
+    "tagline": "69997273",
+    "capabilities": "d3117eb0",
+    "modalities": "8ff0f40b",
+    "endpoints": "7a78c070",
+    "last_seen_at": "3738564a"
+  },
+  "last_updated": "2026-12-17"
+}
