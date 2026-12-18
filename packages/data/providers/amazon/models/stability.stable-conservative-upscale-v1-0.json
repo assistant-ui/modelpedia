@@ -3,20 +3,20 @@
   "name": "Stable Image Conservative Upscale",
   "created_by": "stability",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "image",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
-    "output": ["image"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "eac02b0f",
     "model_type": "db8857fe",
     "capabilities": "d3117eb0",
-    "modalities": "dc86bff4",
+    "modalities": "68e53d93",
     "release_date": "fc4e65a1",
     "page_url": "965bb771"
   },

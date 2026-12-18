@@ -3,21 +3,21 @@
   "name": "Kimi K2.5",
   "created_by": "moonshot",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "52aa7dab",
     "model_type": "d669f408",
     "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "modalities": "68e53d93",
     "family": "9126e350",
     "release_date": "a6a6b128",
     "context_window": "2fd324cb",

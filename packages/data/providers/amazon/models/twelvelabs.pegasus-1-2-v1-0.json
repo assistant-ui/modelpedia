@@ -3,20 +3,20 @@
   "name": "Pegasus v1.2",
   "created_by": "twelvelabs",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "video",
   "capabilities": {
     "streaming": true
   },
   "modalities": {
-    "input": ["text", "video"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "e0d6698b",
     "model_type": "4d1b75ca",
     "capabilities": "0fa77dc6",
-    "modalities": "901ff664",
+    "modalities": "68e53d93",
     "release_date": "9b4997f8",
     "page_url": "ccdfd399"
   },

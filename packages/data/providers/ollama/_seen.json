@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "count": 39,
   "ids": [
     "beam",
@@ -8,7 +8,7 @@
     "clef-2",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
-    "embeddinggemma-2",
+    "embeddinggemma-biomed",
     "ergo",
     "flint-1.1",
     "gemma4",
@@ -32,12 +32,12 @@
     "minimax-m3.1-flash",
     "mistral-large-4",
     "molmo3",
+    "molmoweb2",
     "muse-spark-open",
     "nemotron-3-super",
     "nemotron-3-ultra",
     "nemotron-3.5-decision",
     "nemotron-3.5-lightning",
-    "ornith-1.5",
     "qwen3.8",
     "qwen4",
     "ripple-preview"

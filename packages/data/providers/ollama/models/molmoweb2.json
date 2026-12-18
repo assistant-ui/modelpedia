@@ -1,0 +1,35 @@
+{
+  "id": "molmoweb2",
+  "name": "molmoweb2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Ai2&#39;s open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.",
+  "context_window": 262144,
+  "license": "apache-2.0",
+  "parameters": 4,
+  "page_url": "https://ollama.com/library/molmoweb2",
+  "open_weight": true,
+  "tagline": "Ai2&#39;s open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "992270d0",
+    "description": "a1f35a12",
+    "context_window": "4a1d32eb",
+    "license": "60245731",
+    "parameters": "a87ff679",
+    "page_url": "a1ce54f0",
+    "open_weight": "b326b506",
+    "tagline": "a1f35a12",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-18"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mistralai/mistral-5-flash",
+  "name": "Mistral: Mistral 5 Flash",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads.",
+  "release_date": "2026-12-17",
+  "context_window": 1048576,
+  "max_output_tokens": 262144,
+  "model_type": "chat",
+  "tagline": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.084,
+    "output": 0.24,
+    "cached_input": 0.01
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "bc3e128c",
+    "description": "cbe68c25",
+    "release_date": "3738564a",
+    "context_window": "7d28a051",
+    "max_output_tokens": "4a1d32eb",
+    "model_type": "d669f408",
+    "tagline": "cbe68c25",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "a1d625d1",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-18"
+}

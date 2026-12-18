@@ -1,0 +1,28 @@
+{
+  "id": "meshy/t3-preview/image-to-3d",
+  "name": "Meshy T3 Preview Image to 3D",
+  "created_by": "meshy",
+  "source": "official",
+  "description": "Meshy T3 Preview turns a single image into a 3D mesh with mostly four-sided faces by default.",
+  "status": "active",
+  "release_date": "2026-12-17",
+  "model_type": "other",
+  "page_url": "https://fal.run/meshy/t3-preview/image-to-3d",
+  "tagline": "Meshy T3 Preview turns a single image into a 3D mesh with mostly four-sided faces by default.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-17",
+  "_generated": {
+    "name": "fc0baac1",
+    "description": "0842f4da",
+    "status": "379ac110",
+    "release_date": "3738564a",
+    "model_type": "ddb0b7bc",
+    "page_url": "bbd2f357",
+    "tagline": "0842f4da",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "3738564a"
+  },
+  "last_updated": "2026-12-18"
+}

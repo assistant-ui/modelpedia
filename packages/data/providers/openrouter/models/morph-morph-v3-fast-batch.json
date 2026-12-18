@@ -24,7 +24,9 @@
     "max_output_tokens": "4f4b5b9a",
     "tagline": "b85fd907",
     "modalities": "68e53d93",
-    "pricing": "4a5e7d07"
+    "pricing": "4a5e7d07",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-08"
+  "last_updated": "2026-12-18",
+  "status": "deprecated"
 }

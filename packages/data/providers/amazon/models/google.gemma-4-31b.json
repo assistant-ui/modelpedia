@@ -12,7 +12,7 @@
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text", "video"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
@@ -22,7 +22,7 @@
     "model_type": "d669f408",
     "page_url": "98bae645",
     "capabilities": "8a3b232e",
-    "modalities": "1e916c3b"
+    "modalities": "68e53d93"
   },
-  "last_updated": "2026-08-30"
+  "last_updated": "2026-12-18"
 }

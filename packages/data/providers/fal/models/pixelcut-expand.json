@@ -1,0 +1,35 @@
+{
+  "id": "pixelcut/expand",
+  "name": "Pixelcut Expand",
+  "created_by": "pixelcut",
+  "source": "official",
+  "description": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective.",
+  "status": "active",
+  "release_date": "2026-12-17",
+  "model_type": "image",
+  "page_url": "https://fal.run/pixelcut/expand",
+  "tagline": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-17",
+  "_generated": {
+    "name": "4b0b86c8",
+    "description": "b24e3642",
+    "status": "379ac110",
+    "release_date": "3738564a",
+    "model_type": "db8857fe",
+    "page_url": "ad181160",
+    "tagline": "b24e3642",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "3738564a"
+  },
+  "last_updated": "2026-12-18"
+}

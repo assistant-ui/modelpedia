@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "count": 219,
+  "date": "2026-12-18",
+  "count": 218,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -205,7 +205,6 @@
     "thenlper-gte-large",
     "thinkingmachines-inkling-2-mini",
     "thinkingmachines-inkling-2-small",
-    "thinkingmachines-inkling-small",
     "wan-ai-happywan",
     "wan-ai-wan2.2-t2v-a14b",
     "wan-ai-wan2.7-i2v",

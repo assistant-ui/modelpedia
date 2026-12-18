@@ -15,7 +15,7 @@
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text", "video"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
@@ -27,7 +27,7 @@
     "reasoning_tokens": "b326b506",
     "page_url": "339d34a9",
     "capabilities": "38c6412e",
-    "modalities": "1e916c3b"
+    "modalities": "68e53d93"
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-18"
 }

@@ -3,21 +3,21 @@
   "name": "Nova Lite",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-10-09",
+  "last_updated": "2026-12-18",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text", "video"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "55ac635f",
     "model_type": "d669f408",
     "capabilities": "8a3b232e",
-    "modalities": "1e916c3b",
+    "modalities": "68e53d93",
     "release_date": "261bf75d",
     "context_window": "1ded704c",
     "max_output_tokens": "b7a78274",

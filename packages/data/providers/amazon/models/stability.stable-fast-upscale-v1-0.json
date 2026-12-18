@@ -3,20 +3,20 @@
   "name": "Stable Image Fast Upscale",
   "created_by": "stability",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "image",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
-    "output": ["image"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "3937fa70",
     "model_type": "db8857fe",
     "capabilities": "d3117eb0",
-    "modalities": "dc86bff4",
+    "modalities": "68e53d93",
     "release_date": "2da0d696",
     "page_url": "e883df8b"
   },

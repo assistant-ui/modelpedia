@@ -3,20 +3,20 @@
   "name": "Stable Diffusion 3.5 Large",
   "created_by": "stability",
   "source": "official",
-  "last_updated": "2026-10-08",
+  "last_updated": "2026-12-18",
   "model_type": "image",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
-    "output": ["image"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "741f0034",
     "model_type": "db8857fe",
     "capabilities": "d3117eb0",
-    "modalities": "dc86bff4",
+    "modalities": "68e53d93",
     "status": "2e2f74dc",
     "page_url": "96b33f71"
   },

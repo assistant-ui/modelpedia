@@ -3,16 +3,16 @@
   "name": "Ray2",
   "created_by": "luma",
   "source": "official",
-  "last_updated": "2026-10-05",
+  "last_updated": "2026-12-18",
   "model_type": "video",
   "modalities": {
-    "input": ["image", "text"],
-    "output": ["video"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "06efcb7f",
     "model_type": "4d1b75ca",
-    "modalities": "43c560c1",
+    "modalities": "68e53d93",
     "status": "2e2f74dc",
     "release_date": "95a78e49",
     "page_url": "d06bc22f",

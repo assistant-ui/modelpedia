@@ -4,7 +4,7 @@
   "created_by": "krea",
   "source": "official",
   "description": "Edits an input image in a realtime session using text prompts, with seed control.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-10-14",
   "model_type": "image",
   "page_url": "https://fal.run/krea/v3/realtime",
@@ -21,7 +21,7 @@
   "_generated": {
     "name": "5cc5182e",
     "description": "81717160",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "b735ec37",
     "model_type": "db8857fe",
     "page_url": "3ab2e984",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "d322d85c"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-18"
 }
