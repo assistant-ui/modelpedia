@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-18",
   "count": 24,
   "ids": [
     "s-deepseek-v4-1-flash-1017",
     "s-deepseek-v4-1-flash-1214",
-    "s-deepseek-v4-pro",
     "s-elorian-glimpse",
     "s-gemma-4-31b",
     "s-glm-5-3",
     "s-glm-5-3-flash",
     "s-gpt-image-2",
+    "s-inkling",
     "s-inkling-2-small",
     "s-kimi-k3-1-pro",
     "s-minimax-h3",

@@ -1,0 +1,42 @@
+{
+  "id": "mistralai/mistral-5-nano",
+  "name": "Mistral: Mistral 5 Nano",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios.",
+  "release_date": "2026-12-17",
+  "context_window": 1048576,
+  "max_output_tokens": 262144,
+  "model_type": "chat",
+  "tagline": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.042,
+    "output": 0.12,
+    "cached_input": 0.005
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "c666c85e",
+    "description": "b76b6b55",
+    "release_date": "3738564a",
+    "context_window": "7d28a051",
+    "max_output_tokens": "4a1d32eb",
+    "model_type": "d669f408",
+    "tagline": "b76b6b55",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "c1bc78ef",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-18"
+}

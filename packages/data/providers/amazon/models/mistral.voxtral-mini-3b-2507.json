@@ -3,21 +3,21 @@
   "name": "Voxtral Mini 3B 2507",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "audio",
   "alias": "mistral.voxtral-mini-3b",
   "capabilities": {
     "streaming": true
   },
   "modalities": {
-    "input": ["audio", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "a4397e72",
     "model_type": "9f84c007",
     "capabilities": "0fa77dc6",
-    "modalities": "7cee5e0e",
+    "modalities": "68e53d93",
     "parameters": "eccbc87e",
     "release_date": "bfdca3f9",
     "context_window": "10e4d788",

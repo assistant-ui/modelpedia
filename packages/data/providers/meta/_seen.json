@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "count": 54,
+  "date": "2026-12-18",
+  "count": 55,
   "ids": [
     "codellama-13b-instruct-hf",
     "codellama-34b-instruct-hf",
@@ -47,6 +47,7 @@
     "muse-glimmer-30b-gguf",
     "muse-image-1.0",
     "muse-image-2.0",
+    "muse-realtime-voice-1.0",
     "muse-spark-1.1",
     "muse-spark-1.2",
     "muse-spark-1.3",

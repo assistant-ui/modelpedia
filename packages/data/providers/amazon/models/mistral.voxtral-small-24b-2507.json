@@ -3,21 +3,21 @@
   "name": "Voxtral Small 24B 2507",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "audio",
   "alias": "mistral.voxtral-small-24b",
   "capabilities": {
     "streaming": true
   },
   "modalities": {
-    "input": ["audio", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "4029b9eb",
     "model_type": "9f84c007",
     "capabilities": "0fa77dc6",
-    "modalities": "7cee5e0e",
+    "modalities": "68e53d93",
     "parameters": "1ff1de77",
     "release_date": "097b1371",
     "context_window": "10e4d788",

@@ -3,20 +3,20 @@
   "name": "Nova 2 Sonic",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "chat",
   "capabilities": {
     "streaming": true
   },
   "modalities": {
-    "input": ["audio", "text"],
-    "output": ["audio", "text"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "5e6e5e9d",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "modalities": "aeba3801",
+    "modalities": "68e53d93",
     "release_date": "75f289bd",
     "context_window": "8155bc54",
     "max_output_tokens": "762e98db",

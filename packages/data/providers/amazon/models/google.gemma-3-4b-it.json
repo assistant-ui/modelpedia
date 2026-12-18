@@ -3,21 +3,21 @@
   "name": "Gemma 3 4B IT",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "129c5949",
     "model_type": "d669f408",
     "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "modalities": "68e53d93",
     "parameters": "a87ff679",
     "release_date": "826a3ce0",
     "context_window": "34434798",

@@ -18,7 +18,9 @@
     "context_window": "1bf8ad8b",
     "page_url": "d60cf10c",
     "capabilities": "0fa77dc6",
-    "pricing": "bd8fa987"
+    "pricing": "bd8fa987",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-03"
+  "last_updated": "2026-12-18",
+  "status": "deprecated"
 }

@@ -3,7 +3,7 @@
   "name": "Nova 2 Lite",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-10-16",
+  "last_updated": "2026-12-18",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
@@ -11,14 +11,14 @@
     "reasoning": true
   },
   "modalities": {
-    "input": ["image", "text", "video"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "186fc0ae",
     "model_type": "d669f408",
     "capabilities": "8d009641",
-    "modalities": "1e916c3b",
+    "modalities": "68e53d93",
     "release_date": "75f289bd",
     "context_window": "8155bc54",
     "max_output_tokens": "762e98db",

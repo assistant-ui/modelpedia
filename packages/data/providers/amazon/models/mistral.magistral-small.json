@@ -3,7 +3,7 @@
   "name": "Magistral Small 2509",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "reasoning",
   "capabilities": {
     "streaming": true,
@@ -11,7 +11,7 @@
     "reasoning": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "snapshots": ["mistral.magistral-small-2509"],
@@ -19,7 +19,7 @@
     "name": "2a56265c",
     "model_type": "17475f7f",
     "capabilities": "8d009641",
-    "modalities": "8b8b28d1",
+    "modalities": "68e53d93",
     "release_date": "b085f2ef",
     "context_window": "34434798",
     "max_output_tokens": "7c77f048",

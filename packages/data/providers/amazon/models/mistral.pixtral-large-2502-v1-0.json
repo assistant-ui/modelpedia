@@ -3,21 +3,21 @@
   "name": "Pixtral Large",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "07fa7c7c",
     "model_type": "d669f408",
     "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "modalities": "68e53d93",
     "release_date": "603a9d41",
     "context_window": "34434798",
     "max_output_tokens": "67510c89",

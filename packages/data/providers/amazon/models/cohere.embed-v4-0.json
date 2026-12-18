@@ -3,20 +3,20 @@
   "name": "Embed v4",
   "created_by": "cohere",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "embed",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "b207cc61",
     "model_type": "764cb3de",
     "capabilities": "d3117eb0",
-    "modalities": "8b8b28d1",
+    "modalities": "68e53d93",
     "release_date": "e4706147",
     "context_window": "34434798",
     "page_url": "c679c68b"

@@ -1,0 +1,24 @@
+{
+  "id": "meshy/t3-preview/text-to-3d",
+  "name": "Meshy T3 Preview Text to 3D",
+  "created_by": "meshy",
+  "source": "official",
+  "description": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters.",
+  "status": "active",
+  "release_date": "2026-12-17",
+  "model_type": "other",
+  "page_url": "https://fal.run/meshy/t3-preview/text-to-3d",
+  "tagline": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters.",
+  "last_seen_at": "2026-12-17",
+  "_generated": {
+    "name": "2474b338",
+    "description": "80d1c4be",
+    "status": "379ac110",
+    "release_date": "3738564a",
+    "model_type": "ddb0b7bc",
+    "page_url": "ba5c5392",
+    "tagline": "80d1c4be",
+    "last_seen_at": "3738564a"
+  },
+  "last_updated": "2026-12-18"
+}

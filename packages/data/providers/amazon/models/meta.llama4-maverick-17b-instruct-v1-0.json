@@ -3,21 +3,21 @@
   "name": "Llama 4 Maverick 17B Instruct",
   "created_by": "meta",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "769141aa",
     "model_type": "d669f408",
     "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "modalities": "68e53d93",
     "parameters": "70efdf2e",
     "release_date": "bcf0d019",
     "context_window": "8155bc54",

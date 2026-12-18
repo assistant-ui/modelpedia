@@ -34,7 +34,9 @@
     "capabilities": "03fbefb4",
     "modalities": "3ad4060a",
     "pricing": "8b2b5f55",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-09-29"
+  "last_updated": "2026-12-18",
+  "status": "deprecated"
 }

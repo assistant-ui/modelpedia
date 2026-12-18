@@ -3,20 +3,20 @@
   "name": "Amazon Nova Multimodal Embeddings",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "embed",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["audio", "image", "text", "video"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "24562617",
     "model_type": "764cb3de",
     "capabilities": "d3117eb0",
-    "modalities": "b7a3ac68",
+    "modalities": "68e53d93",
     "release_date": "9606ea78",
     "page_url": "8127a053"
   },

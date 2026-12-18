@@ -3,20 +3,20 @@
   "name": "Titan Multimodal Embeddings G1",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "embed",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
+    "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
     "name": "50590ddf",
     "model_type": "764cb3de",
     "capabilities": "d3117eb0",
-    "modalities": "8b8b28d1",
+    "modalities": "68e53d93",
     "release_date": "6e08220e",
     "page_url": "4534add9"
   },

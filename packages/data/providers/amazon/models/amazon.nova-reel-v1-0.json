@@ -3,20 +3,20 @@
   "name": "Nova Reel",
   "created_by": "amazon",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "video",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
-    "output": ["video"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "39be8a8b",
     "model_type": "4d1b75ca",
     "capabilities": "d3117eb0",
-    "modalities": "43c560c1",
+    "modalities": "68e53d93",
     "release_date": "1942a554",
     "page_url": "19d82fdb"
   },

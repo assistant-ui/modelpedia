@@ -33,8 +33,12 @@
     "modalities": "05efe8aa",
     "pricing": "adc2ae9f",
     "tools": "f0c1dc7e",
-    "max_output_tokens": "4a1d32eb"
+    "max_output_tokens": "4a1d32eb",
+    "status": "2e2f74dc",
+    "deprecation_date": "e0612a2d"
   },
-  "last_updated": "2026-09-26",
-  "max_output_tokens": 262144
+  "last_updated": "2026-12-18",
+  "max_output_tokens": 262144,
+  "status": "deprecated",
+  "deprecation_date": "2026-12-24"
 }

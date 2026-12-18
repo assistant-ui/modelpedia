@@ -12,8 +12,8 @@
     "streaming": true
   },
   "modalities": {
-    "input": ["audio", "text"],
-    "output": ["audio", "text"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "c46ae335",
@@ -23,7 +23,7 @@
     "model_type": "d669f408",
     "page_url": "db70af7a",
     "capabilities": "0fa77dc6",
-    "modalities": "aeba3801"
+    "modalities": "68e53d93"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-18"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "embeddinggemma-biomed",
+  "name": "embeddinggemma-biomed",
+  "created_by": "google",
+  "source": "official",
+  "family": "embed",
+  "description": "Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control.",
+  "context_window": 262144,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/embeddinggemma-biomed",
+  "open_weight": true,
+  "model_type": "embed",
+  "tagline": "Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "2e33f3ba",
+    "family": "764cb3de",
+    "description": "e0dbd99a",
+    "context_window": "4a1d32eb",
+    "license": "6327aaea",
+    "page_url": "a0d42960",
+    "open_weight": "b326b506",
+    "model_type": "764cb3de",
+    "tagline": "e0dbd99a",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-18"
+}

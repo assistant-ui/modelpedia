@@ -1,0 +1,16 @@
+{
+  "id": "muse-realtime-voice-1.0",
+  "name": "Muse Realtime Voice 1.0",
+  "created_by": "meta",
+  "source": "official",
+  "family": "muse-realtime-voice",
+  "page_url": "https://dev.meta.ai/docs/models",
+  "model_type": "audio",
+  "_generated": {
+    "name": "b217f554",
+    "family": "6cbedf91",
+    "page_url": "4651069e",
+    "model_type": "9f84c007"
+  },
+  "last_updated": "2026-12-18"
+}

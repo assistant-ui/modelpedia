@@ -1,0 +1,24 @@
+{
+  "id": "fireworks/ultramarine-1-flash",
+  "name": "ultramarine-1-flash",
+  "created_by": "fireworks",
+  "source": "official",
+  "context_window": 1040000,
+  "page_url": "https://fireworks.ai/models/fireworks/ultramarine-1-flash",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.03
+  },
+  "_generated": {
+    "name": "80796a5b",
+    "context_window": "1bf8ad8b",
+    "page_url": "77b3c7c2",
+    "capabilities": "0fa77dc6",
+    "pricing": "bd8fa987"
+  },
+  "last_updated": "2026-12-18"
+}

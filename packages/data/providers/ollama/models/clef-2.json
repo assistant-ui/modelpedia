@@ -27,7 +27,11 @@
     "open_weight": "b326b506",
     "tagline": "aa631f94",
     "capabilities": "91e36286",
-    "modalities": "6399757e"
+    "modalities": "6399757e",
+    "release_date": "d0164be5",
+    "parameters": "1c383cd3"
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-18",
+  "release_date": "2026-12-11",
+  "parameters": 35
 }

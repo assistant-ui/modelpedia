@@ -3,20 +3,20 @@
   "name": "Stable Image Search and Recolor",
   "created_by": "stability",
   "source": "official",
-  "last_updated": "2026-06-03",
+  "last_updated": "2026-12-18",
   "model_type": "image",
   "capabilities": {
     "vision": true
   },
   "modalities": {
-    "input": ["image", "text"],
-    "output": ["image"]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "e3dcbaee",
     "model_type": "db8857fe",
     "capabilities": "d3117eb0",
-    "modalities": "dc86bff4",
+    "modalities": "68e53d93",
     "release_date": "7746b015",
     "page_url": "a1292526"
   },
