@@ -1,0 +1,37 @@
+{
+  "id": "openai/gpt-6.1-terra",
+  "name": "Gpt 6.1 Terra",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-6.1",
+  "license": "proprietary",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 1,
+    "output": 5,
+    "cached_input": 0.05
+  },
+  "open_weight": false,
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing_notes": [
+    "Input: 1.00 (≤272k) 2.00 (>272k); Output: 5.00 (≤272k) 7.50 (>272k) per 1M tokens."
+  ],
+  "_generated": {
+    "name": "5a92cfca",
+    "family": "d6597770",
+    "license": "9186c466",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "fc8a7941",
+    "open_weight": "68934a3e",
+    "modalities": "68e53d93",
+    "pricing_notes": "ba25bd38"
+  },
+  "last_updated": "2026-12-19"
+}

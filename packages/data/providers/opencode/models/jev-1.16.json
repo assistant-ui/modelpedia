@@ -1,0 +1,21 @@
+{
+  "id": "jev-1.16",
+  "name": "Jev 1.16",
+  "created_by": "unknown",
+  "source": "official",
+  "status": "active",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.021,
+    "output": 0
+  },
+  "_generated": {
+    "name": "6903f54b",
+    "status": "379ac110",
+    "capabilities": "0fa77dc6",
+    "pricing": "969bc2b8"
+  },
+  "last_updated": "2026-12-19"
+}

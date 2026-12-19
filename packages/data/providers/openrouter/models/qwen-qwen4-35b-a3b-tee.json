@@ -7,7 +7,7 @@
   "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
   "release_date": "2026-12-04",
   "context_window": 1048576,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 235929,
   "parameters": 35,
   "active_parameters": 3,
   "model_type": "chat",
@@ -23,9 +23,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.036,
-    "output": 0.22,
-    "cached_input": 0.002
+    "input": 0.029,
+    "output": 0.175,
+    "cached_input": 0.001
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -34,15 +34,15 @@
     "description": "fe8c5a19",
     "release_date": "6312ca0f",
     "context_window": "7d28a051",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "7ad80673",
     "parameters": "1c383cd3",
     "active_parameters": "eccbc87e",
     "model_type": "d669f408",
     "tagline": "fe8c5a19",
     "capabilities": "03fbefb4",
     "modalities": "3ad4060a",
-    "pricing": "ffe61cb3",
+    "pricing": "24ae1ebb",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-19"
 }

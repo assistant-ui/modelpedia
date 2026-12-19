@@ -9,7 +9,7 @@
     "streaming": true
   },
   "pricing": {
-    "input": 0.0045,
+    "input": 0.0015,
     "output": 0.0015
   },
   "_generated": {
@@ -17,9 +17,9 @@
     "parameters": "1679091c",
     "page_url": "3022bcc0",
     "capabilities": "0fa77dc6",
-    "pricing": "986dacd8",
+    "pricing": "9b10f97f",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-07-31",
+  "last_updated": "2026-12-19",
   "status": "deprecated"
 }

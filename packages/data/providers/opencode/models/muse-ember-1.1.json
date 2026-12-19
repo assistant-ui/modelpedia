@@ -1,6 +1,6 @@
 {
   "id": "muse-ember-1.1",
-  "name": "muse-ember-1.1",
+  "name": "Muse Ember 1.1",
   "created_by": "meta",
   "source": "official",
   "status": "active",
@@ -8,9 +8,15 @@
     "streaming": true
   },
   "_generated": {
-    "name": "e4a4d0b9",
+    "name": "9f884e80",
     "status": "379ac110",
-    "capabilities": "0fa77dc6"
+    "capabilities": "0fa77dc6",
+    "pricing": "6e4a863e"
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-19",
+  "pricing": {
+    "input": 0.07,
+    "output": 0.35,
+    "cached_input": 0.002
+  }
 }

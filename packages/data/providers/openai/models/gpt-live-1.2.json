@@ -1,0 +1,55 @@
+{
+  "id": "gpt-live-1.2",
+  "name": "GPT-Live-1.2",
+  "created_by": "openai",
+  "source": "official",
+  "description": "GPT-Live-1.2 can listen while it speaks and respond to what a caller shows on camera. Send microphone audio and video over the same WebRTC connection. The caller can turn the camera on and off during the conversation.",
+  "status": "active",
+  "license": "proprietary",
+  "tagline": "Full-duplex voice model with live video input.",
+  "page_url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+  "open_weight": false,
+  "capabilities": {
+    "streaming": true,
+    "vision": false,
+    "tool_call": false,
+    "structured_output": false,
+    "json_mode": false,
+    "fine_tuning": false,
+    "reasoning": false
+  },
+  "modalities": {
+    "input": ["audio", "text", "video"],
+    "output": ["audio", "text"]
+  },
+  "pricing": {
+    "tiers": [
+      {
+        "label": "Live session duration",
+        "unit": "Per minute",
+        "columns": ["Active", "Active with video", "Standby"],
+        "rows": [
+          {
+            "label": "Standard",
+            "values": [0.05, 0.07, 0.02]
+          }
+        ]
+      }
+    ]
+  },
+  "endpoints": ["live"],
+  "_generated": {
+    "name": "8205a3aa",
+    "description": "1ed60963",
+    "status": "379ac110",
+    "license": "9186c466",
+    "tagline": "5d2c0225",
+    "page_url": "6d14c9b1",
+    "open_weight": "68934a3e",
+    "capabilities": "51394a4e",
+    "modalities": "90c80999",
+    "pricing": "95f48432",
+    "endpoints": "7468d746"
+  },
+  "last_updated": "2026-12-19"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "langchain/raven-1",
+  "name": "raven-1",
+  "created_by": "langchain",
+  "source": "official",
+  "context_window": 5000000,
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "70d95f6a",
+    "context_window": "d1524adb",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-19"
+}

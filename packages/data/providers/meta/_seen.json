@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "count": 55,
+  "date": "2026-12-19",
+  "count": 60,
   "ids": [
     "codellama-13b-instruct-hf",
     "codellama-34b-instruct-hf",
@@ -42,6 +42,11 @@
     "meta-llama-guard-2-8b",
     "muse-ember-1.0",
     "muse-ember-1.1",
+    "muse-glimmer-1.5-30b",
+    "muse-glimmer-1.5-30b-executorch",
+    "muse-glimmer-1.5-30b-gguf",
+    "muse-glimmer-1.5-30b-int4",
+    "muse-glimmer-1.5-30b-nvfp4",
     "muse-glimmer-30b",
     "muse-glimmer-30b-executorch-pte",
     "muse-glimmer-30b-gguf",

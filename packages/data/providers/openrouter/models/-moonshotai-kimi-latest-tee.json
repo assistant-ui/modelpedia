@@ -1,0 +1,44 @@
+{
+  "id": "~moonshotai/kimi-latest:tee",
+  "name": "MoonshotAI: Kimi Latest (TEE)",
+  "created_by": "~moonshotai",
+  "source": "official",
+  "family": "kimi",
+  "description": "This model always redirects to the latest model in the Kimi family.",
+  "release_date": "2026-04-27",
+  "context_window": 1048576,
+  "max_output_tokens": 65535,
+  "model_type": "chat",
+  "tagline": "This model always redirects to the latest model in the Kimi family.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.85,
+    "output": 9.5,
+    "cached_input": 0.14
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "de045718",
+    "family": "0740f86b",
+    "description": "10a14e12",
+    "release_date": "79a25cd1",
+    "context_window": "7d28a051",
+    "max_output_tokens": "3c9b5f1c",
+    "model_type": "d669f408",
+    "tagline": "10a14e12",
+    "capabilities": "03fbefb4",
+    "modalities": "3ad4060a",
+    "pricing": "20d97c25",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-19"
+}

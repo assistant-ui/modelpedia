@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "count": 25,
+  "date": "2026-12-19",
+  "count": 27,
   "ids": [
     "step-1o-audio",
     "step-1o-turbo-vision",
@@ -22,7 +22,9 @@
     "stepaudio-2.5-chat",
     "stepaudio-2.5-realtime",
     "stepaudio-2.5-tts",
+    "stepaudio-3-asr",
     "stepaudio-3-asr-max",
+    "stepaudio-3-chat",
     "stepaudio-3-gen",
     "stepaudio-3-music",
     "stepaudio-3-realtime",

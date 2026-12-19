@@ -1,0 +1,44 @@
+{
+  "id": "moonshotai/kimi-k3:tee",
+  "name": "MoonshotAI: Kimi K3 (TEE)",
+  "created_by": "moonshotai",
+  "source": "official",
+  "family": "kimi-k3",
+  "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI.",
+  "release_date": "2026-07-16",
+  "context_window": 1048576,
+  "max_output_tokens": 65535,
+  "model_type": "chat",
+  "tagline": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.85,
+    "output": 9.5,
+    "cached_input": 0.14
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "8e180a49",
+    "family": "73e8093c",
+    "description": "5d80507d",
+    "release_date": "67357290",
+    "context_window": "7d28a051",
+    "max_output_tokens": "3c9b5f1c",
+    "model_type": "d669f408",
+    "tagline": "5d80507d",
+    "capabilities": "03fbefb4",
+    "modalities": "3ad4060a",
+    "pricing": "20d97c25",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-19"
+}
