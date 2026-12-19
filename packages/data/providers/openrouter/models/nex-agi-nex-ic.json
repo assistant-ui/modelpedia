@@ -1,0 +1,40 @@
+{
+  "id": "nex-agi/nex-ic",
+  "name": "Nex AGI: Nex-IC",
+  "created_by": "nex-agi",
+  "source": "official",
+  "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry.",
+  "release_date": "2026-12-17",
+  "context_window": 262144,
+  "max_output_tokens": 235929,
+  "tagline": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.6,
+    "output": 2.4,
+    "cached_input": 0.012
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "41ed4674",
+    "description": "7002e63d",
+    "release_date": "3738564a",
+    "context_window": "4a1d32eb",
+    "max_output_tokens": "7ad80673",
+    "tagline": "7002e63d",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "d9cab440",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-19"
+}

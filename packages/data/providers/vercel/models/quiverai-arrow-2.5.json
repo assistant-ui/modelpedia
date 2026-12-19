@@ -22,7 +22,12 @@
     "model_type": "d669f408",
     "capabilities": "a19166f1",
     "modalities": "68e53d93",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "pricing": "7b432ec6"
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-19",
+  "pricing": {
+    "input": 4,
+    "output": 20
+  }
 }

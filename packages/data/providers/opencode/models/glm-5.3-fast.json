@@ -1,0 +1,25 @@
+{
+  "id": "glm-5.3-fast",
+  "name": "glm-5.3-fast",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-5.3",
+  "status": "active",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "da21dea4",
+    "family": "9f217d9a",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-19"
+}

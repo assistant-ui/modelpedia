@@ -1,0 +1,34 @@
+{
+  "id": "prime-intellect/intellect-4:free",
+  "name": "Prime Intellect: INTELLECT-4 (free)",
+  "created_by": "prime-intellect",
+  "source": "official",
+  "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work.",
+  "release_date": "2026-12-19",
+  "context_window": 1048576,
+  "max_output_tokens": 131072,
+  "tagline": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "7956d91c",
+    "description": "b06fcd22",
+    "release_date": "9e433c69",
+    "context_window": "7d28a051",
+    "max_output_tokens": "f7de594e",
+    "tagline": "b06fcd22",
+    "capabilities": "03fbefb4",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-19"
+}

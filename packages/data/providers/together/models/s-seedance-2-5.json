@@ -17,7 +17,9 @@
     "page_url": "09889028",
     "model_type": "4d1b75ca",
     "capabilities": "0fa77dc6",
-    "pricing": "e07e1e18"
+    "pricing": "e07e1e18",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-17"
+  "last_updated": "2026-12-19",
+  "status": "deprecated"
 }

@@ -1,0 +1,36 @@
+{
+  "id": "s/qwen4-35b-a3b",
+  "name": "Qwen4 35b A3b",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen4",
+  "context_window": 262000,
+  "parameters": 35,
+  "active_parameters": 3,
+  "page_url": "https://www.together.ai/models/qwen4-35b-a3b",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.2,
+    "output": 0.6
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "162d40b6",
+    "family": "ba67260b",
+    "context_window": "4ed74017",
+    "parameters": "1c383cd3",
+    "active_parameters": "eccbc87e",
+    "page_url": "cddeda33",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "d6e0ad87",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-19"
+}

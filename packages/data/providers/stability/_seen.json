@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "count": 100,
   "ids": [
     "ar-stablelm-2-chat",
+    "arcade100k",
     "codellama13b_instruct_260k_synthesis",
     "control-lora",
     "japanese-instructblip-alpha",
     "japanese-stable-clip-vit-l-16",
     "japanese-stable-diffusion-xl",
-    "japanese-stablelm-2-base-1_6b",
     "japanese-stablelm-3b-4e1t-base",
     "japanese-stablelm-3b-4e1t-instruct",
     "japanese-stablelm-base-alpha-7b",

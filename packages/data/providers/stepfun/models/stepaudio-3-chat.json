@@ -1,0 +1,24 @@
+{
+  "id": "stepaudio-3-chat",
+  "name": "stepaudio-3-chat",
+  "created_by": "stepfun",
+  "source": "official",
+  "status": "active",
+  "model_type": "audio",
+  "license": "proprietary",
+  "pricing": {
+    "input": 0.375,
+    "cached_input": 0.097,
+    "output": 3.056
+  },
+  "open_weight": false,
+  "_generated": {
+    "name": "8dd18f90",
+    "status": "379ac110",
+    "model_type": "9f84c007",
+    "license": "9186c466",
+    "pricing": "287c87a8",
+    "open_weight": "68934a3e"
+  },
+  "last_updated": "2026-12-19"
+}
