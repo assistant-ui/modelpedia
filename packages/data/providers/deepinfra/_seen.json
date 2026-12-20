@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "count": 218,
+  "date": "2026-12-20",
+  "count": 219,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -111,6 +111,7 @@
     "meta-llama-llama-4-scout-17b-16e-instruct",
     "meta-llama-llama-guard-4-12b",
     "meta-llama-meta-llama-3.1-8b-instruct-turbo",
+    "meta-models-muse-glimmer-1.5-30b",
     "meta-models-muse-glimmer-30b",
     "minimaxai-minimax-m3",
     "mistralai-mistral-nemo-instruct-2407",

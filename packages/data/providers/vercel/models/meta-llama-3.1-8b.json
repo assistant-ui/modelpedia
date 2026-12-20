@@ -3,7 +3,7 @@
   "name": "llama-3.1-8b",
   "created_by": "meta",
   "source": "official",
-  "last_updated": "2026-09-15",
+  "last_updated": "2026-12-20",
   "family": "llama-3.1",
   "context_window": 128000,
   "capabilities": {
@@ -11,15 +11,15 @@
     "tool_call": true
   },
   "pricing": {
-    "input": 0.02,
-    "output": 0.05
+    "input": 0.22,
+    "output": 0.22
   },
   "_generated": {
     "name": "e69f2aac",
     "family": "83ec32db",
     "context_window": "34434798",
     "capabilities": "48995a4e",
-    "pricing": "7ae1732c",
+    "pricing": "3f93dc66",
     "model_type": "d669f408",
     "parameters": "c9f0f895",
     "tools": "f0c1dc7e",

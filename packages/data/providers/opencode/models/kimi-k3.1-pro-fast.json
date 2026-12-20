@@ -1,6 +1,6 @@
 {
   "id": "kimi-k3.1-pro-fast",
-  "name": "kimi-k3.1-pro-fast",
+  "name": "Kimi K3.1 Pro Fast",
   "created_by": "moonshot",
   "source": "official",
   "family": "kimi-k3.1",
@@ -14,12 +14,19 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "4eca7db6",
+    "name": "9489f15d",
     "family": "90fce409",
     "status": "379ac110",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "pricing": "802061be"
   },
-  "last_updated": "2026-12-19"
+  "last_updated": "2026-12-20",
+  "pricing": {
+    "input": 4,
+    "output": 20,
+    "cached_input": 0.4,
+    "cache_write": 4
+  }
 }

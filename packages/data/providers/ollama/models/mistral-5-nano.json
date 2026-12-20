@@ -1,0 +1,42 @@
+{
+  "id": "mistral-5-nano",
+  "name": "mistral-5-nano",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral&#39;s 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+  "reasoning_tokens": true,
+  "license": "mit",
+  "parameters": 95.2,
+  "active_parameters": 6.7,
+  "page_url": "https://ollama.com/library/mistral-5-nano",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Mistral&#39;s 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "2e91b884",
+    "description": "9e0bfd69",
+    "reasoning_tokens": "b326b506",
+    "license": "3c4c3ba5",
+    "parameters": "a3e0d19f",
+    "active_parameters": "c3e22f2a",
+    "page_url": "d9b9e66c",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "9e0bfd69",
+    "capabilities": "4043afaa",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-20"
+}

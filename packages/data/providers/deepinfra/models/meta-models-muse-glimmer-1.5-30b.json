@@ -1,0 +1,50 @@
+{
+  "id": "meta-models/Muse-Glimmer-1.5-30B",
+  "name": "Muse-Glimmer-1.5-30B",
+  "created_by": "meta-models",
+  "source": "official",
+  "description": "A 30B multimodal model from Meta for agentic coding and tool use: reads text, images and video, with adjustable reasoning effort.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "reasoning_tokens": true,
+  "open_weight": true,
+  "tagline": "A 30B multimodal model from Meta for agentic coding and tool use: reads text, images and video, with adjustable reasoning effort.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true,
+    "reasoning": true,
+    "vision": true,
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.04
+  },
+  "tools": ["function_calling"],
+  "endpoints": ["chat_completions"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "8a42268d",
+    "description": "24e30e24",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "reasoning_tokens": "b326b506",
+    "open_weight": "b326b506",
+    "tagline": "24e30e24",
+    "capabilities": "d0cb1dc1",
+    "modalities": "6399757e",
+    "pricing": "3d9aa7f0",
+    "tools": "f0c1dc7e",
+    "endpoints": "d8fa1080",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-20"
+}

@@ -7,7 +7,7 @@
   "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
   "release_date": "2026-12-14",
   "context_window": 1048576,
-  "max_output_tokens": 943718,
+  "max_output_tokens": 384000,
   "model_type": "chat",
   "tagline": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
   "capabilities": {
@@ -21,8 +21,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.048,
-    "output": 0.19,
+    "input": 0.05,
+    "output": 0.15,
     "cached_input": 0.002
   },
   "_generated": {
@@ -31,14 +31,14 @@
     "description": "b8950d79",
     "release_date": "4d1909a7",
     "context_window": "7d28a051",
-    "max_output_tokens": "7843f47e",
+    "max_output_tokens": "c58e26bd",
     "model_type": "d669f408",
     "tagline": "b8950d79",
     "capabilities": "9fe8aa88",
     "modalities": "6399757e",
-    "pricing": "702fd6b7",
+    "pricing": "e9882351",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "tools": ["function_calling"]
 }

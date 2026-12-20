@@ -1,0 +1,42 @@
+{
+  "id": "mistral-5-flash",
+  "name": "mistral-5-flash",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral&#39;s 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
+  "reasoning_tokens": true,
+  "license": "mit",
+  "parameters": 422.1,
+  "active_parameters": 24.1,
+  "page_url": "https://ollama.com/library/mistral-5-flash",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Mistral&#39;s 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "e2d073cd",
+    "description": "3a6a63a4",
+    "reasoning_tokens": "b326b506",
+    "license": "3c4c3ba5",
+    "parameters": "7f5ac15c",
+    "active_parameters": "04ae475d",
+    "page_url": "206554fc",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "3a6a63a4",
+    "capabilities": "4043afaa",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-20"
+}
