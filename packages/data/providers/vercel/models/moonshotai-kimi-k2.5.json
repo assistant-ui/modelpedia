@@ -3,8 +3,8 @@
   "name": "kimi-k2.5",
   "created_by": "moonshot",
   "source": "official",
-  "last_updated": "2026-06-18",
-  "context_window": 262100,
+  "last_updated": "2026-12-20",
+  "context_window": 256000,
   "capabilities": {
     "streaming": true,
     "vision": true,
@@ -17,7 +17,7 @@
   },
   "_generated": {
     "name": "69ffee7b",
-    "context_window": "b23f4471",
+    "context_window": "2fd324cb",
     "capabilities": "a19166f1",
     "pricing": "2209d9dc",
     "family": "69ffee7b",

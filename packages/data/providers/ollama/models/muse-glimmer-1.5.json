@@ -1,0 +1,39 @@
+{
+  "id": "muse-glimmer-1.5",
+  "name": "muse-glimmer-1.5",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Meta&#39;s open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+  "reasoning_tokens": true,
+  "license": "apache-2.0",
+  "parameters": 30,
+  "page_url": "https://ollama.com/library/muse-glimmer-1.5",
+  "open_weight": true,
+  "tagline": "Meta&#39;s open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "ffbd953d",
+    "description": "8bb621c6",
+    "reasoning_tokens": "b326b506",
+    "license": "60245731",
+    "parameters": "34173cb3",
+    "page_url": "ddb44b36",
+    "open_weight": "b326b506",
+    "tagline": "8bb621c6",
+    "capabilities": "f7041f91",
+    "modalities": "6399757e",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-20"
+}
