@@ -10,7 +10,13 @@
   "_generated": {
     "name": "ccf5827c",
     "status": "379ac110",
-    "capabilities": "0fa77dc6"
+    "capabilities": "0fa77dc6",
+    "pricing": "46ee453c"
   },
-  "last_updated": "2026-11-05"
+  "last_updated": "2026-12-21",
+  "pricing": {
+    "input": 0.834,
+    "output": 2.501,
+    "cached_input": 0.042
+  }
 }

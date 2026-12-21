@@ -3,7 +3,7 @@
   "name": "gpt-4o-mini-2024-07-18",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-21",
   "family": "gpt-4o",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -64,13 +64,7 @@
     "batch_input": 0.075,
     "batch_output": 0.3
   },
-  "endpoints": [
-    "chat_completions",
-    "responses",
-    "assistants",
-    "batch",
-    "fine_tuning"
-  ],
+  "endpoints": ["chat_completions", "responses", "batch", "fine_tuning"],
   "_generated": {
     "name": "4eeae10e",
     "family": "15249632",
@@ -86,7 +80,7 @@
     "capabilities": "3c58f369",
     "modalities": "6399757e",
     "pricing": "fd1bd932",
-    "endpoints": "ebc03c48",
+    "endpoints": "b36a99d3",
     "license": "9186c466",
     "release_date": "23482102",
     "page_url": "49475bc5",

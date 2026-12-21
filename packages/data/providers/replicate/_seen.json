@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "count": 125,
   "ids": [
     "851-labs-background-remover",
@@ -61,7 +61,6 @@
     "hyper3d-rodin",
     "ideogram-ai-ideogram-character",
     "inworld-realtime-tts-2",
-    "jaaari-kokoro-82m",
     "kwaivgi-kling-v3-omni-video",
     "kwaivgi-kling-v4-flash",
     "kwaivgi-kling-v4-image",
@@ -102,6 +101,7 @@
     "prunaai-p-video-2-pro-avatar",
     "prunaai-p-video-2-pro-reference",
     "prunaai-p-video-avatar",
+    "prunaai-z-image-turbo",
     "rafaelgalle-whisper-diarization-advanced",
     "recraft-ai-recraft-creative-upscale",
     "recraft-ai-recraft-crisp-upscale",
