@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "count": 154,
+  "date": "2026-12-21",
+  "count": 159,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -113,6 +113,10 @@
     "mimo-v2.6-flash",
     "mimo-v2.6-flash-free",
     "mimo-v2.6-pro",
+    "minimax-h3-highspeed",
+    "minimax-h3-image",
+    "minimax-h3-lite",
+    "minimax-h3-video",
     "minimax-m2.5",
     "minimax-m2.7",
     "minimax-m3",
@@ -129,6 +133,7 @@
     "muse-video-2.0",
     "muse-wonder-1.0",
     "nemotron-3.5-lightning-free",
+    "nemotron-3.5-super-vl",
     "nemotron-3.5-super-vl-free",
     "qwen3-embedding-8b",
     "qwen3.5-plus",

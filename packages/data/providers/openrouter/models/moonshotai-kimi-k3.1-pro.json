@@ -7,7 +7,7 @@
   "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
   "release_date": "2026-10-23",
   "context_window": 1048576,
-  "max_output_tokens": 693000,
+  "max_output_tokens": 943718,
   "model_type": "chat",
   "tagline": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
   "capabilities": {
@@ -32,7 +32,7 @@
     "description": "9522b4d8",
     "release_date": "68185e3b",
     "context_window": "7d28a051",
-    "max_output_tokens": "43d6114b",
+    "max_output_tokens": "7843f47e",
     "model_type": "d669f408",
     "tagline": "9522b4d8",
     "capabilities": "03fbefb4",
@@ -40,5 +40,5 @@
     "pricing": "1bd9e6e2",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-21"
 }

@@ -20,9 +20,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.94,
-    "output": 2.95,
-    "cached_input": 0.17
+    "input": 0.966,
+    "output": 3.036,
+    "cached_input": 0.179
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -35,14 +35,14 @@
     "tagline": "92718637",
     "capabilities": "03fbefb4",
     "modalities": "68e53d93",
-    "pricing": "b0790718",
+    "pricing": "c4717d37",
     "tools": "f0c1dc7e",
-    "max_output_tokens": "3c9b5f1c",
+    "max_output_tokens": "34434798",
     "status": "2e2f74dc",
     "deprecation_date": "67948752"
   },
-  "last_updated": "2026-12-19",
-  "max_output_tokens": 65535,
+  "last_updated": "2026-12-21",
+  "max_output_tokens": 128000,
   "status": "deprecated",
   "deprecation_date": "2026-11-20"
 }
