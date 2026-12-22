@@ -1,0 +1,16 @@
+{
+  "id": "deepgram/flux-general-en",
+  "name": "flux-general-en",
+  "created_by": "deepgram",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "c60286a0",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-22"
+}

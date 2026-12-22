@@ -1,0 +1,31 @@
+{
+  "id": "microsoft/mai-transcribe-2-streaming/speech-to-text",
+  "name": "MAI-Transcribe-2-Streaming",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "MAI-Transcribe-2-Streaming is Microsoft's streaming speech-to-text model, transcribing audio in 60 languages with automatic language detection.",
+  "status": "active",
+  "release_date": "2026-12-17",
+  "model_type": "transcription",
+  "page_url": "https://fal.run/microsoft/mai-transcribe-2-streaming/speech-to-text",
+  "tagline": "MAI-Transcribe-2-Streaming is Microsoft's streaming speech-to-text model, transcribing audio in 60 languages with automatic language detection.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "endpoints": ["audio_transcriptions"],
+  "last_seen_at": "2026-12-21",
+  "_generated": {
+    "name": "86f95626",
+    "description": "8b3b3607",
+    "status": "379ac110",
+    "release_date": "3738564a",
+    "model_type": "5e12d29a",
+    "page_url": "6ead81c0",
+    "tagline": "8b3b3607",
+    "modalities": "b8e84832",
+    "endpoints": "30248ee0",
+    "last_seen_at": "97d05589"
+  },
+  "last_updated": "2026-12-22"
+}

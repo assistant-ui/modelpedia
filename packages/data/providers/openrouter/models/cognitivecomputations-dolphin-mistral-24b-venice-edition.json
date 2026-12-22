@@ -18,8 +18,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.2,
-    "output": 0.9
+    "input": 0.1,
+    "output": 0.45
   },
   "_generated": {
     "name": "51e5808a",
@@ -31,7 +31,7 @@
     "tagline": "64cf91c8",
     "capabilities": "dbb5b7fe",
     "modalities": "68e53d93",
-    "pricing": "594c5f0b"
+    "pricing": "02c20ec1"
   },
-  "last_updated": "2026-07-12"
+  "last_updated": "2026-12-22"
 }

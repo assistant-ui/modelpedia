@@ -1,0 +1,31 @@
+{
+  "id": "microsoft/mai-voice-2.1/flash/text-to-speech",
+  "name": "MAI-Voice-2.1-Flash",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "MAI-Voice-2.1-Flash is Microsoft's low-latency expressive text-to-speech model for voice agents, with prebuilt voices and speaking styles across 28 locales.",
+  "status": "active",
+  "release_date": "2026-12-17",
+  "model_type": "tts",
+  "page_url": "https://fal.run/microsoft/mai-voice-2.1/flash/text-to-speech",
+  "tagline": "MAI-Voice-2.1-Flash is Microsoft's low-latency expressive text-to-speech model for voice agents, with prebuilt voices and speaking styles across 28 locales.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["audio"]
+  },
+  "endpoints": ["audio_speech"],
+  "last_seen_at": "2026-12-21",
+  "_generated": {
+    "name": "b1ac2fc4",
+    "description": "38c272f4",
+    "status": "379ac110",
+    "release_date": "3738564a",
+    "model_type": "4e16a2cf",
+    "page_url": "c1257f39",
+    "tagline": "38c272f4",
+    "modalities": "601e776d",
+    "endpoints": "0d745ead",
+    "last_seen_at": "97d05589"
+  },
+  "last_updated": "2026-12-22"
+}

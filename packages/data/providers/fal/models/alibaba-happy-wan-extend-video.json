@@ -3,7 +3,7 @@
   "name": "HappyWan Extend Video",
   "created_by": "alibaba",
   "source": "official",
-  "description": "Happy Wan continues an existing video from a text prompt and optional image, video, and audio references, returning only the newly generated segment.",
+  "description": "HappyWan continues an existing video from a text prompt and optional reference videos, returning only the newly generated segment.",
   "status": "active",
   "release_date": "2026-12-06",
   "model_type": "other",
@@ -12,17 +12,17 @@
   "capabilities": {
     "vision": true
   },
-  "last_seen_at": "2026-12-10",
+  "last_seen_at": "2026-12-22",
   "_generated": {
     "name": "429cc7b3",
-    "description": "9108e4d5",
+    "description": "52bc0f86",
     "status": "379ac110",
     "release_date": "2e777828",
     "model_type": "ddb0b7bc",
     "page_url": "de9fcb84",
     "tagline": "9108e4d5",
     "capabilities": "d3117eb0",
-    "last_seen_at": "be9f3d9f"
+    "last_seen_at": "dbb4a24b"
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-22"
 }

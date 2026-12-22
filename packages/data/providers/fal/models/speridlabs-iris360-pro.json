@@ -1,0 +1,35 @@
+{
+  "id": "speridlabs/iris360-pro",
+  "name": "Iris360 Pro",
+  "created_by": "speridlabs",
+  "source": "official",
+  "description": "Generates a 360° equirectangular panorama from a prompt, up to 10 photos of one place, or both.",
+  "status": "active",
+  "release_date": "2026-12-21",
+  "model_type": "image",
+  "page_url": "https://fal.run/speridlabs/iris360-pro",
+  "tagline": "Generates a 360° equirectangular panorama from a prompt, up to 10 photos of one place, or both.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-21",
+  "_generated": {
+    "name": "cfc9748e",
+    "description": "4398ea2e",
+    "status": "379ac110",
+    "release_date": "97d05589",
+    "model_type": "db8857fe",
+    "page_url": "60579f18",
+    "tagline": "4398ea2e",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "97d05589"
+  },
+  "last_updated": "2026-12-22"
+}

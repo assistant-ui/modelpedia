@@ -1,0 +1,21 @@
+{
+  "id": "google-ai-studio/gemini-decision-2",
+  "name": "Gemini Decision 2",
+  "created_by": "google",
+  "source": "official",
+  "status": "active",
+  "context_window": 262144,
+  "model_type": "chat",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "7d7e948f",
+    "status": "379ac110",
+    "context_window": "4a1d32eb",
+    "model_type": "d669f408",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-22"
+}

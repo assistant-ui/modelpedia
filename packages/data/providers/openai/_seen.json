@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "count": 186,
+  "date": "2026-12-22",
+  "count": 187,
   "ids": [
     "babbage-002",
     "chat-latest",
@@ -112,6 +112,7 @@
     "gpt-6.1-sol",
     "gpt-6.1-terra",
     "gpt-6.2-astra",
+    "gpt-6.2-cyber",
     "gpt-6.2-sol",
     "gpt-6.3-astra",
     "gpt-audio",

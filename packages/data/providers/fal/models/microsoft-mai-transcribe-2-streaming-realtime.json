@@ -1,0 +1,31 @@
+{
+  "id": "microsoft/mai-transcribe-2-streaming/realtime",
+  "name": "MAI-Transcribe-2-Streaming Realtime",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Stream live audio over a WebSocket to MAI-Transcribe-2-Streaming, Microsoft's streaming speech-to-text model for 60 languages.",
+  "status": "active",
+  "release_date": "2026-12-17",
+  "model_type": "transcription",
+  "page_url": "https://fal.run/microsoft/mai-transcribe-2-streaming/realtime",
+  "tagline": "Stream live audio over a WebSocket to MAI-Transcribe-2-Streaming, Microsoft's streaming speech-to-text model for 60 languages.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "endpoints": ["audio_transcriptions"],
+  "last_seen_at": "2026-12-21",
+  "_generated": {
+    "name": "7f63043c",
+    "description": "6ed5e00c",
+    "status": "379ac110",
+    "release_date": "3738564a",
+    "model_type": "5e12d29a",
+    "page_url": "ad52fae5",
+    "tagline": "6ed5e00c",
+    "modalities": "b8e84832",
+    "endpoints": "30248ee0",
+    "last_seen_at": "97d05589"
+  },
+  "last_updated": "2026-12-22"
+}

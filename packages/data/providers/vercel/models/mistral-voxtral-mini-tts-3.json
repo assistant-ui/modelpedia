@@ -10,7 +10,7 @@
     "streaming": true
   },
   "pricing": {
-    "input": 16,
+    "input": 13,
     "output": 0
   },
   "_generated": {
@@ -19,7 +19,7 @@
     "context_window": "a3ec6dd8",
     "model_type": "4e16a2cf",
     "capabilities": "0fa77dc6",
-    "pricing": "b3b5c69c"
+    "pricing": "49e0ef28"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-22"
 }

@@ -1,0 +1,31 @@
+{
+  "id": "microsoft/mai-transcribe-2/speech-to-text",
+  "name": "MAI-Transcribe-2",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "MAI-Transcribe-2 is Microsoft's speech-to-text model for transcribing audio in 60 languages, with speaker diarization and custom vocabulary of up to 200 keywords.",
+  "status": "active",
+  "release_date": "2026-12-17",
+  "model_type": "transcription",
+  "page_url": "https://fal.run/microsoft/mai-transcribe-2/speech-to-text",
+  "tagline": "MAI-Transcribe-2 is Microsoft's speech-to-text model for transcribing audio in 60 languages, with speaker diarization and custom vocabulary of up to 200 keywords.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "endpoints": ["audio_transcriptions"],
+  "last_seen_at": "2026-12-21",
+  "_generated": {
+    "name": "d3d81bad",
+    "description": "a3c285af",
+    "status": "379ac110",
+    "release_date": "3738564a",
+    "model_type": "5e12d29a",
+    "page_url": "546b5dd1",
+    "tagline": "a3c285af",
+    "modalities": "b8e84832",
+    "endpoints": "30248ee0",
+    "last_seen_at": "97d05589"
+  },
+  "last_updated": "2026-12-22"
+}
