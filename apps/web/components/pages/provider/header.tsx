@@ -30,6 +30,15 @@ export function ProviderDetailHeader({
   const families = new Set(
     provider.models.map((m) => m.family).filter(Boolean),
   );
+  const location = provider.headquarters ?? provider.region;
+  const regionLabel =
+    provider.region === "Unknown"
+      ? location
+      : `${regionFlag(provider.region)} ${location}`;
+  const locationHref =
+    provider.region === "Unknown" && !provider.headquarters
+      ? undefined
+      : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
 
   return (
     <div className="mb-8 space-y-4">
@@ -101,11 +110,7 @@ export function ProviderDetailHeader({
       </div>
 
       <div className="ring-border overflow-hidden rounded-md ring-1">
-        <Row
-          label="Headquarters"
-          value={`${regionFlag(provider.region)} ${provider.headquarters ?? provider.region}`}
-          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(provider.headquarters ?? provider.region)}`}
-        />
+        <Row label="Headquarters" value={regionLabel} href={locationHref} />
         {provider.founded && (
           <Row label="Founded" value={String(provider.founded)} />
         )}

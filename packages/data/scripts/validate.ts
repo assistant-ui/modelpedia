@@ -263,7 +263,6 @@ function validateProvider(filePath: string): Result {
   for (const field of [
     "id",
     "name",
-    "region",
     "url",
     "api_url",
     "docs_url",
@@ -272,6 +271,13 @@ function validateProvider(filePath: string): Result {
     if (typeof data[field] !== "string" || !(data[field] as string)) {
       errors.push(`${field}: required, must be a non-empty string`);
     }
+  }
+
+  if (
+    data.region !== undefined &&
+    (typeof data.region !== "string" || !data.region)
+  ) {
+    errors.push("region: must be a non-empty string when provided");
   }
 
   return { file: relative, errors, warnings: [], completeness: 100 };

@@ -217,7 +217,7 @@ export interface Provider {
   type?: ProviderType;
   /** Alternative names / IDs this provider is known by (e.g. ["zhipu"] for "zai") */
   aliases?: string[];
-  /** Headquarters country, ISO 3166-1 alpha-2 (e.g. "US", "CN", "FR") */
+  /** Headquarters country (ISO 3166-1 alpha-2), or "Unknown" when unavailable */
   region: string;
   /** Headquarters city (e.g. "San Francisco, CA", "Paris", "Beijing") */
   headquarters?: string;

@@ -38,12 +38,15 @@ export default async function OGImage({
   const active = provider.models.filter(
     (m) => m.status !== "deprecated",
   ).length;
-  const flag = regionFlag(provider.region);
+  const regionLabel =
+    provider.region === "Unknown"
+      ? provider.region
+      : `${regionFlag(provider.region)} ${provider.region}`;
 
   const stats = [
     { label: "Models", value: String(provider.models.length) },
     { label: "Active", value: String(active) },
-    { label: "Region", value: `${flag} ${provider.region}` },
+    { label: "Region", value: regionLabel },
   ];
 
   return new ImageResponse(

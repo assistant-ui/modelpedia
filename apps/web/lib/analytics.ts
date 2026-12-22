@@ -216,7 +216,7 @@ export function computeAnalytics(
   // Provider geo distribution (direct only)
   const geoMap = new Map<string, ProviderGeo>();
   for (const p of providers) {
-    if (p.type !== "direct") continue;
+    if (p.type !== "direct" || p.region === "Unknown") continue;
     const key = p.headquarters ?? p.region;
     const entry = geoMap.get(key) ?? {
       region: p.region,

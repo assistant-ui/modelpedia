@@ -48,13 +48,14 @@ import { provider as stepfun } from './providers/stepfun';
 import { provider as together } from './providers/together';
 import { provider as vercel } from './providers/vercel';
 import { provider as vertex } from './providers/vertex';
+import { provider as vooqi } from './providers/vooqi';
 import { provider as voyage } from './providers/voyage';
 import { provider as writer } from './providers/writer';
 import { provider as xai } from './providers/xai';
 import { provider as xiaomi } from './providers/xiaomi';
 import { provider as zai } from './providers/zai';
 
-export const providers: ProviderWithModels[] = [ai21, alibaba, amazon, anthropic, azure, baseten, black_forest_labs, bytedance, cerebras, cloudflare_ai_gateway, cloudflare_workers_ai, cohere, cursor, deepinfra, deepseek, fal, fireworks, google, groq, huggingface, inception, jina, meta, minimax, mistral, moonshot, nebius, novita, nvidia, ollama, openai, opencode, openrouter, parasail, perplexity, qwen, recraft, reka, replicate, sambanova, siliconflow, stability, stepfun, together, vercel, vertex, voyage, writer, xai, xiaomi, zai];
+export const providers: ProviderWithModels[] = [ai21, alibaba, amazon, anthropic, azure, baseten, black_forest_labs, bytedance, cerebras, cloudflare_ai_gateway, cloudflare_workers_ai, cohere, cursor, deepinfra, deepseek, fal, fireworks, google, groq, huggingface, inception, jina, meta, minimax, mistral, moonshot, nebius, novita, nvidia, ollama, openai, opencode, openrouter, parasail, perplexity, qwen, recraft, reka, replicate, sambanova, siliconflow, stability, stepfun, together, vercel, vertex, vooqi, voyage, writer, xai, xiaomi, zai];
 
 export const allModels: Model[] = providers.flatMap((p) =>
   p.models.map((m) => ({ ...m, provider: p.id }))

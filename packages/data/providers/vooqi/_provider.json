@@ -1,0 +1,9 @@
+{
+  "id": "vooqi",
+  "name": "Vooqi (伍六七API)",
+  "type": "aggregator",
+  "url": "https://vooqi.xyz/",
+  "api_url": "https://vooqi.xyz",
+  "docs_url": "https://vooqi.xyz/docs/",
+  "pricing_url": "https://vooqi.xyz/model-plaza?embedded=1"
+}

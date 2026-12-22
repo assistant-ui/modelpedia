@@ -31,6 +31,7 @@ function generate() {
     if (!fs.existsSync(providerPath)) continue;
 
     const provider = JSON.parse(fs.readFileSync(providerPath, "utf-8"));
+    if (provider.region === undefined) provider.region = "Unknown";
 
     // Read icon.svg if present
     const iconPath = path.join(PROVIDERS_DIR, dir, "icon.svg");
