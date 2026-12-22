@@ -1,6 +1,6 @@
 {
   "id": "fal-ai/veo3.1/lite",
-  "name": "Veo3.1 Lite Text to Video",
+  "name": "Veo 3.1 Lite Text to Video",
   "created_by": "fal",
   "source": "official",
   "description": "Veo 3.1 Lite balances practical utility with professional capabilities, supporting Text-to-Video and Image-to-Video",
@@ -17,9 +17,9 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-11-17",
+  "last_seen_at": "2026-12-22",
   "_generated": {
-    "name": "8b8326e6",
+    "name": "69bb8de1",
     "description": "94fe6bf6",
     "status": "379ac110",
     "release_date": "3c0c39b4",
@@ -29,7 +29,7 @@
     "capabilities": "d3117eb0",
     "modalities": "85fd0565",
     "endpoints": "7a78c070",
-    "last_seen_at": "e8e85b8a"
+    "last_seen_at": "dbb4a24b"
   },
-  "last_updated": "2026-11-18"
+  "last_updated": "2026-12-22"
 }

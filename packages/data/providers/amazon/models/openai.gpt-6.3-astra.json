@@ -1,0 +1,29 @@
+{
+  "id": "openai.gpt-6.3-astra",
+  "name": "GPT-6.3 Astra",
+  "created_by": "openai",
+  "source": "official",
+  "release_date": "2026-12-11",
+  "context_window": 1050000,
+  "max_output_tokens": 130000,
+  "model_type": "chat",
+  "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "7133c193",
+    "release_date": "d0164be5",
+    "context_window": "f170ebb2",
+    "max_output_tokens": "4b361b40",
+    "model_type": "d669f408",
+    "page_url": "c06c7263",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-22"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gpt-6.2-cyber",
+  "name": "GPT-6.2 Cyber",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-6.2",
+  "description": "GPT-6.2 Cyber is a reasoning model for authorized security research. For example, you can give it a patch and a failing test and ask which inputs could still trigger the vulnerability.",
+  "status": "active",
+  "context_window": 1050000,
+  "max_output_tokens": 128000,
+  "max_input_tokens": 922000,
+  "reasoning_tokens": true,
+  "license": "proprietary",
+  "tagline": "Investigate vulnerabilities in code and binaries, then verify fixes.",
+  "page_url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+  "open_weight": false,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": false,
+    "vision": false,
+    "tool_call": false,
+    "structured_output": true,
+    "json_mode": true,
+    "fine_tuning": false,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 40,
+    "output": 200,
+    "cached_input": 2,
+    "tiers": [
+      {
+        "label": "Text tokens",
+        "unit": "Per 1M tokens",
+        "columns": ["Input", "Cached input", "Cache writes", "Output"],
+        "rows": [
+          {
+            "label": "Standard",
+            "values": [40, 2, 50, 200]
+          }
+        ]
+      }
+    ]
+  },
+  "endpoints": ["responses"],
+  "_generated": {
+    "name": "fe5d7320",
+    "family": "046037f3",
+    "description": "5852522b",
+    "status": "379ac110",
+    "context_window": "f170ebb2",
+    "max_output_tokens": "34434798",
+    "max_input_tokens": "9399a9ae",
+    "reasoning_tokens": "b326b506",
+    "license": "9186c466",
+    "tagline": "84418307",
+    "page_url": "ff5c27b2",
+    "open_weight": "68934a3e",
+    "model_type": "d669f408",
+    "capabilities": "ee84683d",
+    "modalities": "68e53d93",
+    "pricing": "af71fedd",
+    "endpoints": "acb164ea"
+  },
+  "last_updated": "2026-12-22"
+}

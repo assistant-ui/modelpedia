@@ -1,0 +1,35 @@
+{
+  "id": "speridlabs/iris360-dev/fast",
+  "name": "Iris360 Dev Fast",
+  "created_by": "speridlabs",
+  "source": "official",
+  "description": "Generates a 3200 × 1600 equirectangular 360° panorama in 8 steps from a text prompt, up to four photos of the same place, or both.",
+  "status": "active",
+  "release_date": "2026-12-21",
+  "model_type": "image",
+  "page_url": "https://fal.run/speridlabs/iris360-dev/fast",
+  "tagline": "Generates a 3200 × 1600 equirectangular 360° panorama in 8 steps from a text prompt, up to four photos of the same place, or both.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-21",
+  "_generated": {
+    "name": "063c6ce6",
+    "description": "5b8c95fb",
+    "status": "379ac110",
+    "release_date": "97d05589",
+    "model_type": "db8857fe",
+    "page_url": "bb485c3d",
+    "tagline": "5b8c95fb",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "97d05589"
+  },
+  "last_updated": "2026-12-22"
+}

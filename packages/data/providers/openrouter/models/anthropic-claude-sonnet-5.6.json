@@ -1,0 +1,44 @@
+{
+  "id": "anthropic/claude-sonnet-5.6",
+  "name": "Anthropic: Claude Sonnet 5.6",
+  "created_by": "anthropic",
+  "source": "official",
+  "family": "claude-sonnet",
+  "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price.",
+  "release_date": "2026-12-21",
+  "context_window": 1000000,
+  "max_output_tokens": 128000,
+  "model_type": "chat",
+  "tagline": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 10,
+    "cached_input": 0.1
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "ab1534ff",
+    "family": "68d1c457",
+    "description": "33834e73",
+    "release_date": "97d05589",
+    "context_window": "8155bc54",
+    "max_output_tokens": "34434798",
+    "model_type": "d669f408",
+    "tagline": "33834e73",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "6877e3a9",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-22"
+}

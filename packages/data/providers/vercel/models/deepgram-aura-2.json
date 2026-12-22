@@ -1,0 +1,19 @@
+{
+  "id": "deepgram/aura-2",
+  "name": "aura-2",
+  "created_by": "deepgram",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 30,
+    "output": 0
+  },
+  "_generated": {
+    "name": "ce44555d",
+    "capabilities": "0fa77dc6",
+    "pricing": "c6917204"
+  },
+  "last_updated": "2026-12-22"
+}

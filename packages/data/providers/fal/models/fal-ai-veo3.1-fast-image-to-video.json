@@ -1,6 +1,6 @@
 {
   "id": "fal-ai/veo3.1/fast/image-to-video",
-  "name": "Veo 3.1 Fast",
+  "name": "Veo 3.1 Fast Image to Video",
   "created_by": "fal",
   "source": "official",
   "description": "Generate videos from your image prompts using Veo 3.1 fast.",
@@ -17,9 +17,9 @@
     "output": ["video"]
   },
   "endpoints": ["video"],
-  "last_seen_at": "2026-11-17",
+  "last_seen_at": "2026-12-22",
   "_generated": {
-    "name": "d6d87fa3",
+    "name": "aacbdcdf",
     "description": "c57e8ca2",
     "status": "379ac110",
     "release_date": "0630b02b",
@@ -29,7 +29,7 @@
     "capabilities": "d3117eb0",
     "modalities": "85fd0565",
     "endpoints": "7a78c070",
-    "last_seen_at": "e8e85b8a"
+    "last_seen_at": "dbb4a24b"
   },
-  "last_updated": "2026-11-18"
+  "last_updated": "2026-12-22"
 }

@@ -1,0 +1,44 @@
+{
+  "id": "~z-ai/glm-latest:tee",
+  "name": "Z.ai: GLM Latest (TEE)",
+  "created_by": "~z-ai",
+  "source": "official",
+  "family": "glm",
+  "description": "This model always redirects to the latest GLM model from Z.ai.",
+  "release_date": "2026-08-19",
+  "context_window": 1048576,
+  "max_output_tokens": 943718,
+  "model_type": "chat",
+  "tagline": "This model always redirects to the latest GLM model from Z.ai.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.8,
+    "output": 5.75,
+    "cached_input": 0.45
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "094d7d50",
+    "family": "cb6bfc11",
+    "description": "23c5ed12",
+    "release_date": "e97f480b",
+    "context_window": "7d28a051",
+    "max_output_tokens": "7843f47e",
+    "model_type": "d669f408",
+    "tagline": "23c5ed12",
+    "capabilities": "03fbefb4",
+    "modalities": "68e53d93",
+    "pricing": "f285733c",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-22"
+}

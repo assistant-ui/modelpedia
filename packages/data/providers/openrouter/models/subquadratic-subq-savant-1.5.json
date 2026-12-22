@@ -1,0 +1,40 @@
+{
+  "id": "subquadratic/subq-savant-1.5",
+  "name": "Subquadratic: SubQ Savant 1.5",
+  "created_by": "subquadratic",
+  "source": "official",
+  "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic.",
+  "release_date": "2026-12-21",
+  "context_window": 4194304,
+  "max_output_tokens": 32768,
+  "tagline": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.05,
+    "output": 0.25,
+    "cached_input": 0.005
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "4977d0d7",
+    "description": "352c7e71",
+    "release_date": "97d05589",
+    "context_window": "be4e5c42",
+    "max_output_tokens": "f4376436",
+    "tagline": "352c7e71",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "2d5a4a14",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-22"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "s/kimi-k3-2-flash",
+  "name": "Kimi K3 2 Flash",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k3",
+  "page_url": "https://www.together.ai/models/kimi-k3-2-flash",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.2,
+    "output": 0.6
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "df105e66",
+    "family": "73e8093c",
+    "page_url": "c35464e2",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "d6e0ad87",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-22"
+}

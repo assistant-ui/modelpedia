@@ -4,7 +4,7 @@
   "created_by": "openai",
   "source": "official",
   "family": "gpt-6",
-  "description": "Your organization needs Daybreak Red access and approval to use GPT-6 Cyber. Your account team can confirm access. The standard rate limits below apply to approved organizations and may differ if your organization has custom limits.",
+  "description": "GPT-6 Cyber is available to all API organizations with Daybreak Red. The standard rate limits below apply unless your organization has custom limits.",
   "status": "active",
   "context_window": 1050000,
   "max_output_tokens": 128000,
@@ -62,7 +62,7 @@
   "_generated": {
     "name": "b5a71627",
     "family": "16342494",
-    "description": "fcd58033",
+    "description": "87ec4119",
     "status": "379ac110",
     "context_window": "f170ebb2",
     "max_output_tokens": "34434798",
@@ -82,5 +82,5 @@
     "tools": "b1d1dd8f",
     "endpoints": "acb164ea"
   },
-  "last_updated": "2026-12-19"
+  "last_updated": "2026-12-22"
 }
