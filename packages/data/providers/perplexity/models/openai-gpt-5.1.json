@@ -1,9 +1,9 @@
 {
   "id": "openai/gpt-5.1",
-  "name": "openai/gpt-5.1",
+  "name": "Gpt 5.1",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-26",
+  "last_updated": "2026-12-23",
   "family": "gpt-5.1",
   "capabilities": {
     "streaming": true
@@ -14,7 +14,7 @@
     "cached_input": 0.125
   },
   "_generated": {
-    "name": "6ba0101c",
+    "name": "923d2e8b",
     "family": "2089aff2",
     "capabilities": "0fa77dc6",
     "pricing": "50bb1323",

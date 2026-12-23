@@ -3,7 +3,7 @@
   "name": "TTS-1",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-23",
   "description": "Status: Deprecated",
   "status": "deprecated",
   "model_type": "tts",
@@ -29,7 +29,7 @@
       },
       {
         "label": "Pricing",
-        "unit": "Per 1M tokens",
+        "unit": "",
         "columns": ["Use case", "Cost"],
         "rows": [
           {
@@ -52,7 +52,7 @@
     "speed": "a87ff679",
     "tagline": "9d0cf142",
     "modalities": "601e776d",
-    "pricing": "7534ddae",
+    "pricing": "7d10214e",
     "endpoints": "1d7fad2a",
     "family": "4e16a2cf",
     "license": "9186c466",

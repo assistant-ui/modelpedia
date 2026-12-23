@@ -1,9 +1,9 @@
 {
   "id": "openai/gpt-5.4",
-  "name": "openai/gpt-5.4",
+  "name": "Gpt 5.4",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-09-26",
+  "last_updated": "2026-12-23",
   "family": "gpt-5.4",
   "capabilities": {
     "streaming": true
@@ -14,7 +14,7 @@
     "cached_input": 0.25
   },
   "_generated": {
-    "name": "b9d876fb",
+    "name": "1d6e76b4",
     "family": "4651e8f0",
     "capabilities": "0fa77dc6",
     "pricing": "d9873b8b",
@@ -22,7 +22,7 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "modalities": "68e53d93",
-    "pricing_notes": "775b61ea",
+    "pricing_notes": "2fcdb295",
     "status": "2e2f74dc"
   },
   "model_type": "chat",
@@ -33,7 +33,7 @@
     "output": ["text"]
   },
   "pricing_notes": [
-    "Input ranges $2.5 to $5, output ranges $15 to $22.5 per 1M tokens."
+    "Input: 2.50 (≤272k) 5.00 (>272k); Output: 15.00 (≤272k) 22.50 (>272k) per 1M tokens."
   ],
   "status": "deprecated"
 }

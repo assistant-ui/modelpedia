@@ -1,0 +1,24 @@
+{
+  "id": "mirelo-ai/sfx2.1/text-to-audio",
+  "name": "Mirelo SFX 2.1 (Text to Audio)",
+  "created_by": "mirelo-ai",
+  "source": "official",
+  "description": "Generates stereo sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request.",
+  "status": "active",
+  "release_date": "2026-12-11",
+  "model_type": "other",
+  "page_url": "https://fal.run/mirelo-ai/sfx2.1/text-to-audio",
+  "tagline": "Generates stereo sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request.",
+  "last_seen_at": "2026-12-22",
+  "_generated": {
+    "name": "f196a26b",
+    "description": "b38e537c",
+    "status": "379ac110",
+    "release_date": "d0164be5",
+    "model_type": "ddb0b7bc",
+    "page_url": "f58394a4",
+    "tagline": "b38e537c",
+    "last_seen_at": "dbb4a24b"
+  },
+  "last_updated": "2026-12-23"
+}

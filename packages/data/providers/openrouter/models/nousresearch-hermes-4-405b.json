@@ -3,7 +3,7 @@
   "name": "Nous: Hermes 4 405B",
   "created_by": "nousresearch",
   "source": "official",
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-23",
   "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research.",
   "context_window": 131072,
   "modalities": {
@@ -31,11 +31,13 @@
     "parameters": "bbcbff5c",
     "release_date": "5b0c513c",
     "tagline": "f0e2fcf3",
-    "max_output_tokens": "242f56a4"
+    "max_output_tokens": "242f56a4",
+    "status": "2e2f74dc"
   },
   "model_type": "chat",
   "parameters": 405,
   "release_date": "2025-08-26",
   "tagline": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research.",
-  "max_output_tokens": 117964
+  "max_output_tokens": 117964,
+  "status": "deprecated"
 }

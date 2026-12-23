@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "count": 120,
   "ids": [
     "851-labs-background-remover",
@@ -19,6 +19,7 @@
     "black-forest-labs-flux-depth-pro",
     "black-forest-labs-flux-kontext-max",
     "black-forest-labs-flux-kontext-pro",
+    "black-forest-labs-flux-video-upscale-v2",
     "bytedance-hyper-flux-8step",
     "bytedance-omni-human",
     "bytedance-seedance-2.6",
@@ -100,7 +101,6 @@
     "rafaelgalle-whisper-diarization-advanced",
     "recraft-ai-recraft-creative-upscale",
     "recraft-ai-recraft-crisp-upscale",
-    "replicate-ideogram-v4.6-community-lora",
     "replicate-train-rvc-model",
     "runwayml-gen4-image",
     "schananas-grounded_sam",

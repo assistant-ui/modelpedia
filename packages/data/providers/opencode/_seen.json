@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "count": 161,
+  "date": "2026-12-23",
+  "count": 162,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -110,6 +110,7 @@
     "kimi-k3",
     "kimi-k3.1-pro",
     "kimi-k3.1-pro-fast",
+    "kimi-k3.2-flash",
     "kokoro-82m",
     "longcat-2.5",
     "mimo-v2.6-flash",

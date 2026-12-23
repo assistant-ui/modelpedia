@@ -1,0 +1,20 @@
+{
+  "id": "@cf/baai/bge-reranker-base-v2",
+  "name": "bge-reranker-base-v2",
+  "created_by": "baai",
+  "source": "official",
+  "status": "active",
+  "model_type": "classification",
+  "page_url": "https://developers.cloudflare.com/workers-ai/models/#bge-reranker-base-v2",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "9da68865",
+    "status": "379ac110",
+    "model_type": "b815fc69",
+    "page_url": "663cbe69",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-23"
+}

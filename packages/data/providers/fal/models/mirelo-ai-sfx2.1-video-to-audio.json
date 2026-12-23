@@ -1,0 +1,24 @@
+{
+  "id": "mirelo-ai/sfx2.1/video-to-audio",
+  "name": "Mirelo SFX 2.1 (Video to Audio)",
+  "created_by": "mirelo-ai",
+  "source": "official",
+  "description": "Generates synchronized stereo sound effects for a video as audio files, placed left and right with what is on screen, with speech preserved or separated.",
+  "status": "active",
+  "release_date": "2026-12-11",
+  "model_type": "other",
+  "page_url": "https://fal.run/mirelo-ai/sfx2.1/video-to-audio",
+  "tagline": "Generates synchronized stereo sound effects for a video as audio files, placed left and right with what is on screen, with speech preserved or separated.",
+  "last_seen_at": "2026-12-22",
+  "_generated": {
+    "name": "424d5131",
+    "description": "d2b17413",
+    "status": "379ac110",
+    "release_date": "d0164be5",
+    "model_type": "ddb0b7bc",
+    "page_url": "a9f76871",
+    "tagline": "d2b17413",
+    "last_seen_at": "dbb4a24b"
+  },
+  "last_updated": "2026-12-23"
+}

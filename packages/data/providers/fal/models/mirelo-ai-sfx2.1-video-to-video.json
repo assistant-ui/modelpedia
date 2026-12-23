@@ -1,0 +1,24 @@
+{
+  "id": "mirelo-ai/sfx2.1/video-to-video",
+  "name": "Mirelo SFX 2.1 (Video to Video)",
+  "created_by": "mirelo-ai",
+  "source": "official",
+  "description": "Adds synchronized stereo sound effects to a video, placed left and right with what is on screen, and returns the video with the sound mixed in.",
+  "status": "active",
+  "release_date": "2026-12-11",
+  "model_type": "other",
+  "page_url": "https://fal.run/mirelo-ai/sfx2.1/video-to-video",
+  "tagline": "Adds synchronized stereo sound effects to a video, placed left and right with what is on screen, and returns the video with the sound mixed in.",
+  "last_seen_at": "2026-12-22",
+  "_generated": {
+    "name": "4d284132",
+    "description": "600dfbe3",
+    "status": "379ac110",
+    "release_date": "d0164be5",
+    "model_type": "ddb0b7bc",
+    "page_url": "120e3d5c",
+    "tagline": "600dfbe3",
+    "last_seen_at": "dbb4a24b"
+  },
+  "last_updated": "2026-12-23"
+}

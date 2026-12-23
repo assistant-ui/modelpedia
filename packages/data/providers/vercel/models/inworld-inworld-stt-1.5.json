@@ -1,0 +1,16 @@
+{
+  "id": "inworld/inworld-stt-1.5",
+  "name": "inworld-stt-1.5",
+  "created_by": "inworld",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "1345bd57",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-23"
+}

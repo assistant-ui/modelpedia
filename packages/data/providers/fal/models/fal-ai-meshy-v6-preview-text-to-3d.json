@@ -4,7 +4,7 @@
   "created_by": "fal",
   "source": "official",
   "description": "Meshy 6 Preview generates 3D models from text prompts.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-10-06",
   "model_type": "other",
   "page_url": "https://fal.run/fal-ai/meshy/v6-preview/text-to-3d",
@@ -13,12 +13,12 @@
   "_generated": {
     "name": "0a0337bf",
     "description": "64d46c64",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "17ddf71c",
     "model_type": "ddb0b7bc",
     "page_url": "4120abec",
     "tagline": "2e0ff3d6",
     "last_seen_at": "6898c818"
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-23"
 }

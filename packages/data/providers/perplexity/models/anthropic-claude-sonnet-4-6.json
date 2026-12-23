@@ -1,9 +1,9 @@
 {
   "id": "anthropic/claude-sonnet-4-6",
-  "name": "anthropic/claude-sonnet-4-6",
+  "name": "Claude Sonnet 4 6",
   "created_by": "anthropic",
   "source": "official",
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-23",
   "family": "claude-sonnet",
   "capabilities": {
     "streaming": true
@@ -14,7 +14,7 @@
     "cached_input": 0.3
   },
   "_generated": {
-    "name": "92d49b68",
+    "name": "acbb2a20",
     "family": "68d1c457",
     "capabilities": "0fa77dc6",
     "pricing": "0deaf3da",
