@@ -1,0 +1,35 @@
+{
+  "id": "ideogram/v4.6/layerize",
+  "name": "Ideogram 4.6 Layerize",
+  "created_by": "ideogram",
+  "source": "official",
+  "description": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the layers.",
+  "status": "active",
+  "release_date": "2026-12-22",
+  "model_type": "image",
+  "page_url": "https://fal.run/ideogram/v4.6/layerize",
+  "tagline": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the layers.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-22",
+  "_generated": {
+    "name": "69e3d59f",
+    "description": "44e8a317",
+    "status": "379ac110",
+    "release_date": "dbb4a24b",
+    "model_type": "db8857fe",
+    "page_url": "1dcb2799",
+    "tagline": "44e8a317",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "dbb4a24b"
+  },
+  "last_updated": "2026-12-23"
+}

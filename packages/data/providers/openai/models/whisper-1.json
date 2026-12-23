@@ -3,7 +3,7 @@
   "name": "Whisper",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-23",
   "family": "whisper",
   "description": "Status: Deprecated",
   "status": "deprecated",
@@ -19,7 +19,7 @@
     "tiers": [
       {
         "label": "Pricing",
-        "unit": "Per 1M tokens",
+        "unit": "",
         "columns": ["Use case", "Cost"],
         "rows": [
           {
@@ -42,7 +42,7 @@
     "speed": "eccbc87e",
     "tagline": "a75c6064",
     "modalities": "b8e84832",
-    "pricing": "5bd45ca9",
+    "pricing": "868fee7a",
     "endpoints": "65ab23a8",
     "license": "9186c466",
     "page_url": "11933fc3",

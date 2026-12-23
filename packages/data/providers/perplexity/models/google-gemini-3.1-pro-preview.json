@@ -1,9 +1,9 @@
 {
   "id": "google/gemini-3.1-pro-preview",
-  "name": "google/gemini-3.1-pro-preview",
+  "name": "Gemini 3.1 Pro Preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-23",
   "family": "gemini-3.1",
   "capabilities": {
     "streaming": true
@@ -14,7 +14,7 @@
     "cached_input": 0.2
   },
   "_generated": {
-    "name": "b442a738",
+    "name": "ec37b28a",
     "family": "ea4a1a23",
     "capabilities": "0fa77dc6",
     "pricing": "871170f7",
@@ -22,7 +22,7 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "modalities": "68e53d93",
-    "pricing_notes": "4c9f3343",
+    "pricing_notes": "30fb49a4",
     "status": "2e2f74dc"
   },
   "model_type": "chat",
@@ -33,7 +33,7 @@
     "output": ["text"]
   },
   "pricing_notes": [
-    "Input ranges $2 to $4, output ranges $12 to $18 per 1M tokens."
+    "Input: 2.00 (≤200k) 4.00 (>200k); Output: 12.00 (≤200k) 18.00 (>200k) per 1M tokens."
   ],
   "status": "deprecated"
 }

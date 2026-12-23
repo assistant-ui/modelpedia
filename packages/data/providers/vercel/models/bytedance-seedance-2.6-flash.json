@@ -1,0 +1,22 @@
+{
+  "id": "bytedance/seedance-2.6-flash",
+  "name": "seedance-2.6-flash",
+  "created_by": "bytedance",
+  "source": "official",
+  "model_type": "video",
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0
+  },
+  "_generated": {
+    "name": "c2a20496",
+    "model_type": "4d1b75ca",
+    "capabilities": "8a3b232e",
+    "pricing": "9a7a9781"
+  },
+  "last_updated": "2026-12-23"
+}

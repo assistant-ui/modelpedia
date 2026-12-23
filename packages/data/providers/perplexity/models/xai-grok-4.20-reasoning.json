@@ -1,6 +1,6 @@
 {
   "id": "xai/grok-4.20-reasoning",
-  "name": "xai/grok-4.20-reasoning",
+  "name": "Grok 4.20 Reasoning",
   "created_by": "xai",
   "source": "official",
   "family": "grok-4.20",
@@ -20,7 +20,7 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "45fffad7",
+    "name": "8f52de14",
     "family": "44972aca",
     "license": "9186c466",
     "model_type": "17475f7f",
@@ -28,12 +28,12 @@
     "pricing": "64e647aa",
     "open_weight": "68934a3e",
     "modalities": "68e53d93",
-    "pricing_notes": "a4e6ab85",
+    "pricing_notes": "53a4ac8c",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-23",
   "pricing_notes": [
-    "Input ranges $1.25 to $2.5, output ranges $2.5 to $5 per 1M tokens."
+    "Input: 1.25 (\\<200k) 2.50 (≥200k); Output: 2.50 (\\<200k) 5.00 (≥200k) per 1M tokens."
   ],
   "status": "deprecated"
 }

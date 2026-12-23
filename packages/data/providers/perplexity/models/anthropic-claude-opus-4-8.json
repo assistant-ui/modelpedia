@@ -1,6 +1,6 @@
 {
   "id": "anthropic/claude-opus-4-8",
-  "name": "anthropic/claude-opus-4-8",
+  "name": "Claude Opus 4 8",
   "created_by": "anthropic",
   "source": "official",
   "family": "claude-opus",
@@ -15,7 +15,7 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "09fb53a9",
+    "name": "f240a0ed",
     "family": "4e4c4b18",
     "license": "9186c466",
     "model_type": "d669f408",
@@ -25,7 +25,7 @@
     "pricing": "b3cc594d",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-23",
   "pricing": {
     "input": 5,
     "output": 25,

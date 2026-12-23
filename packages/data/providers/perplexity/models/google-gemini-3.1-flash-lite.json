@@ -1,6 +1,6 @@
 {
   "id": "google/gemini-3.1-flash-lite",
-  "name": "google/gemini-3.1-flash-lite",
+  "name": "Gemini 3.1 Flash Lite",
   "created_by": "google",
   "source": "official",
   "family": "gemini-3.1",
@@ -20,7 +20,7 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "8c95c105",
+    "name": "4ecd8d7d",
     "family": "ea4a1a23",
     "license": "9186c466",
     "model_type": "d669f408",
@@ -30,6 +30,6 @@
     "modalities": "68e53d93",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-23",
   "status": "deprecated"
 }

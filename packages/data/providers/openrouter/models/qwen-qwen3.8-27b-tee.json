@@ -7,7 +7,7 @@
   "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen.",
   "release_date": "2026-08-14",
   "context_window": 262144,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 235929,
   "model_type": "chat",
   "tagline": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen.",
   "capabilities": {
@@ -32,7 +32,7 @@
     "description": "e630bf35",
     "release_date": "16d713cd",
     "context_window": "4a1d32eb",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "7ad80673",
     "model_type": "d669f408",
     "tagline": "e630bf35",
     "capabilities": "03fbefb4",
@@ -40,5 +40,5 @@
     "pricing": "11d7a45d",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-23"
 }

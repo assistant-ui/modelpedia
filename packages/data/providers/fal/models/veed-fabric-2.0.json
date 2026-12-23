@@ -1,0 +1,35 @@
+{
+  "id": "veed/fabric-2.0",
+  "name": "VEED Fabric 2.0",
+  "created_by": "veed",
+  "source": "official",
+  "description": "VEED Fabric 2.0 is an image-to-video API that turns any image into a talking video, up to 5 minutes long.",
+  "status": "active",
+  "release_date": "2026-12-22",
+  "model_type": "video",
+  "page_url": "https://fal.run/veed/fabric-2.0",
+  "tagline": "VEED Fabric 2.0 is an image-to-video API that turns any image into a talking video, up to 5 minutes long.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-22",
+  "_generated": {
+    "name": "4e9d644e",
+    "description": "13559980",
+    "status": "379ac110",
+    "release_date": "dbb4a24b",
+    "model_type": "4d1b75ca",
+    "page_url": "ed660cfa",
+    "tagline": "13559980",
+    "capabilities": "d3117eb0",
+    "modalities": "85fd0565",
+    "endpoints": "7a78c070",
+    "last_seen_at": "dbb4a24b"
+  },
+  "last_updated": "2026-12-23"
+}

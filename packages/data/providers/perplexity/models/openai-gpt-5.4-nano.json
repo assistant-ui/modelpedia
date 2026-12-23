@@ -1,6 +1,6 @@
 {
   "id": "openai/gpt-5.4-nano",
-  "name": "openai/gpt-5.4-nano",
+  "name": "Gpt 5.4 Nano",
   "created_by": "openai",
   "source": "official",
   "family": "gpt-5.4",
@@ -20,7 +20,7 @@
     "output": ["text"]
   },
   "_generated": {
-    "name": "c882c075",
+    "name": "b8670222",
     "family": "4651e8f0",
     "license": "9186c466",
     "model_type": "d669f408",
@@ -30,6 +30,6 @@
     "modalities": "68e53d93",
     "status": "2e2f74dc"
   },
-  "last_updated": "2026-09-26",
+  "last_updated": "2026-12-23",
   "status": "deprecated"
 }

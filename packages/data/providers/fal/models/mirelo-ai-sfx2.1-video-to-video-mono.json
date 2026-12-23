@@ -1,0 +1,24 @@
+{
+  "id": "mirelo-ai/sfx2.1/video-to-video/mono",
+  "name": "Mirelo SFX 2.1 (Video to Video, Mono)",
+  "created_by": "mirelo-ai",
+  "source": "official",
+  "description": "Adds synchronized mono sound effects to a video and returns the video with the sound mixed in.",
+  "status": "active",
+  "release_date": "2026-12-11",
+  "model_type": "other",
+  "page_url": "https://fal.run/mirelo-ai/sfx2.1/video-to-video/mono",
+  "tagline": "Adds synchronized mono sound effects to a video and returns the video with the sound mixed in.",
+  "last_seen_at": "2026-12-22",
+  "_generated": {
+    "name": "e83b270e",
+    "description": "11b619f6",
+    "status": "379ac110",
+    "release_date": "d0164be5",
+    "model_type": "ddb0b7bc",
+    "page_url": "8da6d13d",
+    "tagline": "11b619f6",
+    "last_seen_at": "dbb4a24b"
+  },
+  "last_updated": "2026-12-23"
+}

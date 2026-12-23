@@ -1,0 +1,28 @@
+{
+  "id": "alibaba/happy-oyster-1-5",
+  "name": "Happy Oyster 1.5",
+  "created_by": "alibaba",
+  "source": "official",
+  "description": "Creates an interactive world from a prompt and a first-frame image.",
+  "status": "active",
+  "release_date": "2026-12-22",
+  "model_type": "other",
+  "page_url": "https://fal.run/alibaba/happy-oyster-1-5",
+  "tagline": "Creates an interactive world from a prompt and a first-frame image.",
+  "capabilities": {
+    "vision": true
+  },
+  "last_seen_at": "2026-12-22",
+  "_generated": {
+    "name": "5d5785ee",
+    "description": "b8f8401d",
+    "status": "379ac110",
+    "release_date": "dbb4a24b",
+    "model_type": "ddb0b7bc",
+    "page_url": "e7d99a0b",
+    "tagline": "b8f8401d",
+    "capabilities": "d3117eb0",
+    "last_seen_at": "dbb4a24b"
+  },
+  "last_updated": "2026-12-23"
+}

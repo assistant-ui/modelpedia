@@ -4,7 +4,7 @@
   "created_by": "qwen",
   "source": "official",
   "family": "qwen4",
-  "context_window": 262000,
+  "context_window": 1040000,
   "page_url": "https://fireworks.ai/models/fireworks/qwen4-max",
   "model_type": "chat",
   "capabilities": {
@@ -22,12 +22,12 @@
   "_generated": {
     "name": "4b7aa791",
     "family": "ba67260b",
-    "context_window": "4ed74017",
+    "context_window": "1bf8ad8b",
     "page_url": "926b6471",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
     "pricing": "82dfc53b",
     "modalities": "68e53d93"
   },
-  "last_updated": "2026-12-03"
+  "last_updated": "2026-12-23"
 }
