@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "count": 1500,
   "ids": [
-    "ace-music-v1-flash-text-to-music",
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
     "alibaba-happy-horse-reference-to-video",
@@ -1196,6 +1195,7 @@
     "kling-v4-video-to-video-edit",
     "kling-v4.5-preview-draft-to-video",
     "kling-v4.5-preview-image-to-video",
+    "kling-v4.5-preview-reference-to-video",
     "kling-v4.5-preview-text-to-video",
     "kotoba-technologies-kotoba-streaming-stt-v1-realtime",
     "kotoba-technologies-kotoba-sts-v1-realtime_voice",

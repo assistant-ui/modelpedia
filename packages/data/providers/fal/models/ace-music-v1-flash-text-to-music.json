@@ -4,7 +4,7 @@
   "created_by": "ace-music",
   "source": "official",
   "description": "Generate music with optional lyrics from text using ACE Music's V1 Flash",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-12-23",
   "model_type": "other",
   "page_url": "https://fal.run/ace-music/v1/flash/text-to-music",
@@ -13,12 +13,12 @@
   "_generated": {
     "name": "a23bf894",
     "description": "8593ef19",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "68a8fcf7",
     "model_type": "ddb0b7bc",
     "page_url": "8537aa80",
     "tagline": "8593ef19",
     "last_seen_at": "68a8fcf7"
   },
-  "last_updated": "2026-12-23"
+  "last_updated": "2026-12-24"
 }

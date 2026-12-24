@@ -25,9 +25,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.9,
-    "output": 4,
-    "cached_input": 0.2
+    "input": 0.5625,
+    "output": 2.5,
+    "cached_input": 0.125
   },
   "tools": ["function_calling"],
   "endpoints": ["chat_completions"],
@@ -45,10 +45,10 @@
     "tagline": "6c436eaf",
     "capabilities": "882e371a",
     "modalities": "68e53d93",
-    "pricing": "2d69ca0a",
+    "pricing": "35e29e7d",
     "tools": "f0c1dc7e",
     "endpoints": "d8fa1080",
     "quantization": "0e8a48ee"
   },
-  "last_updated": "2026-09-23"
+  "last_updated": "2026-12-24"
 }

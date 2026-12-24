@@ -1,0 +1,39 @@
+{
+  "id": "zai-org/GLM-5.4",
+  "name": "GLM-5.4",
+  "created_by": "zai",
+  "source": "official",
+  "family": "GLM-5.4",
+  "release_date": "2026-12-01",
+  "license": "other",
+  "parameters": 754,
+  "page_url": "https://huggingface.co/zai-org/GLM-5.4",
+  "architecture": "transformer",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "open_weight": true,
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "b419a2ca",
+    "family": "b419a2ca",
+    "release_date": "a96180df",
+    "license": "ddb0b7bc",
+    "parameters": "872488f8",
+    "page_url": "d6fe7100",
+    "architecture": "8832ea0f",
+    "model_type": "d669f408",
+    "capabilities": "5780d00a",
+    "open_weight": "b326b506",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-24"
+}

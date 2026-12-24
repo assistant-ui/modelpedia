@@ -19,7 +19,7 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text", "image"],
+    "input": ["text"],
     "output": ["text"]
   },
   "tools": ["function_calling"],
@@ -34,10 +34,14 @@
     "model_type": "d669f408",
     "tagline": "85631df2",
     "capabilities": "f7041f91",
-    "modalities": "6399757e",
+    "modalities": "68e53d93",
     "tools": "f0c1dc7e",
-    "status": "2e2f74dc"
+    "status": "2e2f74dc",
+    "release_date": "97d05589",
+    "context_window": "4a1d32eb"
   },
-  "last_updated": "2026-10-20",
-  "status": "deprecated"
+  "last_updated": "2026-12-24",
+  "status": "deprecated",
+  "release_date": "2026-12-21",
+  "context_window": 262144
 }

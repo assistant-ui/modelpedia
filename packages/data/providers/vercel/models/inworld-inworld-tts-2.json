@@ -8,14 +8,14 @@
     "streaming": true
   },
   "pricing": {
-    "input": 25,
+    "input": 20,
     "output": 0
   },
   "_generated": {
     "name": "56f53040",
     "model_type": "4e16a2cf",
     "capabilities": "0fa77dc6",
-    "pricing": "60b9c1ae"
+    "pricing": "fca5cb8c"
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-24"
 }

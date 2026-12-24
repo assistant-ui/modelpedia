@@ -1,0 +1,35 @@
+{
+  "id": "kling/v4.5-preview/reference-to-video",
+  "name": "Kling 4.5 Preview Reference to Video",
+  "created_by": "kling",
+  "source": "official",
+  "description": "Kling 4.5 Preview combines up to nine reference images into a composite first frame and generates 3 to 45 seconds of video at 1080p or in 480p Draft Mode.",
+  "status": "active",
+  "release_date": "2026-12-21",
+  "model_type": "video",
+  "page_url": "https://fal.run/kling/v4.5-preview/reference-to-video",
+  "tagline": "Kling 4.5 Preview combines up to nine reference images into a composite first frame and generates 3 to 45 seconds of video at 1080p or in 480p Draft Mode.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-23",
+  "_generated": {
+    "name": "221ebd6a",
+    "description": "e33975bd",
+    "status": "379ac110",
+    "release_date": "97d05589",
+    "model_type": "4d1b75ca",
+    "page_url": "abc45a7d",
+    "tagline": "e33975bd",
+    "capabilities": "d3117eb0",
+    "modalities": "85fd0565",
+    "endpoints": "7a78c070",
+    "last_seen_at": "68a8fcf7"
+  },
+  "last_updated": "2026-12-24"
+}

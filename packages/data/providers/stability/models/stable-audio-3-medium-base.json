@@ -11,7 +11,7 @@
   "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base",
   "open_weight": true,
   "tagline": "Stable Audio 3 Medium Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-  "huggingface_downloads": 11794,
+  "huggingface_downloads": 11921,
   "last_modified": "2026-10-06",
   "_generated": {
     "name": "8bbce982",
@@ -23,8 +23,8 @@
     "page_url": "88125143",
     "open_weight": "b326b506",
     "tagline": "efd9b285",
-    "huggingface_downloads": "2270fa1d",
+    "huggingface_downloads": "9ae5f16b",
     "last_modified": "684e6a7f"
   },
-  "last_updated": "2026-12-23"
+  "last_updated": "2026-12-24"
 }

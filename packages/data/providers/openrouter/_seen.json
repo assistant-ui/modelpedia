@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "count": 500,
+  "date": "2026-12-24",
+  "count": 502,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -443,6 +443,7 @@
     "sao10k-l3-lunaris-8b",
     "scaledown-extract",
     "scaledown-summarize",
+    "scaledown-toolcall-fast",
     "scaledown-toolcall-free",
     "stepfun-step-3.7-flash",
     "stepfun-step-5",
@@ -452,6 +453,7 @@
     "tencent-hy-mt2-7b",
     "tencent-hy4",
     "tencent-hy4-flash",
+    "tencent-hy4.1-flash",
     "thedrummer-cydonia-24b-v4.1",
     "thedrummer-skyfall-36b-v2",
     "thedrummer-unslopnemo-12b",
