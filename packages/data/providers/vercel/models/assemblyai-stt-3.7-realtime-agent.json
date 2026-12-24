@@ -1,0 +1,16 @@
+{
+  "id": "assemblyai/stt-3.7-realtime-agent",
+  "name": "stt-3.7-realtime-agent",
+  "created_by": "assemblyai",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "b39b2454",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-24"
+}

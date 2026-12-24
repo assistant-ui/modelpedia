@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 42,
+  "date": "2026-12-24",
+  "count": 43,
   "ids": [
     "parasail-bge-m3",
     "parasail-cydonia-24-v41",
@@ -15,6 +15,7 @@
     "parasail-glm-52",
     "parasail-glm-53",
     "parasail-glm-53-flash",
+    "parasail-glm-54",
     "parasail-gpt-oss-120b",
     "parasail-gpt-oss-120b-fast",
     "parasail-gpt-oss-20b",

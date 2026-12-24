@@ -1,0 +1,40 @@
+{
+  "id": "tencent/hy4.1-flash",
+  "name": "Tencent: Hy4.1 flash",
+  "created_by": "tencent",
+  "source": "official",
+  "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4).",
+  "release_date": "2026-12-24",
+  "context_window": 1048576,
+  "max_output_tokens": 65536,
+  "tagline": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4).",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.035,
+    "output": 0.141,
+    "cached_input": 0.002
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "d976215d",
+    "description": "b0ef7d06",
+    "release_date": "e0612a2d",
+    "context_window": "7d28a051",
+    "max_output_tokens": "297ce0b3",
+    "tagline": "b0ef7d06",
+    "capabilities": "03fbefb4",
+    "modalities": "6399757e",
+    "pricing": "1cd4498a",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-24"
+}

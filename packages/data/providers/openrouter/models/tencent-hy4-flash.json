@@ -6,7 +6,7 @@
   "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost.",
   "release_date": "2026-11-16",
   "context_window": 1048576,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 471859,
   "tagline": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost.",
   "capabilities": {
     "tool_call": true,
@@ -19,9 +19,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.07,
-    "output": 0.281,
-    "cached_input": 0.003
+    "input": 0.035,
+    "output": 0.141,
+    "cached_input": 0.002
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -29,12 +29,12 @@
     "description": "b0aceccf",
     "release_date": "56e9ce3f",
     "context_window": "7d28a051",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "552badfe",
     "tagline": "b0aceccf",
     "capabilities": "03fbefb4",
     "modalities": "6399757e",
-    "pricing": "4fe31521",
+    "pricing": "1cd4498a",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-01"
+  "last_updated": "2026-12-24"
 }

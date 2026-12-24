@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "count": 68,
+  "date": "2026-12-24",
+  "count": 69,
   "ids": [
     "deepseek-prover-v2-671b",
     "deepseek-r1",
@@ -19,6 +19,7 @@
     "gemma-4-e4b-it",
     "gpt-oss-120b",
     "gpt-oss-20b",
+    "gptkua",
     "llama-3-1-405b-instruct",
     "llama-3-1-nemotron-ultra-253b",
     "llama-3-2-11b-vision-instruct",

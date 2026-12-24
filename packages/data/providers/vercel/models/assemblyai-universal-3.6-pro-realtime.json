@@ -1,0 +1,16 @@
+{
+  "id": "assemblyai/universal-3.6-pro-realtime",
+  "name": "universal-3.6-pro-realtime",
+  "created_by": "assemblyai",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "d4625a19",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-24"
+}

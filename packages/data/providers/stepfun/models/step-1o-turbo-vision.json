@@ -3,7 +3,7 @@
   "name": "Step-1o Turbo Vision",
   "created_by": "stepfun",
   "source": "official",
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-24",
   "family": "step-1o",
   "description": "该模型拥有强大的图像理解和视频理解能力，暂时只开放文本、图像和视频输入，且仅支持文本生成。输出速度快，上下文长度为 32K。",
   "status": "active",
@@ -23,8 +23,8 @@
   "endpoints": ["chat_completions"],
   "pricing": {
     "input": 0.347,
-    "cached_input": 0.069,
-    "output": 1.111
+    "cached_input": 0.347,
+    "output": 0.069
   },
   "tagline": "Recommended vision model with strong image and video understanding.",
   "tools": ["function_calling"],
@@ -40,7 +40,7 @@
     "capabilities": "f8d8b69c",
     "modalities": "3ad4060a",
     "endpoints": "d8fa1080",
-    "pricing": "9ab70bd5",
+    "pricing": "270faf68",
     "tagline": "b70677fe",
     "tools": "f0c1dc7e"
   }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "count": 219,
+  "date": "2026-12-24",
+  "count": 220,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -202,6 +202,7 @@
     "shibing624-text2vec-base-chinese",
     "tencent-hy4",
     "tencent-hy4-flash",
+    "tencent-hy4.1-flash",
     "thenlper-gte-base",
     "thenlper-gte-large",
     "thinkingmachines-inkling-2-mini",

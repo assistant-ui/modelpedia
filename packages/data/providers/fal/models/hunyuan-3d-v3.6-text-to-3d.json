@@ -9,7 +9,7 @@
   "model_type": "other",
   "page_url": "https://fal.run/hunyuan-3d/v3.6/text-to-3d",
   "tagline": "Hunyuan 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
-  "last_seen_at": "2026-12-11",
+  "last_seen_at": "2026-12-23",
   "_generated": {
     "name": "00eab81e",
     "description": "eae0d5c2",
@@ -18,7 +18,7 @@
     "model_type": "ddb0b7bc",
     "page_url": "628971dd",
     "tagline": "47735dd1",
-    "last_seen_at": "d0164be5"
+    "last_seen_at": "68a8fcf7"
   },
-  "last_updated": "2026-12-12"
+  "last_updated": "2026-12-24"
 }

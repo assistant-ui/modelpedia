@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 28,
+  "date": "2026-12-24",
+  "count": 29,
   "ids": [
     "ibm-granite-granite-4.2-8b",
     "meta-llama-llama-3.1-70b-instruct",
@@ -29,6 +29,7 @@
     "zai-org-glm-4.7-flash",
     "zai-org-glm-5",
     "zai-org-glm-5.2",
-    "zai-org-glm-5.3"
+    "zai-org-glm-5.3",
+    "zai-org-glm-5.4"
   ]
 }

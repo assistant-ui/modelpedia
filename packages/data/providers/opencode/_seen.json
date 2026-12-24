@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "count": 162,
+  "date": "2026-12-24",
+  "count": 163,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -151,7 +151,8 @@
     "seedream-5.5",
     "sonic-3",
     "step-5",
-    "subq-savant-1.4-free",
+    "subq-savant-1.4",
+    "subq-savant-1.5",
     "text-embedding-3-large",
     "text-embedding-3-small",
     "tidepool-alpha-free",

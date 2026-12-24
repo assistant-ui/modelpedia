@@ -1,0 +1,50 @@
+{
+  "id": "tencent/Hy4.1-flash",
+  "name": "Hy4.1-flash",
+  "created_by": "tencent",
+  "source": "official",
+  "description": "Hy4.1 flash is the Tencent Hy Team's most cost-effective model. It reads text and images, calls tools, and takes up to 1M tokens of context. Compared with Hy4 flash, it is stronger at slides, documents and spreadsheets, building frontends from a single prompt, and computer use. Thinking is off by default and can be turned on per request.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "reasoning_tokens": true,
+  "open_weight": true,
+  "tagline": "Hy4.1 flash is the Tencent Hy Team's most cost-effective model.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true,
+    "reasoning": true,
+    "vision": true,
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.07,
+    "output": 0.281,
+    "cached_input": 0.003
+  },
+  "tools": ["function_calling"],
+  "endpoints": ["chat_completions"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "26b1d6ce",
+    "description": "1f4ece6e",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "reasoning_tokens": "b326b506",
+    "open_weight": "b326b506",
+    "tagline": "232530b0",
+    "capabilities": "d0cb1dc1",
+    "modalities": "6399757e",
+    "pricing": "4fe31521",
+    "tools": "f0c1dc7e",
+    "endpoints": "d8fa1080",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-24"
+}
