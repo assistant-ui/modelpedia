@@ -448,10 +448,9 @@ function createMcpServer() {
   return server;
 }
 
-const mcpServer = createMcpServer();
-
 export async function handleMcp(c: Context) {
+  // A server holds one transport at a time, so each request has its own.
   const transport = new StreamableHTTPTransport();
-  await mcpServer.connect(transport);
+  await createMcpServer().connect(transport);
   return transport.handleRequest(c);
 }
