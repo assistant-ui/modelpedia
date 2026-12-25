@@ -20,7 +20,7 @@
     "output": ["image"]
   },
   "endpoints": ["images"],
-  "huggingface_downloads": 683,
+  "huggingface_downloads": 693,
   "last_modified": "2024-11-28",
   "_generated": {
     "name": "0f887276",
@@ -35,8 +35,8 @@
     "capabilities": "ea60b262",
     "modalities": "814867b9",
     "endpoints": "9a7c17cc",
-    "huggingface_downloads": "24681928",
+    "huggingface_downloads": "53e3a716",
     "last_modified": "93e1ab23"
   },
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-25"
 }

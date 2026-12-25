@@ -1,0 +1,31 @@
+{
+  "id": "minimax/h3-max/text-to-video/loop",
+  "name": "MiniMax H3 Max Text to Looping Video",
+  "created_by": "minimax",
+  "source": "official",
+  "description": "Create perfectly looping videos from text with fal's H3 Max",
+  "status": "active",
+  "release_date": "2026-10-16",
+  "model_type": "video",
+  "page_url": "https://fal.run/minimax/h3-max/text-to-video/loop",
+  "tagline": "Create perfectly looping videos from text with fal's H3 Max",
+  "modalities": {
+    "input": ["text"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-24",
+  "_generated": {
+    "name": "15c25d91",
+    "description": "916e7818",
+    "status": "379ac110",
+    "release_date": "a343464b",
+    "model_type": "4d1b75ca",
+    "page_url": "47c8b2dd",
+    "tagline": "916e7818",
+    "modalities": "94e5e9ab",
+    "endpoints": "7a78c070",
+    "last_seen_at": "e0612a2d"
+  },
+  "last_updated": "2026-12-25"
+}

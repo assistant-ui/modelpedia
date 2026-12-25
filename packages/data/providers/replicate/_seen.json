@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "count": 120,
+  "date": "2026-12-25",
+  "count": 123,
   "ids": [
     "851-labs-background-remover",
     "adirik-flux-cinestill",
@@ -66,8 +66,10 @@
     "kwaivgi-kling-v4.5-preview",
     "lucataco-deepseek-ocr",
     "lucataco-gpt-oss-safeguard-20b",
+    "lucataco-kokoro-82m",
     "lucataco-kontext-realearth",
     "lucataco-moondream2",
+    "lucataco-parakeet-tdt-0.6b-v2",
     "lucataco-remove-bg",
     "lucataco-sdxl-clip-interrogator",
     "luma-ray-3.2-reframe",
@@ -94,6 +96,7 @@
     "piddnad-ddcolor",
     "pixverse-pixverse-v7",
     "prunaai-hunyuan3d-2",
+    "prunaai-p-image",
     "prunaai-p-image-2",
     "prunaai-p-image-upscale",
     "prunaai-p-video-2-pro-avatar",

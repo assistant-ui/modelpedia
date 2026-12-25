@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "count": 41,
   "ids": [
     "beam",
@@ -24,6 +24,7 @@
     "kimi-k3",
     "kimi-k3.1-pro",
     "medgemma2",
+    "mimo-v2.6",
     "mimo-v2.6-flash",
     "mimo-v2.6-pro",
     "minimax-m3",
@@ -41,7 +42,6 @@
     "nemotron-3.5-lightning",
     "nemotron-3.5-super",
     "qwen3.8",
-    "qwen4",
-    "ripple-preview"
+    "qwen4"
   ]
 }

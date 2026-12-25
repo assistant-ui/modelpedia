@@ -1,0 +1,35 @@
+{
+  "id": "minimax/h3-max/image-to-video/loop",
+  "name": "MiniMax H3 Max Image to Looping Video",
+  "created_by": "minimax",
+  "source": "official",
+  "description": "Create perfectly looping videos from images with fal's H3 Max",
+  "status": "active",
+  "release_date": "2026-10-19",
+  "model_type": "video",
+  "page_url": "https://fal.run/minimax/h3-max/image-to-video/loop",
+  "tagline": "Create perfectly looping videos from images with fal's H3 Max",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["video"]
+  },
+  "endpoints": ["video"],
+  "last_seen_at": "2026-12-24",
+  "_generated": {
+    "name": "f1ef3121",
+    "description": "e38d3a41",
+    "status": "379ac110",
+    "release_date": "24f81a75",
+    "model_type": "4d1b75ca",
+    "page_url": "05c69394",
+    "tagline": "e38d3a41",
+    "capabilities": "d3117eb0",
+    "modalities": "85fd0565",
+    "endpoints": "7a78c070",
+    "last_seen_at": "e0612a2d"
+  },
+  "last_updated": "2026-12-25"
+}

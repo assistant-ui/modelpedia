@@ -1,0 +1,18 @@
+{
+  "id": "lucataco/parakeet-tdt-0.6b-v2",
+  "name": "Parakeet Tdt 0.6b V2",
+  "created_by": "lucataco",
+  "source": "official",
+  "status": "active",
+  "model_type": "other",
+  "parameters": 0.6,
+  "page_url": "https://replicate.com/lucataco/parakeet-tdt-0.6b-v2",
+  "_generated": {
+    "name": "431aed24",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "parameters": "e95e1ca2",
+    "page_url": "cfed65c3"
+  },
+  "last_updated": "2026-12-25"
+}

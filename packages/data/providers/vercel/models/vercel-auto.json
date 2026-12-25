@@ -1,0 +1,21 @@
+{
+  "id": "vercel/auto",
+  "name": "auto",
+  "created_by": "vercel",
+  "source": "official",
+  "context_window": 872000,
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "c7bbf45b",
+    "context_window": "aad9bb54",
+    "capabilities": "a19166f1",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-25"
+}

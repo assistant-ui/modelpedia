@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "count": 1500,
+  "date": "2026-12-25",
+  "count": 1502,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -1287,6 +1287,7 @@
     "minimax-h3-max-director-start-session",
     "minimax-h3-max-extend-video",
     "minimax-h3-max-image-to-video",
+    "minimax-h3-max-image-to-video-loop",
     "minimax-h3-max-insert-video",
     "minimax-h3-max-lip-sync-image-to-video",
     "minimax-h3-max-recast",
@@ -1295,6 +1296,7 @@
     "minimax-h3-max-reframe-video",
     "minimax-h3-max-relight",
     "minimax-h3-max-text-to-video",
+    "minimax-h3-max-text-to-video-loop",
     "minimax-h3-max-turbo-extend-video",
     "minimax-h3-max-turbo-image-to-video",
     "minimax-h3-max-turbo-reference-to-video",

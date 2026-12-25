@@ -7,7 +7,7 @@
   "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
   "release_date": "2026-09-14",
   "context_window": 1048576,
-  "max_output_tokens": 943718,
+  "max_output_tokens": 262144,
   "tagline": "This model always redirects to the latest model in the DeepSeek Flash family.",
   "capabilities": {
     "tool_call": true,
@@ -20,9 +20,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.02,
-    "output": 0.1,
-    "cached_input": 0.018
+    "input": 0.013,
+    "output": 0.21,
+    "cached_input": 0.006
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -31,12 +31,12 @@
     "description": "395186cf",
     "release_date": "d5789345",
     "context_window": "7d28a051",
-    "max_output_tokens": "7843f47e",
+    "max_output_tokens": "4a1d32eb",
     "tagline": "395186cf",
     "capabilities": "03fbefb4",
     "modalities": "6399757e",
-    "pricing": "5cf4b4c2",
+    "pricing": "b94fee46",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-25"
 }
