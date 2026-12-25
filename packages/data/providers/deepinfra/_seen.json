@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "count": 220,
+  "date": "2026-12-25",
+  "count": 221,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -221,6 +221,7 @@
     "zai-org-glm-4.7",
     "zai-org-glm-5.2",
     "zai-org-glm-5.3",
-    "zai-org-glm-5.3-flash"
+    "zai-org-glm-5.3-flash",
+    "zai-org-glm-5.4"
   ]
 }

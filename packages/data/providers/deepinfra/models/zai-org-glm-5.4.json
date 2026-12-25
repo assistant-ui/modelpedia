@@ -1,0 +1,55 @@
+{
+  "id": "zai-org/GLM-5.4",
+  "name": "GLM-5.4",
+  "created_by": "zai",
+  "source": "official",
+  "family": "GLM-5.4",
+  "description": "GLM-5.4 is Z.ai's flagship multimodal model and the first built on its Loop Transformer architecture, which runs a shared block of layers twice to reason more deeply without adding parameters. It takes text, image and video input, has a 1M-token context window, and is built for coding tasks ranging from large-scale software engineering to games, video and 3D modeling.",
+  "status": "active",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "reasoning_tokens": true,
+  "license": "mit",
+  "open_weight": true,
+  "tagline": "GLM-5.4 is Z.ai's flagship multimodal model and the first built on its Loop Transformer architecture, which runs a shared block of layers twice to reason more deeply without adding parameters.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true,
+    "reasoning": true,
+    "vision": true,
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.19,
+    "output": 3.74,
+    "cached_input": 0.221
+  },
+  "tools": ["function_calling"],
+  "endpoints": ["chat_completions"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "b419a2ca",
+    "family": "b419a2ca",
+    "description": "945c66a4",
+    "status": "379ac110",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "reasoning_tokens": "b326b506",
+    "license": "3c4c3ba5",
+    "open_weight": "b326b506",
+    "tagline": "86828203",
+    "capabilities": "81e3387c",
+    "modalities": "6399757e",
+    "pricing": "bf458f94",
+    "tools": "f0c1dc7e",
+    "endpoints": "d8fa1080",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-25"
+}

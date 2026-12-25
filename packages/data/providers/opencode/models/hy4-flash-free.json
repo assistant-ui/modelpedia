@@ -1,6 +1,6 @@
 {
   "id": "hy4-flash-free",
-  "name": "Hy4 flash Free",
+  "name": "Hy4.1 flash Free",
   "created_by": "unknown",
   "source": "official",
   "status": "active",
@@ -13,10 +13,10 @@
     "cached_input": 0
   },
   "_generated": {
-    "name": "f4f5584e",
+    "name": "653be192",
     "status": "379ac110",
     "capabilities": "0fa77dc6",
     "pricing": "d7e97780"
   },
-  "last_updated": "2026-11-17"
+  "last_updated": "2026-12-25"
 }

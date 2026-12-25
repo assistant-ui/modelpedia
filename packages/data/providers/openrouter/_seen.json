@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "count": 502,
+  "date": "2026-12-25",
+  "count": 501,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -462,7 +462,6 @@
     "thinkingmachines-inkling-2-mini-tee",
     "thinkingmachines-inkling-2-small",
     "thinkingmachines-inkling-2-small-tee",
-    "thinkingmachines-inkling-small",
     "thinkingmachines-inkling-small-batch",
     "tngtech-deepseek-r1t2-chimera",
     "typesafe-jev-router",

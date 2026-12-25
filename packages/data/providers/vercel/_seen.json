@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "count": 539,
+  "date": "2026-12-25",
+  "count": 538,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -322,8 +322,6 @@
     "modaic-mo",
     "moonshotai-kimi-k2.5",
     "moonshotai-kimi-k2.6",
-    "moonshotai-kimi-k2.7-code",
-    "moonshotai-kimi-k2.7-code-highspeed",
     "moonshotai-kimi-k3",
     "moonshotai-kimi-k3-fast",
     "moonshotai-kimi-k3.1-pro",
@@ -505,6 +503,7 @@
     "typesafe-ai-jev-1.16.0",
     "upstage-solar-mini-4.5",
     "upstage-solar-pro-4",
+    "vercel-auto",
     "voyage-rerank-2.5",
     "voyage-rerank-2.5-lite",
     "voyage-rerank-3",
