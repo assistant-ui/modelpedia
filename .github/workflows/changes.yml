@@ -71,4 +71,13 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add packages/data/changes/changes.jsonl
           git commit -m "data(changes): update"
-          git push
+
+          # main may have moved since checkout, and a rejected push loses these
+          # entries for good. .gitattributes keeps both sides of the log.
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

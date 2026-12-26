@@ -47,7 +47,7 @@ function stripFootnote(s: string): string {
   return s.replace(/\s*\(\d+\)\s*$/g, "").trim();
 }
 
-function parsePricingPage(html: string): ParsedModel[] {
+export function parsePricingPage(html: string): ParsedModel[] {
   const tables = findHtmlTables(html);
   const table = tables.find(
     (t) =>
@@ -177,7 +177,7 @@ interface VersionEntry {
   models: string[];
 }
 
-function parseChangelog(html: string): VersionEntry[] {
+export function parseChangelog(html: string): VersionEntry[] {
   const entries: VersionEntry[] = [];
   const text = stripHtml(html);
 
@@ -489,7 +489,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

@@ -178,14 +178,14 @@ interface DocsModel {
   context_window?: number;
 }
 
-function parseModelList(md: string): string[] {
+export function parseModelList(md: string): string[] {
   const active = md.split(/^## Deprecated Models/m)[0];
   return [...active.matchAll(/^\| `([a-z][a-z0-9.-]+)` \|/gm)].map(
     (match) => match[1],
   );
 }
 
-function parsePricingPage(html: string, md: string): DocsModel[] {
+export function parsePricingPage(html: string, md: string): DocsModel[] {
   const context = new Map<string, number>();
   for (const match of md.matchAll(
     /All (K\d+) series models support a ([\d,]+)-token context window/gi,
@@ -306,7 +306,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
