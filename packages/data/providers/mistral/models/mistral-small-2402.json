@@ -3,7 +3,7 @@
   "name": "mistral-small-2402",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "mistral-small",
   "status": "deprecated",
   "deprecation_date": "2024-11-30",
@@ -31,16 +31,20 @@
     "modalities": "68e53d93",
     "pricing": "89a9c6e2",
     "model_type": "d669f408",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "55151166",
     "open_weight": "b326b506",
     "description": "190e4c13",
-    "tagline": "190e4c13"
+    "tagline": "190e4c13",
+    "release_date": "9147cd8c",
+    "retirement_date": "fae15322"
   },
   "model_type": "chat",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/mistral-small-1-0-24-02",
   "open_weight": true,
   "description": "An enterprise grade small model for efficiency.",
-  "tagline": "An enterprise grade small model for efficiency."
+  "tagline": "An enterprise grade small model for efficiency.",
+  "release_date": "2024-02-26",
+  "retirement_date": "2025-06-16"
 }

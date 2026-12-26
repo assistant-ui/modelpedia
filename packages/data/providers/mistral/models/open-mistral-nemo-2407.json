@@ -1,0 +1,58 @@
+{
+  "id": "open-mistral-nemo-2407",
+  "name": "open-mistral-nemo-2407",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "State-of-the-art Mistral model trained specifically for code tasks.",
+  "status": "deprecated",
+  "release_date": "2024-07-18",
+  "deprecation_date": "2026-05-22",
+  "retirement_date": "2026-07-31",
+  "context_window": 128000,
+  "license": "apache-2.0",
+  "parameters": 12,
+  "active_parameters": 12,
+  "alias": "open-mistral-nemo",
+  "page_url": "https://docs.mistral.ai/models/mistral-nemo-12b-24-07",
+  "tagline": "State-of-the-art Mistral model trained specifically for code tasks.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.15
+  },
+  "open_weight": true,
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "584b71a3",
+    "description": "400af0ea",
+    "status": "2e2f74dc",
+    "release_date": "23482102",
+    "deprecation_date": "04573895",
+    "retirement_date": "0ee605c3",
+    "context_window": "34434798",
+    "license": "60245731",
+    "parameters": "c20ad4d7",
+    "active_parameters": "c20ad4d7",
+    "page_url": "a1c27462",
+    "tagline": "400af0ea",
+    "capabilities": "99c3f52a",
+    "modalities": "68e53d93",
+    "pricing": "16a72b67",
+    "open_weight": "b326b506",
+    "tools": "f0c1dc7e",
+    "model_type": "d669f408"
+  },
+  "last_updated": "2026-12-26",
+  "model_type": "chat"
+}

@@ -3,7 +3,7 @@
   "name": "gemini-2.5-flash-lite",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-2.5",
   "status": "active",
   "knowledge_cutoff": "2025-01",
@@ -65,12 +65,14 @@
     "page_url": "f893576b",
     "open_weight": "68934a3e",
     "description": "40c1fcb1",
-    "tagline": "f4b5576e"
+    "tagline": "f4b5576e",
+    "release_date": "7b78b654"
   },
   "model_type": "chat",
   "license": "proprietary",
   "page_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite",
   "open_weight": false,
   "description": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks. Gemini 2.5 Flash-Lite is best for high-volume classification, simple data extraction, and extremely low-latency applications where budget and speed are the primary constraints.",
-  "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks."
+  "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks.",
+  "release_date": "2025-07-22"
 }

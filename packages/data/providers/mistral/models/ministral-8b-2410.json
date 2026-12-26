@@ -3,7 +3,7 @@
   "name": "ministral-8b-2410",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "ministral",
   "status": "deprecated",
   "deprecation_date": "2025-12-02",
@@ -13,15 +13,18 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.15,
-    "output": 0.15
+    "input": 0.1,
+    "output": 0.1
   },
   "_generated": {
     "name": "af446e39",
@@ -29,20 +32,30 @@
     "status": "2e2f74dc",
     "deprecation_date": "75f289bd",
     "context_window": "34434798",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "68e53d93",
-    "pricing": "16a72b67",
+    "pricing": "dabb026f",
     "model_type": "d669f408",
-    "license": "60245731",
+    "license": "8785d220",
     "parameters": "c9f0f895",
     "page_url": "539f2cd9",
     "open_weight": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "description": "669ef4d9",
+    "release_date": "b7bdf67f",
+    "retirement_date": "89918172",
+    "active_parameters": "c9f0f895",
+    "tagline": "951387aa"
   },
   "model_type": "chat",
-  "license": "apache-2.0",
+  "license": "mrl",
   "parameters": 8,
   "page_url": "https://docs.mistral.ai/models/ministral-8b-24-1",
   "open_weight": true,
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "description": "Powerful edge model with extremely high performance/price ratio. Learn more in our [blog post](https://mistral.ai/news/ministraux/)",
+  "release_date": "2024-10-09",
+  "retirement_date": "2025-12-31",
+  "active_parameters": 8,
+  "tagline": "Powerful edge model with extremely high performance/price ratio."
 }

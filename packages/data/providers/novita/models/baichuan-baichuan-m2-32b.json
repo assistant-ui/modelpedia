@@ -4,7 +4,7 @@
   "created_by": "baichuan",
   "source": "official",
   "description": "Baichuan-M2 is a medically-enhanced reasoning model specifically designed for real-world medical reasoning tasks.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-08-13",
   "context_window": 131072,
   "max_output_tokens": 131072,
@@ -27,7 +27,7 @@
   "_generated": {
     "name": "2ab0a597",
     "description": "a957d6d8",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "ab9b808c",
     "context_window": "f7de594e",
     "max_output_tokens": "f7de594e",
@@ -39,5 +39,5 @@
     "pricing": "a1ff1d4b",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

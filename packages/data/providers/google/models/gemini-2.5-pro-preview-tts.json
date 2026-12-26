@@ -3,7 +3,7 @@
   "name": "gemini-2.5-pro-preview-tts",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-2.5",
   "status": "active",
   "context_window": 8192,
@@ -63,11 +63,13 @@
     "page_url": "e38c4d2d",
     "open_weight": "68934a3e",
     "description": "6e4ef196",
-    "tagline": "c50b5638"
+    "tagline": "c50b5638",
+    "release_date": "c5fedeb7"
   },
   "license": "proprietary",
   "page_url": "https://aistudio.google.com/docs/models/gemini-2.5-pro-preview-tts",
   "open_weight": false,
   "description": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation. Gemini 2.5 Pro TTS is best for long-form content, professional narrations, and complex creative workflows that require the highest level of vocal clarity and natural prosody.",
-  "tagline": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation."
+  "tagline": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation.",
+  "release_date": "2025-05-20"
 }

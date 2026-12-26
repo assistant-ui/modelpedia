@@ -3,7 +3,7 @@
   "name": "pixtral-large",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "pixtral",
   "status": "deprecated",
   "context_window": 128000,
@@ -11,7 +11,10 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text", "image"],
@@ -27,20 +30,32 @@
     "family": "c606df51",
     "status": "2e2f74dc",
     "context_window": "34434798",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "6399757e",
     "pricing": "e205efd3",
     "model_type": "d669f408",
-    "license": "ab728f55",
+    "license": "8785d220",
     "page_url": "a3a96493",
     "open_weight": "b326b506",
     "tools": "f0c1dc7e",
-    "deprecation_date": "f538b4ff"
+    "deprecation_date": "f538b4ff",
+    "description": "f72a9464",
+    "release_date": "62db12e3",
+    "retirement_date": "da029f9b",
+    "parameters": "c8ffe9a5",
+    "active_parameters": "c8ffe9a5",
+    "tagline": "f72a9464"
   },
   "model_type": "chat",
-  "license": "mnpl",
+  "license": "mrl",
   "page_url": "https://docs.mistral.ai/models/pixtral-large-24-11",
   "open_weight": true,
   "tools": ["function_calling"],
-  "deprecation_date": "2026-02-27"
+  "deprecation_date": "2026-02-27",
+  "description": "Vision-capable large model with frontier reasoning capabilities.",
+  "release_date": "2024-11-18",
+  "retirement_date": "2026-05-31",
+  "parameters": 124,
+  "active_parameters": 124,
+  "tagline": "Vision-capable large model with frontier reasoning capabilities."
 }

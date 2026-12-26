@@ -1,0 +1,39 @@
+{
+  "id": "gpt-6.1-terra",
+  "name": "GPT-6.1 Terra",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-6.1",
+  "status": "active",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1,
+    "output": 5,
+    "cached_input": 0.05,
+    "cache_write": 1.25
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "56e33232",
+    "family": "d6597770",
+    "status": "379ac110",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "dd7caf91",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

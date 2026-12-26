@@ -1,0 +1,50 @@
+{
+  "id": "reflection/beam",
+  "name": "Reflection Beam 1.0",
+  "created_by": "reflection",
+  "source": "official",
+  "description": "Beam is Reflection’s open-weight, instruction-tuned text model for coding, reasoning and agentic tool use.",
+  "status": "active",
+  "context_window": 1073152,
+  "model_type": "chat",
+  "parameters": 501.3,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/reflection/beam",
+  "tagline": "Beam is Reflection’s open-weight, instruction-tuned text model for coding, reasoning and agentic tool use.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": false,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.25,
+    "output": 1,
+    "cached_input": 0.05
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "b07e9c60",
+    "description": "65b9c14c",
+    "status": "379ac110",
+    "context_window": "aa85a045",
+    "model_type": "d669f408",
+    "parameters": "2c4289b6",
+    "page_url": "7872f293",
+    "tagline": "65b9c14c",
+    "capabilities": "d212f312",
+    "modalities": "68e53d93",
+    "pricing": "c9426ad1",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-26"
+}

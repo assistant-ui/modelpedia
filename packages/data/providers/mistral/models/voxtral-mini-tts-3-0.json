@@ -4,9 +4,9 @@
   "created_by": "mistral",
   "source": "official",
   "family": "voxtral",
-  "description": "Our state-of-the-art text-to-speech model with zero-shot voice cloning and professional voice cloning. Supports 35+ languages and 50+ dialects, streaming with ~90 ms time-to-first-audio, 5 output formats, 34 emotion tags, and 2 pace tags.",
-  "status": "active",
-  "license": "apache-2.0",
+  "description": "State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects",
+  "status": "preview",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-0",
   "model_type": "tts",
   "tagline": "Our state-of-the-art text-to-speech model with zero-shot voice cloning and professional voice cloning.",
@@ -15,22 +15,26 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": ["text", "audio"],
+    "output": ["audio"]
   },
   "open_weight": true,
   "_generated": {
     "name": "e8b57571",
     "family": "88a5dabd",
-    "description": "41325d5f",
-    "status": "379ac110",
-    "license": "60245731",
+    "description": "270bdb0e",
+    "status": "127aecde",
+    "license": "9186c466",
     "page_url": "0dfde631",
     "model_type": "4e16a2cf",
     "tagline": "153621d3",
     "capabilities": "9c665f5d",
-    "modalities": "68e53d93",
-    "open_weight": "b326b506"
+    "modalities": "ff1356fe",
+    "open_weight": "b326b506",
+    "release_date": "d322d85c",
+    "pricing_notes": "992e8704"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-10-20",
+  "pricing_notes": ["Input: $13 /M Chars"]
 }

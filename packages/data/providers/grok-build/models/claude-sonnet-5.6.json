@@ -1,0 +1,39 @@
+{
+  "id": "claude-sonnet-5.6",
+  "name": "Claude Sonnet 5.6",
+  "created_by": "anthropic",
+  "source": "official",
+  "family": "claude-sonnet",
+  "status": "active",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 10,
+    "cached_input": 0.1,
+    "cache_write": 2.5
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "f8e2699e",
+    "family": "68d1c457",
+    "status": "379ac110",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "86aefa86",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

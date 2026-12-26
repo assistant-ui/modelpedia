@@ -8,16 +8,10 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "2d4bdbed",
     "context_window": "e1ea274b",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "page_url": "f6e6c688"
   },
   "page_url": "https://fireworks.ai/models/yi-01-ai/yi-large"

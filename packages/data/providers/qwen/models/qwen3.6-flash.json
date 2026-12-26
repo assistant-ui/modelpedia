@@ -21,7 +21,7 @@
     "json_mode": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "endpoints": ["chat"],
@@ -36,12 +36,14 @@
     "page_url": "7709915b",
     "open_weight": "b326b506",
     "capabilities": "04088920",
-    "modalities": "68e53d93",
+    "modalities": "6399757e",
     "endpoints": "75df3f1c",
     "reasoning_tokens": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "max_output_tokens": "762e98db"
   },
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-26",
   "reasoning_tokens": true,
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "max_output_tokens": 64000
 }

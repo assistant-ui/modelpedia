@@ -1,24 +1,23 @@
 {
-  "date": "2026-12-18",
-  "count": 18,
+  "date": "2026-12-26",
+  "count": 17,
   "ids": [
-    "deepseek-deepseek-v4-pro-0813",
-    "deepseek-deepseek-v4.1-flash-1017",
-    "google-gemma-3-27b-it",
-    "meta-muse-spark-open",
+    "deepseek-ai-deepseek-v4-pro-0813",
+    "deepseek-ai-deepseek-v4.1-flash-1017",
+    "deepseek-ai-deepseek-v4.1-flash-1017-fast",
+    "meta-models-muse-spark-open",
     "moonshotai-kimi-k3",
     "moonshotai-kimi-k3.1-pro",
-    "nousresearch-hermes-4-405b",
-    "nvidia-nemotron-3-nano-30b-a3b",
     "nvidia-nemotron-3.5-super-vl",
+    "nvidia-nemotron-3_5-lightning",
     "openai-gpt-oss-120b",
     "qwen-qwen3-30b-a3b-instruct-2507",
+    "qwen-qwen3-embedding-8b",
     "qwen-qwen3.8-27b",
-    "reflection-beam-1.0-501b-a23b",
+    "reflection-beam",
     "thinkingmachines-inkling-2-small",
-    "z-ai-glm-5.2",
-    "z-ai-glm-5.3",
-    "z-ai-glm-5.3-flash",
-    "z-ai-glm-5.4"
+    "zai-org-glm-5.3",
+    "zai-org-glm-5.3-flash",
+    "zai-org-glm-5.4"
   ]
 }

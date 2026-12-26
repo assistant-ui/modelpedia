@@ -3,7 +3,7 @@
   "name": "magistral-small-2507",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "deprecation_date": "2025-10-31",
   "context_window": 40000,
@@ -12,7 +12,9 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "batch": true,
+    "reasoning": true
   },
   "modalities": {
     "input": ["text"],
@@ -27,7 +29,7 @@
     "status": "2e2f74dc",
     "deprecation_date": "2bddea11",
     "context_window": "7c77f048",
-    "capabilities": "62b3fd83",
+    "capabilities": "1246faa9",
     "modalities": "68e53d93",
     "pricing": "2c3abb73",
     "model_type": "17475f7f",
@@ -37,7 +39,11 @@
     "open_weight": "b326b506",
     "description": "c04738a6",
     "tagline": "c04738a6",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "4faf3415",
+    "retirement_date": "46cbd5b7",
+    "parameters": "1ff1de77",
+    "active_parameters": "1ff1de77"
   },
   "model_type": "reasoning",
   "family": "magistral",
@@ -46,5 +52,9 @@
   "open_weight": true,
   "description": "Our small reasoning model released July 2025.",
   "tagline": "Our small reasoning model released July 2025.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2025-07-24",
+  "retirement_date": "2025-11-30",
+  "parameters": 24,
+  "active_parameters": 24
 }

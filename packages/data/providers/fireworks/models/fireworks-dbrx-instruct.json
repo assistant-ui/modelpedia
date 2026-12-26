@@ -8,16 +8,10 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "4b97f76a",
     "context_window": "e1ea274b",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "page_url": "09b0d3ed"
   },
   "page_url": "https://fireworks.ai/models/fireworks/dbrx-instruct"

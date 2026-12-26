@@ -4,17 +4,22 @@
   "created_by": "mistral",
   "source": "official",
   "family": "mistral-medium",
-  "description": "Our frontier-class multimodal model optimized for agentic and coding use cases. Released as open weights under a Modified MIT license.",
-  "status": "active",
+  "description": "Merged dense model unifying instruction, reasoning, and coding; configurable reasoning effort with multimodal input.",
+  "status": "deprecated",
   "context_window": 256000,
-  "license": "proprietary",
+  "license": "modified-mit",
   "page_url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
   "model_type": "chat",
   "tagline": "Our frontier-class multimodal model optimized for agentic and coding use cases.",
   "capabilities": {
     "streaming": true,
     "tool_call": true,
-    "vision": true
+    "vision": true,
+    "structured_output": true,
+    "batch": true,
+    "reasoning": true,
+    "fine_tuning": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text", "image"],
@@ -29,18 +34,28 @@
   "_generated": {
     "name": "9b347aa9",
     "family": "a57f1b52",
-    "description": "6982a83f",
-    "status": "379ac110",
+    "description": "3e157c64",
+    "status": "2e2f74dc",
     "context_window": "2fd324cb",
-    "license": "9186c466",
+    "license": "c33cdf2d",
     "page_url": "5894fdbb",
     "model_type": "d669f408",
     "tagline": "e341dfb2",
-    "capabilities": "1a260abc",
+    "capabilities": "4338e46f",
     "modalities": "6399757e",
     "pricing": "c99e0f75",
     "open_weight": "68934a3e",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "52326430",
+    "deprecation_date": "00fadcba",
+    "retirement_date": "82295497",
+    "parameters": "76dc611d",
+    "active_parameters": "76dc611d"
   },
-  "last_updated": "2026-09-24"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-04-28",
+  "deprecation_date": "2026-10-31",
+  "retirement_date": "2027-04-30",
+  "parameters": 128,
+  "active_parameters": 128
 }

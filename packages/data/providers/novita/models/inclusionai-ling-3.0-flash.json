@@ -4,7 +4,7 @@
   "created_by": "inclusionai",
   "source": "official",
   "description": "Ling-3.0-flash is a 124B-parameter Mixture-of-Experts (MoE) model, with approximately 5.1B parameters activated per token.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-07-22",
   "context_window": 262144,
   "max_output_tokens": 32768,
@@ -24,7 +24,7 @@
   "_generated": {
     "name": "55a7abe9",
     "description": "9c3e37e8",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "79f611df",
     "context_window": "4a1d32eb",
     "max_output_tokens": "f4376436",
@@ -36,7 +36,7 @@
     "tools": "f0c1dc7e",
     "pricing": "15cf3242"
   },
-  "last_updated": "2026-08-13",
+  "last_updated": "2026-12-26",
   "pricing": {
     "input": 0.06,
     "output": 0.18

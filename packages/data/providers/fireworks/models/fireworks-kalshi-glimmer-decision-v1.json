@@ -7,16 +7,10 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "d7991419",
     "page_url": "4534e503",
-    "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e"
+    "capabilities": "0fa77dc6"
   },
   "last_updated": "2026-10-21"
 }

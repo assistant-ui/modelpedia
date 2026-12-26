@@ -3,7 +3,7 @@
   "name": "codestral-embed",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "codestral",
   "status": "active",
   "context_window": 8000,
@@ -11,7 +11,8 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "batch": true
   },
   "modalities": {
     "input": ["text"],
@@ -24,16 +25,26 @@
     "family": "a0734f6e",
     "status": "379ac110",
     "context_window": "67ff32d4",
-    "capabilities": "62b3fd83",
+    "capabilities": "ff84007c",
     "modalities": "68e53d93",
     "model_type": "764cb3de",
-    "license": "ab728f55",
+    "license": "9186c466",
     "page_url": "f975ef08",
     "open_weight": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "description": "68ffb4c0",
+    "release_date": "172a2c69",
+    "tagline": "68ffb4c0",
+    "pricing": "c7dc12db"
   },
-  "license": "mnpl",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/codestral-embed-25-05",
   "open_weight": true,
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "description": "State-of-the-art embeddings for code and natural language queries.",
+  "release_date": "2025-05-28",
+  "tagline": "State-of-the-art embeddings for code and natural language queries.",
+  "pricing": {
+    "input": 0.15
+  }
 }

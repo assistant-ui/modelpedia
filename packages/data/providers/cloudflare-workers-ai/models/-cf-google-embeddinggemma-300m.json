@@ -3,7 +3,7 @@
   "name": "embeddinggemma-300m",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "model_type": "embed",
   "capabilities": {
     "streaming": true
@@ -13,10 +13,10 @@
     "model_type": "764cb3de",
     "capabilities": "0fa77dc6",
     "family": "764cb3de",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "page_url": "05c31372"
   },
   "family": "embed",
-  "status": "active",
+  "status": "deprecated",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#embeddinggemma-300m"
 }

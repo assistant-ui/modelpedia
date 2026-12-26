@@ -5,7 +5,7 @@
   "source": "official",
   "family": "deepseek-r1",
   "description": "DeepSeek R1 is the latest open-source model released by the DeepSeek team, featuring impressive reasoning capabilities, particularly achieving performance comparable to OpenAI's o1 model in mathematic",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-03-05",
   "context_window": 64000,
   "max_output_tokens": 16000,
@@ -32,7 +32,7 @@
     "name": "e09062ea",
     "family": "c74cfb8e",
     "description": "3f0acf1c",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "a5e693e5",
     "context_window": "762e98db",
     "max_output_tokens": "67510c89",
@@ -44,5 +44,5 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

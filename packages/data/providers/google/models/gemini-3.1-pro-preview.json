@@ -3,7 +3,7 @@
   "name": "gemini-3.1-pro-preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-3.1",
   "status": "active",
   "knowledge_cutoff": "2025-01",
@@ -65,12 +65,14 @@
     "page_url": "d2bb5a79",
     "open_weight": "68934a3e",
     "description": "a5a47f19",
-    "tagline": "9fee8828"
+    "tagline": "9fee8828",
+    "release_date": "1323dc51"
   },
   "model_type": "chat",
   "license": "proprietary",
   "page_url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview",
   "open_weight": false,
   "description": "Built to refine the performance and reliability of the Gemini 3 Pro series, Gemini 3.1 Pro Preview provides better thinking, improved token efficiency, and a more grounded, factually consistent experience. It's optimized for software engineering behavior and usability, as well as agentic workflows requiring precise tool usage and reliable multi-step execution across real-world domains.",
-  "tagline": "The Interactions API is now generally available."
+  "tagline": "The Interactions API is now generally available.",
+  "release_date": "2026-02-19"
 }

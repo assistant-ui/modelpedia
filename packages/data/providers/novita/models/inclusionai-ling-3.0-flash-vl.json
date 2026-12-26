@@ -4,7 +4,7 @@
   "created_by": "inclusionai",
   "source": "official",
   "description": "Ling-3.0-flash-VL builds on Ling-3.0-flash, further strengthening its language capabilities while adding native visual perception and advanced visual agent capabilities.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-09-03",
   "context_window": 262144,
   "max_output_tokens": 32768,
@@ -25,7 +25,7 @@
   "_generated": {
     "name": "6033d816",
     "description": "61b111ed",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "424d10af",
     "context_window": "4a1d32eb",
     "max_output_tokens": "f4376436",
@@ -37,7 +37,7 @@
     "tools": "f0c1dc7e",
     "pricing": "4869976b"
   },
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "pricing": {
     "input": 0.075,
     "output": 0.22

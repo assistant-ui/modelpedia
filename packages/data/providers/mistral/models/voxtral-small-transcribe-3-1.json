@@ -1,0 +1,37 @@
+{
+  "id": "voxtral-small-transcribe-3-1",
+  "name": "voxtral-small-transcribe-3-1",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "voxtral",
+  "description": "Highest-accuracy speech transcription model. Supports multilingual transcription, diarization, speaker references, multi-language forcing, context biasing, and long audio across 54 languages.",
+  "status": "preview",
+  "release_date": "2026-12-21",
+  "context_window": 64000,
+  "model_type": "transcription",
+  "license": "proprietary",
+  "page_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+  "tagline": "Highest-accuracy speech transcription model.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "open_weight": false,
+  "pricing_notes": ["Input: $0.004 /Min"],
+  "_generated": {
+    "name": "5e08666c",
+    "family": "88a5dabd",
+    "description": "e199dfaf",
+    "status": "127aecde",
+    "release_date": "97d05589",
+    "context_window": "762e98db",
+    "model_type": "5e12d29a",
+    "license": "9186c466",
+    "page_url": "1b096c95",
+    "tagline": "fe3d4fe8",
+    "modalities": "b8e84832",
+    "open_weight": "68934a3e",
+    "pricing_notes": "4429cddf"
+  },
+  "last_updated": "2026-12-26"
+}

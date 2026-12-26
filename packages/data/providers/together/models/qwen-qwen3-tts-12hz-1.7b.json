@@ -1,0 +1,29 @@
+{
+  "id": "Qwen/Qwen3-TTS-12Hz-1.7B",
+  "name": "Qwen3 TTS 12Hz 1.7B",
+  "created_by": "qwen",
+  "source": "official",
+  "description": "Qwen's 1.7B text-to-speech model covering 10 languages and dialect voices, with 9 preset voices and natural-language control over tone, speaking rate, and emotion.",
+  "status": "active",
+  "model_type": "tts",
+  "parameters": 1.7,
+  "page_url": "https://www.together.ai/models/qwen3-tts-12hz-1-7b",
+  "tagline": "Qwen's 1.7B text-to-speech model covering 10 languages and dialect voices, with 9 preset voices and natural-language control over tone, speaking rate, and emotion.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["audio"]
+  },
+  "pricing_notes": ["$20.00 per 1M chars"],
+  "_generated": {
+    "name": "22370c5a",
+    "description": "c508629a",
+    "status": "379ac110",
+    "model_type": "4e16a2cf",
+    "parameters": "7fd3cdaa",
+    "page_url": "c888880b",
+    "tagline": "c508629a",
+    "modalities": "601e776d",
+    "pricing_notes": "6cffb81e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -11,7 +11,11 @@
   "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
   "capabilities": {
     "streaming": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "reasoning": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
@@ -26,9 +30,15 @@
     "parameters": "1c383cd3",
     "active_parameters": "eccbc87e",
     "page_url": "d4050ef5",
-    "capabilities": "9c665f5d",
+    "capabilities": "056a8b0a",
     "modalities": "68e53d93",
-    "open_weight": "b326b506"
+    "open_weight": "b326b506",
+    "context_window": "8155bc54",
+    "reasoning_tokens": "b326b506",
+    "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-26",
+  "context_window": 1000000,
+  "reasoning_tokens": true,
+  "tools": ["function_calling"]
 }

@@ -135,7 +135,7 @@
     "models": 45,
     "active": 40,
     "fields": {
-      "pricing": 12,
+      "pricing": 10,
       "context_window": 37,
       "release_date": 0,
       "description": 45,
@@ -143,7 +143,7 @@
       "modalities": 45
     }
   },
-  "cursor": {
+  "grok-build": {
     "models": 57,
     "active": 10,
     "fields": {
@@ -195,7 +195,7 @@
     "models": 367,
     "active": 351,
     "fields": {
-      "pricing": 367,
+      "pricing": 36,
       "context_window": 338,
       "release_date": 0,
       "description": 21,

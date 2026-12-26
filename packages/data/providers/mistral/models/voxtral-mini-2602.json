@@ -3,7 +3,7 @@
   "name": "voxtral-mini-2602",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-10-31",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "alias": "voxtral-mini",
   "capabilities": {
@@ -13,7 +13,7 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["audio"],
     "output": ["text"]
   },
   "context_window": 32000,
@@ -21,23 +21,31 @@
     "name": "ce306dad",
     "status": "2e2f74dc",
     "capabilities": "62b3fd83",
-    "modalities": "68e53d93",
+    "modalities": "b8e84832",
     "context_window": "10e4d788",
-    "model_type": "9f84c007",
+    "model_type": "5e12d29a",
     "family": "88a5dabd",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "36e1103b",
     "open_weight": "b326b506",
-    "description": "007d90d4",
+    "description": "3bf1c520",
     "tagline": "dd0828b9",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "7e13f8bd",
+    "deprecation_date": "00fadcba",
+    "retirement_date": "82295497",
+    "pricing_notes": "48bdf203"
   },
-  "model_type": "audio",
+  "model_type": "transcription",
   "family": "voxtral",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
   "open_weight": true,
-  "description": "An efficient audio input model, pre-trained and optimized for transcription purposes only.",
+  "description": "State-of-the-art batch audio transcription.",
   "tagline": "An efficient audio input model, fine-tuned and optimized for transcription purposes only.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2026-02-04",
+  "deprecation_date": "2026-10-31",
+  "retirement_date": "2027-04-30",
+  "pricing_notes": ["Input: $0.003 /Min"]
 }

@@ -1,13 +1,13 @@
 {
-  "id": "moonshotai/kimi-k3.1-pro",
-  "name": "MoonshotAI: Kimi K3.1 Pro",
+  "id": "moonshotai/Kimi-K3.1-Pro",
+  "name": "Kimi-K3.1-Pro",
   "created_by": "moonshot",
   "source": "official",
-  "family": "kimi-k3.1",
-  "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
+  "family": "Kimi-K3.1",
+  "description": "Moonshot AI’s open-weight multimodal mixture-of-experts model for reasoning, coding and agentic tool use.",
   "status": "active",
   "release_date": "2026-10-23",
-  "context_window": 1048576,
+  "context_window": 1073152,
   "max_output_tokens": 943718,
   "model_type": "chat",
   "tagline": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
@@ -20,7 +20,7 @@
     "json_mode": true
   },
   "modalities": {
-    "input": ["text", "image", "video"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "pricing": {
@@ -33,22 +33,26 @@
   "quantization": "fp4",
   "tokenizer": "Other",
   "_generated": {
-    "name": "e0286514",
-    "family": "90fce409",
-    "description": "9522b4d8",
+    "name": "40d117bb",
+    "family": "c9c65f8a",
+    "description": "672a5898",
     "status": "379ac110",
     "release_date": "68185e3b",
-    "context_window": "7d28a051",
+    "context_window": "aa85a045",
     "max_output_tokens": "7843f47e",
     "model_type": "d669f408",
     "tagline": "9522b4d8",
     "capabilities": "0ad0e480",
-    "modalities": "3ad4060a",
+    "modalities": "6399757e",
     "pricing": "76ce7a5a",
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e",
     "quantization": "0e8a48ee",
-    "tokenizer": "51d8121b"
+    "tokenizer": "51d8121b",
+    "parameters": "0fc170ec",
+    "page_url": "86bf284d"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "parameters": 2800,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/moonshotai/Kimi-K3.1-Pro"
 }

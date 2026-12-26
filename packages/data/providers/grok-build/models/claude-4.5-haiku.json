@@ -1,0 +1,49 @@
+{
+  "id": "claude-4.5-haiku",
+  "name": "Claude 4.5 Haiku",
+  "created_by": "anthropic",
+  "source": "official",
+  "last_updated": "2026-12-26",
+  "family": "claude-haiku",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1,
+    "output": 5,
+    "cached_input": 0.1,
+    "cache_write": 1.25
+  },
+  "context_window": 200000,
+  "performance": 3,
+  "speed": 4,
+  "_generated": {
+    "name": "864caa46",
+    "family": "1cfb9795",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "d7e92214",
+    "context_window": "03e6c616",
+    "performance": "eccbc87e",
+    "speed": "a87ff679",
+    "model_type": "d669f408",
+    "tools": "f0c1dc7e",
+    "page_url": "7e62c043",
+    "pricing_notes": "e26ddfd7",
+    "status": "2e2f74dc"
+  },
+  "model_type": "chat",
+  "tools": ["function_calling"],
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "pricing_notes": [
+    "Hidden by default; Bedrock/Vertex: regional endpoints +10% surcharge; Cache: writes 1.25x, reads 0.1x"
+  ],
+  "status": "deprecated"
+}

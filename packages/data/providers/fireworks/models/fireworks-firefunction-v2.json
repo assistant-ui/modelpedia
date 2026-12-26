@@ -7,15 +7,9 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "5ca9f72f",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "page_url": "ee9d1912"
   },
   "page_url": "https://fireworks.ai/models/fireworks/firefunction-v2"

@@ -3,7 +3,7 @@
   "name": "deepseek-r1-distill-qwen-32b",
   "created_by": "deepseek",
   "source": "official",
-  "last_updated": "2026-07-24",
+  "last_updated": "2026-12-26",
   "family": "deepseek-r1",
   "capabilities": {
     "streaming": true,
@@ -16,14 +16,14 @@
     "capabilities": "a281e83a",
     "model_type": "d669f408",
     "parameters": "6364d3f0",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "page_url": "7a9303d0",
     "tools": "f0c1dc7e",
     "modalities": "68e53d93"
   },
   "model_type": "chat",
   "parameters": 32,
-  "status": "active",
+  "status": "deprecated",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#deepseek-r1-distill-qwen-32b",
   "tools": ["function_calling"],
   "modalities": {

@@ -1,0 +1,48 @@
+{
+  "id": "labs-mistral-small-creative",
+  "name": "labs-mistral-small-creative",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "A fine-tuned small model for creative writing, roleplay, and chat—trained on curated data.",
+  "status": "deprecated",
+  "release_date": "2025-12-11",
+  "deprecation_date": "2026-03-31",
+  "retirement_date": "2026-04-30",
+  "context_window": 32000,
+  "page_url": "https://docs.mistral.ai/models/mistral-small-creative-25-12",
+  "tagline": "A fine-tuned small model for creative writing, roleplay, and chat—trained on curated data.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.1,
+    "output": 0.3
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "84c9aa3b",
+    "description": "189885db",
+    "status": "2e2f74dc",
+    "release_date": "26371115",
+    "deprecation_date": "3c0c39b4",
+    "retirement_date": "a53a2b69",
+    "context_window": "10e4d788",
+    "page_url": "5e08f125",
+    "tagline": "189885db",
+    "capabilities": "09d04c72",
+    "modalities": "68e53d93",
+    "pricing": "53952343",
+    "tools": "f0c1dc7e",
+    "model_type": "d669f408"
+  },
+  "last_updated": "2026-12-26",
+  "model_type": "chat"
+}

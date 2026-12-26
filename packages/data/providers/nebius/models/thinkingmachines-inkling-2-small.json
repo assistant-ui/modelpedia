@@ -1,12 +1,12 @@
 {
-  "id": "thinkingmachines/inkling-2-small",
-  "name": "Thinking Machines: Inkling 2 Small",
+  "id": "thinkingmachines/Inkling-2-Small",
+  "name": "Inkling-2-Small",
   "created_by": "thinkingmachines",
   "source": "official",
-  "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
+  "description": "Thinking Machines Lab's multimodal model.",
   "status": "active",
   "release_date": "2026-11-09",
-  "context_window": 1048576,
+  "context_window": 1073152,
   "max_output_tokens": 943718,
   "model_type": "chat",
   "tagline": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
@@ -32,11 +32,11 @@
   "quantization": "fp4",
   "tokenizer": "Other",
   "_generated": {
-    "name": "417ebb02",
-    "description": "b8f5e252",
+    "name": "c3c2ef86",
+    "description": "989f55fd",
     "status": "379ac110",
     "release_date": "01461164",
-    "context_window": "7d28a051",
+    "context_window": "aa85a045",
     "max_output_tokens": "7843f47e",
     "model_type": "d669f408",
     "tagline": "b8f5e252",
@@ -46,7 +46,11 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e",
     "quantization": "0e8a48ee",
-    "tokenizer": "51d8121b"
+    "tokenizer": "51d8121b",
+    "parameters": "1f093d67",
+    "page_url": "19eeddfe"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "parameters": 594.1,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/thinkingmachines/Inkling-2-Small"
 }

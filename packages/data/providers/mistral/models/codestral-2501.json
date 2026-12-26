@@ -3,7 +3,7 @@
   "name": "codestral-2501",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "codestral",
   "status": "deprecated",
   "deprecation_date": "2025-11-06",
@@ -13,7 +13,10 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
@@ -30,21 +33,25 @@
     "status": "2e2f74dc",
     "deprecation_date": "70416073",
     "context_window": "34434798",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "68e53d93",
     "model_type": "b6cc3ff4",
     "pricing": "8eb8395f",
-    "license": "ab728f55",
+    "license": "9186c466",
     "page_url": "1d8b3cb3",
     "open_weight": "b326b506",
     "description": "2d80e9af",
     "tagline": "69e08f2a",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "7d2d38ad",
+    "retirement_date": "46cbd5b7"
   },
-  "license": "mnpl",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/codestral-25-01",
   "open_weight": true,
   "description": "Our cutting-edge language model for coding. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.",
   "tagline": "Our cutting-edge language model for coding.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2025-01-13",
+  "retirement_date": "2025-11-30"
 }

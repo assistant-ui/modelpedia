@@ -1,10 +1,10 @@
 {
-  "id": "moonshotai/kimi-k3",
-  "name": "MoonshotAI: Kimi K3",
+  "id": "moonshotai/Kimi-K3",
+  "name": "Kimi-K3",
   "created_by": "moonshot",
   "source": "official",
-  "family": "kimi-k3",
-  "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI.",
+  "family": "Kimi-K3",
+  "description": "Moonshot AI's Kimi K3 frontier open-weights MoE model (NVFP4, 1M context) with DSpark speculative decoding, strong agentic tool use, reasoning, and coding.",
   "status": "active",
   "release_date": "2026-07-16",
   "context_window": 1048576,
@@ -20,7 +20,7 @@
     "json_mode": true
   },
   "modalities": {
-    "input": ["text", "image", "video"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "pricing": {
@@ -33,9 +33,9 @@
   "quantization": "fp4",
   "tokenizer": "Other",
   "_generated": {
-    "name": "b67ce54b",
-    "family": "73e8093c",
-    "description": "5d80507d",
+    "name": "851ed684",
+    "family": "851ed684",
+    "description": "a143e505",
     "status": "379ac110",
     "release_date": "67357290",
     "context_window": "7d28a051",
@@ -43,12 +43,16 @@
     "model_type": "d669f408",
     "tagline": "5d80507d",
     "capabilities": "0ad0e480",
-    "modalities": "3ad4060a",
+    "modalities": "6399757e",
     "pricing": "0deaf3da",
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e",
     "quantization": "0e8a48ee",
-    "tokenizer": "51d8121b"
+    "tokenizer": "51d8121b",
+    "parameters": "0fc170ec",
+    "page_url": "3e5ed1b5"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "parameters": 2800,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/moonshotai/Kimi-K3"
 }

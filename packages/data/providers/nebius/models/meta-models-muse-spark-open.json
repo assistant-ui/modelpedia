@@ -1,0 +1,50 @@
+{
+  "id": "meta-models/muse-spark-open",
+  "name": "Muse Spark Open",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Meta’s 816B-parameter mixture-of-experts model for coding and agentic workflows, with about 42B active parameters, image and video input, reasoning and tool use.",
+  "status": "active",
+  "context_window": 1073152,
+  "model_type": "chat",
+  "parameters": 816,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/meta-models/muse-spark-open",
+  "tagline": "Meta’s 816B-parameter mixture-of-experts model for coding and agentic workflows, with about 42B active parameters, image and video input, reasoning and tool use.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.25,
+    "output": 4.25,
+    "cached_input": 0.15
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "37a63bfb",
+    "description": "9abe1267",
+    "status": "379ac110",
+    "context_window": "aa85a045",
+    "model_type": "d669f408",
+    "parameters": "43fa7f58",
+    "page_url": "ed4d800f",
+    "tagline": "9abe1267",
+    "capabilities": "917a955d",
+    "modalities": "3ad4060a",
+    "pricing": "a0f59bdb",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-26"
+}

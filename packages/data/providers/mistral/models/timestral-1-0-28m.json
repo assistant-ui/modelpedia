@@ -5,7 +5,7 @@
   "source": "official",
   "status": "active",
   "context_window": 32000,
-  "license": "apache-2.0",
+  "license": "modified-mit",
   "page_url": "https://docs.mistral.ai/models/timestral-1-0-28m",
   "capabilities": {
     "streaming": true,
@@ -20,11 +20,21 @@
     "name": "edfa0885",
     "status": "379ac110",
     "context_window": "10e4d788",
-    "license": "60245731",
+    "license": "c33cdf2d",
     "page_url": "65ebe76a",
     "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "open_weight": "b326b506"
+    "open_weight": "b326b506",
+    "description": "6b07a9b4",
+    "model_type": "ddb0b7bc",
+    "parameters": "2ffa63df",
+    "active_parameters": "2ffa63df",
+    "tagline": "b47fdead"
   },
-  "last_updated": "2026-10-16"
+  "last_updated": "2026-12-26",
+  "description": "Timestral 1.0 28M is a time series foundation model for zero-shot forecasting. Part of the Timestral family, it is optimised for low-latency forecasting, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.",
+  "model_type": "other",
+  "parameters": 0.028,
+  "active_parameters": 0.028,
+  "tagline": "Timestral 1.0 28M is a time series foundation model for zero-shot forecasting."
 }

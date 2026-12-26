@@ -10,15 +10,15 @@
   },
   "pricing": {
     "input": 0.042,
-    "output": 1,
-    "cached_input": 0.008
+    "output": 0,
+    "cached_input": 0.0084
   },
   "_generated": {
     "name": "f433a66f",
     "context_window": "4ed74017",
     "page_url": "66706eea",
     "capabilities": "0fa77dc6",
-    "pricing": "5d086aa9"
+    "pricing": "0fb05866"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-26"
 }

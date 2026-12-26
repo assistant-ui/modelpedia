@@ -1,0 +1,37 @@
+{
+  "id": "voxtral-mini-transcribe-3-1",
+  "name": "voxtral-mini-transcribe-3-1",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "voxtral",
+  "description": "Fast, cost-effective speech transcription model with diarization, speaker references, multi-language forcing, context biasing, and long-audio support across 54 languages.",
+  "status": "preview",
+  "release_date": "2026-12-21",
+  "context_window": 64000,
+  "model_type": "transcription",
+  "license": "proprietary",
+  "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+  "tagline": "Fast, cost-effective speech transcription model with diarization, speaker references, multi-language forcing, context biasing, and long-audio support across 54 languages.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "open_weight": false,
+  "pricing_notes": ["Input: $0.0035 /Min"],
+  "_generated": {
+    "name": "888eb39b",
+    "family": "88a5dabd",
+    "description": "d845c693",
+    "status": "127aecde",
+    "release_date": "97d05589",
+    "context_window": "762e98db",
+    "model_type": "5e12d29a",
+    "license": "9186c466",
+    "page_url": "90c02833",
+    "tagline": "d845c693",
+    "modalities": "b8e84832",
+    "open_weight": "68934a3e",
+    "pricing_notes": "531bb86f"
+  },
+  "last_updated": "2026-12-26"
+}

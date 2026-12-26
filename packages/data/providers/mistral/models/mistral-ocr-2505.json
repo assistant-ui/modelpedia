@@ -5,18 +5,19 @@
   "source": "official",
   "status": "deprecated",
   "model_type": "chat",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "alias": "mistral-ocr",
   "page_url": "https://docs.mistral.ai/models/ocr-2-25-05",
   "capabilities": {
     "streaming": true,
     "tool_call": true,
     "vision": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "batch": true
   },
   "modalities": {
-    "input": ["text", "image"],
-    "output": ["text"]
+    "input": ["image"],
+    "output": ["text", "image"]
   },
   "open_weight": true,
   "tools": ["function_calling"],
@@ -24,16 +25,24 @@
     "name": "cc3a3be2",
     "status": "2e2f74dc",
     "model_type": "d669f408",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "afc95135",
-    "capabilities": "4e827c07",
-    "modalities": "6399757e",
+    "capabilities": "9f7ed529",
+    "modalities": "23f7d59a",
     "open_weight": "b326b506",
     "tools": "f0c1dc7e",
-    "description": "19629297",
-    "tagline": "d0318622"
+    "description": "30ddc159",
+    "tagline": "d0318622",
+    "release_date": "c791c61b",
+    "deprecation_date": "f538b4ff",
+    "retirement_date": "da029f9b",
+    "pricing_notes": "f878c2be"
   },
-  "last_updated": "2026-09-24",
-  "description": "Our OCR service powering our Document AI stack that enables our users to extract interleaved text and images. OCR 4 is available as the newer model. OCR 3 remains available for existing integrations and production workloads.",
-  "tagline": "Our first OCR optimized model."
+  "last_updated": "2026-12-26",
+  "description": "Our OCR service powering our Document AI stack that enables our users to extract interleaved text and images",
+  "tagline": "Our first OCR optimized model.",
+  "release_date": "2025-05-22",
+  "deprecation_date": "2026-02-27",
+  "retirement_date": "2026-05-31",
+  "pricing_notes": ["Input: $1 /1000 Pages", "Input: $3 /1000 Annotated Pages"]
 }

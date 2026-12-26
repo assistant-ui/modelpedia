@@ -1,0 +1,39 @@
+{
+  "id": "gpt-6.3-astra",
+  "name": "GPT-6.3 Astra",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-6.3",
+  "status": "active",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 8,
+    "output": 40,
+    "cached_input": 0.4,
+    "cache_write": 10
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "7133c193",
+    "family": "98bf6d83",
+    "status": "379ac110",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "1565ef1f",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

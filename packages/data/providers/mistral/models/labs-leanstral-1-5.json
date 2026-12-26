@@ -1,0 +1,59 @@
+{
+  "id": "labs-leanstral-1-5",
+  "name": "labs-leanstral-1-5",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Proof engineering and verification in Lean 4.",
+  "status": "deprecated",
+  "release_date": "2026-06-30",
+  "deprecation_date": "2026-09-29",
+  "retirement_date": "2026-09-30",
+  "context_window": 256000,
+  "max_output_tokens": 128000,
+  "license": "apache-2.0",
+  "parameters": 119,
+  "active_parameters": 6.5,
+  "page_url": "https://docs.mistral.ai/models/leanstral-1-5",
+  "tagline": "Proof engineering and verification in Lean 4.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "vision": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0
+  },
+  "open_weight": true,
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "bbfd21a6",
+    "description": "51838b53",
+    "status": "2e2f74dc",
+    "release_date": "ebf8cb32",
+    "deprecation_date": "c9892cfb",
+    "retirement_date": "3bb8d4f3",
+    "context_window": "2fd324cb",
+    "max_output_tokens": "34434798",
+    "license": "60245731",
+    "parameters": "07e1cd7d",
+    "active_parameters": "f884cc5c",
+    "page_url": "b59892b4",
+    "tagline": "51838b53",
+    "capabilities": "eee7bff9",
+    "modalities": "6399757e",
+    "pricing": "9a7a9781",
+    "open_weight": "b326b506",
+    "tools": "f0c1dc7e",
+    "model_type": "d669f408"
+  },
+  "last_updated": "2026-12-26",
+  "model_type": "chat"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "voxtral-mini-25-07",
+  "name": "voxtral-mini-25-07",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "voxtral",
+  "description": "Low-latency speech recognition for edge and devices.",
+  "status": "deprecated",
+  "release_date": "2025-07-15",
+  "deprecation_date": "2026-02-27",
+  "retirement_date": "2026-05-31",
+  "context_window": 32000,
+  "license": "apache-2.0",
+  "parameters": 4,
+  "active_parameters": 4,
+  "page_url": "https://docs.mistral.ai/models/voxtral-mini-25-07",
+  "model_type": "audio",
+  "tagline": "Low-latency speech recognition for edge and devices.",
+  "capabilities": {
+    "streaming": true,
+    "structured_output": true,
+    "batch": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["audio", "text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.04,
+    "output": 0.04
+  },
+  "open_weight": true,
+  "pricing_notes": ["Input: $0.001 /Min"],
+  "_generated": {
+    "name": "5ca87d3b",
+    "family": "88a5dabd",
+    "description": "8f554f87",
+    "status": "2e2f74dc",
+    "release_date": "bbb235ae",
+    "deprecation_date": "f538b4ff",
+    "retirement_date": "da029f9b",
+    "context_window": "10e4d788",
+    "license": "60245731",
+    "parameters": "a87ff679",
+    "active_parameters": "a87ff679",
+    "page_url": "1cd51447",
+    "model_type": "9f84c007",
+    "tagline": "8f554f87",
+    "capabilities": "cc75d235",
+    "modalities": "7cee5e0e",
+    "pricing": "e339168e",
+    "open_weight": "b326b506",
+    "pricing_notes": "3ef9bf40"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mistral-7b-0-2",
+  "name": "mistral-7b-0-2",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "mistral-7b",
+  "description": "An update to our first open model with better context.",
+  "status": "deprecated",
+  "release_date": "2023-12-11",
+  "deprecation_date": "2024-11-30",
+  "retirement_date": "2025-03-30",
+  "context_window": 32000,
+  "license": "apache-2.0",
+  "parameters": 7,
+  "active_parameters": 7,
+  "page_url": "https://docs.mistral.ai/models/mistral-7b-0-2",
+  "model_type": "chat",
+  "tagline": "An update to our first open model with better context.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "open_weight": true,
+  "_generated": {
+    "name": "930a3e12",
+    "family": "33212289",
+    "description": "6a64cb9f",
+    "status": "2e2f74dc",
+    "release_date": "bef8d10f",
+    "deprecation_date": "05154b0e",
+    "retirement_date": "df333527",
+    "context_window": "10e4d788",
+    "license": "60245731",
+    "parameters": "8f14e45f",
+    "active_parameters": "8f14e45f",
+    "page_url": "27eeb2be",
+    "model_type": "d669f408",
+    "tagline": "6a64cb9f",
+    "modalities": "68e53d93",
+    "open_weight": "b326b506"
+  },
+  "last_updated": "2026-12-26"
+}

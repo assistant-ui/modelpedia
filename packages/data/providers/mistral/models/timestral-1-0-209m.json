@@ -5,7 +5,7 @@
   "source": "official",
   "status": "active",
   "context_window": 32000,
-  "license": "apache-2.0",
+  "license": "modified-mit",
   "page_url": "https://docs.mistral.ai/models/timestral-1-0-209m",
   "capabilities": {
     "streaming": true,
@@ -20,11 +20,21 @@
     "name": "9f515633",
     "status": "379ac110",
     "context_window": "10e4d788",
-    "license": "60245731",
+    "license": "c33cdf2d",
     "page_url": "f8ae281c",
     "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "open_weight": "b326b506"
+    "open_weight": "b326b506",
+    "description": "af271b0c",
+    "model_type": "ddb0b7bc",
+    "parameters": "218be06f",
+    "active_parameters": "218be06f",
+    "tagline": "6cd7f18e"
   },
-  "last_updated": "2026-10-17"
+  "last_updated": "2026-12-26",
+  "description": "Timestral 1.0 209M is a time series foundation model for zero-shot forecasting. It ranks first among pretrained and zero-shot models on GIFT-Eval, TIME, and fev-bench, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.",
+  "model_type": "other",
+  "parameters": 0.209,
+  "active_parameters": 0.209,
+  "tagline": "Timestral 1.0 209M is a time series foundation model for zero-shot forecasting."
 }

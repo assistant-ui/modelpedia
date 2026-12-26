@@ -68,7 +68,9 @@
     "pricing": "6c74aca1",
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
-    "endpoints": "20e16908"
+    "endpoints": "20e16908",
+    "release_date": "db9f0f5f"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-07-21"
 }

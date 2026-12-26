@@ -1,0 +1,37 @@
+{
+  "id": "voxtral-mini-transcribe-realtime-3-1",
+  "name": "voxtral-mini-transcribe-realtime-3-1",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "voxtral",
+  "description": "Realtime streaming transcription model built for voice agents, delivering sub-500ms latency, end-of-turn detection, on-demand flush, diarization, speaker references, and multi-language forcing across 46 languages and dialects.",
+  "status": "preview",
+  "release_date": "2026-12-21",
+  "context_window": 64000,
+  "model_type": "transcription",
+  "license": "proprietary",
+  "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+  "tagline": "Realtime streaming transcription model built for voice agents, delivering sub-500ms latency, end-of-turn detection, on-demand flush, diarization, speaker references, and multi-language forcing across ",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "open_weight": false,
+  "pricing_notes": ["Input: $0.008 /Min"],
+  "_generated": {
+    "name": "c77ed2fd",
+    "family": "88a5dabd",
+    "description": "72a1de86",
+    "status": "127aecde",
+    "release_date": "97d05589",
+    "context_window": "762e98db",
+    "model_type": "5e12d29a",
+    "license": "9186c466",
+    "page_url": "ce8cf4b0",
+    "tagline": "7987bdbc",
+    "modalities": "b8e84832",
+    "open_weight": "68934a3e",
+    "pricing_notes": "7b417318"
+  },
+  "last_updated": "2026-12-26"
+}

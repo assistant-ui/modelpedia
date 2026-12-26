@@ -8,16 +8,10 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "2269d4b5",
     "context_window": "6c880a6d",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "parameters": "e369853d",
     "page_url": "b3fd18da",
     "model_type": "d669f408",

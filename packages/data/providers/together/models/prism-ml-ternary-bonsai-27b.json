@@ -1,0 +1,39 @@
+{
+  "id": "Prism-ML/Ternary-Bonsai-27B",
+  "name": "Ternary Bonsai 27B",
+  "created_by": "prism-ml",
+  "source": "official",
+  "status": "active",
+  "context_window": 262144,
+  "model_type": "chat",
+  "parameters": 27,
+  "page_url": "https://www.together.ai/models",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "0253259b",
+    "status": "379ac110",
+    "context_window": "4a1d32eb",
+    "model_type": "d669f408",
+    "parameters": "02e74f10",
+    "page_url": "faf42c41",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "9a7a9781",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

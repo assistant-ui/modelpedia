@@ -1,9 +1,9 @@
 {
-  "id": "nvidia/nemotron-3.5-super-vl",
-  "name": "NVIDIA: Nemotron 3.5 Super VL",
+  "id": "nvidia/Nemotron-3.5-Super-VL",
+  "name": "Nemotron 3.5 Super VL",
   "created_by": "nvidia",
   "source": "official",
-  "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total.",
+  "description": "NVIDIA's multimodal model for visual understanding, coding, reasoning, and tool use.",
   "status": "active",
   "release_date": "2026-10-15",
   "context_window": 1048576,
@@ -29,11 +29,11 @@
   },
   "endpoints": ["chat_completions"],
   "tools": ["function_calling"],
-  "quantization": "fp4",
+  "quantization": "bf16",
   "tokenizer": "Other",
   "_generated": {
-    "name": "b20f1931",
-    "description": "368bf114",
+    "name": "d4532381",
+    "description": "5bc4c38c",
     "status": "379ac110",
     "release_date": "b3e9e1a3",
     "context_window": "7d28a051",
@@ -45,8 +45,12 @@
     "pricing": "a4b96923",
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e",
-    "quantization": "0e8a48ee",
-    "tokenizer": "51d8121b"
+    "quantization": "d1485d47",
+    "tokenizer": "51d8121b",
+    "parameters": "4c56ff4c",
+    "page_url": "dfdb009a"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "parameters": 121,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/nvidia/Nemotron-3.5-Super-VL"
 }

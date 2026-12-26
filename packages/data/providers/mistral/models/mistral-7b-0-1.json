@@ -1,0 +1,43 @@
+{
+  "id": "mistral-7b-0-1",
+  "name": "mistral-7b-0-1",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "mistral-7b",
+  "description": "Our very first open model, SOTA competing against models up to 2 to 3x larger.",
+  "status": "deprecated",
+  "release_date": "2023-09-27",
+  "deprecation_date": "2024-11-30",
+  "retirement_date": "2025-03-30",
+  "context_window": 8000,
+  "license": "apache-2.0",
+  "parameters": 7,
+  "active_parameters": 7,
+  "page_url": "https://docs.mistral.ai/models/mistral-7b-0-1",
+  "model_type": "chat",
+  "tagline": "Our very first open model, SOTA competing against models up to 2 to 3x larger.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "open_weight": true,
+  "_generated": {
+    "name": "474e20ba",
+    "family": "33212289",
+    "description": "7ea70429",
+    "status": "2e2f74dc",
+    "release_date": "59673bec",
+    "deprecation_date": "05154b0e",
+    "retirement_date": "df333527",
+    "context_window": "67ff32d4",
+    "license": "60245731",
+    "parameters": "8f14e45f",
+    "active_parameters": "8f14e45f",
+    "page_url": "9d1de670",
+    "model_type": "d669f408",
+    "tagline": "7ea70429",
+    "modalities": "68e53d93",
+    "open_weight": "b326b506"
+  },
+  "last_updated": "2026-12-26"
+}

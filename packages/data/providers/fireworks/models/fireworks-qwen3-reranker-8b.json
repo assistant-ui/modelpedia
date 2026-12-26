@@ -10,9 +10,7 @@
     "streaming": true
   },
   "pricing": {
-    "input": 0.2,
-    "output": 1,
-    "cached_input": 1
+    "input": 0.2
   },
   "model_type": "rerank",
   "_generated": {

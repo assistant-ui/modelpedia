@@ -3,7 +3,7 @@
   "name": "Step 3.5 Flash",
   "created_by": "stepfun",
   "source": "official",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-26",
   "family": "step-3.5",
   "description": "Flagship reasoning model with 256k context, MoE architecture (199B total, ~11B active). Optimized for agentic tasks, tool calling, planning, math, and coding.",
   "tagline": "Frontier reasoning and agentic capabilities at low cost.",
@@ -28,8 +28,8 @@
   "endpoints": ["chat_completions"],
   "pricing": {
     "input": 0.097,
-    "cached_input": 0.097,
-    "output": 0.019
+    "cached_input": 0.019,
+    "output": 0.292
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -46,7 +46,7 @@
     "capabilities": "284e0403",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080",
-    "pricing": "2b9af92f",
+    "pricing": "ba934072",
     "tools": "f0c1dc7e"
   }
 }

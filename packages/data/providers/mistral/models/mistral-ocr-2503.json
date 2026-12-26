@@ -6,7 +6,7 @@
   "description": "Our first OCR optimized model.",
   "status": "deprecated",
   "model_type": "chat",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "alias": "mistral-ocr",
   "page_url": "https://docs.mistral.ai/models/ocr-25-03",
   "tagline": "Our first OCR optimized model.",
@@ -16,8 +16,8 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text", "image"],
-    "output": ["text"]
+    "input": ["image"],
+    "output": ["text", "image"]
   },
   "open_weight": true,
   "_generated": {
@@ -25,12 +25,18 @@
     "description": "d0318622",
     "status": "2e2f74dc",
     "model_type": "d669f408",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "b6c1618b",
     "tagline": "d0318622",
     "capabilities": "91e36286",
-    "modalities": "6399757e",
-    "open_weight": "b326b506"
+    "modalities": "23f7d59a",
+    "open_weight": "b326b506",
+    "release_date": "a1c4c09c",
+    "deprecation_date": "75f289bd",
+    "retirement_date": "89918172"
   },
-  "last_updated": "2026-09-24"
+  "last_updated": "2026-12-26",
+  "release_date": "2025-03-06",
+  "deprecation_date": "2025-12-02",
+  "retirement_date": "2025-12-31"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "Qwen/Qwen3-Embedding-8B",
+  "name": "Qwen3-Embedding-8B",
+  "created_by": "qwen",
+  "source": "official",
+  "description": "Qwen embedding model optimized for high-precision dense retrieval with multilingual coverage.",
+  "status": "active",
+  "context_window": 41984,
+  "model_type": "embed",
+  "parameters": 8,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/embedding/Qwen/Qwen3-Embedding-8B",
+  "tagline": "Qwen embedding model optimized for high-precision dense retrieval with multilingual coverage.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.01
+  },
+  "endpoints": ["embeddings"],
+  "quantization": "bf16",
+  "_generated": {
+    "name": "c86433e0",
+    "description": "c6d64558",
+    "status": "379ac110",
+    "context_window": "a05def2f",
+    "model_type": "764cb3de",
+    "parameters": "c9f0f895",
+    "page_url": "48e8af0b",
+    "tagline": "c6d64558",
+    "modalities": "68e53d93",
+    "pricing": "76411944",
+    "endpoints": "5845adda",
+    "quantization": "d1485d47"
+  },
+  "last_updated": "2026-12-26"
+}

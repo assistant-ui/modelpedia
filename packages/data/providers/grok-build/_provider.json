@@ -1,0 +1,23 @@
+{
+  "id": "grok-build",
+  "name": "Grok Build",
+  "formerly": [{ "id": "cursor", "name": "Cursor", "until": "2026-11-30" }],
+  "region": "US",
+  "headquarters": "San Francisco, CA",
+  "founded": 2022,
+  "url": "https://grok.com/product/build",
+  "api_url": "https://api.cursor.com",
+  "docs_url": "https://docs.grok.com/build",
+  "pricing_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "description": "AI coding agent and editor from SpaceXSI, known as Cursor until November 2026, with its own Grok and Composer models and frontier models from other labs.",
+  "type": "cloud",
+  "openai_compatible": false,
+  "free_tier": true,
+  "models_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "changelog_url": "https://cursor.com/changelog",
+  "twitter_url": "https://x.com/cursor_ai",
+  "discord_url": "https://discord.com/invite/cursor",
+  "blog_url": "https://cursor.com/blog",
+  "terms_url": "https://cursor.com/terms-of-service",
+  "support_url": "https://cursor.com/help"
+}

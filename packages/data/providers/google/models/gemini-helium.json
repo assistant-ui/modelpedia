@@ -1,0 +1,74 @@
+{
+  "id": "gemini-helium",
+  "name": "gemini-helium",
+  "created_by": "google",
+  "source": "official",
+  "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+  "status": "active",
+  "release_date": "2026-12-18",
+  "context_window": 1048576,
+  "max_output_tokens": 65536,
+  "license": "proprietary",
+  "page_url": "https://aistudio.google.com/docs/models/gemini-helium",
+  "model_type": "chat",
+  "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "batch": true,
+    "vision": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video", "audio"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.5,
+    "output": 7.5,
+    "cached_input": 0.075,
+    "batch_input": 0.75,
+    "batch_output": 3.75,
+    "tiers": [
+      {
+        "label": "Text tokens",
+        "unit": "Per 1M tokens",
+        "columns": ["Input", "Cached input", "Output"],
+        "rows": [
+          {
+            "label": "Standard",
+            "values": [1.5, 0.075, 7.5]
+          },
+          {
+            "label": "Batch",
+            "values": [0.75, null, 3.75]
+          }
+        ]
+      }
+    ]
+  },
+  "open_weight": false,
+  "tools": ["function_calling"],
+  "endpoints": ["generateContent", "streamGenerateContent"],
+  "_generated": {
+    "name": "cbc82d7d",
+    "description": "bb8ac0dc",
+    "status": "379ac110",
+    "release_date": "e12fd0e5",
+    "context_window": "7d28a051",
+    "max_output_tokens": "297ce0b3",
+    "license": "9186c466",
+    "page_url": "bed26d22",
+    "model_type": "d669f408",
+    "tagline": "59d9d0cd",
+    "capabilities": "fdff467b",
+    "modalities": "c569b149",
+    "pricing": "638b8d56",
+    "open_weight": "68934a3e",
+    "tools": "f0c1dc7e",
+    "endpoints": "20e16908"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -4,7 +4,7 @@
   "created_by": "zai",
   "source": "official",
   "family": "glm-5.3",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#glm-5.3-flash",
   "capabilities": {
@@ -21,12 +21,12 @@
   "_generated": {
     "name": "c99f2343",
     "family": "9f217d9a",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "page_url": "bb4c6703",
     "capabilities": "45192957",
     "modalities": "68e53d93",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-08-30"
+  "last_updated": "2026-12-26"
 }

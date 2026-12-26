@@ -5,7 +5,7 @@
   "source": "official",
   "family": "glm-5.2",
   "description": "GLM 5.2 is a large-scale reasoning model from Z.ai.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-06-16",
   "context_window": 1048576,
   "max_output_tokens": 943718,
@@ -35,7 +35,7 @@
     "name": "6562229c",
     "family": "8e7b3ca0",
     "description": "241852ce",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "3eed1aa6",
     "context_window": "7d28a051",
     "max_output_tokens": "7843f47e",
@@ -49,5 +49,5 @@
     "quantization": "0e8a48ee",
     "tokenizer": "51d8121b"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26"
 }

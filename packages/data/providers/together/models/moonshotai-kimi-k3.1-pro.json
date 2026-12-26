@@ -1,0 +1,47 @@
+{
+  "id": "moonshotai/Kimi-K3.1-Pro",
+  "name": "Kimi K3.1 Pro",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "Kimi-K3.1",
+  "description": "Moonshot AI's 3T-class open-weight model, post-trained from Kimi K3 for coding, 3D modeling, and financial research, with a 1M-token context window.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/kimi-k3-1-pro",
+  "tagline": "Moonshot AI's 3T-class open-weight model, post-trained from Kimi K3 for coding, 3D modeling, and financial research, with a 1M-token context window.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 10,
+    "cached_input": 0.2
+  },
+  "tools": ["function_calling"],
+  "quantization": "nvfp4",
+  "_generated": {
+    "name": "1515394b",
+    "family": "c9c65f8a",
+    "description": "1a91926a",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "page_url": "e11ad305",
+    "tagline": "1a91926a",
+    "capabilities": "96c3a656",
+    "modalities": "6399757e",
+    "pricing": "76ce7a5a",
+    "tools": "f0c1dc7e",
+    "quantization": "3201ce2d"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,24 +1,25 @@
 {
-  "id": "qwen/qwen3-30b-a3b-instruct-2507",
-  "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-  "created_by": "alibaba",
+  "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "name": "Qwen3-30B-A3B-Instruct-2507",
+  "created_by": "qwen",
   "source": "official",
   "family": "qwen3",
-  "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference.",
+  "description": "Versatile 30B instruct model optimized for high-quality chat, reasoning, and coding.",
   "status": "active",
   "release_date": "2025-07-29",
-  "context_window": 262144,
+  "context_window": 268288,
   "max_output_tokens": 235929,
   "model_type": "chat",
-  "parameters": 30,
+  "parameters": 30.5,
   "active_parameters": 3,
   "tagline": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference.",
   "capabilities": {
     "tool_call": true,
     "structured_output": true,
-    "reasoning": true,
+    "reasoning": false,
     "streaming": true,
-    "json_mode": true
+    "json_mode": true,
+    "vision": false
   },
   "modalities": {
     "input": ["text"],
@@ -34,24 +35,26 @@
   "quantization": "fp8",
   "tokenizer": "Qwen3",
   "_generated": {
-    "name": "63e2bcaf",
+    "name": "fd1c0877",
     "family": "48c385a0",
-    "description": "ad02a99b",
+    "description": "b0db6cd2",
     "status": "379ac110",
     "release_date": "f7a967dd",
-    "context_window": "4a1d32eb",
+    "context_window": "7722e774",
     "max_output_tokens": "7ad80673",
     "model_type": "d669f408",
-    "parameters": "34173cb3",
+    "parameters": "40b4de70",
     "active_parameters": "eccbc87e",
     "tagline": "ad02a99b",
-    "capabilities": "1f11f035",
+    "capabilities": "84263a5a",
     "modalities": "68e53d93",
     "pricing": "c162912e",
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e",
     "quantization": "640679f9",
-    "tokenizer": "d76a4935"
+    "tokenizer": "d76a4935",
+    "page_url": "395aa648"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/Qwen/Qwen3-30B-A3B-Instruct-2507"
 }

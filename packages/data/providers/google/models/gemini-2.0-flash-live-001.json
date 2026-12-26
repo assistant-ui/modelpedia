@@ -3,7 +3,7 @@
   "name": "gemini-2.0-flash-live-001",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-26",
   "family": "gemini-2.0",
   "status": "deprecated",
   "deprecation_date": "2025-12-09",
@@ -26,9 +26,11 @@
     "modalities": "6399757e",
     "model_type": "d669f408",
     "license": "9186c466",
-    "open_weight": "68934a3e"
+    "open_weight": "68934a3e",
+    "release_date": "a9d448cf"
   },
   "model_type": "chat",
   "license": "proprietary",
-  "open_weight": false
+  "open_weight": false,
+  "release_date": "2025-04-09"
 }

@@ -1,0 +1,46 @@
+{
+  "id": "zai-org/GLM-5.3",
+  "name": "GLM-5.3",
+  "created_by": "zai",
+  "source": "official",
+  "family": "GLM-5.3",
+  "description": "Z.ai's frontier coding model, post-trained from the GLM-5.2 base for long-horizon engineering and security research, with three thinking effort levels and 1M context.",
+  "status": "active",
+  "context_window": 1048575,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/glm-5-3",
+  "tagline": "Z.ai's frontier coding model, post-trained from the GLM-5.2 base for long-horizon engineering and security research, with three thinking effort levels and 1M context.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.26,
+    "output": 3.96,
+    "cached_input": 0.234
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "7fca6967",
+    "family": "7fca6967",
+    "description": "8c021b02",
+    "status": "379ac110",
+    "context_window": "6055dad2",
+    "model_type": "d669f408",
+    "page_url": "77f60bd8",
+    "tagline": "8c021b02",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "1d783f2c",
+    "tools": "f0c1dc7e",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-26"
+}

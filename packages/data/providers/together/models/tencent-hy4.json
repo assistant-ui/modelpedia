@@ -1,0 +1,45 @@
+{
+  "id": "tencent/Hy4",
+  "name": "Hy4",
+  "created_by": "tencent",
+  "source": "official",
+  "description": "Tencent's flagship Hy4 model, adding vision and computer use to the Hy family, built for office work, financial research, game development, and multi-step workflows across professional software.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/tencent-hy4",
+  "tagline": "Tencent's flagship Hy4 model, adding vision and computer use to the Hy family, built for office work, financial research, game development, and multi-step workflows across professional software.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.834,
+    "output": 2.501,
+    "cached_input": 0.042
+  },
+  "tools": ["function_calling"],
+  "quantization": "nvfp4",
+  "_generated": {
+    "name": "ccf5827c",
+    "description": "bc633234",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "page_url": "95f75d96",
+    "tagline": "bc633234",
+    "capabilities": "96c3a656",
+    "modalities": "6399757e",
+    "pricing": "46ee453c",
+    "tools": "f0c1dc7e",
+    "quantization": "3201ce2d"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -4,7 +4,7 @@
   "created_by": "inclusionai",
   "source": "official",
   "description": "Ling-3.0-Flash-Sante is a Mixture-of-Experts (MoE) model with enhanced capabilities across health and medicine.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-09-03",
   "context_window": 262144,
   "max_output_tokens": 32768,
@@ -26,7 +26,7 @@
   "_generated": {
     "name": "513a1418",
     "description": "8e6a63e5",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "424d10af",
     "context_window": "4a1d32eb",
     "max_output_tokens": "f4376436",
@@ -38,7 +38,7 @@
     "tools": "f0c1dc7e",
     "pricing": "4869976b"
   },
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-26",
   "pricing": {
     "input": 0.075,
     "output": 0.22

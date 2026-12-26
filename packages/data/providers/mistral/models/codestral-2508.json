@@ -3,16 +3,19 @@
   "name": "codestral-2508",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "codestral",
-  "status": "active",
+  "status": "deprecated",
   "context_window": 128000,
   "alias": "codestral",
   "capabilities": {
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
@@ -26,23 +29,29 @@
   "_generated": {
     "name": "d2f3d216",
     "family": "a0734f6e",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "context_window": "34434798",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "68e53d93",
     "pricing": "8eb8395f",
     "model_type": "b6cc3ff4",
-    "license": "ab728f55",
+    "license": "9186c466",
     "page_url": "dde9b7c6",
     "open_weight": "b326b506",
-    "description": "af0f0276",
+    "description": "5a96a5d7",
     "tagline": "af0f0276",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "584b46b3",
+    "deprecation_date": "2573f3da",
+    "retirement_date": "e86db669"
   },
-  "license": "mnpl",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/codestral-25-08",
   "open_weight": true,
-  "description": "Our cutting-edge language model for code completion released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM) and code generation.",
+  "description": "Low-latency coding model optimized for high-frequency completion, fill-in-the-middle, and code generation tasks.",
   "tagline": "Our cutting-edge language model for code completion released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM) and code generation.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2025-07-30",
+  "deprecation_date": "2026-11-30",
+  "retirement_date": "2026-12-31"
 }

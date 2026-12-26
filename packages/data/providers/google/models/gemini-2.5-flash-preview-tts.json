@@ -3,7 +3,7 @@
   "name": "gemini-2.5-flash-preview-tts",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-2.5",
   "status": "active",
   "context_window": 8192,
@@ -63,11 +63,13 @@
     "page_url": "6c57358c",
     "open_weight": "68934a3e",
     "description": "00b5cea4",
-    "tagline": "4b67df7d"
+    "tagline": "4b67df7d",
+    "release_date": "c5fedeb7"
   },
   "license": "proprietary",
   "page_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-tts",
   "open_weight": false,
   "description": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation. Gemini 2.5 Flash TTS is best for real-time assistants, high-volume narration, and conversational use cases that require fine-grained control over voice style and pacing.",
-  "tagline": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation."
+  "tagline": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation.",
+  "release_date": "2025-05-20"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "claude-haiku-5.5",
+  "name": "Claude Haiku 5.5",
+  "created_by": "anthropic",
+  "source": "official",
+  "family": "claude-haiku",
+  "status": "active",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.1,
+    "output": 0.5,
+    "cached_input": 0.01,
+    "cache_write": 0.125
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "b8ac4e9a",
+    "family": "1cfb9795",
+    "status": "379ac110",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "2e5675ef",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

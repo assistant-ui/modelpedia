@@ -6,22 +6,27 @@
   "family": "mistral-large",
   "status": "active",
   "context_window": 1000000,
-  "license": "apache-2.0",
+  "license": "mistral-ecosystem-open-weight",
   "page_url": "https://docs.mistral.ai/models/mistral-large-4-0",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "tool_call": true,
     "vision": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "reasoning": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text", "image"],
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.68,
-    "output": 0.07
+    "input": 0.7,
+    "output": 2.1,
+    "cached_input": 0.07
   },
   "open_weight": true,
   "tools": ["function_calling"],
@@ -30,14 +35,24 @@
     "family": "70f9d51d",
     "status": "379ac110",
     "context_window": "8155bc54",
-    "license": "60245731",
+    "license": "8ad03125",
     "page_url": "868279e2",
     "model_type": "d669f408",
-    "capabilities": "4e827c07",
+    "capabilities": "48f359df",
     "modalities": "6399757e",
-    "pricing": "ad55427b",
+    "pricing": "195e4ec9",
     "open_weight": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "description": "db85c18a",
+    "release_date": "5678bd8d",
+    "parameters": "5055cbf4",
+    "active_parameters": "9a115815",
+    "tagline": "837e9e4d"
   },
-  "last_updated": "2026-10-07"
+  "last_updated": "2026-12-26",
+  "description": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.",
+  "release_date": "2026-10-05",
+  "parameters": 1050,
+  "active_parameters": 52,
+  "tagline": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, f"
 }

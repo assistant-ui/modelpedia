@@ -3,8 +3,8 @@
   "name": "mistral-next",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
-  "status": "active",
+  "last_updated": "2026-12-26",
+  "status": "deprecated",
   "capabilities": {
     "streaming": true,
     "fine_tuning": true
@@ -15,20 +15,22 @@
   },
   "_generated": {
     "name": "303b8d59",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "capabilities": "9c665f5d",
     "modalities": "68e53d93",
     "model_type": "d669f408",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "a2329a10",
     "open_weight": "b326b506",
     "description": "a0a6643d",
-    "tagline": "a0a6643d"
+    "tagline": "a0a6643d",
+    "release_date": "9147cd8c"
   },
   "model_type": "chat",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/mistral-next",
   "open_weight": true,
   "description": "A prototype model, designed to be brief and concise.",
-  "tagline": "A prototype model, designed to be brief and concise."
+  "tagline": "A prototype model, designed to be brief and concise.",
+  "release_date": "2024-02-26"
 }

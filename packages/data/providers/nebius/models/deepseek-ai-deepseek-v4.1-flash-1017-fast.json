@@ -1,0 +1,50 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+  "name": "DeepSeek V4.1 Flash 1017 fast",
+  "created_by": "deepseek",
+  "source": "official",
+  "description": "DeepSeek’s multimodal Flash model for reasoning, coding and tool-driven workflows, with text and image input and text output.",
+  "status": "active",
+  "context_window": 1073152,
+  "model_type": "chat",
+  "parameters": 763,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+  "tagline": "DeepSeek’s multimodal Flash model for reasoning, coding and tool-driven workflows, with text and image input and text output.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.6,
+    "output": 2.4,
+    "cached_input": 0.012
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "085e7a58",
+    "description": "24751376",
+    "status": "379ac110",
+    "context_window": "aa85a045",
+    "model_type": "d669f408",
+    "parameters": "eefc9e10",
+    "page_url": "3072a631",
+    "tagline": "24751376",
+    "capabilities": "917a955d",
+    "modalities": "6399757e",
+    "pricing": "d9cab440",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

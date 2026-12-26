@@ -3,7 +3,7 @@
   "name": "mistral-large-2512",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-10-31",
+  "last_updated": "2026-12-26",
   "family": "mistral-large",
   "status": "deprecated",
   "context_window": 256000,
@@ -12,7 +12,10 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text", "image"],
@@ -27,7 +30,7 @@
     "family": "70f9d51d",
     "status": "2e2f74dc",
     "context_window": "2fd324cb",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "6399757e",
     "pricing": "2c3abb73",
     "model_type": "d669f408",
@@ -35,14 +38,24 @@
     "page_url": "980fd82e",
     "open_weight": "b326b506",
     "tools": "f0c1dc7e",
-    "description": "08cfb80c",
-    "tagline": "08cfb80c"
+    "description": "8d0afbd8",
+    "tagline": "08cfb80c",
+    "release_date": "75f289bd",
+    "deprecation_date": "00fadcba",
+    "retirement_date": "82295497",
+    "parameters": "8fecb208",
+    "active_parameters": "3416a75f"
   },
   "model_type": "chat",
   "license": "apache-2.0",
   "page_url": "https://docs.mistral.ai/models/mistral-large-3-25-12",
   "open_weight": true,
   "tools": ["function_calling"],
-  "description": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
-  "tagline": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities."
+  "description": "Multimodal mixture-of-experts architecture; base and instruct releases.",
+  "tagline": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
+  "release_date": "2025-12-02",
+  "deprecation_date": "2026-10-31",
+  "retirement_date": "2027-04-30",
+  "parameters": 675,
+  "active_parameters": 41
 }

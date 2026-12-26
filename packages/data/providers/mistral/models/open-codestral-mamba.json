@@ -1,0 +1,39 @@
+{
+  "id": "open-codestral-mamba",
+  "name": "open-codestral-mamba",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "A coding dedicated model using a mamba 2 architecture for research purposes under an open license.",
+  "status": "deprecated",
+  "release_date": "2024-07-16",
+  "deprecation_date": "2025-06-06",
+  "retirement_date": "2025-06-06",
+  "context_window": 256000,
+  "license": "apache-2.0",
+  "parameters": 7,
+  "active_parameters": 7,
+  "page_url": "https://docs.mistral.ai/models/codestral-mamba-7b-0-1",
+  "tagline": "A coding dedicated model using a mamba 2 architecture for research purposes under an open license.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "open_weight": true,
+  "_generated": {
+    "name": "e88a62b8",
+    "description": "155125c8",
+    "status": "2e2f74dc",
+    "release_date": "0126dda2",
+    "deprecation_date": "a78dab25",
+    "retirement_date": "a78dab25",
+    "context_window": "2fd324cb",
+    "license": "60245731",
+    "parameters": "8f14e45f",
+    "active_parameters": "8f14e45f",
+    "page_url": "d67985e6",
+    "tagline": "155125c8",
+    "modalities": "68e53d93",
+    "open_weight": "b326b506"
+  },
+  "last_updated": "2026-12-26"
+}

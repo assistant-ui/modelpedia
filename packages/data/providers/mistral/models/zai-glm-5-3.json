@@ -3,14 +3,19 @@
   "name": "zai-glm-5-3",
   "created_by": "zai",
   "source": "official",
-  "description": "A third-party open weight text model from Z.ai, hosted by Mistral for long-context coding and agentic workflows. The model is served without Mistral modifications.",
+  "description": "Third-party model specializing in long-context agentic workflows and coding.",
   "status": "active",
   "context_window": 1000000,
   "page_url": "https://docs.mistral.ai/models/zai-glm-5-3",
   "tagline": "A third-party open weight text model from Z.ai, hosted by Mistral for long-context coding and agentic workflows.",
   "capabilities": {
     "streaming": true,
-    "tool_call": true
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "reasoning": true,
+    "fine_tuning": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
@@ -18,20 +23,35 @@
   },
   "pricing": {
     "input": 1.4,
-    "output": 4.4
+    "output": 4.4,
+    "cached_input": 0.14
   },
   "tools": ["function_calling"],
   "_generated": {
     "name": "21d16dc6",
-    "description": "e6084eb1",
+    "description": "54173a5a",
     "status": "379ac110",
     "context_window": "8155bc54",
     "page_url": "605059fe",
     "tagline": "63c8c617",
-    "capabilities": "48995a4e",
+    "capabilities": "a4026ec9",
     "modalities": "68e53d93",
-    "pricing": "caa16a81",
-    "tools": "f0c1dc7e"
+    "pricing": "a069087f",
+    "tools": "f0c1dc7e",
+    "release_date": "5ed4afcc",
+    "max_output_tokens": "34434798",
+    "license": "3c4c3ba5",
+    "parameters": "6f2268bd",
+    "active_parameters": "d645920e",
+    "open_weight": "b326b506",
+    "model_type": "d669f408"
   },
-  "last_updated": "2026-09-24"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-09-15",
+  "max_output_tokens": 128000,
+  "license": "mit",
+  "parameters": 753,
+  "active_parameters": 40,
+  "open_weight": true,
+  "model_type": "chat"
 }

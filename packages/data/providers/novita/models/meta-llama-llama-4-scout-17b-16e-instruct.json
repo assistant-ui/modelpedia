@@ -5,7 +5,7 @@
   "source": "official",
   "family": "llama-4",
   "description": "Llama 4 Scout 17B Instruct (16E) is a mixture-of-experts (MoE) language model developed by Meta, activating 17 billion parameters out of a total of 109B.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-04-06",
   "context_window": 131072,
   "max_output_tokens": 131072,
@@ -30,7 +30,7 @@
     "name": "bd7bedc3",
     "family": "3169363f",
     "description": "c1d0805b",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "26b84c49",
     "context_window": "f7de594e",
     "max_output_tokens": "f7de594e",
@@ -42,5 +42,5 @@
     "pricing": "5dc45284",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-05-11"
+  "last_updated": "2026-12-26"
 }

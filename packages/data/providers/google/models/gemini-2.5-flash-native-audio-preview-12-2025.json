@@ -3,7 +3,7 @@
   "name": "gemini-2.5-flash-native-audio-preview-12-2025",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-2.5",
   "status": "active",
   "knowledge_cutoff": "2025-01",
@@ -41,7 +41,8 @@
     "open_weight": "68934a3e",
     "description": "a9e836f5",
     "tagline": "e7ba59e3",
-    "pricing": "bc273966"
+    "pricing": "bc273966",
+    "release_date": "23dc170c"
   },
   "model_type": "chat",
   "license": "proprietary",
@@ -65,5 +66,6 @@
         ]
       }
     ]
-  }
+  },
+  "release_date": "2025-12-12"
 }

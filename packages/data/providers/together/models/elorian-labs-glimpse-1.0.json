@@ -1,0 +1,44 @@
+{
+  "id": "elorian-labs/glimpse-1.0",
+  "name": "Glimpse 1.0",
+  "created_by": "elorian-labs",
+  "source": "official",
+  "description": "Elorian's visual thinking model, reasoning about the physical world from images and video: tracking objects through motion, shifting viewpoints, and predicting what happens next.",
+  "status": "active",
+  "context_window": 262144,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/elorian-glimpse",
+  "tagline": "Elorian's visual thinking model, reasoning about the physical world from images and video: tracking objects through motion, shifting viewpoints, and predicting what happens next.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.6,
+    "output": 3,
+    "cached_input": 0.06
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "a647110b",
+    "description": "e6b4d1f8",
+    "status": "379ac110",
+    "context_window": "4a1d32eb",
+    "model_type": "d669f408",
+    "page_url": "82318c7e",
+    "tagline": "e6b4d1f8",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "84d98bb1",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

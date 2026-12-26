@@ -36,10 +36,12 @@
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "55497e1e",
-    "tagline": "9fee8828"
+    "description": "54a4067e",
+    "tagline": "9fee8828",
+    "release_date": "244f8d0f"
   },
-  "last_updated": "2026-11-22",
-  "description": "Lyria 3 Clip Preview is Google's model optimized for generating short musical clips, loops, and previews. It generates 30-second high-quality, 48kHz stereo audio from text prompts or image inputs.",
-  "tagline": "The Interactions API is now generally available."
+  "last_updated": "2026-12-26",
+  "description": "Lyria 3 Clip Preview is Google's model optimized for generating short musical clips, loops, and previews. It generates 30-second, 44.1 kHz stereo MP3 audio from text prompts or image inputs.",
+  "tagline": "The Interactions API is now generally available.",
+  "release_date": "2026-03-25"
 }

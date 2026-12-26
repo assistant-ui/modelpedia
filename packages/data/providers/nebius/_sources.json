@@ -1,5 +1,4 @@
 {
-  "models": "https://openrouter.ai/api/v1/models",
-  "endpoints": "https://openrouter.ai/api/v1/models/{id}/endpoints",
+  "models": "https://nebius.com/token-factory/models",
   "docs": "https://docs.tokenfactory.nebius.com/api-reference/models/list-models.md"
 }

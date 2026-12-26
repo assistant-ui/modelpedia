@@ -1,0 +1,46 @@
+{
+  "id": "zai-org/GLM-5.3-Flash",
+  "name": "GLM-5.3 Flash",
+  "created_by": "zai",
+  "source": "official",
+  "family": "GLM-5.3",
+  "description": "Z.ai's first natively multimodal GLM-5 model: 320B parameters (18B active) with hybrid linear and sparse attention, 1M context, and coding gains far beyond GLM-5.2 at flash cost.",
+  "status": "active",
+  "context_window": 1048575,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/glm-5-3-flash",
+  "tagline": "Z.ai's first natively multimodal GLM-5 model: 320B parameters (18B active) with hybrid linear and sparse attention, 1M context, and coding gains far beyond GLM-5.2 at flash cost.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.03
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "5af9771a",
+    "family": "7fca6967",
+    "description": "60f39ac8",
+    "status": "379ac110",
+    "context_window": "6055dad2",
+    "model_type": "d669f408",
+    "page_url": "b61e8dc7",
+    "tagline": "60f39ac8",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "bd8fa987",
+    "tools": "f0c1dc7e",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-26"
+}

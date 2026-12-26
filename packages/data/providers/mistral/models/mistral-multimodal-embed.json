@@ -1,0 +1,39 @@
+{
+  "id": "mistral-multimodal-embed",
+  "name": "mistral-multimodal-embed",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral Multimodal Embed, also known as Clipstral, is a 1.24B-parameter open-weight model that embeds images, videos, and multilingual text into a shared 1,024-dimensional space. Use it for cross-modal retrieval, zero-shot image and video classification, visual search, deduplication, and dataset curation. It preserves image aspect ratios, supports variable-resolution visual inputs, and has no fixed text context limit.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "embed",
+  "license": "apache-2.0",
+  "parameters": 1.24,
+  "page_url": "https://docs.mistral.ai/models/mistral-multimodal-embed",
+  "tagline": "Mistral Multimodal Embed, also known as Clipstral, is a 1.24B-parameter open-weight model that embeds images, videos, and multilingual text into a shared 1,024-dimensional space.",
+  "capabilities": {
+    "batch": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "open_weight": true,
+  "_generated": {
+    "name": "75e24112",
+    "description": "5c3d5439",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "764cb3de",
+    "license": "60245731",
+    "parameters": "7abc61fa",
+    "page_url": "bfcd377b",
+    "tagline": "f57742cb",
+    "capabilities": "2c49b0fa",
+    "modalities": "6399757e",
+    "open_weight": "b326b506"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -3,7 +3,7 @@
   "name": "mistral-medium-2508",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "mistral-medium",
   "status": "deprecated",
   "context_window": 128000,
@@ -11,7 +11,10 @@
   "capabilities": {
     "streaming": true,
     "vision": true,
-    "tool_call": true
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text", "image"],
@@ -26,7 +29,7 @@
     "family": "a57f1b52",
     "status": "2e2f74dc",
     "context_window": "34434798",
-    "capabilities": "fc36814c",
+    "capabilities": "dff78b81",
     "modalities": "6399757e",
     "pricing": "70b90c36",
     "model_type": "d669f408",
@@ -35,7 +38,10 @@
     "open_weight": "68934a3e",
     "description": "7c125ea2",
     "tagline": "8255637f",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "4ae0376c",
+    "deprecation_date": "04573895",
+    "retirement_date": "539967f1"
   },
   "model_type": "chat",
   "license": "proprietary",
@@ -43,5 +49,8 @@
   "open_weight": false,
   "description": "Our frontier-class multimodal model released August 2025. Improving tone and performance.",
   "tagline": "Our frontier-class multimodal model released August 2025.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2025-08-12",
+  "deprecation_date": "2026-05-22",
+  "retirement_date": "2026-08-31"
 }
