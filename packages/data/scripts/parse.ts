@@ -308,3 +308,29 @@ export function splitByHeadings(
   }
   return map;
 }
+
+/** The data a Next.js page streams to React, joined from its script chunks. */
+export function reactPayload(html: string): string {
+  return [
+    ...html.matchAll(/self\.__next_f\.push\(\[1,("(?:[^"\\]|\\[\s\S])*")\]\)/g),
+  ]
+    .map((match) => JSON.parse(match[1]) as string)
+    .join("");
+}
+
+/** The JSON value starting at `start`, delimited by balanced brackets. */
+export function jsonAt(text: string, start: number): string | undefined {
+  let depth = 0;
+  let quoted = false;
+  for (let i = start; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === "\\") i++;
+      else if (c === '"') quoted = false;
+    } else if (c === '"') quoted = true;
+    else if (c === "{" || c === "[") depth++;
+    else if ((c === "}" || c === "]") && --depth === 0)
+      return text.slice(start, i + 1);
+  }
+  return undefined;
+}

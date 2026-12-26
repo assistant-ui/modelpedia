@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { parseTables } from "./fetch-alibaba.ts";
-import { parseLibrarySlugs } from "./fetch-baseten.ts";
+import { parseLibrary } from "./fetch-baseten.ts";
 import {
   parseDeprecations as parseCerebrasDeprecations,
   parseOverview,
@@ -296,16 +296,37 @@ describe("alibaba tables", () => {
 });
 
 describe("baseten", () => {
-  test("takes model pages only, not authors, posts or sections", () => {
+  test("reads the model list, not links or text on the page", () => {
+    const item = (url: string) => ({
+      id: "PooHGVuAR_K99KttpkosMQ",
+      name: "GLM-5.4",
+      releaseDate: "2026-11-23",
+      details: "Z AI/GLM-5.4",
+      url,
+      badges: [{ text: "Model API" }],
+      filters: { tag: ["model-apis", "llms"], publisher: ["z-ai"] },
+    });
+    const list = JSON.stringify([
+      item("/library/glm-54/"),
+      item("https://example.org/library/gpt-demo/"),
+      item("/blog/gpt-2-to-kimi-k3-explained/"),
+    ]);
+    // Cut mid-record: the page streams the list in chunks.
+    const push = (chunk: string) =>
+      `<script>self.__next_f.push([1,${JSON.stringify(chunk)}])</script>`;
     expect(
-      parseLibrarySlugs(`<loc>https://www.baseten.co/library/kimi-k3/</loc>
-<loc>https://www.baseten.co/library/publisher/mistral-ai/</loc>
-<loc>https://www.baseten.co/library/tag/llms/</loc>
-<loc>https://www.baseten.co/library/model-apis/</loc>
-<loc>https://www.baseten.co/author/philip-kiely/</loc>
-<loc>https://www.baseten.co/blog/gpt-2-to-kimi-k3-explained/</loc>
-{\\"url\\":\\"/library/voxtral-mini-3b/\\"}`),
-    ).toEqual(["kimi-k3", "voxtral-mini-3b"]);
+      parseLibrary(`<a href="/library/gpt-link/">x</a>
+<p>"/library/gpt-text/"</p><a href="/author/philip-kiely/">Philip</a>
+${push(list.slice(0, 60))}${push(list.slice(60))}`),
+    ).toEqual([
+      {
+        slug: "glm-54",
+        name: "GLM-5.4",
+        releaseDate: "2026-11-23",
+        publisher: ["z-ai"],
+        tag: ["model-apis", "llms"],
+      },
+    ]);
   });
 });
 

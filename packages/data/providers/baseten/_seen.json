@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "count": 61,
+  "count": 60,
   "ids": [
     "deepseek-prover-v2-671b",
     "deepseek-r1",
@@ -61,7 +61,6 @@
     "qwen4-35b-a3b",
     "voxtral-mini-3b",
     "voxtral-mini-4b-realtime-2602",
-    "whisper",
     "whisper-large-turbo"
   ]
 }

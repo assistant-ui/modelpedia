@@ -1,4 +1,4 @@
-import { fetchText } from "./parse.ts";
+import { fetchText, jsonAt, reactPayload } from "./parse.ts";
 import {
   assertParsed,
   inferFamily,
@@ -10,36 +10,53 @@ import {
 } from "./shared.ts";
 
 /**
- * Fetch Baseten models by their library pages, `/library/<slug>/`.
+ * Fetch Baseten models from the list the library page is rendered from.
  *
- * The sitemap lists almost all of them and the library page has the rest. That
- * page also links blog posts, authors and customer sites,
- * so matching model-like words in it made models of "philip-kiely" and
+ * The page also links blog posts, authors and customer sites, so matching
+ * model-like words in its HTML made models of "philip-kiely" and
  * "gpt-2-to-kimi-k3-explained". No API key needed.
  */
 
 const sources = readSources("baseten");
-const SITEMAP_URL = sources.sitemap as string;
 const LIBRARY_URL = sources.docs as string;
 
-/** Pages under /library/ that are not models. */
-const LIBRARY_SECTIONS = new Set([
-  "catalog",
-  "model-apis",
-  "partner-models",
-  "publisher",
-  "tag",
-]);
-
 const FAMILIES =
-  /llama|qwen|deepseek|nemotron|nvidia|mistral|gemma|phi|gpt|whisper|voxtral|ultravox|orpheus|stable/;
+  /(?:llama|qwen|deepseek|nemotron|nvidia|mistral|gemma|phi|gpt|whisper|voxtral|ultravox|orpheus|stable)[\w-]/;
 
-/** Read the slugs of the library model pages a document links to. */
-export function parseLibrarySlugs(text: string): string[] {
-  const slugs = [
-    ...text.matchAll(/\/library\/([a-z0-9][a-z0-9_-]*)\/?(?=["'\\<])/g),
-  ].map((match) => match[1]);
-  return [...new Set(slugs)].filter((slug) => !LIBRARY_SECTIONS.has(slug));
+interface LibraryItem {
+  slug: string;
+  name: string;
+  releaseDate?: string;
+  /** Publisher slugs, e.g. "z-ai" */
+  publisher: string[];
+  /** Section slugs, e.g. "model-apis", "llms", "text-to-speech" */
+  tag: string[];
+}
+
+/** Read the library's own model list, one entry per slug. */
+export function parseLibrary(html: string): LibraryItem[] {
+  const payload = reactPayload(html);
+  const items = new Map<string, LibraryItem>();
+  for (const match of payload.matchAll(/\{"id":"[\w-]+","name":"/g)) {
+    const json = jsonAt(payload, match.index);
+    if (!json) continue;
+    const item = JSON.parse(json) as {
+      name: string;
+      releaseDate?: string;
+      url?: string;
+      filters?: { tag?: string[]; publisher?: string[] };
+    };
+    const slug = item.url?.match(/^\/library\/([a-z0-9_-]+)\/$/)?.[1];
+    if (!slug || !item.filters) continue;
+    items.set(slug, {
+      slug,
+      name: item.name,
+      releaseDate: item.releaseDate,
+      publisher: item.filters.publisher ?? [],
+      tag: item.filters.tag ?? [],
+    });
+  }
+  return [...items.values()];
 }
 
 const CREATOR_MAP: Record<string, string> = {
@@ -66,12 +83,8 @@ function extractCreator(name: string): string {
 async function main() {
   console.log("Fetching Baseten models...");
 
-  const pages = await Promise.all([
-    fetchText(SITEMAP_URL),
-    fetchText(LIBRARY_URL),
-  ]);
-  const slugs = parseLibrarySlugs(pages.join("\n"));
-  assertParsed(slugs.length, "baseten (sitemap)");
+  const slugs = parseLibrary(await fetchText(LIBRARY_URL)).map((m) => m.slug);
+  assertParsed(slugs.length, "baseten (library)");
   const modelNames = slugs.filter((slug) => FAMILIES.test(slug));
 
   // Filter to chat/LLM models

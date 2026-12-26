@@ -21194,31 +21194,6 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-12-26",
         "status": "deprecated"
-      },
-      {
-        "id": "whisper",
-        "name": "whisper",
-        "created_by": "openai",
-        "source": "official",
-        "family": "whisper",
-        "page_url": "https://www.baseten.co/library/whisper/",
-        "open_weight": true,
-        "model_type": "transcription",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-26",
-        "description": "Status: Deprecated",
-        "tagline": "General-purpose speech recognition model",
-        "license": "proprietary"
       }
     ]
   },

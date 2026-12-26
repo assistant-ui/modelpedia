@@ -60,15 +60,15 @@
     }
   },
   "baseten": {
-    "models": 98,
-    "active": 61,
+    "models": 97,
+    "active": 60,
     "fields": {
       "pricing": 0,
       "context_window": 11,
       "release_date": 0,
-      "description": 5,
-      "capabilities": 98,
-      "modalities": 98
+      "description": 4,
+      "capabilities": 97,
+      "modalities": 97
     }
   },
   "black-forest-labs": {
