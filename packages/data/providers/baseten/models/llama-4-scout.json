@@ -1,27 +1,46 @@
 {
   "id": "llama-4-scout",
-  "name": "llama-4-scout",
+  "name": "Llama 4 Scout",
   "created_by": "meta",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "llama-4",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "_generated": {
-    "name": "862df853",
+    "name": "31072596",
     "family": "3169363f",
-    "capabilities": "0fa77dc6",
+    "capabilities": "91e36286",
     "model_type": "d669f408",
     "open_weight": "b326b506",
-    "modalities": "68e53d93",
-    "page_url": "b67db68d"
+    "modalities": "6399757e",
+    "page_url": "b67db68d",
+    "description": "8b180b50",
+    "status": "379ac110",
+    "release_date": "bcf0d019",
+    "license": "f2741585",
+    "parameters": "2723d092",
+    "tagline": "8b180b50"
   },
   "model_type": "chat",
   "open_weight": true,
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
-  "page_url": "https://www.baseten.co/library/llama-4-scout/"
+  "page_url": "https://www.baseten.co/library/llama-4-scout/",
+  "description": "A SOTA mixture-of-experts multi-modal LLM with 109 billion total parameters.",
+  "status": "active",
+  "release_date": "2025-04-05",
+  "license": "Llama 4 Community License",
+  "parameters": 109,
+  "tagline": "A SOTA mixture-of-experts multi-modal LLM with 109 billion total parameters."
 }

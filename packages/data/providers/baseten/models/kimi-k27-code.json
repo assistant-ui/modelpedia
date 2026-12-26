@@ -1,0 +1,48 @@
+{
+  "id": "kimi-k27-code",
+  "name": "Kimi K2.7 Code",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k27",
+  "description": "Kimi K2.7 Code is Moonshot AI's open-source coding model built on K2.6, with +21.8% on Kimi Code Bench v2 and 30% lower reasoning-token usage.",
+  "status": "active",
+  "release_date": "2026-06-12",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 1000,
+  "active_parameters": 32,
+  "page_url": "https://www.baseten.co/library/kimi-k27-code/",
+  "open_weight": true,
+  "tagline": "Kimi K2.7 Code is Moonshot AI's open-source coding model built on K2.6, with +21.8% on Kimi Code Bench v2 and 30% lower reasoning-token usage.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "595b21af",
+    "family": "7f6ff68e",
+    "description": "39f15020",
+    "status": "379ac110",
+    "release_date": "28358d71",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "a9b7ba70",
+    "active_parameters": "6364d3f0",
+    "page_url": "46fa04af",
+    "open_weight": "b326b506",
+    "tagline": "39f15020",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

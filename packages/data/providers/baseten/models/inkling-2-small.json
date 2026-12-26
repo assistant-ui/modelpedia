@@ -1,0 +1,46 @@
+{
+  "id": "inkling-2-small",
+  "name": "Inkling 2 Small",
+  "created_by": "thinkingmachines",
+  "source": "official",
+  "description": "An efficient, open-weight model with native text and image input support.",
+  "status": "active",
+  "release_date": "2026-11-05",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 592,
+  "active_parameters": 16,
+  "page_url": "https://www.baseten.co/library/inkling-2-small/",
+  "open_weight": true,
+  "tagline": "An efficient, open-weight model with native text and image input support.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "78d10642",
+    "description": "948eb1bd",
+    "status": "379ac110",
+    "release_date": "0a938750",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "dbe272ba",
+    "active_parameters": "c74d97b0",
+    "page_url": "6bf70105",
+    "open_weight": "b326b506",
+    "tagline": "948eb1bd",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

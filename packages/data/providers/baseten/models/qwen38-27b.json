@@ -1,6 +1,6 @@
 {
   "id": "qwen38-27b",
-  "name": "qwen38-27b",
+  "name": "Qwen3.8-27B",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen38",
@@ -8,22 +8,40 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "eb7ab3b4",
+    "name": "9b054f25",
     "family": "a87f888b",
     "parameters": "02e74f10",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "345eba76"
+    "capabilities": "91e36286",
+    "modalities": "3ad4060a",
+    "page_url": "345eba76",
+    "description": "ead1e163",
+    "status": "379ac110",
+    "release_date": "16d713cd",
+    "license": "60245731",
+    "tagline": "ead1e163"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/qwen38-27b/"
+  "page_url": "https://www.baseten.co/library/qwen38-27b/",
+  "description": "Multimodal model with 256K context, supporting text, images, video, reasoning, tool use, and structured outputs.",
+  "status": "active",
+  "release_date": "2026-08-14",
+  "license": "apache-2.0",
+  "tagline": "Multimodal model with 256K context, supporting text, images, video, reasoning, tool use, and structured outputs."
 }

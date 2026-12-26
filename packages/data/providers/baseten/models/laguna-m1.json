@@ -1,0 +1,44 @@
+{
+  "id": "laguna-m1",
+  "name": "Laguna M.1",
+  "created_by": "poolside",
+  "source": "official",
+  "description": "A 225B total parameter Mixture-of-Experts model with 23B activated parameters per token designed for agentic coding and long-horizon work.",
+  "status": "active",
+  "release_date": "2026-04-28",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 225,
+  "active_parameters": 23,
+  "page_url": "https://www.baseten.co/library/laguna-m1/",
+  "open_weight": true,
+  "tagline": "A 225B total parameter Mixture-of-Experts model with 23B activated parameters per token designed for agentic coding and long-horizon work.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "539a924e",
+    "description": "6065bbe6",
+    "status": "379ac110",
+    "release_date": "52326430",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "d1c38a09",
+    "active_parameters": "37693cfc",
+    "page_url": "32a3a46e",
+    "open_weight": "b326b506",
+    "tagline": "6065bbe6",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

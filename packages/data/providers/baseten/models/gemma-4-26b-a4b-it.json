@@ -1,6 +1,6 @@
 {
   "id": "gemma-4-26b-a4b-it",
-  "name": "gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B IT",
   "created_by": "google",
   "source": "official",
   "family": "gemma-4",
@@ -9,23 +9,40 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "9a69ac11",
+    "name": "ac2a8288",
     "family": "811b6704",
     "parameters": "4e732ced",
     "active_parameters": "a87ff679",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "21b688a2"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "21b688a2",
+    "description": "d8075945",
+    "status": "379ac110",
+    "release_date": "3c0c39b4",
+    "license": "a44d03a9",
+    "tagline": "d8075945"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/gemma-4-26b-a4b-it/"
+  "page_url": "https://www.baseten.co/library/gemma-4-26b-a4b-it/",
+  "description": "Mixture-of-experts model with 26B total parameters and 4B active, delivering strong performance with efficient inference.",
+  "status": "active",
+  "release_date": "2026-03-31",
+  "license": "Gemma",
+  "tagline": "Mixture-of-experts model with 26B total parameters and 4B active, delivering strong performance with efficient inference."
 }

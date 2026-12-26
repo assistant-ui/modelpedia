@@ -1,0 +1,42 @@
+{
+  "id": "joey-1",
+  "name": "joey-1",
+  "created_by": "base-labs",
+  "source": "official",
+  "description": "A 2B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+  "status": "active",
+  "release_date": "2026-10-29",
+  "model_type": "classification",
+  "license": "mit",
+  "parameters": 2,
+  "page_url": "https://www.baseten.co/library/joey-1/",
+  "open_weight": true,
+  "tagline": "A 2B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 0.01
+  },
+  "_generated": {
+    "name": "ec882c83",
+    "description": "861604ed",
+    "status": "379ac110",
+    "release_date": "0eeb85fa",
+    "model_type": "b815fc69",
+    "license": "3c4c3ba5",
+    "parameters": "c81e728d",
+    "page_url": "bc6eccbb",
+    "open_weight": "b326b506",
+    "tagline": "861604ed",
+    "modalities": "6399757e",
+    "pricing": "76411944"
+  },
+  "last_updated": "2026-12-26"
+}

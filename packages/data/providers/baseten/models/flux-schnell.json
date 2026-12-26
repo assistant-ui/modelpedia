@@ -1,0 +1,37 @@
+{
+  "id": "flux-schnell",
+  "name": "flux-schnell",
+  "created_by": "black-forest-labs",
+  "source": "official",
+  "description": "state-of-the-art image generation model",
+  "status": "active",
+  "release_date": "2024-08-01",
+  "model_type": "image",
+  "license": "apache-2.0",
+  "parameters": 12,
+  "page_url": "https://www.baseten.co/library/flux-schnell/",
+  "open_weight": true,
+  "tagline": "state-of-the-art image generation model",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "bca77a3e",
+    "description": "9155669a",
+    "status": "379ac110",
+    "release_date": "d616039b",
+    "model_type": "db8857fe",
+    "license": "60245731",
+    "parameters": "c20ad4d7",
+    "page_url": "2e782979",
+    "open_weight": "b326b506",
+    "tagline": "9155669a",
+    "modalities": "814867b9"
+  },
+  "last_updated": "2026-12-26"
+}

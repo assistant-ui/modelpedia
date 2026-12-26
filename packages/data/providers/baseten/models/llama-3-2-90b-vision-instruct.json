@@ -1,6 +1,6 @@
 {
   "id": "llama-3-2-90b-vision-instruct",
-  "name": "llama-3-2-90b-vision-instruct",
+  "name": "Llama 3.2 90B Vision Instruct",
   "created_by": "meta",
   "source": "official",
   "family": "llama-3",
@@ -8,22 +8,39 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "e9de7c97",
+    "name": "0ab7e27a",
     "family": "a8d1600e",
     "parameters": "8613985e",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "22945531"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "22945531",
+    "description": "905f9352",
+    "status": "379ac110",
+    "release_date": "edf1fb88",
+    "license": "3d8e017f",
+    "tagline": "905f9352"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/llama-3-2-90b-vision-instruct/"
+  "page_url": "https://www.baseten.co/library/llama-3-2-90b-vision-instruct/",
+  "description": "A SOTA vision-capable chat LLM from Meta",
+  "status": "active",
+  "release_date": "2024-09-25",
+  "license": "Llama 3.2 Community License",
+  "tagline": "A SOTA vision-capable chat LLM from Meta"
 }

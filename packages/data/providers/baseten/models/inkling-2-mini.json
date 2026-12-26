@@ -1,0 +1,46 @@
+{
+  "id": "inkling-2-mini",
+  "name": "Inkling 2 Mini",
+  "created_by": "thinkingmachines",
+  "source": "official",
+  "description": "A compact, multimodal reasoning model from Thinking Machines Lab for coding, tool use, and long-context tasks.",
+  "status": "active",
+  "release_date": "2026-11-20",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 26.4,
+  "active_parameters": 3.4,
+  "page_url": "https://www.baseten.co/library/inkling-2-mini/",
+  "open_weight": true,
+  "tagline": "A compact, multimodal reasoning model from Thinking Machines Lab for coding, tool use, and long-context tasks.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "3fec0426",
+    "description": "c4169aed",
+    "status": "379ac110",
+    "release_date": "67948752",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "c50c65ee",
+    "active_parameters": "31053ad0",
+    "page_url": "6226249e",
+    "open_weight": "b326b506",
+    "tagline": "c4169aed",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

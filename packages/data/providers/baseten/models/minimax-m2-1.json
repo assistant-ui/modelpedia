@@ -1,0 +1,44 @@
+{
+  "id": "minimax-m2-1",
+  "name": "MiniMax M2.1",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "description": "An update to MiniMax M2 with improved coding and reasoning performance",
+  "status": "active",
+  "release_date": "2025-12-22",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 230,
+  "page_url": "https://www.baseten.co/library/minimax-m2-1/",
+  "open_weight": true,
+  "tagline": "An update to MiniMax M2 with improved coding and reasoning performance",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "7d6c67ca",
+    "family": "c85916f0",
+    "description": "f13c2a23",
+    "status": "379ac110",
+    "release_date": "13396b7f",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "6da9003b",
+    "page_url": "89820f91",
+    "open_weight": "b326b506",
+    "tagline": "f13c2a23",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

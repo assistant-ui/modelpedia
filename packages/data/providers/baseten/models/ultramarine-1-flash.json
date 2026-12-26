@@ -1,0 +1,46 @@
+{
+  "id": "ultramarine-1-flash",
+  "name": "Ultramarine 1 Flash",
+  "created_by": "paper-instruments",
+  "source": "official",
+  "description": "An agentic reasoning model for professional work across finance, law, consulting, and operations.",
+  "status": "active",
+  "release_date": "2026-10-14",
+  "model_type": "chat",
+  "license": "Modified MIT License",
+  "parameters": 320,
+  "active_parameters": 18,
+  "page_url": "https://www.baseten.co/library/ultramarine-1-flash/",
+  "open_weight": true,
+  "tagline": "An agentic reasoning model for professional work across finance, law, consulting, and operations.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "ef7e74ab",
+    "description": "fbeab084",
+    "status": "379ac110",
+    "release_date": "b735ec37",
+    "model_type": "d669f408",
+    "license": "25d21f25",
+    "parameters": "32072254",
+    "active_parameters": "6f4922f4",
+    "page_url": "912e1dc4",
+    "open_weight": "b326b506",
+    "tagline": "fbeab084",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

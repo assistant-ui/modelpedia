@@ -1,29 +1,44 @@
 {
   "id": "llama-3-1-nemotron-ultra-253b",
-  "name": "llama-3-1-nemotron-ultra-253b",
-  "created_by": "meta",
+  "name": "Llama 3.1 Nemotron Ultra 253B",
+  "created_by": "nvidia",
   "source": "official",
   "family": "llama-3",
   "parameters": 253,
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "9e58ac3c",
+    "name": "129e6b7f",
     "family": "a8d1600e",
     "parameters": "c24cd76e",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "29dae147"
+    "page_url": "29dae147",
+    "description": "c58d2505",
+    "status": "379ac110",
+    "release_date": "449b891b",
+    "license": "0f8f3db5",
+    "tagline": "c58d2505"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/llama-3-1-nemotron-ultra-253b/"
+  "page_url": "https://www.baseten.co/library/llama-3-1-nemotron-ultra-253b/",
+  "description": "A high-efficiency distill of Llama 3.2 405B with leading accuracy for reasoning, tool calling, chat, and instruction following.",
+  "status": "active",
+  "release_date": "2025-04-07",
+  "license": "Llama 3.1",
+  "tagline": "A high-efficiency distill of Llama 3.2 405B with leading accuracy for reasoning, tool calling, chat, and instruction following."
 }

@@ -1,0 +1,36 @@
+{
+  "id": "mercury-decide",
+  "name": "Mercury-Decide",
+  "created_by": "inception",
+  "source": "official",
+  "description": "Fast structured decisions from Inception. Pass JSON state and a set of questions; Mercury-Decide returns choices, scores, and checks in one call.",
+  "status": "active",
+  "release_date": "2026-09-30",
+  "model_type": "classification",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/mercury-decide/",
+  "open_weight": false,
+  "tagline": "Fast structured decisions from Inception.",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "f4999574",
+    "description": "3071a078",
+    "status": "379ac110",
+    "release_date": "3bb8d4f3",
+    "model_type": "b815fc69",
+    "license": "9186c466",
+    "page_url": "6c7124a4",
+    "open_weight": "68934a3e",
+    "tagline": "c838dfa5",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

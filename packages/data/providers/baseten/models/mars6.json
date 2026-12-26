@@ -1,0 +1,36 @@
+{
+  "id": "mars6",
+  "name": "MARS6",
+  "created_by": "camb-ai",
+  "source": "official",
+  "description": "MARS6 is a frontier text-to-speech model by CAMB.AI with voice/prosody cloning capabilities in 10 languages. MARS6 must be licensed for commercial use, we can help!",
+  "status": "active",
+  "release_date": "2024-12-06",
+  "model_type": "tts",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/mars6/",
+  "open_weight": false,
+  "tagline": "MARS6 is a frontier text-to-speech model by CAMB.AI with voice/prosody cloning capabilities in 10 languages.",
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "_generated": {
+    "name": "00b1cf5c",
+    "description": "a83d7563",
+    "status": "379ac110",
+    "release_date": "725ace28",
+    "model_type": "4e16a2cf",
+    "license": "9186c466",
+    "page_url": "706fedef",
+    "open_weight": "68934a3e",
+    "tagline": "8054c848",
+    "modalities": "ff1356fe"
+  },
+  "last_updated": "2026-12-26"
+}

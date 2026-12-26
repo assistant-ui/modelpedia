@@ -1,0 +1,48 @@
+{
+  "id": "kimi-k26",
+  "name": "Kimi K2.6",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k26",
+  "description": "Kimi K2.6 builds on Kimi K2.5 with increased agentic capabilities",
+  "status": "active",
+  "release_date": "2026-04-20",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 1000,
+  "active_parameters": 32,
+  "page_url": "https://www.baseten.co/library/kimi-k26/",
+  "open_weight": true,
+  "tagline": "Kimi K2.6 builds on Kimi K2.5 with increased agentic capabilities",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "1bf1a995",
+    "family": "2e0f0fc4",
+    "description": "635148c7",
+    "status": "379ac110",
+    "release_date": "9b0ca917",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "a9b7ba70",
+    "active_parameters": "6364d3f0",
+    "page_url": "b077f45b",
+    "open_weight": "b326b506",
+    "tagline": "635148c7",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

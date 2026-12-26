@@ -1,25 +1,42 @@
 {
   "id": "nemotron-35-parse",
-  "name": "nemotron-35-parse",
+  "name": "Nemotron 3.5 Parse",
   "created_by": "nvidia",
   "source": "official",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "1581ef8e",
+    "name": "827da319",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "abc813b0"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "abc813b0",
+    "description": "c2175ccc",
+    "status": "379ac110",
+    "release_date": "149591c4",
+    "license": "91fd94e8",
+    "tagline": "c2175ccc"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nemotron-35-parse/"
+  "page_url": "https://www.baseten.co/library/nemotron-35-parse/",
+  "description": "Nemotron 3.5 Parse turns document pages into structured, agent-ready content, extracting text, tables, charts, formulas, and layout from images and PDFs.",
+  "status": "active",
+  "release_date": "2026-10-17",
+  "license": "OpenMDW-1.1",
+  "tagline": "Nemotron 3.5 Parse turns document pages into structured, agent-ready content, extracting text, tables, charts, formulas, and layout from images and PDFs."
 }

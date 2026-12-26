@@ -1,0 +1,40 @@
+{
+  "id": "cosmos3-nano",
+  "name": "NVIDIA Cosmos 3 Nano (8B)",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA Cosmos 3 Nano (8B) world foundation model with six omni modes: text2image, text2video, image2video, forward/inverse dynamics, and policy. Single H100.",
+  "status": "active",
+  "release_date": "2026-05-31",
+  "model_type": "image",
+  "license": "NVIDIA AI Foundation Models Community License Agreement",
+  "parameters": 8,
+  "page_url": "https://www.baseten.co/library/cosmos3-nano/",
+  "open_weight": true,
+  "tagline": "NVIDIA Cosmos 3 Nano (8B) world foundation model with six omni modes: text2image, text2video, image2video, forward/inverse dynamics, and policy.",
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "image",
+      "video"
+    ]
+  },
+  "_generated": {
+    "name": "d569e216",
+    "description": "0567a8c5",
+    "status": "379ac110",
+    "release_date": "da029f9b",
+    "model_type": "db8857fe",
+    "license": "f771ba67",
+    "parameters": "c9f0f895",
+    "page_url": "a914407a",
+    "open_weight": "b326b506",
+    "tagline": "30669ba8",
+    "modalities": "8ec9ba49"
+  },
+  "last_updated": "2026-12-26"
+}

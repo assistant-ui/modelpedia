@@ -1,0 +1,44 @@
+{
+  "id": "subconscious-glm-52",
+  "name": "Subconscious GLM 5.2",
+  "created_by": "subconscious",
+  "source": "official",
+  "description": "Subconscious GLM 5.2 is a long-context language model optimized for fast, efficient, multi-step agent workloads.",
+  "status": "active",
+  "release_date": "2026-06-22",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 753,
+  "active_parameters": 40,
+  "page_url": "https://www.baseten.co/library/subconscious-glm-52/",
+  "open_weight": true,
+  "tagline": "Subconscious GLM 5.2 is a long-context language model optimized for fast, efficient, multi-step agent workloads.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "e953ed3e",
+    "description": "6d059350",
+    "status": "379ac110",
+    "release_date": "1413cbcd",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "6f2268bd",
+    "active_parameters": "d645920e",
+    "page_url": "2c89b4d8",
+    "open_weight": "b326b506",
+    "tagline": "6d059350",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

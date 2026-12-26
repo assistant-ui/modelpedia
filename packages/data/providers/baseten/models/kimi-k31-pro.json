@@ -1,0 +1,54 @@
+{
+  "id": "kimi-k31-pro",
+  "name": "Kimi K3.1 Pro",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k31",
+  "description": "A multimodal mixture-of-experts model for coding, research, and agentic workflows, with 2.8T total parameters, 104B active parameters, and a 1M-token context window.",
+  "status": "active",
+  "release_date": "2026-10-23",
+  "model_type": "chat",
+  "license": "Kimi K3.1 Pro License",
+  "parameters": 2800,
+  "active_parameters": 104,
+  "page_url": "https://www.baseten.co/library/kimi-k31-pro/",
+  "open_weight": true,
+  "tagline": "A multimodal mixture-of-experts model for coding, research, and agentic workflows, with 2.8T total parameters, 104B active parameters, and a 1M-token context window.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 10,
+    "cached_input": 0.2
+  },
+  "_generated": {
+    "name": "1515394b",
+    "family": "57cba0b8",
+    "description": "b53fd94c",
+    "status": "379ac110",
+    "release_date": "68185e3b",
+    "model_type": "d669f408",
+    "license": "5de13b45",
+    "parameters": "0fc170ec",
+    "active_parameters": "c9e1074f",
+    "page_url": "0b037f69",
+    "open_weight": "b326b506",
+    "tagline": "b53fd94c",
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "pricing": "76ce7a5a"
+  },
+  "last_updated": "2026-12-26"
+}

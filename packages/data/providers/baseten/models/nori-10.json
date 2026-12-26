@@ -1,0 +1,28 @@
+{
+  "id": "nori-10",
+  "name": "Nori-1.0",
+  "created_by": "synthefy",
+  "source": "official",
+  "description": "Nori is Synthefy's foundation model for tabular data. No training, no tuning: point it at any dataset and get state-of-the-art predictions in seconds.",
+  "status": "active",
+  "release_date": "2026-06-12",
+  "model_type": "other",
+  "license": "apache-2.0",
+  "parameters": 0.03,
+  "page_url": "https://www.baseten.co/library/nori-10/",
+  "open_weight": true,
+  "tagline": "Nori is Synthefy's foundation model for tabular data.",
+  "_generated": {
+    "name": "d34596cf",
+    "description": "127939e7",
+    "status": "379ac110",
+    "release_date": "28358d71",
+    "model_type": "ddb0b7bc",
+    "license": "60245731",
+    "parameters": "0574a277",
+    "page_url": "ec45a43b",
+    "open_weight": "b326b506",
+    "tagline": "e096eedc"
+  },
+  "last_updated": "2026-12-26"
+}

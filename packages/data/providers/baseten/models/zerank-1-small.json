@@ -1,0 +1,35 @@
+{
+  "id": "zerank-1-small",
+  "name": "Zerank 1 Small",
+  "created_by": "zeroentropy",
+  "source": "official",
+  "description": "A SOTA open-source reranking model",
+  "status": "active",
+  "release_date": "2025-07-10",
+  "model_type": "rerank",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/zerank-1-small/",
+  "open_weight": true,
+  "tagline": "A SOTA open-source reranking model",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "f929e0ab",
+    "description": "d7c42f86",
+    "status": "379ac110",
+    "release_date": "2fde7c25",
+    "model_type": "477930e6",
+    "license": "60245731",
+    "page_url": "08d3be82",
+    "open_weight": "b326b506",
+    "tagline": "d7c42f86",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

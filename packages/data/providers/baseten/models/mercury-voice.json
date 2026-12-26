@@ -1,0 +1,39 @@
+{
+  "id": "mercury-voice",
+  "name": "Mercury Voice",
+  "created_by": "inception",
+  "source": "official",
+  "description": "A diffusion LLM for real-time voice agents, combining fast reasoning, tool calling, and low latency for natural conversations.⁠",
+  "status": "active",
+  "release_date": "2026-09-29",
+  "model_type": "chat",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/mercury-voice/",
+  "open_weight": false,
+  "tagline": "A diffusion LLM for real-time voice agents, combining fast reasoning, tool calling, and low latency for natural conversations.⁠",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "1f4bb933",
+    "description": "7dad37d6",
+    "status": "379ac110",
+    "release_date": "c9892cfb",
+    "model_type": "d669f408",
+    "license": "9186c466",
+    "page_url": "3c11648b",
+    "open_weight": "68934a3e",
+    "tagline": "7dad37d6",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

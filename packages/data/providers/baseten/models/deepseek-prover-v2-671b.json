@@ -1,27 +1,44 @@
 {
   "id": "deepseek-prover-v2-671b",
-  "name": "deepseek-prover-v2-671b",
+  "name": "DeepSeek Prover V2 671B",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
   "parameters": 671,
   "open_weight": true,
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "8fbc1215",
+    "name": "93d557e1",
     "family": "4b81b92d",
     "parameters": "5dd9db5e",
     "open_weight": "b326b506",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "eddfb9aa"
+    "page_url": "eddfb9aa",
+    "description": "768e5752",
+    "status": "379ac110",
+    "release_date": "6997487e",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "tagline": "768e5752"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/deepseek-prover-v2-671b/"
+  "page_url": "https://www.baseten.co/library/deepseek-prover-v2-671b/",
+  "description": "A frontier model for writing math proofs",
+  "status": "active",
+  "release_date": "2025-04-30",
+  "model_type": "chat",
+  "license": "mit",
+  "tagline": "A frontier model for writing math proofs"
 }

@@ -1,0 +1,28 @@
+{
+  "id": "bionemo-evo2-40b",
+  "name": "BioNeMo Evo2 40B",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA NIM for Evo 2 40B genomic DNA sequence generation and embeddings.",
+  "status": "active",
+  "release_date": "2025-02-19",
+  "model_type": "other",
+  "license": "NVIDIA AI Foundation Models Community License Agreement",
+  "parameters": 40,
+  "page_url": "https://www.baseten.co/library/bionemo-evo2-40b/",
+  "open_weight": true,
+  "tagline": "NVIDIA NIM for Evo 2 40B genomic DNA sequence generation and embeddings.",
+  "_generated": {
+    "name": "fc9f4950",
+    "description": "d5f3c5bc",
+    "status": "379ac110",
+    "release_date": "9e8be888",
+    "model_type": "ddb0b7bc",
+    "license": "f771ba67",
+    "parameters": "d645920e",
+    "page_url": "b2f0b351",
+    "open_weight": "b326b506",
+    "tagline": "d5f3c5bc"
+  },
+  "last_updated": "2026-12-26"
+}

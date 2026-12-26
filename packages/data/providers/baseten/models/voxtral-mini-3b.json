@@ -1,29 +1,43 @@
 {
   "id": "voxtral-mini-3b",
-  "name": "voxtral-mini-3b",
-  "created_by": "unknown",
+  "name": "Voxtral Mini 3B",
+  "created_by": "mistral",
   "source": "official",
   "family": "voxtral",
   "parameters": 3,
   "open_weight": true,
-  "model_type": "audio",
+  "model_type": "transcription",
   "capabilities": {
-    "streaming": true
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "f3039869",
+    "name": "f3fc18d7",
     "family": "88a5dabd",
     "parameters": "eccbc87e",
     "open_weight": "b326b506",
-    "model_type": "9f84c007",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "b99ab61d"
+    "model_type": "5e12d29a",
+    "modalities": "d65b34d6",
+    "page_url": "b99ab61d",
+    "description": "18da53a2",
+    "status": "379ac110",
+    "release_date": "bbb235ae",
+    "license": "60245731",
+    "tagline": "ac47e2ae"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/voxtral-mini-3b/"
+  "page_url": "https://www.baseten.co/library/voxtral-mini-3b/",
+  "description": "Voxtral Mini is an enhancement of Ministral 3B. It excels at speech transcription, translation and audio understanding.",
+  "status": "active",
+  "release_date": "2025-07-15",
+  "license": "apache-2.0",
+  "tagline": "Voxtral Mini is an enhancement of Ministral 3B."
 }

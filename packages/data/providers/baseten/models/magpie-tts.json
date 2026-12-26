@@ -1,0 +1,33 @@
+{
+  "id": "magpie-tts",
+  "name": "Magpie TTS",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA's 357M-parameter multilingual text-to-speech model",
+  "status": "active",
+  "release_date": "2026-06-22",
+  "model_type": "tts",
+  "parameters": 0.357,
+  "page_url": "https://www.baseten.co/library/magpie-tts/",
+  "tagline": "NVIDIA's 357M-parameter multilingual text-to-speech model",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "_generated": {
+    "name": "4ccda07f",
+    "description": "6000a5ba",
+    "status": "379ac110",
+    "release_date": "1413cbcd",
+    "model_type": "4e16a2cf",
+    "parameters": "168cd2cc",
+    "page_url": "10426dce",
+    "tagline": "6000a5ba",
+    "modalities": "601e776d"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,29 +1,44 @@
 {
   "id": "llama-3-1-405b-instruct",
-  "name": "llama-3-1-405b-instruct",
+  "name": "Llama 3.1 405B Instruct",
   "created_by": "meta",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "llama-3",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "_generated": {
-    "name": "8fb2ed36",
+    "name": "7fe955ba",
     "family": "a8d1600e",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "model_type": "d669f408",
     "parameters": "bbcbff5c",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
-    "page_url": "d69add86"
+    "page_url": "d69add86",
+    "description": "2902f594",
+    "status": "379ac110",
+    "release_date": "7be3efeb",
+    "license": "0f8f3db5",
+    "tagline": "2902f594"
   },
   "model_type": "chat",
   "parameters": 405,
   "open_weight": true,
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
-  "page_url": "https://www.baseten.co/library/llama-3-1-405b-instruct/"
+  "page_url": "https://www.baseten.co/library/llama-3-1-405b-instruct/",
+  "description": "The best open source large language model",
+  "status": "active",
+  "release_date": "2024-07-23",
+  "license": "Llama 3.1",
+  "tagline": "The best open source large language model"
 }

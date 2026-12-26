@@ -1,0 +1,42 @@
+{
+  "id": "elephant-1",
+  "name": "elephant-1",
+  "created_by": "base-labs",
+  "source": "official",
+  "description": "A 9B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+  "status": "active",
+  "release_date": "2026-10-21",
+  "model_type": "classification",
+  "license": "mit",
+  "parameters": 9,
+  "page_url": "https://www.baseten.co/library/elephant-1/",
+  "open_weight": true,
+  "tagline": "A 9B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 0.035
+  },
+  "_generated": {
+    "name": "ad7aad3d",
+    "description": "5e149414",
+    "status": "379ac110",
+    "release_date": "2ba1fb27",
+    "model_type": "b815fc69",
+    "license": "3c4c3ba5",
+    "parameters": "45c48cce",
+    "page_url": "07a3ebf0",
+    "open_weight": "b326b506",
+    "tagline": "5e149414",
+    "modalities": "6399757e",
+    "pricing": "b91dc23a"
+  },
+  "last_updated": "2026-12-26"
+}

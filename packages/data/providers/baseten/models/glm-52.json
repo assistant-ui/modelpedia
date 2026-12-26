@@ -1,0 +1,52 @@
+{
+  "id": "glm-52",
+  "name": "GLM-5.2",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-52",
+  "description": "GLM-5.2 is Z.AI's next-gen model for agentic engineering, with stronger coding and agentic capabilities and sustained execution on long-horizon tasks.",
+  "status": "active",
+  "release_date": "2026-06-16",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 753,
+  "active_parameters": 40,
+  "page_url": "https://www.baseten.co/library/glm-52/",
+  "open_weight": true,
+  "tagline": "GLM-5.2 is Z.AI's next-gen model for agentic engineering, with stronger coding and agentic capabilities and sustained execution on long-horizon tasks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.14
+  },
+  "_generated": {
+    "name": "0e01939a",
+    "family": "e0a863a6",
+    "description": "54b1f68c",
+    "status": "379ac110",
+    "release_date": "3eed1aa6",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "6f2268bd",
+    "active_parameters": "d645920e",
+    "page_url": "2ad5f511",
+    "open_weight": "b326b506",
+    "tagline": "54b1f68c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93",
+    "pricing": "a069087f"
+  },
+  "last_updated": "2026-12-26"
+}

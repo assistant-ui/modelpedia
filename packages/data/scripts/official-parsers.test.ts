@@ -1,6 +1,10 @@
 import { describe, expect, test } from "bun:test";
 import { parseTables } from "./fetch-alibaba.ts";
-import { parseLibrary } from "./fetch-baseten.ts";
+import {
+  parseLibrary,
+  parseModelPage as parseBasetenPage,
+  typeOf,
+} from "./fetch-baseten.ts";
 import {
   parseDeprecations as parseCerebrasDeprecations,
   parseOverview,
@@ -327,6 +331,63 @@ ${push(list.slice(0, 60))}${push(list.slice(60))}`),
         tag: ["model-apis", "llms"],
       },
     ]);
+  });
+});
+
+describe("baseten model pages", () => {
+  const spec = (rows: [string, string][]) =>
+    rows
+      .map(([k, v]) => `<div><dt>${k}</dt><dd class="x">${v}</dd></div>`)
+      .join("");
+
+  test("reads the spec and token pricing tables", () => {
+    expect(
+      parseBasetenPage(`<meta name="description" content="Z.AI&#x27;s first Loop Transformer."/>
+${spec([
+  ["Size", "754B-A40B"],
+  ["License", "Apache 2.0"],
+  ["Input modalities", "Text, Image"],
+  ["Output modalities", "Text"],
+])}<h2>Pricing per 1M tokens</h2>${spec([
+        ["Input", "$1.40"],
+        ["Cache input", "$0.18"],
+        ["Output", "$4.40"],
+      ])}`),
+    ).toEqual({
+      description: "Z.AI's first Loop Transformer.",
+      license: "apache-2.0",
+      parameters: 754,
+      active_parameters: 40,
+      input: ["text", "image"],
+      output: ["text"],
+      pricing: { input: 1.4, output: 4.4, cached_input: 0.18 },
+    });
+  });
+
+  test("leaves a model without token pricing unpriced", () => {
+    const page = parseBasetenPage(
+      spec([
+        ["Size", "600M"],
+        ["Input", "$0.50"],
+        ["License", "Proprietary - Runway"],
+      ]),
+    );
+    expect(page.pricing).toBeUndefined();
+    expect(page.parameters).toBe(0.6);
+    expect(page.license).toBe("proprietary");
+  });
+
+  test("types a model by what it puts out before its section", () => {
+    expect(typeOf("glm-54", ["llms", "image-to-text"], ["text"])).toBe("chat");
+    expect(typeOf("sid-2", ["embedding"], ["reranked list"])).toBe("rerank");
+    expect(typeOf("qwen3-8b-reranker", ["embedding"], [])).toBe("rerank");
+    expect(typeOf("wan-2-2-t2v", ["image-generation"], ["video"])).toBe(
+      "video",
+    );
+    expect(typeOf("bison-1", ["system-one"], ["structured decision"])).toBe(
+      "classification",
+    );
+    expect(typeOf("bionemo-evo2-7b", ["biology"], [])).toBe("other");
   });
 });
 

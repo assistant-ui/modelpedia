@@ -1,0 +1,32 @@
+{
+  "id": "krea-3",
+  "name": "Krea 3",
+  "created_by": "krea",
+  "source": "official",
+  "description": "A fast image editor that combines up to eight references, makes precise scene-preserving changes, and generates images from prompts in native 2K.",
+  "status": "active",
+  "release_date": "2026-10-15",
+  "model_type": "image",
+  "page_url": "https://www.baseten.co/library/krea-3/",
+  "tagline": "A fast image editor that combines up to eight references, makes precise scene-preserving changes, and generates images from prompts in native 2K.",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "2196ab83",
+    "description": "b9712383",
+    "status": "379ac110",
+    "release_date": "b3e9e1a3",
+    "model_type": "db8857fe",
+    "page_url": "6a74a0ef",
+    "tagline": "b9712383",
+    "modalities": "bbf9b8bb"
+  },
+  "last_updated": "2026-12-26"
+}

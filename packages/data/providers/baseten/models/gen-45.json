@@ -1,0 +1,36 @@
+{
+  "id": "gen-45",
+  "name": "Gen-4.5",
+  "created_by": "runway",
+  "source": "official",
+  "description": "A video generation model delivering cinematic motion, precise prompt adherence, realistic physics, and consistent visual quality.",
+  "status": "active",
+  "release_date": "2025-12-01",
+  "model_type": "video",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/gen-45/",
+  "open_weight": false,
+  "tagline": "A video generation model delivering cinematic motion, precise prompt adherence, realistic physics, and consistent visual quality.",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "_generated": {
+    "name": "a0e38183",
+    "description": "d3120513",
+    "status": "379ac110",
+    "release_date": "0452719b",
+    "model_type": "4d1b75ca",
+    "license": "9186c466",
+    "page_url": "1a0cc688",
+    "open_weight": "68934a3e",
+    "tagline": "d3120513",
+    "modalities": "85fd0565"
+  },
+  "last_updated": "2026-12-26"
+}

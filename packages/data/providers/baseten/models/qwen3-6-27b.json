@@ -1,6 +1,6 @@
 {
   "id": "qwen3-6-27b",
-  "name": "qwen3-6-27b",
+  "name": "Qwen3.6 27B",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen3",
@@ -8,22 +8,39 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "eb501379",
+    "name": "76ee8094",
     "family": "48c385a0",
     "parameters": "02e74f10",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "8c78b614"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "8c78b614",
+    "description": "b5950765",
+    "status": "379ac110",
+    "release_date": "c48b287d",
+    "license": "60245731",
+    "tagline": "b5950765"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/qwen3-6-27b/"
+  "page_url": "https://www.baseten.co/library/qwen3-6-27b/",
+  "description": "Fast 27B dense model from the Qwen3.6 family, optimized for latency with multi-token prediction.",
+  "status": "active",
+  "release_date": "2026-04-22",
+  "license": "apache-2.0",
+  "tagline": "Fast 27B dense model from the Qwen3.6 family, optimized for latency with multi-token prediction."
 }

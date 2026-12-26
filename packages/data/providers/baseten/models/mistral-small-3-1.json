@@ -1,27 +1,46 @@
 {
   "id": "mistral-small-3-1",
-  "name": "mistral-small-3-1",
+  "name": "Mistral Small 3.1",
   "created_by": "mistral",
   "source": "official",
   "family": "mistral-small",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "42c72a15",
+    "name": "10b68dd5",
     "family": "275918a5",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "f376de10"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "f376de10",
+    "description": "b9244152",
+    "status": "379ac110",
+    "release_date": "3fa59efb",
+    "license": "60245731",
+    "parameters": "1ff1de77",
+    "tagline": "b9244152"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/mistral-small-3-1/"
+  "page_url": "https://www.baseten.co/library/mistral-small-3-1/",
+  "description": "A new multimodal LLM from Mistral",
+  "status": "active",
+  "release_date": "2025-03-17",
+  "license": "apache-2.0",
+  "parameters": 24,
+  "tagline": "A new multimodal LLM from Mistral"
 }

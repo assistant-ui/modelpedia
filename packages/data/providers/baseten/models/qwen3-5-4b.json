@@ -1,6 +1,6 @@
 {
   "id": "qwen3-5-4b",
-  "name": "qwen3-5-4b",
+  "name": "Qwen3.5 4B",
   "created_by": "qwen",
   "source": "official",
   "last_updated": "2026-12-26",
@@ -9,21 +9,38 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "760898c8",
+    "name": "ae4647be",
     "family": "48c385a0",
     "parameters": "a87ff679",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "864fd4b2"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "864fd4b2",
+    "description": "d2509cec",
+    "status": "379ac110",
+    "release_date": "5cd636df",
+    "license": "1ae367cd",
+    "tagline": "d2509cec"
   },
-  "page_url": "https://www.baseten.co/library/qwen3-5-4b/"
+  "page_url": "https://www.baseten.co/library/qwen3-5-4b/",
+  "description": "Fast 4B parameter model from the Qwen3.5 family, optimized for latency.",
+  "status": "active",
+  "release_date": "2026-03-02",
+  "license": "qwen license",
+  "tagline": "Fast 4B parameter model from the Qwen3.5 family, optimized for latency."
 }

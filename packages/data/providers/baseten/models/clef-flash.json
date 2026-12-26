@@ -1,0 +1,39 @@
+{
+  "id": "clef-flash",
+  "name": "Clef-Flash",
+  "created_by": "cloudflare",
+  "source": "official",
+  "description": "Cloudflare’s 9B multimodal decision model scores choices, yes/no checks, and rating scales from text, images, and video without generating text.",
+  "status": "active",
+  "release_date": "2026-10-01",
+  "model_type": "classification",
+  "license": "apache-2.0",
+  "parameters": 9,
+  "page_url": "https://www.baseten.co/library/clef-flash/",
+  "open_weight": true,
+  "tagline": "Cloudflare’s 9B multimodal decision model scores choices, yes/no checks, and rating scales from text, images, and video without generating text.",
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "54865a5f",
+    "description": "bdb51158",
+    "status": "379ac110",
+    "release_date": "00dfb29f",
+    "model_type": "b815fc69",
+    "license": "60245731",
+    "parameters": "45c48cce",
+    "page_url": "7f8d7aa1",
+    "open_weight": "b326b506",
+    "tagline": "bdb51158",
+    "modalities": "3ad4060a"
+  },
+  "last_updated": "2026-12-26"
+}

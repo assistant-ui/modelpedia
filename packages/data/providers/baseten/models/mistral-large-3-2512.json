@@ -1,27 +1,46 @@
 {
   "id": "mistral-large-3-2512",
-  "name": "mistral-large-3-2512",
+  "name": "Mistral Large 3 2512",
   "created_by": "mistral",
   "source": "official",
   "family": "mistral-large",
   "model_type": "chat",
   "open_weight": true,
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "dd487553",
+    "name": "2633d59f",
     "family": "70f9d51d",
     "model_type": "d669f408",
     "open_weight": "b326b506",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "d895300e"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "d895300e",
+    "description": "065a17e9",
+    "status": "379ac110",
+    "release_date": "75f289bd",
+    "license": "60245731",
+    "parameters": "8fecb208",
+    "tagline": "065a17e9"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/mistral-large-3-2512/"
+  "page_url": "https://www.baseten.co/library/mistral-large-3-2512/",
+  "description": "A frontier multimodal model by Mistral AI",
+  "status": "active",
+  "release_date": "2025-12-02",
+  "license": "apache-2.0",
+  "parameters": 675,
+  "tagline": "A frontier multimodal model by Mistral AI"
 }

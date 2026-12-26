@@ -1,27 +1,40 @@
 {
   "id": "nemotron-3-embed-8b",
-  "name": "nemotron-3-embed-8b",
+  "name": "Nemotron 3 Embed 8B",
   "created_by": "nvidia",
   "source": "official",
   "parameters": 8,
   "open_weight": true,
   "model_type": "embed",
   "capabilities": {
-    "streaming": true
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "57d52711",
+    "name": "83361d8c",
     "parameters": "c9f0f895",
     "open_weight": "b326b506",
     "model_type": "764cb3de",
-    "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
-    "page_url": "56cc348e"
+    "page_url": "56cc348e",
+    "description": "3cc7c183",
+    "status": "379ac110",
+    "release_date": "67357290",
+    "license": "91fd94e8",
+    "tagline": "3cc7c183"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nemotron-3-embed-8b/"
+  "page_url": "https://www.baseten.co/library/nemotron-3-embed-8b/",
+  "description": "Nemotron 3 Embed 8B is a high-accuracy embedding model for semantic search, code retrieval, and AI agents across complex, large-scale datasets.",
+  "status": "active",
+  "release_date": "2026-07-16",
+  "license": "OpenMDW-1.1",
+  "tagline": "Nemotron 3 Embed 8B is a high-accuracy embedding model for semantic search, code retrieval, and AI agents across complex, large-scale datasets."
 }

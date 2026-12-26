@@ -1,0 +1,35 @@
+{
+  "id": "precision-2",
+  "name": "Precision 2",
+  "created_by": "pyannote",
+  "source": "official",
+  "description": "Higher accuracy, advanced controls, and enterprise-grade tooling for production teams.",
+  "status": "active",
+  "release_date": "2025-09-02",
+  "model_type": "other",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/precision-2/",
+  "open_weight": false,
+  "tagline": "Higher accuracy, advanced controls, and enterprise-grade tooling for production teams.",
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "f07551b3",
+    "description": "5b7dc449",
+    "status": "379ac110",
+    "release_date": "5c809219",
+    "model_type": "ddb0b7bc",
+    "license": "9186c466",
+    "page_url": "dcd7fd5a",
+    "open_weight": "68934a3e",
+    "tagline": "5b7dc449",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

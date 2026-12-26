@@ -1,0 +1,42 @@
+{
+  "id": "bison-1",
+  "name": "bison-1",
+  "created_by": "base-labs",
+  "source": "official",
+  "description": "A long-context, multimodal decision model from Base Labs",
+  "status": "active",
+  "release_date": "2026-11-20",
+  "model_type": "classification",
+  "license": "mit",
+  "parameters": 31,
+  "page_url": "https://www.baseten.co/library/bison-1/",
+  "open_weight": true,
+  "tagline": "A long-context, multimodal decision model from Base Labs",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 0.1
+  },
+  "_generated": {
+    "name": "ecebe4ff",
+    "description": "e21fc433",
+    "status": "379ac110",
+    "release_date": "67948752",
+    "model_type": "b815fc69",
+    "license": "3c4c3ba5",
+    "parameters": "c16a5320",
+    "page_url": "8dd653c7",
+    "open_weight": "b326b506",
+    "tagline": "e21fc433",
+    "modalities": "6399757e",
+    "pricing": "7f90fb03"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "bionemo-proteinmpnn",
+  "name": "BioNeMo ProteinMPNN",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA NIM for ProteinMPNN inverse folding and protein sequence design.",
+  "status": "active",
+  "release_date": "2022-06-04",
+  "model_type": "other",
+  "license": "NVIDIA AI Foundation Models Community License Agreement",
+  "page_url": "https://www.baseten.co/library/bionemo-proteinmpnn/",
+  "open_weight": true,
+  "tagline": "NVIDIA NIM for ProteinMPNN inverse folding and protein sequence design.",
+  "_generated": {
+    "name": "ff4a19e0",
+    "description": "606416fe",
+    "status": "379ac110",
+    "release_date": "ffc0f9eb",
+    "model_type": "ddb0b7bc",
+    "license": "f771ba67",
+    "page_url": "1d7af08d",
+    "open_weight": "b326b506",
+    "tagline": "606416fe"
+  },
+  "last_updated": "2026-12-26"
+}

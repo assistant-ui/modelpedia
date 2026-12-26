@@ -1,0 +1,46 @@
+{
+  "id": "glm-4-5-v",
+  "name": "GLM-4.5V",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-4",
+  "description": "A frontier vision language model by Z AI",
+  "status": "active",
+  "release_date": "2025-08-11",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 106,
+  "page_url": "https://www.baseten.co/library/glm-4-5-v/",
+  "open_weight": true,
+  "tagline": "A frontier vision language model by Z AI",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "2625801d",
+    "family": "b85f9b4b",
+    "description": "bab8cf26",
+    "status": "379ac110",
+    "release_date": "fdb8af5f",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "f0935e4c",
+    "page_url": "e790239d",
+    "open_weight": "b326b506",
+    "tagline": "bab8cf26",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

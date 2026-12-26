@@ -1,0 +1,37 @@
+{
+  "id": "ming-image-0-1-design",
+  "name": "Ming-Image-0.1-Design",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "A 6B text-to-image model for UIs, infographics, posters, and other text-rich designs, with RGBA output and transparent backgrounds.",
+  "status": "active",
+  "release_date": "2026-09-22",
+  "model_type": "image",
+  "license": "mit",
+  "parameters": 6,
+  "page_url": "https://www.baseten.co/library/ming-image-0-1-design/",
+  "open_weight": true,
+  "tagline": "A 6B text-to-image model for UIs, infographics, posters, and other text-rich designs, with RGBA output and transparent backgrounds.",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "23f9e8ab",
+    "description": "37c3dc4b",
+    "status": "379ac110",
+    "release_date": "a771be49",
+    "model_type": "db8857fe",
+    "license": "3c4c3ba5",
+    "parameters": "1679091c",
+    "page_url": "5481c3c6",
+    "open_weight": "b326b506",
+    "tagline": "37c3dc4b",
+    "modalities": "814867b9"
+  },
+  "last_updated": "2026-12-26"
+}

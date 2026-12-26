@@ -1,0 +1,44 @@
+{
+  "id": "k2-horizon-09b",
+  "name": "K2-Horizon-0.9B",
+  "created_by": "institute-of-foundation-models-ifm",
+  "source": "official",
+  "description": "A compact open reasoning model with a 128K context window, designed for math, coding, science, and tool use.",
+  "status": "active",
+  "release_date": "2026-09-03",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 0.9,
+  "page_url": "https://www.baseten.co/library/k2-horizon-09b/",
+  "open_weight": true,
+  "tagline": "A compact open reasoning model with a 128K context window, designed for math, coding, science, and tool use.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "604dc1f5",
+    "description": "3318cace",
+    "status": "379ac110",
+    "release_date": "424d10af",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "a894124c",
+    "page_url": "19530ce9",
+    "open_weight": "b326b506",
+    "tagline": "3318cace",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

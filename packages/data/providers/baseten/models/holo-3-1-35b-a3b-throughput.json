@@ -1,0 +1,44 @@
+{
+  "id": "holo-3-1-35b-a3b-throughput",
+  "name": "Holo 3.1 35B-A3B",
+  "created_by": "h-company",
+  "source": "official",
+  "description": "Throughput-optimized 35B MoE vision-language model (3B active) from H Company's Holo 3.1 family, built for computer-use and GUI-grounding agents.",
+  "status": "active",
+  "release_date": "2026-06-01",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 35,
+  "page_url": "https://www.baseten.co/library/holo-3-1-35b-a3b-throughput/",
+  "open_weight": true,
+  "tagline": "Throughput-optimized 35B MoE vision-language model (3B active) from H Company's Holo 3.1 family, built for computer-use and GUI-grounding agents.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "1c7b5948",
+    "description": "3136a7db",
+    "status": "379ac110",
+    "release_date": "80eaf594",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "1c383cd3",
+    "page_url": "2e6c63d1",
+    "open_weight": "b326b506",
+    "tagline": "3136a7db",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

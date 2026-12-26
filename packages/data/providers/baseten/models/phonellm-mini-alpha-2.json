@@ -1,0 +1,40 @@
+{
+  "id": "phonellm-mini-alpha-2",
+  "name": "PhoneLLM Mini Alpha 2",
+  "created_by": "pipecat-ai",
+  "source": "official",
+  "description": "Pipecat’s compact voice-agent model, built for fast responses, accurate tool calling, and context-aware customer-support conversations.",
+  "status": "active",
+  "release_date": "2026-10-15",
+  "model_type": "chat",
+  "license": "BSD 2 clause",
+  "page_url": "https://www.baseten.co/library/phonellm-mini-alpha-2/",
+  "open_weight": true,
+  "tagline": "Pipecat’s compact voice-agent model, built for fast responses, accurate tool calling, and context-aware customer-support conversations.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "30bb5516",
+    "description": "babcf79c",
+    "status": "379ac110",
+    "release_date": "b3e9e1a3",
+    "model_type": "d669f408",
+    "license": "08d88137",
+    "page_url": "ce07e8de",
+    "open_weight": "b326b506",
+    "tagline": "babcf79c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

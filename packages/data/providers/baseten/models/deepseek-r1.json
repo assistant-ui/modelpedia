@@ -1,27 +1,44 @@
 {
   "id": "deepseek-r1",
-  "name": "deepseek-r1",
+  "name": "DeepSeek R1 0528",
   "created_by": "deepseek",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "deepseek-r1",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
-  "model_type": "reasoning",
+  "model_type": "chat",
   "_generated": {
-    "name": "c74cfb8e",
+    "name": "c2f93a56",
     "family": "c74cfb8e",
-    "capabilities": "0fa77dc6",
-    "model_type": "17475f7f",
+    "capabilities": "9c665f5d",
+    "model_type": "d669f408",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
-    "page_url": "7c0720df"
+    "page_url": "7c0720df",
+    "description": "54f9e736",
+    "status": "379ac110",
+    "release_date": "172a2c69",
+    "license": "3c4c3ba5",
+    "parameters": "5dd9db5e",
+    "tagline": "54f9e736"
   },
   "open_weight": true,
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
-  "page_url": "https://www.baseten.co/library/deepseek-r1/"
+  "page_url": "https://www.baseten.co/library/deepseek-r1/",
+  "description": "A state-of-the-art 671B-parameter MoE LLM with o1-style reasoning licensed for commercial use",
+  "status": "active",
+  "release_date": "2025-05-28",
+  "license": "mit",
+  "parameters": 671,
+  "tagline": "A state-of-the-art 671B-parameter MoE LLM with o1-style reasoning licensed for commercial use"
 }

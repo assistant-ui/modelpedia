@@ -1,27 +1,52 @@
 {
   "id": "deepseek-v4-flash-0731",
-  "name": "deepseek-v4-flash-0731",
+  "name": "DeepSeek-V4-Flash-0731",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "1234d659",
+    "name": "ecc4cb51",
     "family": "4b81b92d",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "396e727d"
+    "page_url": "396e727d",
+    "description": "47e95d34",
+    "status": "379ac110",
+    "release_date": "0ee605c3",
+    "license": "3c4c3ba5",
+    "parameters": "46ba9f2a",
+    "active_parameters": "c51ce410",
+    "tagline": "47e95d34",
+    "pricing": "1802e404"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/deepseek-v4-flash-0731/"
+  "page_url": "https://www.baseten.co/library/deepseek-v4-flash-0731/",
+  "description": "DeepSeek V4-Flash-0731 is an open-weight 284B MoE (13B active) with 1M context and selectable reasoning effort, tuned for coding, chat, and agent workflows.",
+  "status": "active",
+  "release_date": "2026-07-31",
+  "license": "mit",
+  "parameters": 284,
+  "active_parameters": 13,
+  "tagline": "DeepSeek V4-Flash-0731 is an open-weight 284B MoE (13B active) with 1M context and selectable reasoning effort, tuned for coding, chat, and agent workflows.",
+  "pricing": {
+    "input": 0.13,
+    "output": 0.26,
+    "cached_input": 0.028
+  }
 }

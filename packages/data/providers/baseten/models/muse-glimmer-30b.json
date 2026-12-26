@@ -1,0 +1,44 @@
+{
+  "id": "muse-glimmer-30b",
+  "name": "Muse Glimmer 30b",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Glimmer 30B is Meta’s multimodal agent model for multi-step reasoning, reliable tool use, coding, and autonomous tasks.",
+  "status": "active",
+  "release_date": "2026-08-10",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 30,
+  "page_url": "https://www.baseten.co/library/muse-glimmer-30b/",
+  "open_weight": true,
+  "tagline": "Muse Glimmer 30B is Meta’s multimodal agent model for multi-step reasoning, reliable tool use, coding, and autonomous tasks.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "457c167e",
+    "description": "dac71bc7",
+    "status": "379ac110",
+    "release_date": "a2454697",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "34173cb3",
+    "page_url": "75fe904b",
+    "open_weight": "b326b506",
+    "tagline": "dac71bc7",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

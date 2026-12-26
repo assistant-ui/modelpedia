@@ -1,23 +1,50 @@
 {
   "id": "nvidia-nemotron-ultra",
-  "name": "nvidia-nemotron-ultra",
+  "name": "NVIDIA Nemotron 3 Ultra",
   "created_by": "nvidia",
   "source": "official",
   "open_weight": true,
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "962e9069",
+    "name": "ebb231d2",
     "open_weight": "b326b506",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "e8034e81"
+    "page_url": "e8034e81",
+    "description": "b40fd791",
+    "status": "379ac110",
+    "release_date": "054ba895",
+    "model_type": "d669f408",
+    "license": "f771ba67",
+    "parameters": "01f78be6",
+    "active_parameters": "b53b3a3d",
+    "tagline": "b40fd791",
+    "pricing": "b2c589a7"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nvidia-nemotron-ultra/"
+  "page_url": "https://www.baseten.co/library/nvidia-nemotron-ultra/",
+  "description": "550B hybrid Mamba-Transformer MoE with 55B active params, latent MoE routing, multi-token prediction, and up to 1M token context",
+  "status": "active",
+  "release_date": "2026-06-04",
+  "model_type": "chat",
+  "license": "NVIDIA AI Foundation Models Community License Agreement",
+  "parameters": 550,
+  "active_parameters": 55,
+  "tagline": "550B hybrid Mamba-Transformer MoE with 55B active params, latent MoE routing, multi-token prediction, and up to 1M token context",
+  "pricing": {
+    "input": 0.6,
+    "output": 2.4,
+    "cached_input": 0.12
+  }
 }

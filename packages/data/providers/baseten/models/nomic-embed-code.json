@@ -1,0 +1,35 @@
+{
+  "id": "nomic-embed-code",
+  "name": "Nomic Embed Code",
+  "created_by": "nomic-ai",
+  "source": "official",
+  "description": "SOTA text embedding model built for code.",
+  "status": "active",
+  "release_date": "2025-03-27",
+  "model_type": "embed",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/nomic-embed-code/",
+  "open_weight": true,
+  "tagline": "SOTA text embedding model built for code.",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "d678cb7f",
+    "description": "71e8d589",
+    "status": "379ac110",
+    "release_date": "5f007e59",
+    "model_type": "764cb3de",
+    "license": "60245731",
+    "page_url": "194e5061",
+    "open_weight": "b326b506",
+    "tagline": "71e8d589",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

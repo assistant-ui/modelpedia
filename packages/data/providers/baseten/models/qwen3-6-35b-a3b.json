@@ -1,6 +1,6 @@
 {
   "id": "qwen3-6-35b-a3b",
-  "name": "qwen3-6-35b-a3b",
+  "name": "Qwen3.6 35B-A3B",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen3",
@@ -9,23 +9,40 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "70860a95",
+    "name": "4f90b90c",
     "family": "48c385a0",
     "parameters": "1c383cd3",
     "active_parameters": "eccbc87e",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "47ca4f99"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "47ca4f99",
+    "description": "aaaf5179",
+    "status": "379ac110",
+    "release_date": "008001ac",
+    "license": "60245731",
+    "tagline": "aaaf5179"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/qwen3-6-35b-a3b/"
+  "page_url": "https://www.baseten.co/library/qwen3-6-35b-a3b/",
+  "description": "Fast 35B MoE model (3B active) from the Qwen3.6 family, optimized for latency with multi-token prediction.",
+  "status": "active",
+  "release_date": "2026-04-16",
+  "license": "apache-2.0",
+  "tagline": "Fast 35B MoE model (3B active) from the Qwen3.6 family, optimized for latency with multi-token prediction."
 }

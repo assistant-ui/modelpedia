@@ -1,0 +1,39 @@
+{
+  "id": "d3",
+  "name": "D3",
+  "created_by": "vllm-semantic-router",
+  "source": "official",
+  "description": "A 27B multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, with probability-based outputs.",
+  "status": "active",
+  "release_date": "2026-10-10",
+  "model_type": "classification",
+  "license": "apache-2.0",
+  "parameters": 27,
+  "page_url": "https://www.baseten.co/library/d3/",
+  "open_weight": true,
+  "tagline": "A 27B multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, with probability-based outputs.",
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "4d7d91c7",
+    "description": "58dcc539",
+    "status": "379ac110",
+    "release_date": "5af61e22",
+    "model_type": "b815fc69",
+    "license": "60245731",
+    "parameters": "02e74f10",
+    "page_url": "8ca39b66",
+    "open_weight": "b326b506",
+    "tagline": "58dcc539",
+    "modalities": "3ad4060a"
+  },
+  "last_updated": "2026-12-26"
+}

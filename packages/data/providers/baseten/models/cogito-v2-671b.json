@@ -1,0 +1,42 @@
+{
+  "id": "cogito-v2-671b",
+  "name": "Cogito v2 671B",
+  "created_by": "deepcogito",
+  "source": "official",
+  "description": "SOTA 671B MoE model trained for better outputs from shorter reasoning chains",
+  "status": "active",
+  "release_date": "2025-07-31",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 671,
+  "page_url": "https://www.baseten.co/library/cogito-v2-671b/",
+  "open_weight": true,
+  "tagline": "SOTA 671B MoE model trained for better outputs from shorter reasoning chains",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "a647fd70",
+    "description": "ce6e677e",
+    "status": "379ac110",
+    "release_date": "ae53f5de",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "5dd9db5e",
+    "page_url": "e61bd53f",
+    "open_weight": "b326b506",
+    "tagline": "ce6e677e",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

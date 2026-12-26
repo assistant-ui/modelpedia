@@ -1,0 +1,38 @@
+{
+  "id": "ming-image-0-1-design-layer",
+  "name": "Ming-Image-0.1-Design-Layer",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "A 6B image-to-image model that decomposes flattened designs into independently editable RGBA layers using an image and layer plan.",
+  "status": "active",
+  "release_date": "2026-09-22",
+  "model_type": "image",
+  "license": "mit",
+  "parameters": 6,
+  "page_url": "https://www.baseten.co/library/ming-image-0-1-design-layer/",
+  "open_weight": true,
+  "tagline": "A 6B image-to-image model that decomposes flattened designs into independently editable RGBA layers using an image and layer plan.",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "79f98bf1",
+    "description": "c000b9e9",
+    "status": "379ac110",
+    "release_date": "a771be49",
+    "model_type": "db8857fe",
+    "license": "3c4c3ba5",
+    "parameters": "1679091c",
+    "page_url": "59bb31c7",
+    "open_weight": "b326b506",
+    "tagline": "c000b9e9",
+    "modalities": "bbf9b8bb"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vrmbg",
+  "name": "Video Background Removal (VRMBG)",
+  "created_by": "bria",
+  "source": "official",
+  "description": "Automatically remove backgrounds from videos -perfect for creating clean, professional content without a green screen.",
+  "status": "active",
+  "release_date": "2026-06-10",
+  "model_type": "video",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/vrmbg/",
+  "open_weight": false,
+  "tagline": "Automatically remove backgrounds from videos -perfect for creating clean, professional content without a green screen.",
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "_generated": {
+    "name": "1b501072",
+    "description": "1123191b",
+    "status": "379ac110",
+    "release_date": "c4f3ae01",
+    "model_type": "4d1b75ca",
+    "license": "9186c466",
+    "page_url": "243f08af",
+    "open_weight": "68934a3e",
+    "tagline": "1123191b",
+    "modalities": "f3b84db7"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "glm-54",
+  "name": "GLM-5.4",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-54",
+  "description": "Z.AI's first Loop Transformer, built for generalized coding with native vision and a 1M-token context window.",
+  "status": "active",
+  "release_date": "2026-11-23",
+  "model_type": "chat",
+  "license": "GLM-5.4 License",
+  "parameters": 754,
+  "active_parameters": 40,
+  "page_url": "https://www.baseten.co/library/glm-54/",
+  "open_weight": true,
+  "tagline": "Z.AI's first Loop Transformer, built for generalized coding with native vision and a 1M-token context window.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.18
+  },
+  "_generated": {
+    "name": "b419a2ca",
+    "family": "dfd9d08f",
+    "description": "e96f50db",
+    "status": "379ac110",
+    "release_date": "a26e6340",
+    "model_type": "d669f408",
+    "license": "15d9802d",
+    "parameters": "872488f8",
+    "active_parameters": "d645920e",
+    "page_url": "2ba98541",
+    "open_weight": "b326b506",
+    "tagline": "e96f50db",
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "pricing": "6812703e"
+  },
+  "last_updated": "2026-12-26"
+}

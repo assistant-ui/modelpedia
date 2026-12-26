@@ -1,0 +1,50 @@
+{
+  "id": "mimo-v26-pro-mopd",
+  "name": "MiMo-V2.6-Pro-MOPD",
+  "created_by": "xiaomi",
+  "source": "official",
+  "family": "mimo",
+  "description": "Xiaomi’s flagship omnimodal MoE with 1.02T parameters, 42B active and 1M-token context, upgraded via MOPD for stronger agents and fewer repeated tool calls.",
+  "status": "active",
+  "release_date": "2026-09-27",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 1020,
+  "active_parameters": 42,
+  "page_url": "https://www.baseten.co/library/mimo-v26-pro-mopd/",
+  "open_weight": true,
+  "tagline": "Xiaomi’s flagship omnimodal MoE with 1.02T parameters, 42B active and 1M-token context, upgraded via MOPD for stronger agents and fewer repeated tool calls.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "e35392b1",
+    "family": "1a23786e",
+    "description": "b6c615f5",
+    "status": "379ac110",
+    "release_date": "449bd886",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "65cc2c82",
+    "active_parameters": "a1d0c6e8",
+    "page_url": "15d1ed4a",
+    "open_weight": "b326b506",
+    "tagline": "b6c615f5",
+    "capabilities": "91e36286",
+    "modalities": "0843b982"
+  },
+  "last_updated": "2026-12-26"
+}

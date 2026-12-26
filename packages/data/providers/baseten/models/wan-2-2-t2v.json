@@ -1,0 +1,39 @@
+{
+  "id": "wan-2-2-t2v",
+  "name": "Wan 2.2 T2V",
+  "created_by": "wan-ai",
+  "source": "official",
+  "family": "wan",
+  "description": "14B parameter text-to-video generation model from Wan AI.",
+  "status": "active",
+  "release_date": "2025-07-28",
+  "model_type": "video",
+  "license": "apache-2.0",
+  "parameters": 14,
+  "page_url": "https://www.baseten.co/library/wan-2-2-t2v/",
+  "open_weight": true,
+  "tagline": "14B parameter text-to-video generation model from Wan AI.",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "_generated": {
+    "name": "be1d2cf5",
+    "family": "2aadc089",
+    "description": "98234671",
+    "status": "379ac110",
+    "release_date": "8ef4ed35",
+    "model_type": "4d1b75ca",
+    "license": "60245731",
+    "parameters": "aab32389",
+    "page_url": "11d98901",
+    "open_weight": "b326b506",
+    "tagline": "98234671",
+    "modalities": "94e5e9ab"
+  },
+  "last_updated": "2026-12-26"
+}

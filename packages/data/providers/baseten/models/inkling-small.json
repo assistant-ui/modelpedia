@@ -1,0 +1,44 @@
+{
+  "id": "inkling-small",
+  "name": "Inkling-Small",
+  "created_by": "thinkingmachines",
+  "source": "official",
+  "description": "An efficient, open-weight multimodal AI model. Enjoy faster inference, lower costs, and native text, image, and audio support at 1M tokens.",
+  "status": "active",
+  "release_date": null,
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 276,
+  "active_parameters": 12,
+  "page_url": "https://www.baseten.co/library/inkling-small/",
+  "open_weight": true,
+  "tagline": "An efficient, open-weight multimodal AI model.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "b9a6156f",
+    "description": "c817f4cf",
+    "status": "379ac110",
+    "release_date": "37a6259c",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "db8e1af0",
+    "active_parameters": "c20ad4d7",
+    "page_url": "064f0f04",
+    "open_weight": "b326b506",
+    "tagline": "cb3cc502",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ling-32-flash",
+  "name": "Ling-3.2-flash",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "Multimodal hybrid-linear MoE with 560B total parameters, 25B active per token, and a 1M-token context for coding agents and long-document work.",
+  "status": "active",
+  "release_date": "2026-12-07",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 560,
+  "active_parameters": 25,
+  "page_url": "https://www.baseten.co/library/ling-32-flash/",
+  "open_weight": true,
+  "tagline": "Multimodal hybrid-linear MoE with 560B total parameters, 25B active per token, and a 1M-token context for coding agents and long-document work.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "ff70eaed",
+    "description": "cd08fc61",
+    "status": "379ac110",
+    "release_date": "c043bc0c",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "a9a6653e",
+    "active_parameters": "8e296a06",
+    "page_url": "422dc5cc",
+    "open_weight": "b326b506",
+    "tagline": "cd08fc61",
+    "capabilities": "91e36286",
+    "modalities": "3ad4060a"
+  },
+  "last_updated": "2026-12-26"
+}

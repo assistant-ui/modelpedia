@@ -1,0 +1,32 @@
+{
+  "id": "zenctrl-pro",
+  "name": "ZenCtrl Pro",
+  "created_by": "fotographer-ai",
+  "source": "official",
+  "description": "High quality image-to-image model",
+  "status": "active",
+  "release_date": "2025-05-06",
+  "model_type": "image",
+  "page_url": "https://www.baseten.co/library/zenctrl-pro/",
+  "tagline": "High quality image-to-image model",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "a5698eef",
+    "description": "08df87de",
+    "status": "379ac110",
+    "release_date": "197f1bba",
+    "model_type": "db8857fe",
+    "page_url": "deb5ca9a",
+    "tagline": "08df87de",
+    "modalities": "bbf9b8bb"
+  },
+  "last_updated": "2026-12-26"
+}

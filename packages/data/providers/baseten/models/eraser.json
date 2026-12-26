@@ -1,0 +1,35 @@
+{
+  "id": "eraser",
+  "name": "Eraser",
+  "created_by": "bria",
+  "source": "official",
+  "description": "Bria Eraser enables precise removal of unwanted objects from images while maintaining high-quality outputs.",
+  "status": "active",
+  "release_date": "2025-12-19",
+  "model_type": "image",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/eraser/",
+  "open_weight": false,
+  "tagline": "Bria Eraser enables precise removal of unwanted objects from images while maintaining high-quality outputs.",
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "dcf22967",
+    "description": "27a3bb8c",
+    "status": "379ac110",
+    "release_date": "69dd313f",
+    "model_type": "db8857fe",
+    "license": "9186c466",
+    "page_url": "eed9d591",
+    "open_weight": "68934a3e",
+    "tagline": "27a3bb8c",
+    "modalities": "8e69c2fe"
+  },
+  "last_updated": "2026-12-26"
+}

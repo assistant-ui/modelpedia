@@ -1,0 +1,37 @@
+{
+  "id": "maya-2",
+  "name": "Maya 2",
+  "created_by": "maya-research",
+  "source": "official",
+  "description": "A real-time Hindi text-to-speech model for natural, low-latency conversational voice experiences.",
+  "status": "active",
+  "release_date": "2026-10-25",
+  "model_type": "tts",
+  "license": "proprietary",
+  "parameters": 2,
+  "page_url": "https://www.baseten.co/library/maya-2/",
+  "open_weight": false,
+  "tagline": "A real-time Hindi text-to-speech model for natural, low-latency conversational voice experiences.",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "_generated": {
+    "name": "87df0a61",
+    "description": "8960b64d",
+    "status": "379ac110",
+    "release_date": "1f51f5bb",
+    "model_type": "4e16a2cf",
+    "license": "9186c466",
+    "parameters": "c81e728d",
+    "page_url": "b81f8b79",
+    "open_weight": "68934a3e",
+    "tagline": "8960b64d",
+    "modalities": "601e776d"
+  },
+  "last_updated": "2026-12-26"
+}

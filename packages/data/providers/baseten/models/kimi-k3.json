@@ -1,0 +1,54 @@
+{
+  "id": "kimi-k3",
+  "name": "Kimi K3",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k3",
+  "description": "The open frontier model. 2.8T parameters, 1M-token context, top benchmarks scores.",
+  "status": "active",
+  "release_date": "2026-07-16",
+  "model_type": "chat",
+  "license": "Kimi K3 License",
+  "parameters": 2800,
+  "active_parameters": 104,
+  "page_url": "https://www.baseten.co/library/kimi-k3/",
+  "open_weight": true,
+  "tagline": "The open frontier model.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 3,
+    "output": 15,
+    "cached_input": 0.3
+  },
+  "_generated": {
+    "name": "894c7fc5",
+    "family": "73e8093c",
+    "description": "1eac9447",
+    "status": "379ac110",
+    "release_date": "67357290",
+    "model_type": "d669f408",
+    "license": "2f390bbf",
+    "parameters": "0fc170ec",
+    "active_parameters": "c9e1074f",
+    "page_url": "ea6eeb45",
+    "open_weight": "b326b506",
+    "tagline": "10f6d554",
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "pricing": "0deaf3da"
+  },
+  "last_updated": "2026-12-26"
+}

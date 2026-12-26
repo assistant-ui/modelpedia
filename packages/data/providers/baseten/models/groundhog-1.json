@@ -1,0 +1,44 @@
+{
+  "id": "groundhog-1",
+  "name": "groundhog-1",
+  "created_by": "base-labs",
+  "source": "official",
+  "description": "A long-context, multimodal mixture-of-experts decision model from Base Labs",
+  "status": "active",
+  "release_date": "2026-11-20",
+  "model_type": "classification",
+  "license": "mit",
+  "parameters": 26,
+  "active_parameters": 4,
+  "page_url": "https://www.baseten.co/library/groundhog-1/",
+  "open_weight": true,
+  "tagline": "A long-context, multimodal mixture-of-experts decision model from Base Labs",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 0.035
+  },
+  "_generated": {
+    "name": "d5f3b8ad",
+    "description": "28568e9f",
+    "status": "379ac110",
+    "release_date": "67948752",
+    "model_type": "b815fc69",
+    "license": "3c4c3ba5",
+    "parameters": "4e732ced",
+    "active_parameters": "a87ff679",
+    "page_url": "c0d1b26d",
+    "open_weight": "b326b506",
+    "tagline": "28568e9f",
+    "modalities": "6399757e",
+    "pricing": "b91dc23a"
+  },
+  "last_updated": "2026-12-26"
+}

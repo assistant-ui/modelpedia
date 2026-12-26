@@ -1,0 +1,35 @@
+{
+  "id": "mai-thinking-1",
+  "name": "MAI-Thinking-1",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "MAI-Thinking-1 is Microsoft AI’s flagship reasoning model. It is a commercial grade model with clean data lineage and post-training customization options.",
+  "status": "active",
+  "release_date": "2026-06-02",
+  "model_type": "chat",
+  "page_url": "https://www.baseten.co/library/mai-thinking-1/",
+  "tagline": "MAI-Thinking-1 is Microsoft AI’s flagship reasoning model.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "9d1bb6f3",
+    "description": "4227aa16",
+    "status": "379ac110",
+    "release_date": "61fd683f",
+    "model_type": "d669f408",
+    "page_url": "530d5297",
+    "tagline": "24622027",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,27 +1,35 @@
 {
   "id": "orpheus-3b-websockets",
-  "name": "orpheus-3b-websockets",
-  "created_by": "unknown",
+  "name": "Orpheus 3B WebSockets",
+  "created_by": "canopy-labs",
   "source": "official",
   "last_updated": "2026-12-26",
-  "capabilities": {
-    "streaming": true
-  },
   "model_type": "tts",
   "_generated": {
-    "name": "26db3c66",
-    "capabilities": "0fa77dc6",
+    "name": "2798d6fc",
     "model_type": "4e16a2cf",
     "parameters": "eccbc87e",
     "open_weight": "b326b506",
-    "modalities": "68e53d93",
-    "page_url": "7ef7f2a2"
+    "modalities": "601e776d",
+    "page_url": "7ef7f2a2",
+    "description": "dcd92d0a",
+    "status": "379ac110",
+    "release_date": "625a5df1",
+    "tagline": "dcd92d0a"
   },
   "parameters": 3,
   "open_weight": true,
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
   },
-  "page_url": "https://www.baseten.co/library/orpheus-3b-websockets/"
+  "page_url": "https://www.baseten.co/library/orpheus-3b-websockets/",
+  "description": "State of the art, real time TTS streaming model",
+  "status": "active",
+  "release_date": "2025-03-18",
+  "tagline": "State of the art, real time TTS streaming model"
 }

@@ -1,27 +1,47 @@
 {
   "id": "gemma-4-e4b-it",
-  "name": "gemma-4-e4b-it",
+  "name": "Gemma 4 E4B IT",
   "created_by": "google",
   "source": "official",
   "family": "gemma-4",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "1507d8bc",
+    "name": "0896a784",
     "family": "811b6704",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "56f5a562"
+    "capabilities": "91e36286",
+    "modalities": "05efe8aa",
+    "page_url": "56f5a562",
+    "description": "1a11e434",
+    "status": "379ac110",
+    "release_date": "3c0c39b4",
+    "license": "a44d03a9",
+    "parameters": "a87ff679",
+    "tagline": "1a11e434"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/gemma-4-e4b-it/"
+  "page_url": "https://www.baseten.co/library/gemma-4-e4b-it/",
+  "description": "Efficient 4B instruct model from Google Gemma 4 family with multimodal vision capabilities.",
+  "status": "active",
+  "release_date": "2026-03-31",
+  "license": "Gemma",
+  "parameters": 4,
+  "tagline": "Efficient 4B instruct model from Google Gemma 4 family with multimodal vision capabilities."
 }

@@ -1,0 +1,35 @@
+{
+  "id": "rmbg",
+  "name": "Image Background Removal (RMBG)",
+  "created_by": "bria",
+  "source": "official",
+  "description": "Removes backgrounds from product/people images. One API call in, transparent PNG out.",
+  "status": "active",
+  "release_date": "2024-11-13",
+  "model_type": "image",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/rmbg/",
+  "open_weight": false,
+  "tagline": "Removes backgrounds from product/people images.",
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "b7a92c81",
+    "description": "6192cbaf",
+    "status": "379ac110",
+    "release_date": "04b450b1",
+    "model_type": "db8857fe",
+    "license": "9186c466",
+    "page_url": "00125cbf",
+    "open_weight": "68934a3e",
+    "tagline": "4747555f",
+    "modalities": "8e69c2fe"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,7 +1,7 @@
 {
   "id": "llama-3-3-nemotron-49b-super-nvidia-nim",
-  "name": "llama-3-3-nemotron-49b-super-nvidia-nim",
-  "created_by": "meta",
+  "name": "Llama 3.3 Nemotron 49B Super - NVIDIA NIM",
+  "created_by": "nvidia",
   "source": "official",
   "family": "llama-3",
   "parameters": 49,
@@ -11,19 +11,31 @@
     "streaming": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "ddc94376",
+    "name": "813854d1",
     "family": "a8d1600e",
     "parameters": "f457c545",
     "open_weight": "b326b506",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
-    "page_url": "7d610508"
+    "page_url": "7d610508",
+    "description": "08fcfb7c",
+    "status": "379ac110",
+    "release_date": "625a5df1",
+    "tagline": "08fcfb7c"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/llama-3-3-nemotron-49b-super-nvidia-nim/"
+  "page_url": "https://www.baseten.co/library/llama-3-3-nemotron-49b-super-nvidia-nim/",
+  "description": "A high-efficiency model with leading accuracy for reasoning, tool calling, chat, and instruction following.",
+  "status": "active",
+  "release_date": "2025-03-18",
+  "tagline": "A high-efficiency model with leading accuracy for reasoning, tool calling, chat, and instruction following."
 }

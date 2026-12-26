@@ -1,29 +1,44 @@
 {
   "id": "gpt-oss-20b",
-  "name": "gpt-oss-20b",
+  "name": "GPT OSS 20B",
   "created_by": "openai",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "gpt-oss",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "_generated": {
-    "name": "0f95b22f",
+    "name": "5b75d48d",
     "family": "82d0cb0b",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "model_type": "d669f408",
     "parameters": "98f13708",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
-    "page_url": "8ced48f0"
+    "page_url": "8ced48f0",
+    "description": "ccb0bc6b",
+    "status": "379ac110",
+    "release_date": "67086b15",
+    "license": "60245731",
+    "tagline": "ccb0bc6b"
   },
   "model_type": "chat",
   "parameters": 20,
   "open_weight": true,
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
-  "page_url": "https://www.baseten.co/library/gpt-oss-20b/"
+  "page_url": "https://www.baseten.co/library/gpt-oss-20b/",
+  "description": "20B MoE open model by OpenAI",
+  "status": "active",
+  "release_date": "2025-08-05",
+  "license": "apache-2.0",
+  "tagline": "20B MoE open model by OpenAI"
 }

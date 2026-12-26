@@ -1,6 +1,6 @@
 {
   "id": "qwen-3-235b",
-  "name": "qwen-3-235b",
+  "name": "Qwen 3 235B",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen",
@@ -8,22 +8,37 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
   },
   "_generated": {
-    "name": "1403768f",
+    "name": "a0d5c3bd",
     "family": "a3af76f3",
     "parameters": "577ef115",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "f1eced3c"
+    "page_url": "f1eced3c",
+    "description": "38452596",
+    "status": "379ac110",
+    "release_date": "8e2eb0db",
+    "license": "60245731",
+    "tagline": "38452596"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/qwen-3-235b/"
+  "page_url": "https://www.baseten.co/library/qwen-3-235b/",
+  "description": "A frontier reasoning model by Qwen",
+  "status": "active",
+  "release_date": "2025-04-29",
+  "license": "apache-2.0",
+  "tagline": "A frontier reasoning model by Qwen"
 }

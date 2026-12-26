@@ -1,0 +1,37 @@
+{
+  "id": "flux-dev",
+  "name": "flux-dev",
+  "created_by": "black-forest-labs",
+  "source": "official",
+  "description": "state-of-the-art image generation model with cutting edge output quality, second only to FLUX.1 pro",
+  "status": "active",
+  "release_date": "2024-08-01",
+  "model_type": "image",
+  "license": "FLUX.1 [dev] Non-Commercial License",
+  "parameters": 12,
+  "page_url": "https://www.baseten.co/library/flux-dev/",
+  "open_weight": true,
+  "tagline": "state-of-the-art image generation model with cutting edge output quality, second only to FLUX.1 pro",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "_generated": {
+    "name": "6607b708",
+    "description": "e1b68b21",
+    "status": "379ac110",
+    "release_date": "d616039b",
+    "model_type": "db8857fe",
+    "license": "7c136c11",
+    "parameters": "c20ad4d7",
+    "page_url": "d24baa25",
+    "open_weight": "b326b506",
+    "tagline": "e1b68b21",
+    "modalities": "814867b9"
+  },
+  "last_updated": "2026-12-26"
+}

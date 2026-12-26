@@ -1,0 +1,35 @@
+{
+  "id": "orpheus-tts",
+  "name": "Orpheus TTS",
+  "created_by": "canopy-labs",
+  "source": "official",
+  "description": "An incredibly lifelike speech synthesis model by Canopy Labs.",
+  "status": "active",
+  "release_date": "2025-03-18",
+  "model_type": "tts",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/orpheus-tts/",
+  "open_weight": true,
+  "tagline": "An incredibly lifelike speech synthesis model by Canopy Labs.",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "_generated": {
+    "name": "0c96a38d",
+    "description": "cab2f2da",
+    "status": "379ac110",
+    "release_date": "625a5df1",
+    "model_type": "4e16a2cf",
+    "license": "60245731",
+    "page_url": "facb7f58",
+    "open_weight": "b326b506",
+    "tagline": "cab2f2da",
+    "modalities": "601e776d"
+  },
+  "last_updated": "2026-12-26"
+}

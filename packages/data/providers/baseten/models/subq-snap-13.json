@@ -1,0 +1,36 @@
+{
+  "id": "subq-snap-13",
+  "name": "SubQ Snap 1.3",
+  "created_by": "subquadratic",
+  "source": "official",
+  "description": "SubQ Snap 1.3 is a multimodal decision model for routing, ranking, and classification, delivering structured answers from up to 384K tokens of context.",
+  "status": "active",
+  "release_date": "2026-10-22",
+  "model_type": "classification",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/subq-snap-13/",
+  "open_weight": false,
+  "tagline": "SubQ Snap 1.3 is a multimodal decision model for routing, ranking, and classification, delivering structured answers from up to 384K tokens of context.",
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "ac81ba52",
+    "description": "5693a759",
+    "status": "379ac110",
+    "release_date": "59575a1a",
+    "model_type": "b815fc69",
+    "license": "9186c466",
+    "page_url": "9041d17d",
+    "open_weight": "68934a3e",
+    "tagline": "5693a759",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

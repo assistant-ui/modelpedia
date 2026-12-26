@@ -1,0 +1,37 @@
+{
+  "id": "policylm-17b",
+  "name": "PolicyLM-1.7B",
+  "created_by": "musubi",
+  "source": "official",
+  "description": "PolicyLM is a 1.7B-parameter guard classifier for content moderation.",
+  "status": "active",
+  "release_date": "2026-10-06",
+  "model_type": "moderation",
+  "license": "apache-2.0",
+  "parameters": 1.7,
+  "page_url": "https://www.baseten.co/library/policylm-17b/",
+  "open_weight": true,
+  "tagline": "PolicyLM is a 1.7B-parameter guard classifier for content moderation.",
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "_generated": {
+    "name": "f0ee36ad",
+    "description": "7be88fd2",
+    "status": "379ac110",
+    "release_date": "684e6a7f",
+    "model_type": "1e7a7b87",
+    "license": "60245731",
+    "parameters": "7fd3cdaa",
+    "page_url": "20d093f4",
+    "open_weight": "b326b506",
+    "tagline": "7be88fd2",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}
