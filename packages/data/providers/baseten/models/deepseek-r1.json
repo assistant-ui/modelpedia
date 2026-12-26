@@ -9,12 +9,12 @@
     "streaming": true,
     "fine_tuning": true
   },
-  "model_type": "chat",
+  "model_type": "reasoning",
   "_generated": {
     "name": "c2f93a56",
     "family": "c74cfb8e",
     "capabilities": "9c665f5d",
-    "model_type": "d669f408",
+    "model_type": "17475f7f",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
     "page_url": "7c0720df",

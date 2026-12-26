@@ -3,6 +3,7 @@ import { parseTables } from "./fetch-alibaba.ts";
 import {
   parseLibrary,
   parseModelPage as parseBasetenPage,
+  toModalities,
   typeOf,
 } from "./fetch-baseten.ts";
 import {
@@ -377,6 +378,32 @@ ${spec([
     expect(page.license).toBe("proprietary");
   });
 
+  test("does not take a training price for a token price", () => {
+    const training = `<h2>Training per 1M tokens</h2>${spec([
+      ["Input", "$0.48"],
+      ["Output", "$2.88"],
+    ])}`;
+    const tokens = `<h2>Pricing per 1M tokens</h2>${spec([
+      ["Input", "$0.25"],
+      ["Output", "$1.00"],
+    ])}`;
+    const expected = { input: 0.25, output: 1 };
+    expect(parseBasetenPage(training + tokens).pricing).toEqual(expected);
+    expect(parseBasetenPage(tokens + training).pricing).toEqual(expected);
+    expect(parseBasetenPage(training).pricing).toBeUndefined();
+  });
+
+  test("a type decides the output its page leaves out", () => {
+    const text = { input: ["text"], output: ["text"] };
+    expect(toModalities(text, "tts")?.output).toEqual(["audio"]);
+    expect(toModalities(text, "video")?.output).toEqual(["video"]);
+    expect(toModalities(text, "chat")?.output).toEqual(["text"]);
+    expect(
+      toModalities({ input: ["text"], output: ["embedding"] }, "embed")?.output,
+    ).toEqual(["text"]);
+    expect(toModalities({ input: [], output: [] }, "chat")).toBeUndefined();
+  });
+
   test("types a model by what it puts out before its section", () => {
     expect(typeOf("glm-54", ["llms", "image-to-text"], ["text"])).toBe("chat");
     expect(typeOf("sid-2", ["embedding"], ["reranked list"])).toBe("rerank");
@@ -387,6 +414,8 @@ ${spec([
     expect(typeOf("bison-1", ["system-one"], ["structured decision"])).toBe(
       "classification",
     );
+    expect(typeOf("deepseek-r1", ["llms"], ["text"])).toBe("reasoning");
+    expect(typeOf("shieldstral-1-3b", ["llms"], ["text"])).toBe("moderation");
     expect(typeOf("bionemo-evo2-7b", ["biology"], [])).toBe("other");
   });
 });

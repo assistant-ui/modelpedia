@@ -1,6 +1,6 @@
 {
   "id": "mars8-flash",
-  "name": "MARS8-Flash ",
+  "name": "MARS8-Flash",
   "created_by": "camb-ai",
   "source": "official",
   "description": "MARS8-Flash is an ultra-low latency model designed for real-time conversational AI agents offering multilingual support.",
@@ -17,7 +17,7 @@
     "output": ["audio"]
   },
   "_generated": {
-    "name": "a6f0075d",
+    "name": "6997a1c4",
     "description": "ab97dd49",
     "status": "379ac110",
     "release_date": "76120ca1",

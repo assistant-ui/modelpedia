@@ -11,6 +11,7 @@ import {
   assertParsed,
   buildPricing,
   inferFamily,
+  inferModelType,
   type ModelEntry,
   readSources,
   runGenerate,
@@ -86,7 +87,7 @@ export function parseLibrary(html: string): LibraryItem[] {
     if (!slug || !item.filters) continue;
     items.set(slug, {
       slug,
-      name: item.name,
+      name: item.name.trim(),
       releaseDate: item.releaseDate,
       publisher: item.filters.publisher ?? [],
       tag: item.filters.tag ?? [],
@@ -130,14 +131,19 @@ function parseLicense(license: string): string {
   return license;
 }
 
-/** Read the "Model details" and token pricing tables of a model page. */
-export function parseModelPage(html: string): ModelSpecs {
-  const specs = new Map<string, string>();
+function readRows(html: string): Map<string, string> {
+  const rows = new Map<string, string>();
   for (const [, key, value] of html.matchAll(
     /<dt[^>]*>([^<]*)<\/dt><dd[^>]*>([^<]*)<\/dd>/g,
   )) {
-    if (!specs.has(key)) specs.set(key, unescapeHtml(value).trim());
+    if (!rows.has(key)) rows.set(key, unescapeHtml(value).trim());
   }
+  return rows;
+}
+
+/** Read the "Model details" and token pricing tables of a model page. */
+export function parseModelPage(html: string): ModelSpecs {
+  const specs = readRows(html);
   const list = (key: string) =>
     (specs.get(key) ?? "").toLowerCase().split(/,\s*/).filter(Boolean);
   const license = specs.get("License");
@@ -145,10 +151,10 @@ export function parseModelPage(html: string): ModelSpecs {
     /<meta name="description" content="([^"]*)"/,
   )?.[1];
 
-  // Some pages list training prices too, so only trust the token table.
-  const input = html.includes("Pricing per 1M tokens")
-    ? parsePrice(specs.get("Input") ?? "")
-    : undefined;
+  // Training prices use the same row names in a section of their own.
+  const tokenTable = html.split("Pricing per 1M tokens</")[1]?.split(/<h\d/)[0];
+  const prices = readRows(tokenTable ?? "");
+  const input = parsePrice(prices.get("Input") ?? "");
   return {
     description: description ? unescapeHtml(description).trim() : undefined,
     license:
@@ -161,8 +167,8 @@ export function parseModelPage(html: string): ModelSpecs {
         ? undefined
         : buildPricing({
             input,
-            output: parsePrice(specs.get("Output") ?? ""),
-            cached_input: parsePrice(specs.get("Cache input") ?? ""),
+            output: parsePrice(prices.get("Output") ?? ""),
+            cached_input: parsePrice(prices.get("Cache input") ?? ""),
           }),
   };
 }
@@ -186,13 +192,18 @@ export function typeOf(
   if (outputs.includes("reranked list") || slug.includes("rerank")) {
     return "rerank";
   }
+  // Safety classifiers are listed as language models.
+  if (/shield|guard/.test(slug)) return "moderation";
   if (outputs.includes("image")) return "image";
   if (outputs.includes("video")) return "video";
-  return TYPES.find(([tag]) => tags.includes(tag))?.[1] ?? "other";
+  const type = TYPES.find(([tag]) => tags.includes(tag))?.[1] ?? "other";
+  return type === "chat" && inferModelType(slug) === "reasoning"
+    ? "reasoning"
+    : type;
 }
 
-function toModalities(
-  { input, output }: ModelSpecs,
+export function toModalities(
+  { input, output }: Pick<ModelSpecs, "input" | "output">,
   model_type: ModelEntry["model_type"],
 ): ModelEntry["modalities"] {
   const known = (values: string[]) =>
@@ -239,8 +250,10 @@ async function main() {
   for (const [index, item] of items.entries()) {
     const page = pages[index];
     const publisher = item.publisher[0] ?? "unknown";
-    const model_type = typeOf(item.slug, item.tag, page?.output ?? []);
-    const isChat = model_type === "chat";
+    // Without its page a model keeps the type it has: the section alone would
+    // turn a video model into an image model.
+    const model_type = page && typeOf(item.slug, item.tag, page.output);
+    const isChat = model_type === "chat" || model_type === "reasoning";
 
     const entry: ModelEntry = {
       id: item.slug,

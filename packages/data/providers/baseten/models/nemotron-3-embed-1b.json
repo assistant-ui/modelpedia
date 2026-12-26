@@ -28,9 +28,9 @@
   },
   "last_updated": "2026-12-26",
   "page_url": "https://www.baseten.co/library/nemotron-3-embed-1b/",
-  "description": "Nemotron 3 Embed 8B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code.",
+  "description": "Nemotron 3 Embed 1B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code.",
   "status": "active",
   "release_date": "2026-07-16",
   "license": "OpenMDW-1.1",
-  "tagline": "Nemotron 3 Embed 8B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code."
+  "tagline": "Nemotron 3 Embed 1B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code."
 }

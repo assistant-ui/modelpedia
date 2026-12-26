@@ -19636,7 +19636,7 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "fine_tuning": true
         },
-        "model_type": "chat",
+        "model_type": "reasoning",
         "open_weight": true,
         "modalities": {
           "input": [
@@ -21808,7 +21808,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "mars8-flash",
-        "name": "MARS8-Flash ",
+        "name": "MARS8-Flash",
         "created_by": "camb-ai",
         "source": "official",
         "description": "MARS8-Flash is an ultra-low latency model designed for real-time conversational AI agents offering multilingual support.",
@@ -22596,11 +22596,11 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-12-26",
         "page_url": "https://www.baseten.co/library/nemotron-3-embed-1b/",
-        "description": "Nemotron 3 Embed 8B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code.",
+        "description": "Nemotron 3 Embed 1B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code.",
         "status": "active",
         "release_date": "2026-07-16",
         "license": "OpenMDW-1.1",
-        "tagline": "Nemotron 3 Embed 8B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code."
+        "tagline": "Nemotron 3 Embed 1B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code."
       },
       {
         "id": "nemotron-3-embed-8b",
@@ -24394,14 +24394,13 @@ export const providers: ProviderWithModels[] = [
         "description": "Mistral's 3B policy-adaptive multimodal safety classifier: moderates text and images against natural-language policies via a single scored yes/no verdict.",
         "status": "active",
         "release_date": "2026-08-04",
-        "model_type": "chat",
+        "model_type": "moderation",
         "license": "apache-2.0",
         "parameters": 3,
         "page_url": "https://www.baseten.co/library/shieldstral-1-3b/",
         "open_weight": true,
         "tagline": "Mistral's 3B policy-adaptive multimodal safety classifier: moderates text and images against natural-language policies via a single scored yes/no verdict.",
         "capabilities": {
-          "streaming": true,
           "vision": true,
           "fine_tuning": true
         },
