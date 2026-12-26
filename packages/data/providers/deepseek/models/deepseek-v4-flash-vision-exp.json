@@ -24,9 +24,9 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.66,
-    "output": 1.98,
-    "cached_input": 0.022
+    "input": 0.22,
+    "output": 0.66,
+    "cached_input": 0.007
   },
   "open_weight": true,
   "endpoints": ["chat_completions", "completions"],
