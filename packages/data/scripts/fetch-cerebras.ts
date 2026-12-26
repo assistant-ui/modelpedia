@@ -52,7 +52,7 @@ interface OverviewInfo {
   status: "active" | "preview";
 }
 
-function parseOverview(md: string): OverviewInfo[] {
+export function parseOverview(md: string): OverviewInfo[] {
   const result: OverviewInfo[] = [];
   const sectionRe = /^##\s+(.+?)\s*$/gm;
   let sec: RegExpExecArray | null;
@@ -206,7 +206,7 @@ interface DeprecatedModel {
   successor?: string;
 }
 
-function parseDeprecations(
+export function parseDeprecations(
   md: string,
   slugToId: Map<string, string>,
 ): DeprecatedModel[] {
@@ -364,7 +364,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
