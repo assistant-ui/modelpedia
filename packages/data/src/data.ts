@@ -46813,9 +46813,9 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.66,
-          "output": 1.98,
-          "cached_input": 0.022
+          "input": 0.22,
+          "output": 0.66,
+          "cached_input": 0.007
         },
         "open_weight": true,
         "endpoints": [
@@ -153237,7 +153237,7 @@ export const providers: ProviderWithModels[] = [
         "alias": "gpt-4o-mini-search-preview",
         "performance": 2,
         "speed": 4,
-        "tagline": "GPT-4o mini Search Preview is a specialized model trained to understand and execute [web search](/api/docs/guides/tools-web-search?api-mode=chat) queries with the Chat Completions API.",
+        "tagline": "GPT-4o mini Search Preview is a specialized model trained to understand and execute web search queries with the Chat Completions API.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -154295,7 +154295,7 @@ export const providers: ProviderWithModels[] = [
         "alias": "gpt-4o-search-preview",
         "performance": 3,
         "speed": 3,
-        "tagline": "GPT-4o Search Preview is a specialized model trained to understand and execute [web search](/api/docs/guides/tools-web-search?api-mode=chat) queries with the Chat Completions API.",
+        "tagline": "GPT-4o Search Preview is a specialized model trained to understand and execute web search queries with the Chat Completions API.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -160763,7 +160763,7 @@ export const providers: ProviderWithModels[] = [
           "image_edit"
         ],
         "last_updated": "2026-10-01",
-        "description": "GPT Image 2.5 Flare is our fastest model for high-quality, everyday image generation. It accepts text and image inputs and produces image outputs. It supports `low`, `medium`, `high`, `xhigh`, `max`, and `auto` quality settings. Select it directly in the Image API or as the model of the Responses API image generation tool. Learn more in the [image generation guide](/api/docs/guides/image-generation).\\n",
+        "description": "GPT Image 2.5 Flare is our fastest model for high-quality, everyday image generation. It accepts text and image inputs and produces image outputs. It supports `low`, `medium`, `high`, `xhigh`, `max`, and `auto` quality settings. Select it directly in the Image API or as the model of the Responses API image generation tool. Learn more in the image generation guide.",
         "tagline": "GPT Image 2.5 Flare is our fastest model for high-quality, everyday image generation.",
         "pricing": {
           "input": 5,
@@ -160978,7 +160978,7 @@ export const providers: ProviderWithModels[] = [
           "image_edit"
         ],
         "last_updated": "2026-10-01",
-        "description": "GPT Image 2.5 Sunburst generates and edits images from text and image inputs. Use it for workflows where editing precision matters most. It supports `low`, `medium`, `high`, `xhigh`, `max`, and `auto` quality settings. Select it directly in the Image API or as the model of the Responses API image generation tool. Learn more in the [image generation guide](/api/docs/guides/image-generation).\\n",
+        "description": "GPT Image 2.5 Sunburst generates and edits images from text and image inputs. Use it for workflows where editing precision matters most. It supports `low`, `medium`, `high`, `xhigh`, `max`, and `auto` quality settings. Select it directly in the Image API or as the model of the Responses API image generation tool. Learn more in the image generation guide.",
         "tagline": "GPT Image 2.5 Sunburst generates and edits images from text and image inputs.",
         "pricing": {
           "input": 5,
