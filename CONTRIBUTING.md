@@ -162,6 +162,17 @@ Auto-inferred from model ID if not set.
 
 ## Adding a New Provider
 
+### What we list
+
+- **First-party providers**: labs and companies that train and serve their own models.
+- **Widely recognized platforms**: a small number of clouds and aggregators with broad international recognition, such as Amazon Bedrock or OpenRouter.
+
+We don't list other third-party API gateways, resellers or relay services, and we close issues and pull requests that add them. If a service gains that level of recognition later, we're open to revisiting.
+
+If you're not sure whether a provider qualifies, open an issue before writing any code.
+
+### Steps
+
 1. Create `packages/data/providers/<id>/`:
 
 ```
