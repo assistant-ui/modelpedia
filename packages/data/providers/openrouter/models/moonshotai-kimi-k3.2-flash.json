@@ -1,0 +1,44 @@
+{
+  "id": "moonshotai/kimi-k3.2-flash",
+  "name": "MoonshotAI: Kimi K3.2 Flash",
+  "created_by": "moonshotai",
+  "source": "official",
+  "family": "kimi-k3.2",
+  "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+  "release_date": "2026-12-25",
+  "context_window": 1048576,
+  "max_output_tokens": 943718,
+  "model_type": "chat",
+  "tagline": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "a28b8065",
+    "family": "4ec9c6f3",
+    "description": "3f8a4e51",
+    "release_date": "7f8ade05",
+    "context_window": "7d28a051",
+    "max_output_tokens": "7843f47e",
+    "model_type": "d669f408",
+    "tagline": "3f8a4e51",
+    "capabilities": "03fbefb4",
+    "modalities": "3ad4060a",
+    "pricing": "a9b69dbc",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

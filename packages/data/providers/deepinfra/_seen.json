@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "count": 221,
+  "date": "2026-12-26",
+  "count": 222,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -90,6 +90,7 @@
     "google-veo-3.1-fast",
     "hexgrad-kokoro-82m",
     "inclusionai-ling-3.2-flash",
+    "inclusionai-ling-3.3-flash",
     "inclusionai-ming-image-0.2-design",
     "intfloat-e5-base-v2",
     "intfloat-e5-large-v2",
