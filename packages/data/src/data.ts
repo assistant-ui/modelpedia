@@ -153237,7 +153237,7 @@ export const providers: ProviderWithModels[] = [
         "alias": "gpt-4o-mini-search-preview",
         "performance": 2,
         "speed": 4,
-        "tagline": "GPT-4o mini Search Preview is a specialized model trained to understand and execute [web search](/api/docs/guides/tools-web-search?api-mode=chat) queries with the Chat Completions API.",
+        "tagline": "GPT-4o mini Search Preview is a specialized model trained to understand and execute web search queries with the Chat Completions API.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -154295,7 +154295,7 @@ export const providers: ProviderWithModels[] = [
         "alias": "gpt-4o-search-preview",
         "performance": 3,
         "speed": 3,
-        "tagline": "GPT-4o Search Preview is a specialized model trained to understand and execute [web search](/api/docs/guides/tools-web-search?api-mode=chat) queries with the Chat Completions API.",
+        "tagline": "GPT-4o Search Preview is a specialized model trained to understand and execute web search queries with the Chat Completions API.",
         "capabilities": {
           "streaming": true,
           "vision": true,
