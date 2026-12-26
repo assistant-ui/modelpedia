@@ -4,10 +4,10 @@
   "created_by": "mistral",
   "source": "official",
   "family": "voxtral",
-  "description": "Our state-of-the-art text-to-speech model with zero-shot voice cloning. Supports 9 languages, streaming with ~90ms time-to-first-audio, and no transcript required for voice prompts.",
+  "description": "Speech generation with reference voices. ",
   "status": "deprecated",
   "model_type": "tts",
-  "license": "apache-2.0",
+  "license": "cc-by-nc-4.0",
   "alias": "voxtral-mini-tts",
   "page_url": "https://docs.mistral.ai/models/voxtral-tts-26-03",
   "tagline": "Our state-of-the-art text-to-speech model with zero-shot voice cloning.",
@@ -18,24 +18,36 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
-    "output": ["text"]
+    "input": ["text", "audio"],
+    "output": ["audio"]
   },
   "open_weight": true,
   "tools": ["function_calling"],
   "_generated": {
     "name": "52e36a03",
     "family": "88a5dabd",
-    "description": "fbef4d0b",
+    "description": "3c5ffaa1",
     "status": "2e2f74dc",
     "model_type": "4e16a2cf",
-    "license": "60245731",
+    "license": "2c8e76b8",
     "page_url": "48156514",
     "tagline": "619b997e",
     "capabilities": "4e827c07",
-    "modalities": "68e53d93",
+    "modalities": "ff1356fe",
     "open_weight": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "3228d5f0",
+    "deprecation_date": "00fadcba",
+    "retirement_date": "82295497",
+    "parameters": "a87ff679",
+    "active_parameters": "a87ff679",
+    "pricing_notes": "12dd64ba"
   },
-  "last_updated": "2026-10-31"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-03-23",
+  "deprecation_date": "2026-10-31",
+  "retirement_date": "2027-04-30",
+  "parameters": 4,
+  "active_parameters": 4,
+  "pricing_notes": ["Input: $16 /M Chars"]
 }

@@ -29,6 +29,8 @@ export interface ModelItem {
   capabilities?: ModelCapabilities;
   pricing?: { input?: number | null; output?: number | null };
   providerIcon?: string;
+  /** Names the provider had before a rename, so searching them still works */
+  providerFormerly?: string;
   license?: string;
   parameters?: number | null;
   active_parameters?: number | null;
@@ -39,7 +41,7 @@ function modelFilterFn(row: ModelItem, query: string): boolean {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (terms.length === 0) return true;
   const target =
-    `${row.name} ${row.id} ${row.provider} ${row.created_by ?? ""} ${row.family ?? ""}`.toLowerCase();
+    `${row.name} ${row.id} ${row.provider} ${row.providerFormerly ?? ""} ${row.created_by ?? ""} ${row.family ?? ""}`.toLowerCase();
   return terms.every((t) => target.includes(t));
 }
 

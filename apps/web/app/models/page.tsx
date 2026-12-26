@@ -23,6 +23,7 @@ export default async function ModelsPage({
         ...m,
         providerIcon: p?.icon,
         providerType: p?.type ?? "direct",
+        providerFormerly: p?.formerly?.map((f) => f.name).join(" "),
       };
     })
     .sort(

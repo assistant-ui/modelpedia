@@ -5,7 +5,7 @@
   "source": "official",
   "family": "gemma-4",
   "description": "Gemma 4 26B A4B is built for developers who need scalable performance without sacrificing core capabilities.Crucially, it retains the massive 256K-token context window of the 31B model, making it highly competitive for long-context RAG and processing extensive, image-rich document datasets.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-04-02",
   "context_window": 262144,
   "max_output_tokens": 131072,
@@ -35,7 +35,7 @@
     "name": "14a445f7",
     "family": "811b6704",
     "description": "3565143a",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "ea3c9722",
     "context_window": "4a1d32eb",
     "max_output_tokens": "f7de594e",
@@ -49,5 +49,5 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-05-11"
+  "last_updated": "2026-12-26"
 }

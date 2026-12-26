@@ -1,0 +1,44 @@
+{
+  "id": "open-mixtral-8x7b",
+  "name": "open-mixtral-8x7b",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "A 7B sparse Mixture-of-Experts (SMoE). Uses 12.9B active parameters out of 45B total.",
+  "status": "deprecated",
+  "release_date": "2023-12-11",
+  "deprecation_date": "2024-11-30",
+  "retirement_date": "2025-03-30",
+  "context_window": 32000,
+  "license": "apache-2.0",
+  "parameters": 47,
+  "active_parameters": 13,
+  "page_url": "https://docs.mistral.ai/models/mixtral-8x7b-0-1",
+  "tagline": "A 7B sparse Mixture-of-Experts (SMoE).",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.7,
+    "output": 0.7
+  },
+  "open_weight": true,
+  "_generated": {
+    "name": "fb2ee21f",
+    "description": "aca43810",
+    "status": "2e2f74dc",
+    "release_date": "bef8d10f",
+    "deprecation_date": "05154b0e",
+    "retirement_date": "df333527",
+    "context_window": "10e4d788",
+    "license": "60245731",
+    "parameters": "67c6a1e7",
+    "active_parameters": "c51ce410",
+    "page_url": "d82a9d8b",
+    "tagline": "d5efb702",
+    "modalities": "68e53d93",
+    "pricing": "082278b5",
+    "open_weight": "b326b506"
+  },
+  "last_updated": "2026-12-26"
+}

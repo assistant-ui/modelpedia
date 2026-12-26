@@ -1,0 +1,58 @@
+{
+  "id": "mistral-5-flash",
+  "name": "mistral-5-flash",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combines frontier reasoning with high serving efficiency and a 1M-token context window.",
+  "status": "preview",
+  "release_date": "2026-12-17",
+  "context_window": 1000000,
+  "max_output_tokens": 256000,
+  "license": "mistral-ecosystem-open-weight",
+  "parameters": 422.1,
+  "active_parameters": 24.1,
+  "page_url": "https://docs.mistral.ai/models/mistral-5-flash",
+  "model_type": "chat",
+  "tagline": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "vision": true,
+    "reasoning": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.21,
+    "output": 0.6,
+    "cached_input": 0.025
+  },
+  "open_weight": true,
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "e2d073cd",
+    "description": "6284cd1b",
+    "status": "127aecde",
+    "release_date": "3738564a",
+    "context_window": "8155bc54",
+    "max_output_tokens": "2fd324cb",
+    "license": "8ad03125",
+    "parameters": "7f5ac15c",
+    "active_parameters": "04ae475d",
+    "page_url": "a03bea83",
+    "model_type": "d669f408",
+    "tagline": "2eb0b3e1",
+    "capabilities": "8eb28d75",
+    "modalities": "6399757e",
+    "pricing": "86776652",
+    "open_weight": "b326b506",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

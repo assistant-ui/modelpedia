@@ -131,6 +131,7 @@ function buildCreatorIndex(): Map<string, string> {
   for (const p of providers) {
     index.set(key(p.id), p.id);
     for (const alias of p.aliases ?? []) index.set(key(alias), p.id);
+    for (const former of p.formerly ?? []) index.set(key(former.id), p.id);
   }
   return index;
 }

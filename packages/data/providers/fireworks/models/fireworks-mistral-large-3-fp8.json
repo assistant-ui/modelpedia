@@ -9,17 +9,11 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "d52feea5",
     "family": "70f9d51d",
     "context_window": "2fd324cb",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "model_type": "d669f408",
     "page_url": "783b082d",
     "modalities": "68e53d93"

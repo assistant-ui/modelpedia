@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "count": 249,
+  "date": "2026-12-26",
+  "count": 254,
   "ids": [
     "cosyvoice-v2",
     "cosyvoice-v3-flash",
@@ -24,6 +24,10 @@
     "happyoyster-1.0-acting",
     "happyoyster-1.0-adventure",
     "happyoyster-1.0-directing",
+    "happyoyster-1.5-adventure",
+    "happywan",
+    "happywan-prime",
+    "happywan-prime-us",
     "image-erase-completion",
     "image-instance-segmentation",
     "multimodal-embedding-v1",
@@ -52,6 +56,7 @@
     "qwen-audio-3.1-tts-flash",
     "qwen-audio-3.1-tts-next",
     "qwen-audio-3.1-tts-plus",
+    "qwen-audio-3.1-understanding",
     "qwen-deep-research",
     "qwen-doc-turbo",
     "qwen-flash",

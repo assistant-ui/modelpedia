@@ -1,0 +1,32 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+  "name": "DeepSeek V4.1 Flash 1214 Spot",
+  "created_by": "deepseek",
+  "source": "official",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.06,
+    "output": 0.24
+  },
+  "_generated": {
+    "name": "8f6f8974",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "page_url": "faf42c41",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "pricing": "8cdaccf7"
+  },
+  "last_updated": "2026-12-26"
+}

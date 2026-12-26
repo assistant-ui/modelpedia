@@ -5,7 +5,7 @@
   "source": "official",
   "family": "deepseek-r1",
   "description": "DeepSeek-R1-0528-Qwen3-8B is a high-performance reasoning model based on the Qwen3 8B Base model, enhanced through the integration of DeepSeek-R1-0528's Chain-of-Thought (CoT) optimization.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-05-29",
   "context_window": 128000,
   "max_output_tokens": 32000,
@@ -29,7 +29,7 @@
     "name": "a3aaf354",
     "family": "c74cfb8e",
     "description": "73ae6dd2",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "b2e64734",
     "context_window": "34434798",
     "max_output_tokens": "10e4d788",
@@ -41,5 +41,5 @@
     "pricing": "8268b658",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

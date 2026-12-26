@@ -5,7 +5,7 @@
   "source": "official",
   "family": "kimi-k2",
   "description": "Kimi K2 is a state-of-the-art mixture-of-experts (MoE) language model with 32 billion activated parameters and 1 trillion total parameters.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-07-11",
   "context_window": 131072,
   "max_output_tokens": 98304,
@@ -30,7 +30,7 @@
     "name": "a7137fe1",
     "family": "0f7256d5",
     "description": "7823d07a",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "c4808e8f",
     "context_window": "f7de594e",
     "max_output_tokens": "79cef9cc",
@@ -42,5 +42,5 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-09-14"
+  "last_updated": "2026-12-26"
 }

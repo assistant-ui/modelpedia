@@ -3,7 +3,7 @@
   "name": "PaddleOCR VL",
   "created_by": "paddlepaddle",
   "source": "official",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-10-22",
   "context_window": 16384,
   "max_output_tokens": 16384,
@@ -23,7 +23,7 @@
   "endpoints": ["chat_completions"],
   "_generated": {
     "name": "48bc3df6",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "b0368c63",
     "context_window": "c76fe1d8",
     "max_output_tokens": "c76fe1d8",
@@ -33,5 +33,5 @@
     "pricing": "70332ab4",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

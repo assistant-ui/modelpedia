@@ -1,19 +1,23 @@
 {
   "id": "deepseek-v4-1-flash-1017",
   "name": "deepseek-v4-1-flash-1017",
-  "created_by": "mistral",
+  "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
-  "status": "active",
+  "status": "preview",
   "context_window": 1000000,
-  "license": "apache-2.0",
+  "license": "mit",
   "page_url": "https://docs.mistral.ai/models/deepseek-v4-flash-1017",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "tool_call": true,
     "fine_tuning": true,
-    "vision": true
+    "vision": true,
+    "structured_output": true,
+    "batch": true,
+    "reasoning": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text", "image"],
@@ -24,15 +28,33 @@
   "_generated": {
     "name": "36b48951",
     "family": "4b81b92d",
-    "status": "379ac110",
+    "status": "127aecde",
     "context_window": "8155bc54",
-    "license": "60245731",
+    "license": "3c4c3ba5",
     "page_url": "ef34285c",
     "model_type": "d669f408",
-    "capabilities": "04caa9d5",
+    "capabilities": "51ec975f",
     "modalities": "6399757e",
     "open_weight": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "description": "ffa4a041",
+    "release_date": "cbc52969",
+    "max_output_tokens": "34434798",
+    "parameters": "94c7bb58",
+    "active_parameters": "c74d97b0",
+    "tagline": "75b1fb06",
+    "pricing": "0f93a1d9"
   },
-  "last_updated": "2026-10-31"
+  "last_updated": "2026-12-26",
+  "description": "DeepSeek V4.1 Flash 1017 is a third-party open weight model from DeepSeek, hosted by Mistral, with support for text and image inputs. Ideal for long-context coding and agentic workflows. The model is served without Mistral modifications. It has a 552B-parameter backbone that activates 8B parameters on input and 16B on output.",
+  "release_date": "2026-10-28",
+  "max_output_tokens": 128000,
+  "parameters": 552,
+  "active_parameters": 16,
+  "tagline": "DeepSeek V4.1 Flash 1017 is a third-party open weight model from DeepSeek, hosted by Mistral, with support for text and image inputs.",
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.007
+  }
 }

@@ -1,0 +1,36 @@
+{
+  "id": "glm-5.3",
+  "name": "GLM 5.3",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-5.3",
+  "status": "deprecated",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.26
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "ec24697d",
+    "family": "9f217d9a",
+    "status": "2e2f74dc",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "48995a4e",
+    "modalities": "68e53d93",
+    "pricing": "fbb9d87e",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

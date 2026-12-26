@@ -1,0 +1,45 @@
+{
+  "id": "thinkingmachines/Inkling-2-Small",
+  "name": "Inkling 2 Small",
+  "created_by": "thinkingmachines",
+  "source": "official",
+  "description": "Thinking Machines' second-generation Inkling model: a 594B parameter (17B active) MoE with image input, 1M context, and variable effort, built for agentic coding, visual creation, and knowledge work.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/inkling-2-small",
+  "tagline": "Thinking Machines' second-generation Inkling model: a 594B parameter (17B active) MoE with image input, 1M context, and variable effort, built for agentic coding, visual creation, and knowledge work.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1,
+    "cached_input": 0.03
+  },
+  "tools": ["function_calling"],
+  "quantization": "nvfp4",
+  "_generated": {
+    "name": "78d10642",
+    "description": "02994597",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "page_url": "688ac6ab",
+    "tagline": "02994597",
+    "capabilities": "96c3a656",
+    "modalities": "6399757e",
+    "pricing": "3db3c527",
+    "tools": "f0c1dc7e",
+    "quantization": "3201ce2d"
+  },
+  "last_updated": "2026-12-26"
+}

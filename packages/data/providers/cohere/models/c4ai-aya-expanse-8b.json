@@ -3,7 +3,7 @@
   "name": "c4ai-aya-expanse-8b",
   "created_by": "cohere",
   "source": "official",
-  "last_updated": "2026-04-07",
+  "last_updated": "2026-12-26",
   "description": "Aya Expanse is a highly performant 8B multilingual model, designed to rival monolingual performance through innovations in instruction tuning with data arbitrage, preference training, and model merging. Serves 23 languages.",
   "status": "active",
   "context_window": 8000,
@@ -34,11 +34,16 @@
     "license": "2c8e76b8",
     "parameters": "c9f0f895",
     "open_weight": "b326b506",
-    "page_url": "884fd544"
+    "page_url": "884fd544",
+    "pricing": "2c3abb73"
   },
   "family": "aya",
   "license": "cc-by-nc-4.0",
   "parameters": 8,
   "open_weight": true,
-  "page_url": "https://docs.cohere.com/docs/models#c4ai-aya-expanse-8b"
+  "page_url": "https://docs.cohere.com/docs/models#c4ai-aya-expanse-8b",
+  "pricing": {
+    "input": 0.5,
+    "output": 1.5
+  }
 }

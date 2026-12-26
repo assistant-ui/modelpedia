@@ -3,7 +3,7 @@
   "name": "imagen-3.0-generate-002",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "deprecation_date": "2025-11-10",
   "successor": "gemini-nano-banana-3",
@@ -21,9 +21,11 @@
     "modalities": "814867b9",
     "family": "72b14551",
     "license": "9186c466",
-    "open_weight": "68934a3e"
+    "open_weight": "68934a3e",
+    "release_date": "409542cc"
   },
   "family": "imagen-3.0",
   "license": "proprietary",
-  "open_weight": false
+  "open_weight": false,
+  "release_date": "2025-02-06"
 }

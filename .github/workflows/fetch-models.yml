@@ -64,7 +64,7 @@ jobs:
             fetch:fal fetch:siliconflow fetch:parasail fetch:nebius
             fetch:black-forest-labs fetch:deepinfra fetch:inception fetch:jina
             fetch:recraft fetch:reka fetch:sambanova fetch:stepfun fetch:writer
-            fetch:cursor
+            fetch:grok-build
           )
           failed=()
           for script in "${scripts[@]}"; do
@@ -114,6 +114,13 @@ jobs:
         working-directory: packages/data
         continue-on-error: true
         run: bun scripts/check-baseline.ts
+
+      # Validation only sees shape: a cache-read price published as the input
+      # price is still a number. This compares prices with each other instead.
+      - name: Check prices for misread columns
+        working-directory: packages/data
+        continue-on-error: true
+        run: bun scripts/check-prices.ts
 
       - name: Check for changes
         id: changes

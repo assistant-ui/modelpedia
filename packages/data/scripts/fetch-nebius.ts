@@ -1,13 +1,8 @@
-import { fetchJson, pMap } from "./parse.ts";
+import { fetchText } from "./parse.ts";
+import { createdByFromModelId, enrichEntry } from "./provider-fetch-utils.ts";
 import {
-  capabilitiesFromParameters,
-  createdByFromModelId,
-  dateOnly,
-  displayNameFromId,
-  enrichEntry,
-  tokenPricing,
-} from "./provider-fetch-utils.ts";
-import {
+  assertParsed,
+  buildPricing,
   filterModalities,
   type ModelEntry,
   readSources,
@@ -16,174 +11,118 @@ import {
 } from "./shared.ts";
 
 /**
- * Nebius Token Factory has no key-free catalog, so the catalog is built from
- * the endpoints OpenRouter lists for Nebius as a provider.
+ * Fetch Nebius Token Factory models. No API key needed.
+ *
+ * The marketing site's model page embeds the whole catalog as structured data:
+ * API model ids, prices, specs and capabilities. It replaced a detour through
+ * OpenRouter, which delisted every Nebius endpoint in December 2026 and never
+ * carried Nebius's own model ids.
  */
 
-interface OpenRouterModel {
+interface NebiusModel {
   id: string;
-}
-
-interface OpenRouterEndpoint {
-  provider_name: string;
-  context_length?: number;
-  quantization?: string | null;
-  max_completion_tokens?: number | null;
-  pricing?: {
-    prompt?: string;
-    completion?: string;
-    input_cache_read?: string;
+  name: string;
+  description?: string;
+  inputModalities?: string[];
+  outputModalities?: string[];
+  catalogUrl?: string;
+  specs?: {
+    parameterCountBillions?: number | null;
+    contextWindowTokens?: number | null;
+    quantization?: string | null;
   };
-  supported_parameters?: string[];
-}
-
-interface OpenRouterEndpoints {
-  data?: {
-    id: string;
-    name?: string;
-    created?: number;
-    description?: string;
-    architecture?: {
-      modality?: string;
-      input_modalities?: string[];
-      output_modalities?: string[];
-      tokenizer?: string;
-    };
-    endpoints?: OpenRouterEndpoint[];
+  capabilities?: {
+    toolCalling?: boolean | null;
+    reasoning?: boolean | null;
+    visionInput?: boolean | null;
+    structuredOutput?: boolean | null;
+    streaming?: boolean | null;
+  };
+  availability?: { public_endpoint?: boolean };
+  isDeprecated?: boolean;
+  prices?: {
+    inputPer1M?: number | null;
+    cachedInputPer1M?: number | null;
+    outputPer1M?: number | null;
   };
 }
 
-const sources = readSources("nebius");
-const PROVIDER_NAME = "Nebius";
-
-function modelTypeFromArchitecture(
-  arch: NonNullable<OpenRouterEndpoints["data"]>["architecture"],
-): ModelEntry["model_type"] | undefined {
-  const [inputs, outputs] = (arch?.modality ?? "").toLowerCase().split("->");
-  const output = arch?.output_modalities ?? (outputs ? outputs.split("+") : []);
-  const input = arch?.input_modalities ?? (inputs ? inputs.split("+") : []);
-  if (output.includes("embeddings") || output.includes("embedding"))
-    return "embed";
-  if (output.includes("video")) return "video";
-  if (output.includes("image")) return "image";
-  if (output.includes("audio")) return "tts";
-  if (output.includes("text") && input.includes("audio") && input.length === 1)
-    return "transcription";
-  if (output.includes("text") && input.includes("text")) return "chat";
-  return undefined;
-}
-
-function modalitiesFromArchitecture(
-  arch: NonNullable<OpenRouterEndpoints["data"]>["architecture"],
-) {
-  const input = arch?.input_modalities;
-  const output = arch?.output_modalities;
-  if (!input?.length || !output?.length) return undefined;
-  const result = filterModalities(input, output);
-  return result.input.length && result.output.length ? result : undefined;
-}
-
-function compareEndpoints(a: OpenRouterEndpoint, b: OpenRouterEndpoint) {
-  const price = (e: OpenRouterEndpoint) =>
-    Number(e.pricing?.prompt ?? Number.POSITIVE_INFINITY);
-  return (
-    price(a) - price(b) ||
-    (a.quantization ?? "").localeCompare(b.quantization ?? "") ||
-    (a.context_length ?? 0) - (b.context_length ?? 0)
-  );
-}
-
-class EndpointFetchError extends Error {}
-
-async function fetchEndpoints(id: string) {
-  const url = (sources.endpoints as string).replace("{id}", id);
-  try {
-    return (await fetchJson<OpenRouterEndpoints>(url)).data;
-  } catch (err) {
-    console.error(`nebius: endpoint fetch failed for ${id}: ${err}`);
-    throw new EndpointFetchError(id);
+/** The catalog embedded in the page, limited to models with a public endpoint. */
+export function parseCatalog(html: string): NebiusModel[] {
+  const json = html.match(
+    /<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/,
+  )?.[1];
+  if (!json) throw new Error("nebius: the page has no embedded data");
+  const models = JSON.parse(json)?.props?.pageProps?.tokenFactoryCatalog
+    ?.models as NebiusModel[] | undefined;
+  if (!Array.isArray(models)) {
+    throw new Error("nebius: the embedded data has no model catalog");
   }
+  return models.filter((m) => m.availability?.public_endpoint);
+}
+
+export function toEntry(model: NebiusModel): ModelEntry {
+  const { capabilities: caps, specs, prices } = model;
+  const embedding = model.outputModalities?.includes("embedding");
+  const entry = enrichEntry(
+    {
+      id: model.id,
+      name: model.name,
+      created_by: createdByFromModelId(model.id, "nebius"),
+      status: model.isDeprecated ? "deprecated" : "active",
+      model_type: embedding ? "embed" : "chat",
+      context_window: specs?.contextWindowTokens ?? undefined,
+      parameters: specs?.parameterCountBillions ?? undefined,
+      page_url: model.catalogUrl,
+      modalities: filterModalities(
+        model.inputModalities ?? ["text"],
+        embedding ? ["text"] : (model.outputModalities ?? ["text"]),
+      ) as ModelEntry["modalities"],
+      // Stated for every model, so an absent capability is a real "no" and the
+      // description must not be mined for one.
+      capabilities: embedding
+        ? undefined
+        : {
+            streaming: caps?.streaming ?? true,
+            tool_call: caps?.toolCalling ?? false,
+            reasoning: caps?.reasoning ?? false,
+            vision: caps?.visionInput ?? false,
+            structured_output: caps?.structuredOutput ?? false,
+          },
+      pricing: buildPricing({
+        input: prices?.inputPer1M,
+        output: prices?.outputPer1M,
+        cached_input: prices?.cachedInputPer1M,
+      }),
+    },
+    { description: embedding ? undefined : model.description },
+  );
+  if (embedding) entry.description = model.description;
+  if (specs?.quantization) {
+    entry.quantization = specs.quantization.toLowerCase();
+  }
+  return entry;
 }
 
 async function main() {
-  console.log("Fetching OpenRouter model list...");
-  const list = await fetchJson<{ data: OpenRouterModel[] }>(
-    sources.models as string,
-  );
-  const ids = list.data.map((m) => m.id);
-  console.log(`Checking ${ids.length} models for a Nebius endpoint...`);
-  if (ids.length === 0) {
-    throw new Error("nebius: OpenRouter returned 0 models");
-  }
-
-  const failed: string[] = [];
-  const results = await pMap(
-    ids,
-    (id) =>
-      fetchEndpoints(id).catch((err) => {
-        if (!(err instanceof EndpointFetchError)) throw err;
-        failed.push(id);
-        return undefined;
-      }),
-    6,
-  );
-  if (failed.length > 0) {
-    throw new Error(
-      `nebius: ${failed.length} endpoint fetches failed (${failed.join(", ")}); refusing a partial catalog`,
-    );
-  }
+  console.log("Fetching Nebius Token Factory models...");
+  const sources = readSources("nebius");
+  const models = parseCatalog(await fetchText(sources.models as string));
+  console.log(`Parsed ${models.length} models`);
+  assertParsed(models.length, "nebius");
 
   let written = 0;
-  let found = 0;
-  for (const model of results) {
-    const endpoint = model?.endpoints
-      ?.filter((e) => e.provider_name === PROVIDER_NAME)
-      .sort(compareEndpoints)[0];
-    if (!model || !endpoint) continue;
-    found++;
-
-    const entry = enrichEntry(
-      {
-        id: model.id,
-        name: model.name ?? displayNameFromId(model.id),
-        created_by: createdByFromModelId(model.id, "nebius"),
-        release_date: dateOnly(model.created),
-        context_window: endpoint.context_length,
-        max_output_tokens: endpoint.max_completion_tokens ?? undefined,
-        status: "active",
-        model_type: modelTypeFromArchitecture(model.architecture),
-        modalities: modalitiesFromArchitecture(model.architecture),
-        pricing: tokenPricing(
-          endpoint.pricing?.prompt,
-          endpoint.pricing?.completion,
-          endpoint.pricing?.input_cache_read,
-        ),
-        capabilities: capabilitiesFromParameters(endpoint.supported_parameters),
-      },
-      {
-        description: model.description,
-        modelTypeHint: model.architecture?.modality,
-      },
-    );
-    if (endpoint.quantization && endpoint.quantization !== "unknown") {
-      entry.quantization = endpoint.quantization;
-    }
-    if (model.architecture?.tokenizer) {
-      entry.tokenizer = model.architecture.tokenizer;
-    }
-    written += upsertModel("nebius", entry) ? 1 : 0;
+  for (const model of models) {
+    written += upsertModel("nebius", toEntry(model)) ? 1 : 0;
   }
 
-  console.log(`Found ${found} Nebius models, wrote ${written}`);
-  if (found === 0) {
-    throw new Error(
-      "nebius: no OpenRouter model lists a Nebius endpoint (response shape changed?)",
-    );
-  }
+  console.log(`Wrote ${written} models`);
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

@@ -1,0 +1,41 @@
+{
+  "id": "moonshotai/Kimi-K3",
+  "name": "Kimi K3",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "Kimi-K3",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 3,
+    "output": 15,
+    "cached_input": 0.3
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "894c7fc5",
+    "family": "851ed684",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "page_url": "faf42c41",
+    "capabilities": "96c3a656",
+    "modalities": "6399757e",
+    "pricing": "0deaf3da",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

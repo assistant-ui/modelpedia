@@ -1,0 +1,25 @@
+{
+  "id": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+  "name": "NVIDIA Nemotron 3.5 ASR Streaming 0.6B",
+  "created_by": "nvidia",
+  "source": "official",
+  "status": "active",
+  "model_type": "transcription",
+  "parameters": 0.6,
+  "page_url": "https://www.together.ai/models",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "pricing_notes": ["$0.0045 per audio min (realtime only)"],
+  "_generated": {
+    "name": "420f4bf4",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "parameters": "e95e1ca2",
+    "page_url": "faf42c41",
+    "modalities": "b8e84832",
+    "pricing_notes": "611bf040"
+  },
+  "last_updated": "2026-12-26"
+}

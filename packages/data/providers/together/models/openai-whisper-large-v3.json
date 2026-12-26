@@ -1,0 +1,27 @@
+{
+  "id": "openai/whisper-large-v3",
+  "name": "Whisper large-v3",
+  "created_by": "openai",
+  "source": "official",
+  "family": "whisper",
+  "status": "active",
+  "model_type": "transcription",
+  "page_url": "https://www.together.ai/models",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "pricing_notes": [
+    "$0.0015 per audio min (standard), $0.0035 per audio min (realtime)"
+  ],
+  "_generated": {
+    "name": "1302e527",
+    "family": "7fbc43e3",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "page_url": "faf42c41",
+    "modalities": "b8e84832",
+    "pricing_notes": "d7bf1b61"
+  },
+  "last_updated": "2026-12-26"
+}

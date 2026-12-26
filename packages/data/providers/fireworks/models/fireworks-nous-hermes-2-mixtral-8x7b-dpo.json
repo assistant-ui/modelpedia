@@ -8,16 +8,10 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "528309f9",
     "context_window": "e1ea274b",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "page_url": "9fc8686e"
   },
   "page_url": "https://fireworks.ai/models/fireworks/nous-hermes-2-mixtral-8x7b-dpo"

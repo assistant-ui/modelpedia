@@ -4,7 +4,7 @@
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#deepseek-v4-pro-0813",
   "capabilities": {
@@ -20,12 +20,12 @@
   "_generated": {
     "name": "5d47bedd",
     "family": "4b81b92d",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "page_url": "96cfc03d",
     "capabilities": "a281e83a",
     "modalities": "68e53d93",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-08-16"
+  "last_updated": "2026-12-26"
 }

@@ -4,7 +4,7 @@
   "created_by": "nousresearch",
   "source": "official",
   "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-08-26",
   "context_window": 131072,
   "max_output_tokens": 117964,
@@ -32,7 +32,7 @@
   "_generated": {
     "name": "f916d3f8",
     "description": "f0e2fcf3",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "5b0c513c",
     "context_window": "f7de594e",
     "max_output_tokens": "242f56a4",
@@ -46,5 +46,5 @@
     "quantization": "640679f9",
     "tokenizer": "51d8121b"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26"
 }

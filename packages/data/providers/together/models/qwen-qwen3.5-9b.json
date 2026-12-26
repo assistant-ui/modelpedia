@@ -1,0 +1,42 @@
+{
+  "id": "Qwen/Qwen3.5-9B",
+  "name": "Qwen3.5 9B",
+  "created_by": "qwen",
+  "source": "official",
+  "status": "active",
+  "context_window": 262144,
+  "model_type": "chat",
+  "parameters": 9,
+  "page_url": "https://www.together.ai/models",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.17,
+    "output": 0.25
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "4ae4a47a",
+    "status": "379ac110",
+    "context_window": "4a1d32eb",
+    "model_type": "d669f408",
+    "parameters": "45c48cce",
+    "page_url": "faf42c41",
+    "capabilities": "96c3a656",
+    "modalities": "6399757e",
+    "pricing": "0c2bbabf",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

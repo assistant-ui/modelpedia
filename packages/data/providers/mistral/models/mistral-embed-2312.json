@@ -3,7 +3,7 @@
   "name": "mistral-embed-2312",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-26",
   "status": "active",
   "context_window": 8000,
   "alias": "mistral-embed",
@@ -11,7 +11,8 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "batch": true
   },
   "modalities": {
     "input": ["text"],
@@ -22,22 +23,28 @@
     "name": "69bb5773",
     "status": "379ac110",
     "context_window": "67ff32d4",
-    "capabilities": "62b3fd83",
+    "capabilities": "ff84007c",
     "modalities": "68e53d93",
     "model_type": "764cb3de",
     "family": "230fa4c3",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "3eb12d22",
     "open_weight": "b326b506",
     "tools": "f0c1dc7e",
-    "description": "7a5d0b2e",
-    "tagline": "7a5d0b2e"
+    "description": "5d5865cd",
+    "tagline": "7a5d0b2e",
+    "release_date": "bef8d10f",
+    "pricing": "7f90fb03"
   },
   "family": "mistral-embed",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/mistral-embed-23-12",
   "open_weight": true,
   "tools": ["function_calling"],
-  "description": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
-  "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search."
+  "description": "State-of-the-art semantic model for extracting representation of text extracts.",
+  "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
+  "release_date": "2023-12-11",
+  "pricing": {
+    "input": 0.1
+  }
 }

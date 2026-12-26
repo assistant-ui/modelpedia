@@ -1,0 +1,52 @@
+{
+  "id": "zai-org/GLM-5.4",
+  "name": "GLM-5.4",
+  "created_by": "zai",
+  "source": "official",
+  "family": "GLM-5.4",
+  "description": "GLM-5.4 is Z.ai's reasoning model for multi-step software engineering.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "parameters": 754,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/zai-org/GLM-5.4",
+  "tagline": "GLM-5.4 is Z.ai's reasoning model for multi-step software engineering.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.26
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "b419a2ca",
+    "family": "b419a2ca",
+    "description": "69f486b1",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "parameters": "872488f8",
+    "page_url": "c675631c",
+    "tagline": "69f486b1",
+    "capabilities": "917a955d",
+    "modalities": "6399757e",
+    "pricing": "fbb9d87e",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

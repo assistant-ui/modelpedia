@@ -1,6 +1,7 @@
 import { execSync } from "node:child_process";
 import * as fs from "node:fs";
 import * as path from "node:path";
+import { readProviderRenames } from "./renames";
 
 /**
  * Detect model/provider changes by comparing current files with a git ref.
@@ -41,7 +42,11 @@ function getChangedFiles(ref: string): {
   modified: string[];
   deleted: string[];
 } {
-  const output = git(`diff --name-status ${ref} -- ${PROVIDERS_REL}`);
+  // Without rename detection a moved file is a delete plus an add; with it git
+  // reports a third status that would drop the file from the log altogether.
+  const output = git(
+    `diff --no-renames --name-status ${ref} -- ${PROVIDERS_REL}`,
+  );
 
   const added: string[] = [];
   const modified: string[] = [];
@@ -63,7 +68,7 @@ function getChangedFiles(ref: string): {
   // Also detect untracked new model files
   try {
     const untracked = git(
-      `ls-files --others --exclude-standard -- ${PROVIDERS_REL}`,
+      `ls-files --others --exclude-standard --full-name -- ${PROVIDERS_REL}`,
     );
     if (untracked) {
       for (const filePath of untracked.split("\n")) {
@@ -194,10 +199,28 @@ function main() {
     `Changed files: ${added.length} added, ${modified.length} modified, ${deleted.length} deleted`,
   );
 
+  // Moving a provider to its new id is not a delisting and relisting of every
+  // model it has: pair each moved file up and record only what changed in it.
+  const moved = new Map<string, string>();
+  for (const [former, current] of readProviderRenames(
+    path.join(ROOT, "providers"),
+  )) {
+    for (const file of deleted) {
+      if (parseFilePath(file)?.provider !== former) continue;
+      const target = file.replace(
+        `providers/${former}/`,
+        `providers/${current}/`,
+      );
+      if (added.includes(target)) moved.set(target, file);
+    }
+  }
+  const movedFrom = new Set(moved.values());
+
   const ts = new Date().toISOString();
   const entries: ChangeEntry[] = [];
 
   for (const file of added) {
+    if (moved.has(file)) continue;
     const info = parseFilePath(file);
     if (!info) continue;
     const newData = readCurrentFile(file);
@@ -206,10 +229,10 @@ function main() {
     entries.push({ ts, provider: info.provider, model, action: "create" });
   }
 
-  for (const file of modified) {
+  for (const file of [...modified, ...moved.keys()]) {
     const info = parseFilePath(file);
     if (!info) continue;
-    const oldData = readFileAtRef(ref, file);
+    const oldData = readFileAtRef(ref, moved.get(file) ?? file);
     const newData = readCurrentFile(file);
     if (!oldData || !newData) continue;
     const model = (newData.id as string) ?? info.model;
@@ -226,6 +249,7 @@ function main() {
   }
 
   for (const file of deleted) {
+    if (movedFrom.has(file)) continue;
     const info = parseFilePath(file);
     if (!info) continue;
     const oldData = readFileAtRef(ref, file);

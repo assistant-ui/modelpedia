@@ -4,7 +4,7 @@
   "created_by": "tencent",
   "source": "official",
   "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-09-17",
   "context_window": 1000000,
   "max_output_tokens": 64000,
@@ -30,7 +30,7 @@
   "_generated": {
     "name": "5040da1e",
     "description": "962f2fbd",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "4ef67ac3",
     "context_window": "8155bc54",
     "max_output_tokens": "762e98db",
@@ -42,5 +42,5 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-09-19"
+  "last_updated": "2026-12-26"
 }

@@ -1,0 +1,48 @@
+{
+  "id": "zai-glm-5-4",
+  "name": "zai-glm-5-4",
+  "created_by": "zai",
+  "source": "official",
+  "description": "GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.",
+  "status": "active",
+  "release_date": "2026-12-02",
+  "context_window": 1000000,
+  "max_output_tokens": 128000,
+  "page_url": "https://docs.mistral.ai/models/zai-glm-5-4",
+  "tagline": "GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.18
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "bb388fbd",
+    "description": "68d2478d",
+    "status": "379ac110",
+    "release_date": "2cfcc5f2",
+    "context_window": "8155bc54",
+    "max_output_tokens": "34434798",
+    "page_url": "617f30f3",
+    "tagline": "e06038cd",
+    "capabilities": "e1a15e93",
+    "modalities": "68e53d93",
+    "pricing": "6812703e",
+    "tools": "f0c1dc7e",
+    "model_type": "d669f408"
+  },
+  "last_updated": "2026-12-26",
+  "model_type": "chat"
+}

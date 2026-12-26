@@ -83,6 +83,12 @@ export function ProviderDetailHeader({
         />
       </div>
 
+      {provider.formerly && provider.formerly.length > 0 && (
+        <p className="text-muted-foreground text-sm">
+          Formerly {provider.formerly.map((f) => f.name).join(", ")}
+        </p>
+      )}
+
       {provider.description && (
         <p className="text-muted-foreground text-sm leading-relaxed text-pretty">
           {provider.description}

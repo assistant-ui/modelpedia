@@ -130,7 +130,7 @@ model.pricing?.tiers  // PricingTier[] — text tokens, audio tokens, image gene
 
 ## Providers
 
-Alibaba Cloud, Amazon Bedrock, Anthropic, Azure, Baseten, Cerebras, Cloudflare (Workers AI, AI Gateway), Cohere, Cursor, DeepSeek, Fireworks, Google, Groq, Hugging Face, Meta, Minimax, Mistral, Moonshot, NVIDIA, Ollama, OpenAI, OpenCode, OpenRouter, Perplexity, Qwen, Together AI, Vercel, Vertex AI, xAI, and Z.AI.
+Alibaba Cloud, Amazon Bedrock, Anthropic, Azure, Baseten, Cerebras, Cloudflare (Workers AI, AI Gateway), Cohere, DeepSeek, Fireworks, Google, Grok Build (formerly Cursor), Groq, Hugging Face, Meta, Minimax, Mistral, Moonshot, NVIDIA, Ollama, OpenAI, OpenCode, OpenRouter, Perplexity, Qwen, Together AI, Vercel, Vertex AI, xAI, and Z.AI.
 
 ## Data Updates
 

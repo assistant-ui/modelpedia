@@ -3,7 +3,7 @@
   "name": "gemini-embedding-2-preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "context_window": 8192,
   "model_type": "embed",
@@ -28,12 +28,14 @@
     "page_url": "8bd93057",
     "open_weight": "68934a3e",
     "deprecation_date": "1db6ee00",
-    "successor": "916b7eae"
+    "successor": "916b7eae",
+    "release_date": "49946764"
   },
   "family": "gemini-embedding",
   "license": "proprietary",
   "page_url": "https://ai.google.dev/gemini-api/docs/models/gemini-embedding-2-preview",
   "open_weight": false,
   "deprecation_date": "2026-11-06",
-  "successor": "gemini-embedding-2"
+  "successor": "gemini-embedding-2",
+  "release_date": "2026-03-10"
 }

@@ -3,7 +3,7 @@
   "name": "Step 3.5 Flash 2603",
   "created_by": "stepfun",
   "source": "official",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-26",
   "family": "step-3.5",
   "description": "Step 3.5 Flash dated snapshot (2603) tuned for high-frequency agents, coding, and tool use.",
   "status": "active",
@@ -27,8 +27,8 @@
   "endpoints": ["chat_completions"],
   "pricing": {
     "input": 0.097,
-    "cached_input": 0.097,
-    "output": 0.019
+    "cached_input": 0.019,
+    "output": 0.292
   },
   "tagline": "Step 3.5 Flash dated snapshot (2603) tuned for high-frequency agents, coding, and tool use.",
   "tools": ["function_calling"],
@@ -45,7 +45,7 @@
     "capabilities": "284e0403",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080",
-    "pricing": "2b9af92f",
+    "pricing": "ba934072",
     "tagline": "133cf2bf",
     "tools": "f0c1dc7e"
   }

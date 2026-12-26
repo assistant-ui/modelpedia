@@ -1,0 +1,39 @@
+{
+  "id": "grok-4.5-fast",
+  "name": "Grok 4.5 (Fast)",
+  "created_by": "xai",
+  "source": "official",
+  "family": "grok-4.5",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "reasoning": true,
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 4,
+    "output": 18,
+    "cached_input": 1
+  },
+  "pricing_notes": ["Jointly trained by Cursor and SpaceXAI"],
+  "_generated": {
+    "name": "b26a96f5",
+    "family": "ce414514",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "54eccddc",
+    "modalities": "68e53d93",
+    "pricing": "f3f9ca76",
+    "pricing_notes": "b9f739ff",
+    "status": "379ac110",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26",
+  "status": "active",
+  "tools": ["function_calling"]
+}

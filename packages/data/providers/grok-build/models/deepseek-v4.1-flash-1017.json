@@ -1,0 +1,36 @@
+{
+  "id": "deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "status": "deprecated",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "251e759a",
+    "family": "4b81b92d",
+    "status": "2e2f74dc",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "48995a4e",
+    "modalities": "68e53d93",
+    "pricing": "a9b69dbc",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

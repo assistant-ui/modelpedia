@@ -1,0 +1,46 @@
+{
+  "id": "ricursive-ai/Ripple-65B-Preview",
+  "name": "Ripple 65B Preview",
+  "created_by": "ricursive-ai",
+  "source": "official",
+  "description": "Ricursive Intelligence's 65B dense open-weight model, pretrained from scratch on 12T tokens, with a 1M-token context window and post-training focused on agentic coding. Apache 2.0.",
+  "status": "active",
+  "context_window": 131072,
+  "model_type": "chat",
+  "parameters": 65,
+  "page_url": "https://www.together.ai/models/ripple-65b-preview",
+  "tagline": "Ricursive Intelligence's 65B dense open-weight model, pretrained from scratch on 12T tokens, with a 1M-token context window and post-training focused on agentic coding.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.2,
+    "output": 0.6,
+    "cached_input": 0.02
+  },
+  "tools": ["function_calling"],
+  "quantization": "nvfp4",
+  "_generated": {
+    "name": "9f1d85c3",
+    "description": "7076587c",
+    "status": "379ac110",
+    "context_window": "f7de594e",
+    "model_type": "d669f408",
+    "parameters": "fc490ca4",
+    "page_url": "da18470e",
+    "tagline": "5fedc1bd",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "9fe9e5ff",
+    "tools": "f0c1dc7e",
+    "quantization": "3201ce2d"
+  },
+  "last_updated": "2026-12-26"
+}

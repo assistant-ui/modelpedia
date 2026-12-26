@@ -5,7 +5,7 @@
   "source": "official",
   "family": "gemma-3",
   "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-03-12",
   "context_window": 110000,
   "max_output_tokens": 99000,
@@ -35,7 +35,7 @@
     "name": "1c2717e0",
     "family": "d9e10ad8",
     "description": "74f4d36c",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "826a3ce0",
     "context_window": "2e07b8c9",
     "max_output_tokens": "5256ce97",
@@ -49,5 +49,5 @@
     "quantization": "640679f9",
     "tokenizer": "91a40c37"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26"
 }

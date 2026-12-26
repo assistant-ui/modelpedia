@@ -1,15 +1,23 @@
 import {
   assertParsed,
   buildPricing,
+  columnIndex,
   envOrNull,
   filterModalities,
   inferFamily,
   type ModelEntry,
+  readModelJson,
   readSources,
   runGenerate,
+  sanitizeModelId,
   upsertWithSnapshot,
 } from "./shared.ts";
-import { fetchMarkdown, fetchWithRetry } from "./parse.ts";
+import {
+  fetchMarkdown,
+  fetchWithRetry,
+  parseAllHtmlTables,
+  stripHtml,
+} from "./parse.ts";
 
 /**
  * Fetch Google Gemini models from:
@@ -24,31 +32,17 @@ const MODELS_PAGE = sources.models as string;
 const PRICING_PAGE = sources.pricing as string;
 const DEPRECATIONS_PAGE = sources.deprecations as string;
 
-// ── Markdoc helpers ──
+// ── Markdown helpers ──
 
-function cleanMarkdoc(text: string): string {
-  return text
-    .replace(/\{%[\s\S]*?%\}/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+/** Drop link targets, keeping the link text. */
+function unlink(text: string): string {
+  return text.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1");
 }
 
-/** Rows of a Markdoc `{% table %}` body: rows split on `---`, cells on `* ` bullets. */
-function parseMarkdocTable(body: string): string[][] {
-  return body
-    .split(/^[ \t]*---[ \t]*$/m)
-    .map((row) =>
-      row
-        .split(/^[ \t]*\*[ \t]+/m)
-        .slice(1)
-        .map(cleanMarkdoc),
-    )
-    .filter((cells) => cells.length > 0);
-}
-
-function markdocTables(md: string): string[][][] {
-  return [...md.matchAll(/\{% table[^%]*%\}([\s\S]*?)\{% \/table %\}/g)].map(
-    (m) => parseMarkdocTable(m[1]),
+/** The docs' markdown embeds HTML tables whose cells hold markdown. */
+function tablesOf(md: string): string[][][] {
+  return parseAllHtmlTables(md).map((rows) =>
+    rows.filter((cells) => cells.length > 0),
   );
 }
 
@@ -82,22 +76,24 @@ interface ModelSpec {
   outputModalities: string[];
 }
 
-function isSupported(md: string, feature: string): boolean {
-  const m = md.match(
-    new RegExp(
-      `\\[\\*\\*${feature}\\*\\*\\]\\([^)]*\\)\\s*\\{% badge ([^%]*?)/%\\}`,
-      "i",
-    ),
-  );
-  return !!m && /type="supported"/.test(m[1]);
+/**
+ * Each capability is a bold link followed by its state in plain text:
+ * "supported", "Supported (low, medium, high)", "not-supported".
+ */
+function isSupported(flat: string, feature: string): boolean {
+  const state = flat.match(
+    new RegExp(`\\*\\*${feature}\\*\\*\\s*([^*]*)`, "i"),
+  )?.[1];
+  return !!state?.trim() && !/^\s*not[- ]/i.test(state);
 }
 
 function parseModalities(
-  flat: string,
+  tables: string[][][],
 ): { input: string[]; output: string[] } | null {
-  const m = flat.match(
-    /\*\*Inputs?\*\*\s*(.+?)\s*\*\*Outputs?\*\*\s*(.+?)\s*---/,
-  );
+  const cell = tables
+    .flat()
+    .find((row) => /^supported data types/i.test(row[0]))?.[1];
+  const m = cell?.match(/\*\*Inputs?\*\*\s*(.+?)\s*\*\*Outputs?\*\*\s*(.+)$/i);
   if (!m) return null;
   const pick = (text: string) =>
     ["text", "image", "video", "audio"].filter((k) =>
@@ -111,11 +107,11 @@ async function fetchModelSpec(slug: string): Promise<ModelSpec | null> {
     console.warn(`  skip ${slug}: ${err instanceof Error ? err.message : err}`);
     return null;
   });
-  if (!md) return null;
-  const flat = md
-    .replace(/\{%[\s\S]*?%\}/g, " ")
-    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
-    .replace(/\s+/g, " ");
+  return md ? parseModelPage(slug, md) : null;
+}
+
+export function parseModelPage(slug: string, md: string): ModelSpec {
+  const flat = unlink(stripHtml(md));
 
   // Model ID - the slug itself is the ID
   const id = slug;
@@ -123,16 +119,16 @@ async function fetchModelSpec(slug: string): Promise<ModelSpec | null> {
 
   // Description: intro paragraphs between the page title and the first section,
   // minus deprecation notices and the AI Studio button label.
-  const intro = (md.split(/^# .+$/m)[1] ?? "").split(/^## /m)[0];
+  const intro = (md.split(/^# .+$/m)[1] ?? "").split(/^#{2,} /m)[0];
   const paragraphs = intro
+    .replace(/^[ \t]*>.*$/gm, "")
     .split(/\n\s*\n/)
     .map((p) =>
-      cleanMarkdoc(p.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")).replace(
-        /Try in (?:Google )?AI Studio/g,
-        "",
-      ),
+      stripHtml(unlink(p)).replace(/Try (?:it )?in (?:Google )?AI Studio/g, ""),
     )
     .map((p) => p.trim())
+    // Feature lists belong to the page, not to a one-paragraph description.
+    .filter((p) => !/^[*-] /.test(p))
     .filter((p) => p.length >= 20 && !/\bdeprecated\b/i.test(p));
   const description = paragraphs.length > 0 ? paragraphs.join(" ") : undefined;
 
@@ -157,13 +153,13 @@ async function fetchModelSpec(slug: string): Promise<ModelSpec | null> {
 
   // Capabilities
   const caps: Record<string, boolean> = { streaming: true };
-  if (isSupported(md, "Function calling")) caps.tool_call = true;
-  if (isSupported(md, "Structured outputs")) caps.structured_output = true;
-  if (isSupported(md, "Thinking")) caps.reasoning = true;
-  if (isSupported(md, "Batch API")) caps.batch = true;
+  if (isSupported(flat, "Function calling")) caps.tool_call = true;
+  if (isSupported(flat, "Structured outputs")) caps.structured_output = true;
+  if (isSupported(flat, "Thinking")) caps.reasoning = true;
+  if (isSupported(flat, "Batch API")) caps.batch = true;
 
   // Modalities come from the "Supported data types" row
-  const parsedMods = parseModalities(flat);
+  const parsedMods = parseModalities(tablesOf(unlink(md)));
   const mods = parsedMods
     ? filterModalities(parsedMods.input, parsedMods.output)
     : null;
@@ -237,51 +233,68 @@ interface PricingInfo {
   }[];
 }
 
-function extractFirstPrice(text: string, pattern: RegExp): number | undefined {
-  const m = text.match(pattern);
-  return m ? Number(m[1]) : undefined;
-}
-
 const PRICE_LABELS = {
-  input: /^input price/i,
+  input: /^(?:text )?input price/i,
   output: /^output price/i,
   cached: /^(?:context )?cach(?:e|ing) price/i,
 };
 
-function priceFromRows(rows: string[][], label: RegExp): number | undefined {
-  const row = rows.find((r) => label.test(r[0]));
-  const cell = row && row.length > 1 ? row[row.length - 1] : undefined;
-  return cell ? extractFirstPrice(cell, /\$(\d+\.?\d*)/) : undefined;
+/**
+ * The token price a cell states for `now`. Cells can announce a change ("$0.75
+ * through December 31, 2026. $1.50 starting January 1, 2027.") and stay up past
+ * it, so an expired leading price gives way to the one that replaced it. A price
+ * per image is not a token price.
+ */
+export function priceAt(cell: string, now = new Date()): number | undefined {
+  const lead = cell.match(/\$(\d+(?:\.\d+)?)([^$]*)/);
+  if (!lead || /^\s*per\b/i.test(lead[2])) return undefined;
+  const until = lead[2].match(/\bthrough ([A-Z][a-z]+ \d{1,2}, \d{4})/)?.[1];
+  if (until && now.getTime() >= Date.parse(`${until} UTC`) + 86_400_000) {
+    const next = cell
+      .slice(lead.index! + lead[0].length)
+      .match(/^\$(\d+(?:\.\d+)?)[^$]*?\bstarting\b/);
+    if (next) return Number(next[1]);
+  }
+  return Number(lead[1]);
 }
 
-async function fetchPricing(): Promise<Map<string, PricingInfo>> {
-  const md = await fetchMarkdown(PRICING_PAGE);
+function priceFromRows(
+  rows: string[][],
+  label: RegExp,
+  now: Date,
+): number | undefined {
+  const row = rows.find((r) => label.test(r[0]));
+  const cell = row && row.length > 1 ? row[row.length - 1] : undefined;
+  return cell ? priceAt(cell, now) : undefined;
+}
+
+const SERVICE_TIER = /^(Standard|Batch|Flex|Priority)[ \t]*$/m;
+
+export function parsePricing(
+  md: string,
+  now = new Date(),
+): Map<string, PricingInfo> {
   const map = new Map<string, PricingInfo>();
   const linked: [string, PricingInfo][] = [];
 
-  // Each model is an `## Name {% id="slug" %}` section with Standard/Batch tabs
+  // Each model is an `## Name {#slug}` section, split by service tier
   const sections = md.split(/^(?=## )/m);
   for (const section of sections) {
-    const headingId = section.match(/^## .*\{% id="([^"]+)" %\}/)?.[1];
+    const headingId = section.match(/^## .*\{#([^}]+)\}/)?.[1];
     if (!headingId) continue;
 
-    const tabs = [
-      ...section.matchAll(
-        /\{% tab title="([^"]*)" %\}([\s\S]*?)\{% \/tab %\}/g,
-      ),
-    ].map((m) => ({ title: m[1], body: m[2] }));
-    const blocks =
-      tabs.length > 0 ? tabs : [{ title: "Standard", body: section }];
-    const rowsOf = (title: RegExp) => {
-      const block = blocks.find((b) => title.test(b.title));
-      return block ? (markdocTables(block.body)[0] ?? []) : undefined;
+    // [preamble, tier, body, tier, body, ...], or the whole section untiered
+    const parts = section.split(SERVICE_TIER);
+    const rowsOf = (tier: string) => {
+      const i = parts.indexOf(tier, 1);
+      return i === -1 ? undefined : (tablesOf(parts[i + 1])[0] ?? []);
     };
 
-    const stdRows = rowsOf(/^standard/i) ?? markdocTables(blocks[0].body)[0];
+    const stdRows = rowsOf("Standard") ?? tablesOf(section)[0];
     if (!stdRows) continue;
-    const stdIn = priceFromRows(stdRows, PRICE_LABELS.input);
-    const stdOut = priceFromRows(stdRows, PRICE_LABELS.output);
-    const stdCached = priceFromRows(stdRows, PRICE_LABELS.cached);
+    const stdIn = priceFromRows(stdRows, PRICE_LABELS.input, now);
+    const stdOut = priceFromRows(stdRows, PRICE_LABELS.output, now);
+    const stdCached = priceFromRows(stdRows, PRICE_LABELS.cached, now);
 
     if (stdIn == null && stdOut == null) continue;
 
@@ -296,10 +309,10 @@ async function fetchPricing(): Promise<Map<string, PricingInfo>> {
       values: [stdIn ?? null, stdCached ?? null, stdOut ?? null],
     });
 
-    const batchRows = rowsOf(/^batch/i);
+    const batchRows = rowsOf("Batch");
     if (batchRows) {
-      const batchIn = priceFromRows(batchRows, PRICE_LABELS.input);
-      const batchOut = priceFromRows(batchRows, PRICE_LABELS.output);
+      const batchIn = priceFromRows(batchRows, PRICE_LABELS.input, now);
+      const batchOut = priceFromRows(batchRows, PRICE_LABELS.output, now);
       if (batchIn != null) info.batch_input = batchIn;
       if (batchOut != null) info.batch_output = batchOut;
 
@@ -323,7 +336,7 @@ async function fetchPricing(): Promise<Map<string, PricingInfo>> {
     // Key by the heading id, then by model codes linked in the section header
     // (several models can share one section, and a heading id always wins)
     map.set(headingId, info);
-    const head = section.split(/\{% (?:tabs|table)\b/)[0];
+    const head = parts[0].split("<table")[0];
     for (const m of head.matchAll(/\/docs\/models\/([a-z][a-z0-9._-]*)/g))
       linked.push([m[1], info]);
   }
@@ -339,54 +352,51 @@ interface DeprecationInfo {
   replacement?: string | string[];
 }
 
-async function fetchDeprecations(): Promise<Map<string, DeprecationInfo>> {
-  const md = await fetchMarkdown(DEPRECATIONS_PAGE);
-  const depMap = new Map<string, DeprecationInfo>();
+/** Lifecycle dates by model id: every listed model, retiring or not. */
+export function parseLifecycle(
+  md: string,
+): Map<string, DeprecationInfo & { release?: string }> {
+  const map = new Map<string, DeprecationInfo & { release?: string }>();
+  const dateIn = (cell: string | undefined) =>
+    cell?.match(/[A-Za-z]+ \d{1,2}, \d{4}/)?.[0];
 
-  // Tables: Model | Release | Shutdown | Replacement
-  for (const rows of markdocTables(md)) {
-    for (const texts of rows) {
-      if (texts.length < 3) continue;
-      const modelId = texts[0].replace(/`/g, "");
+  for (const [header, ...rows] of tablesOf(md)) {
+    if (!header) continue;
+    const release = columnIndex(header, /^release date/i);
+    const shutdown = columnIndex(header, /shutdown date/i);
+    const successor = columnIndex(header, /replacement/i);
+    if (shutdown === -1) continue;
+
+    for (const cells of rows) {
+      const modelId = cells[0]?.replace(/`/g, "").trim();
       if (
-        !modelId.startsWith("gemini") &&
-        !modelId.startsWith("imagen") &&
-        !modelId.startsWith("veo") &&
-        !modelId.startsWith("text-embedding") &&
-        !modelId.startsWith("embedding")
+        !modelId ||
+        !/^(?:gemini|gemma|genie|imagen|lyria|veo|text-embedding|embedding)[\w.-]*$/.test(
+          modelId,
+        )
       )
         continue;
 
-      // Use the shutdown column (index 2) directly — don't guess from all dates.
-      // If the shutdown cell is empty or not a date, the model is not deprecated.
-      const shutdown = texts[2].match(/[A-Za-z]+ \d+, \d{4}/)?.[0];
-      const rawReplacement = (texts[3] ?? "").replace(/\([^)]*\)/g, "");
-      const coded = [...rawReplacement.matchAll(/`([^`]+)`/g)].map((m) => m[1]);
+      const raw = unlink(cells[successor] ?? "").replace(/\([^)]*\)/g, "");
+      const coded = [...raw.matchAll(/`([^`]+)`/g)].map((m) => m[1]);
       const replacements = (
         coded.length > 0
           ? coded
-          : rawReplacement
+          : raw
               .split(/\s+or\s+|,/)
               .map((r) => r.trim())
               .filter((r) => /^[a-z][a-z0-9._-]*$/i.test(r) && /\d|-/.test(r))
       ).filter((r) => r && r !== modelId);
 
-      // Only record models that actually have a shutdown date
-      if (!shutdown) continue;
-
-      depMap.set(modelId, {
-        shutdown,
-        replacement:
-          replacements.length > 1
-            ? replacements
-            : replacements.length === 1
-              ? replacements[0]
-              : undefined,
+      map.set(modelId, {
+        release: dateIn(cells[release]),
+        shutdown: dateIn(cells[shutdown]),
+        replacement: replacements.length > 1 ? replacements : replacements[0],
       });
     }
   }
 
-  return depMap;
+  return map;
 }
 
 // ── Optional: API fetch for enrichment ──
@@ -434,11 +444,14 @@ async function fetchApiModels(apiKey: string): Promise<Map<string, ApiModel>> {
 async function main() {
   console.log("Fetching Google Gemini models from docs...");
 
-  const [slugs, deprecations, pricing] = await Promise.all([
+  const [slugs, lifecycle, pricing] = await Promise.all([
     fetchModelSlugs(),
-    fetchDeprecations(),
-    fetchPricing(),
+    fetchMarkdown(DEPRECATIONS_PAGE).then(parseLifecycle),
+    fetchMarkdown(PRICING_PAGE).then((md) => parsePricing(md)),
   ]);
+  const deprecations = new Map(
+    [...lifecycle].filter(([, info]) => info.shutdown),
+  );
   assertParsed(deprecations.size, "google (deprecations)");
   assertParsed(pricing.size, "google (pricing)");
   console.log(
@@ -502,6 +515,7 @@ async function main() {
       status: isShutdown ? "deprecated" : "active",
       context_window: api?.inputTokenLimit ?? spec.input_tokens,
       max_output_tokens: api?.outputTokenLimit ?? spec.output_tokens,
+      release_date: lifecycle.get(spec.id)?.release,
       knowledge_cutoff: spec.knowledge_cutoff,
       capabilities: {
         ...spec.capabilities,
@@ -565,9 +579,13 @@ async function main() {
       status: isShutdown ? "deprecated" : "active",
       context_window: api?.inputTokenLimit,
       max_output_tokens: api?.outputTokenLimit,
+      release_date: dep.release,
       deprecation_date: dep.shutdown,
-      modalities: depModalities,
-      ...(depCapabilities ? { capabilities: depCapabilities } : {}),
+      // Guesses for a model first seen after its page is gone; a model recorded
+      // while its page was up keeps what the page said.
+      ...(readModelJson("google", sanitizeModelId(id))
+        ? {}
+        : { modalities: depModalities, capabilities: depCapabilities }),
     };
 
     // Add pricing
@@ -622,7 +640,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

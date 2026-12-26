@@ -3,7 +3,7 @@
   "name": "llama-3.2-1b-instruct",
   "created_by": "meta",
   "source": "official",
-  "last_updated": "2026-04-16",
+  "last_updated": "2026-12-26",
   "family": "llama-3.2",
   "capabilities": {
     "streaming": true,
@@ -16,14 +16,14 @@
     "capabilities": "1a260abc",
     "model_type": "d669f408",
     "parameters": "c4ca4238",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "page_url": "a4fd76c3",
     "tools": "f0c1dc7e",
     "modalities": "68e53d93"
   },
   "model_type": "chat",
   "parameters": 1,
-  "status": "active",
+  "status": "deprecated",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#llama-3.2-1b-instruct",
   "tools": ["function_calling"],
   "modalities": {

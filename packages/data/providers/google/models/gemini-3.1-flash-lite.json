@@ -70,7 +70,9 @@
     "pricing": "d85b4afa",
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
-    "endpoints": "20e16908"
+    "endpoints": "20e16908",
+    "release_date": "d465a48a"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-05-07"
 }

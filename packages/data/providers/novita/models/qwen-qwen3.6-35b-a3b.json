@@ -5,7 +5,7 @@
   "source": "official",
   "family": "qwen3.6",
   "description": "The Qwen3.6 35B-A3B native vision-language model is built on a hybrid architecture that integrates linear attention mechanisms with a sparse mixture-of-experts framework, achieving higher inference efficiency.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-04-21",
   "context_window": 262144,
   "max_output_tokens": 65536,
@@ -35,7 +35,7 @@
     "name": "45dcbea4",
     "family": "1bc2d26f",
     "description": "4af49555",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "5029e96d",
     "context_window": "4a1d32eb",
     "max_output_tokens": "297ce0b3",
@@ -49,5 +49,5 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

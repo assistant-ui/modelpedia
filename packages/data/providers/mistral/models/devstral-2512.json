@@ -1,0 +1,60 @@
+{
+  "id": "devstral-2512",
+  "name": "devstral-2512",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "devstral",
+  "description": "Open-weights agentic coding model for autonomous software engineering.",
+  "status": "deprecated",
+  "release_date": "2025-12-09",
+  "deprecation_date": "2026-05-22",
+  "retirement_date": "2026-07-31",
+  "context_window": 256000,
+  "license": "modified-mit",
+  "parameters": 123,
+  "active_parameters": 123,
+  "alias": "devstral",
+  "page_url": "https://docs.mistral.ai/models/devstral-2-25-12",
+  "model_type": "code",
+  "tagline": "Open-weights agentic coding model for autonomous software engineering.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.4,
+    "output": 2
+  },
+  "open_weight": true,
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "c21d82e1",
+    "family": "e626e93e",
+    "description": "75b3ac21",
+    "status": "2e2f74dc",
+    "release_date": "c41dad30",
+    "deprecation_date": "04573895",
+    "retirement_date": "0ee605c3",
+    "context_window": "2fd324cb",
+    "license": "c33cdf2d",
+    "parameters": "202cb962",
+    "active_parameters": "202cb962",
+    "page_url": "7ac52d6f",
+    "model_type": "b6cc3ff4",
+    "tagline": "75b3ac21",
+    "capabilities": "99c3f52a",
+    "modalities": "68e53d93",
+    "pricing": "70b90c36",
+    "open_weight": "b326b506",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

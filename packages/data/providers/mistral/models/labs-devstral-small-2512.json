@@ -1,0 +1,59 @@
+{
+  "id": "labs-devstral-small-2512",
+  "name": "labs-devstral-small-2512",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "The best lightweight, open model for coding agents.",
+  "status": "deprecated",
+  "release_date": "2025-12-09",
+  "deprecation_date": "2026-02-27",
+  "retirement_date": "2026-03-31",
+  "context_window": 256000,
+  "license": "apache-2.0",
+  "parameters": 24,
+  "active_parameters": 24,
+  "alias": "labs-devstral-small",
+  "page_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
+  "tagline": "The best lightweight, open model for coding agents.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "vision": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.1,
+    "output": 0.3
+  },
+  "open_weight": true,
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "1f7630bd",
+    "description": "da4cb035",
+    "status": "2e2f74dc",
+    "release_date": "c41dad30",
+    "deprecation_date": "f538b4ff",
+    "retirement_date": "3c0c39b4",
+    "context_window": "2fd324cb",
+    "license": "60245731",
+    "parameters": "1ff1de77",
+    "active_parameters": "1ff1de77",
+    "page_url": "ba8e2803",
+    "tagline": "da4cb035",
+    "capabilities": "e23f9080",
+    "modalities": "6399757e",
+    "pricing": "53952343",
+    "open_weight": "b326b506",
+    "tools": "f0c1dc7e",
+    "model_type": "d669f408"
+  },
+  "last_updated": "2026-12-26",
+  "model_type": "chat"
+}

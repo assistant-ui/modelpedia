@@ -3,7 +3,7 @@
   "name": "nemotron-3-120b-a12b",
   "created_by": "nvidia",
   "source": "official",
-  "last_updated": "2026-07-24",
+  "last_updated": "2026-12-26",
   "capabilities": {
     "streaming": true,
     "tool_call": true,
@@ -16,7 +16,7 @@
     "model_type": "d669f408",
     "parameters": "da4fb5c6",
     "active_parameters": "c20ad4d7",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "page_url": "e2f63b72",
     "tools": "f0c1dc7e",
     "modalities": "68e53d93"
@@ -24,7 +24,7 @@
   "model_type": "chat",
   "parameters": 120,
   "active_parameters": 12,
-  "status": "active",
+  "status": "deprecated",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#nemotron-3-120b-a12b",
   "tools": ["function_calling"],
   "modalities": {

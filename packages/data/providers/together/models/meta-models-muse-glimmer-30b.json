@@ -1,0 +1,42 @@
+{
+  "id": "meta-models/Muse-Glimmer-30B",
+  "name": "Muse Glimmer 30B",
+  "created_by": "meta",
+  "source": "official",
+  "status": "active",
+  "context_window": 131072,
+  "model_type": "chat",
+  "parameters": 30,
+  "page_url": "https://www.together.ai/models",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.35,
+    "output": 1.5,
+    "cached_input": 0.04
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "cd1342ed",
+    "status": "379ac110",
+    "context_window": "f7de594e",
+    "model_type": "d669f408",
+    "parameters": "34173cb3",
+    "page_url": "faf42c41",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "5240601e",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

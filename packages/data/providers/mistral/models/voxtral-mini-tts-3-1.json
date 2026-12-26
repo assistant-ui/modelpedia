@@ -1,0 +1,35 @@
+{
+  "id": "voxtral-mini-tts-3-1",
+  "name": "voxtral-mini-tts-3-1",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "voxtral",
+  "description": "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, phoneme hints, and offline or realtime streaming.",
+  "status": "preview",
+  "release_date": "2026-12-21",
+  "model_type": "tts",
+  "license": "proprietary",
+  "page_url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+  "tagline": "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, ",
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["audio"]
+  },
+  "open_weight": false,
+  "pricing_notes": ["Input: $13 /M Chars"],
+  "_generated": {
+    "name": "2643b182",
+    "family": "88a5dabd",
+    "description": "b68477d7",
+    "status": "127aecde",
+    "release_date": "97d05589",
+    "model_type": "4e16a2cf",
+    "license": "9186c466",
+    "page_url": "c8118695",
+    "tagline": "87022e28",
+    "modalities": "ff1356fe",
+    "open_weight": "68934a3e",
+    "pricing_notes": "992e8704"
+  },
+  "last_updated": "2026-12-26"
+}

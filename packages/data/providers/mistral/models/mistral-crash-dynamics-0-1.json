@@ -1,0 +1,25 @@
+{
+  "id": "mistral-crash-dynamics-0-1",
+  "name": "mistral-crash-dynamics-0-1",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral Crash Dynamics (Crashtral) is a 1.5-billion-parameter physics foundation model that predicts full-vehicle frontal crash behaviour from finite-element meshes. It produces node displacement, von Mises stress and plastic strain predictions to help engineers explore and compare vehicle designs faster. Crashtral complements validated simulation and physical testing; it is not intended for certification or homologation.",
+  "status": "active",
+  "page_url": "https://docs.mistral.ai/models/mistral-crash-dynamics-0-1",
+  "model_type": "other",
+  "tagline": "Mistral Crash Dynamics (Crashtral) is a 1.5-billion-parameter physics foundation model that predicts full-vehicle frontal crash behaviour from finite-element meshes.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "73333e04",
+    "description": "891b03df",
+    "status": "379ac110",
+    "page_url": "86d316ce",
+    "model_type": "ddb0b7bc",
+    "tagline": "e21d55c1",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

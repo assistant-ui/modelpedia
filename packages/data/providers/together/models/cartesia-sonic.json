@@ -1,0 +1,23 @@
+{
+  "id": "cartesia/sonic",
+  "name": "Cartesia Sonic",
+  "created_by": "cartesia",
+  "source": "official",
+  "status": "active",
+  "model_type": "tts",
+  "page_url": "https://www.together.ai/models",
+  "modalities": {
+    "input": ["text"],
+    "output": ["audio"]
+  },
+  "pricing_notes": ["$65.00 per 1M chars"],
+  "_generated": {
+    "name": "76d1a33d",
+    "status": "379ac110",
+    "model_type": "4e16a2cf",
+    "page_url": "faf42c41",
+    "modalities": "601e776d",
+    "pricing_notes": "19917c6c"
+  },
+  "last_updated": "2026-12-26"
+}

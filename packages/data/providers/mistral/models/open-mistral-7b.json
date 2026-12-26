@@ -1,0 +1,39 @@
+{
+  "id": "open-mistral-7b",
+  "name": "open-mistral-7b",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "A minor update to our first open model.",
+  "status": "deprecated",
+  "release_date": "2024-05-22",
+  "deprecation_date": "2024-11-30",
+  "retirement_date": "2025-03-30",
+  "context_window": 32000,
+  "license": "apache-2.0",
+  "parameters": 7,
+  "active_parameters": 7,
+  "page_url": "https://docs.mistral.ai/models/mistral-7b-0-3",
+  "tagline": "A minor update to our first open model.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "open_weight": true,
+  "_generated": {
+    "name": "31cf793e",
+    "description": "2efd8028",
+    "status": "2e2f74dc",
+    "release_date": "a241e8c1",
+    "deprecation_date": "05154b0e",
+    "retirement_date": "df333527",
+    "context_window": "10e4d788",
+    "license": "60245731",
+    "parameters": "8f14e45f",
+    "active_parameters": "8f14e45f",
+    "page_url": "b94ee797",
+    "tagline": "2efd8028",
+    "modalities": "68e53d93",
+    "open_weight": "b326b506"
+  },
+  "last_updated": "2026-12-26"
+}

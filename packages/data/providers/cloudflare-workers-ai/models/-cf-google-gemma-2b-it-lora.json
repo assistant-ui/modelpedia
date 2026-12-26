@@ -3,7 +3,7 @@
   "name": "gemma-2b-it-lora",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "family": "gemma-2b",
   "capabilities": {
     "streaming": true
@@ -14,13 +14,13 @@
     "capabilities": "0fa77dc6",
     "model_type": "d669f408",
     "parameters": "c81e728d",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "page_url": "e551b962",
     "modalities": "68e53d93"
   },
   "model_type": "chat",
   "parameters": 2,
-  "status": "active",
+  "status": "deprecated",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#gemma-2b-it-lora",
   "modalities": {
     "input": ["text"],

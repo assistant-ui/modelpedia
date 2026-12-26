@@ -3,7 +3,7 @@
   "name": "mistral-large-2411",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "mistral-large",
   "status": "deprecated",
   "context_window": 128000,
@@ -12,39 +12,50 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.5,
-    "output": 1.5
+    "input": 2,
+    "output": 6
   },
   "_generated": {
     "name": "c595edf7",
     "family": "70f9d51d",
     "status": "2e2f74dc",
     "context_window": "34434798",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "68e53d93",
-    "pricing": "2c3abb73",
+    "pricing": "e205efd3",
     "model_type": "d669f408",
-    "license": "60245731",
+    "license": "8785d220",
     "page_url": "bbc76209",
     "open_weight": "b326b506",
     "description": "f7caa5c1",
     "tagline": "f7caa5c1",
     "tools": "f0c1dc7e",
-    "deprecation_date": "f538b4ff"
+    "deprecation_date": "f538b4ff",
+    "release_date": "62db12e3",
+    "retirement_date": "da029f9b",
+    "parameters": "202cb962",
+    "active_parameters": "202cb962"
   },
   "model_type": "chat",
-  "license": "apache-2.0",
+  "license": "mrl",
   "page_url": "https://docs.mistral.ai/models/mistral-large-2-1-24-11",
   "open_weight": true,
   "description": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024.",
   "tagline": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024.",
   "tools": ["function_calling"],
-  "deprecation_date": "2026-02-27"
+  "deprecation_date": "2026-02-27",
+  "release_date": "2024-11-18",
+  "retirement_date": "2026-05-31",
+  "parameters": 123,
+  "active_parameters": 123
 }

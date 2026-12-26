@@ -4,31 +4,39 @@
   "created_by": "mistral",
   "source": "official",
   "family": "voxtral",
-  "status": "active",
+  "status": "preview",
   "context_window": 32000,
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0",
-  "model_type": "audio",
+  "model_type": "transcription",
   "capabilities": {
     "streaming": true,
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["audio"],
     "output": ["text"]
   },
   "open_weight": true,
   "_generated": {
     "name": "61ffbd2f",
     "family": "88a5dabd",
-    "status": "379ac110",
+    "status": "127aecde",
     "context_window": "10e4d788",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "c40b1803",
-    "model_type": "9f84c007",
+    "model_type": "5e12d29a",
     "capabilities": "9c665f5d",
-    "modalities": "68e53d93",
-    "open_weight": "b326b506"
+    "modalities": "b8e84832",
+    "open_weight": "b326b506",
+    "description": "3c5e7d4b",
+    "release_date": "d322d85c",
+    "tagline": "08357cfd",
+    "pricing_notes": "531bb86f"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-26",
+  "description": "Efficient, low-latency speech transcription model. Supports multilingual transcription, diarization and context biasing in over 50 languages.",
+  "release_date": "2026-10-20",
+  "tagline": "Efficient, low-latency speech transcription model.",
+  "pricing_notes": ["Input: $0.0035 /Min"]
 }

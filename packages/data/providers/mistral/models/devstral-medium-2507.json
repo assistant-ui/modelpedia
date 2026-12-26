@@ -3,7 +3,7 @@
   "name": "devstral-medium-2507",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "devstral",
   "status": "deprecated",
   "context_window": 128000,
@@ -11,7 +11,10 @@
   "capabilities": {
     "streaming": true,
     "vision": true,
-    "tool_call": true
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
@@ -27,7 +30,7 @@
     "family": "e626e93e",
     "status": "2e2f74dc",
     "context_window": "34434798",
-    "capabilities": "fc36814c",
+    "capabilities": "dff78b81",
     "modalities": "68e53d93",
     "pricing": "70b90c36",
     "model_type": "b6cc3ff4",
@@ -37,7 +40,9 @@
     "description": "7fc25f0c",
     "tagline": "7fc25f0c",
     "tools": "f0c1dc7e",
-    "deprecation_date": "f538b4ff"
+    "deprecation_date": "f538b4ff",
+    "release_date": "2fde7c25",
+    "retirement_date": "da029f9b"
   },
   "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/devstral-medium-1-0-25-07",
@@ -45,5 +50,7 @@
   "description": "An enterprise grade text model, that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
   "tagline": "An enterprise grade text model, that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
   "tools": ["function_calling"],
-  "deprecation_date": "2026-02-27"
+  "deprecation_date": "2026-02-27",
+  "release_date": "2025-07-10",
+  "retirement_date": "2026-05-31"
 }

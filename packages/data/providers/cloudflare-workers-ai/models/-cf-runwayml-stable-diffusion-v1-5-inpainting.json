@@ -3,7 +3,7 @@
   "name": "stable-diffusion-v1-5-inpainting",
   "created_by": "runway",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "capabilities": {
     "streaming": true
   },
@@ -11,10 +11,10 @@
     "name": "fed1b5f7",
     "capabilities": "0fa77dc6",
     "model_type": "db8857fe",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "page_url": "622cee7d"
   },
   "model_type": "image",
-  "status": "active",
+  "status": "deprecated",
   "page_url": "https://developers.cloudflare.com/workers-ai/models/#stable-diffusion-v1-5-inpainting"
 }

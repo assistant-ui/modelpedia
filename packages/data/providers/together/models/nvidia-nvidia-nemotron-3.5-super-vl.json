@@ -1,0 +1,45 @@
+{
+  "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+  "name": "NVIDIA Nemotron 3.5 Super VL",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "Open-weight multimodal MoE model with 120B parameters (12B active) for visual reasoning and long-running AI agents, combining document, image, and video understanding with tool use.",
+  "status": "active",
+  "context_window": 262144,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/nemotron-3-5-super-vl",
+  "tagline": "Open-weight multimodal MoE model with 120B parameters (12B active) for visual reasoning and long-running AI agents, combining document, image, and video understanding with tool use.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.02
+  },
+  "tools": ["function_calling"],
+  "quantization": "nvfp4",
+  "_generated": {
+    "name": "38179c8e",
+    "description": "53258f4b",
+    "status": "379ac110",
+    "context_window": "4a1d32eb",
+    "model_type": "d669f408",
+    "page_url": "991e0c36",
+    "tagline": "53258f4b",
+    "capabilities": "96c3a656",
+    "modalities": "6399757e",
+    "pricing": "853927ab",
+    "tools": "f0c1dc7e",
+    "quantization": "3201ce2d"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -4,7 +4,7 @@
   "created_by": "zai",
   "source": "official",
   "description": "Phone Agent is a mobile intelligent assistant framework built on AutoGLM, capable of understanding smartphone screens through multimodal perception and executing automated operations to complete tasks.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-12-10",
   "context_window": 65536,
   "max_output_tokens": 65536,
@@ -27,7 +27,7 @@
   "_generated": {
     "name": "8c6e8c53",
     "description": "3554343e",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "7b4e98b0",
     "context_window": "297ce0b3",
     "max_output_tokens": "297ce0b3",
@@ -39,5 +39,5 @@
     "pricing": "c8e0d2ff",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

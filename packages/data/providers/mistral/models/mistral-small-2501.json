@@ -3,7 +3,7 @@
   "name": "mistral-small-2501",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "mistral-small",
   "status": "deprecated",
   "deprecation_date": "2025-11-06",
@@ -13,15 +13,18 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.1,
+    "output": 0.3
   },
   "_generated": {
     "name": "a2581162",
@@ -29,16 +32,20 @@
     "status": "2e2f74dc",
     "deprecation_date": "70416073",
     "context_window": "10e4d788",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "68e53d93",
-    "pricing": "89a9c6e2",
+    "pricing": "53952343",
     "model_type": "d669f408",
     "license": "60245731",
     "page_url": "622e9f21",
     "open_weight": "b326b506",
     "description": "9d559598",
     "tagline": "9d559598",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "53f3fd3a",
+    "retirement_date": "46cbd5b7",
+    "parameters": "1ff1de77",
+    "active_parameters": "1ff1de77"
   },
   "model_type": "chat",
   "license": "apache-2.0",
@@ -46,5 +53,9 @@
   "open_weight": true,
   "description": "A small efficient and powerfull 24B open model for personal or commercial use.",
   "tagline": "A small efficient and powerfull 24B open model for personal or commercial use.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2025-01-30",
+  "retirement_date": "2025-11-30",
+  "parameters": 24,
+  "active_parameters": 24
 }

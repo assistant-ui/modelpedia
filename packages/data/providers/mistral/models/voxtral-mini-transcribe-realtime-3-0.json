@@ -4,29 +4,37 @@
   "created_by": "mistral",
   "source": "official",
   "family": "voxtral",
-  "status": "active",
-  "license": "apache-2.0",
+  "status": "preview",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0",
-  "model_type": "audio",
+  "model_type": "transcription",
   "capabilities": {
     "streaming": true,
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["audio"],
     "output": ["text"]
   },
   "open_weight": true,
   "_generated": {
     "name": "971dda17",
     "family": "88a5dabd",
-    "status": "379ac110",
-    "license": "60245731",
+    "status": "127aecde",
+    "license": "9186c466",
     "page_url": "d2f6a92c",
-    "model_type": "9f84c007",
+    "model_type": "5e12d29a",
     "capabilities": "9c665f5d",
-    "modalities": "68e53d93",
-    "open_weight": "b326b506"
+    "modalities": "b8e84832",
+    "open_weight": "b326b506",
+    "description": "10a09c79",
+    "release_date": "d322d85c",
+    "tagline": "dc43db61",
+    "pricing_notes": "7b417318"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-26",
+  "description": "A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages. ",
+  "release_date": "2026-10-20",
+  "tagline": "A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages.",
+  "pricing_notes": ["Input: $0.008 /Min"]
 }

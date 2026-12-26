@@ -3,7 +3,7 @@
   "name": "gemini-embedding-001",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "status": "active",
   "context_window": 2048,
   "model_type": "embed",
@@ -29,7 +29,8 @@
     "open_weight": "68934a3e",
     "description": "53094b48",
     "tagline": "96f9c38c",
-    "pricing": "152e8892"
+    "pricing": "152e8892",
+    "release_date": "65c93d90"
   },
   "family": "gemini-embedding",
   "license": "proprietary",
@@ -57,5 +58,6 @@
         ]
       }
     ]
-  }
+  },
+  "release_date": "2025-07-14"
 }

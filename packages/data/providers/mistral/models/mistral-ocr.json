@@ -3,37 +3,42 @@
   "name": "mistral-ocr",
   "created_by": "mistral",
   "source": "official",
-  "status": "deprecated",
-  "license": "apache-2.0",
-  "page_url": "https://docs.mistral.ai/models/ocr-25-03",
+  "status": "active",
+  "license": "proprietary",
+  "page_url": "https://docs.mistral.ai/models/ocr-3-25-12",
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
     "tool_call": true,
     "vision": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "batch": true
   },
   "modalities": {
-    "input": ["text", "image"],
-    "output": ["text"]
+    "input": ["image"],
+    "output": ["text", "image"]
   },
   "open_weight": true,
   "tools": ["function_calling"],
   "snapshots": ["mistral-ocr-2512", "mistral-ocr-2505", "mistral-ocr-2503"],
   "_generated": {
     "name": "c248f7b6",
-    "status": "2e2f74dc",
-    "license": "60245731",
-    "page_url": "b6c1618b",
+    "status": "379ac110",
+    "license": "9186c466",
+    "page_url": "546b0257",
     "model_type": "d669f408",
-    "capabilities": "4e827c07",
-    "modalities": "6399757e",
+    "capabilities": "9f7ed529",
+    "modalities": "23f7d59a",
     "open_weight": "b326b506",
     "tools": "f0c1dc7e",
-    "description": "d0318622",
-    "tagline": "d0318622"
+    "description": "c53d0e94",
+    "tagline": "d0318622",
+    "release_date": "d906fe0d",
+    "pricing_notes": "7f737435"
   },
-  "last_updated": "2026-09-24",
-  "description": "Our first OCR optimized model.",
-  "tagline": "Our first OCR optimized model."
+  "last_updated": "2026-12-26",
+  "description": "The world's best document extraction and understanding model.",
+  "tagline": "Our first OCR optimized model.",
+  "release_date": "2025-12-18",
+  "pricing_notes": ["Input: $2 /1000 Pages", "Input: $3 /1000 Annotated Pages"]
 }

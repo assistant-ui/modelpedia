@@ -1,0 +1,27 @@
+{
+  "id": "nvidia/parakeet-tdt-0.6b-v3",
+  "name": "Parakeet TDT 0.6B v3",
+  "created_by": "nvidia",
+  "source": "official",
+  "status": "active",
+  "model_type": "transcription",
+  "parameters": 0.6,
+  "page_url": "https://www.together.ai/models",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "pricing_notes": [
+    "$0.0015 per audio min (standard), $0.0035 per audio min (realtime)"
+  ],
+  "_generated": {
+    "name": "0487f4b0",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "parameters": "e95e1ca2",
+    "page_url": "faf42c41",
+    "modalities": "b8e84832",
+    "pricing_notes": "d7bf1b61"
+  },
+  "last_updated": "2026-12-26"
+}

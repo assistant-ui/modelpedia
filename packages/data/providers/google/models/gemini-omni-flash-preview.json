@@ -42,9 +42,11 @@
     "pricing": "eb961e11",
     "open_weight": "68934a3e",
     "deprecation_date": "59575a1a",
-    "successor": "18025669"
+    "successor": "18025669",
+    "release_date": "ebf8cb32"
   },
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "deprecation_date": "2026-10-22",
-  "successor": "gemini-omni-1.2-flash"
+  "successor": "gemini-omni-1.2-flash",
+  "release_date": "2026-06-30"
 }

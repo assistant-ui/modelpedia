@@ -4,18 +4,18 @@
   "created_by": "mistral",
   "source": "official",
   "family": "voxtral",
-  "status": "active",
+  "status": "preview",
   "context_window": 32000,
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0",
-  "model_type": "audio",
+  "model_type": "transcription",
   "capabilities": {
     "streaming": true,
     "tool_call": true,
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["audio"],
     "output": ["text"]
   },
   "open_weight": true,
@@ -23,15 +23,23 @@
   "_generated": {
     "name": "35be0d7e",
     "family": "88a5dabd",
-    "status": "379ac110",
+    "status": "127aecde",
     "context_window": "10e4d788",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "bbe898bb",
-    "model_type": "9f84c007",
+    "model_type": "5e12d29a",
     "capabilities": "5780d00a",
-    "modalities": "68e53d93",
+    "modalities": "b8e84832",
     "open_weight": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "description": "215f8c66",
+    "release_date": "d322d85c",
+    "tagline": "fa688868",
+    "pricing_notes": "4429cddf"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-26",
+  "description": "Highest accuracy speech transcription model. State-of-the-art multilingual transcription and diarization, with support for over 50 languages and context biasing.",
+  "release_date": "2026-10-20",
+  "tagline": "Highest accuracy speech transcription model.",
+  "pricing_notes": ["Input: $0.004 /Min"]
 }

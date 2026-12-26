@@ -3,7 +3,7 @@
   "name": "command-r-08-2024",
   "created_by": "cohere",
   "source": "official",
-  "last_updated": "2026-08-13",
+  "last_updated": "2026-12-26",
   "description": "command-r-08-2024 is an update of the Command R model, delivered in August 2024. Find more information in the changelog",
   "status": "active",
   "context_window": 128000,
@@ -19,8 +19,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 2.5,
-    "output": 10
+    "input": 0.15,
+    "output": 0.6
   },
   "endpoints": ["chat"],
   "_generated": {
@@ -33,7 +33,7 @@
     "tagline": "93266e44",
     "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "pricing": "cf1c6d02",
+    "pricing": "89a9c6e2",
     "endpoints": "75df3f1c",
     "family": "439d5b76",
     "license": "2c8e76b8",

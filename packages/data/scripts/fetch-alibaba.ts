@@ -49,7 +49,7 @@ function extractModelIds(cellHtml: string, cell: string): string[] {
   return [...new Set(ids)];
 }
 
-function parseTables(html: string): {
+export function parseTables(html: string): {
   header: string[];
   rows: { cells: string[]; ids: string[]; isSectionLabel: boolean }[];
 }[] {
@@ -127,14 +127,14 @@ function detailPageUrl(href: string): string | undefined {
   return url.href;
 }
 
-function discoverDetailPages(hubMd: string): string[] {
+export function discoverDetailPages(hubMd: string): string[] {
   const links = [
     ...[
       ...hubMd.matchAll(
-        /<a\b[^>]*href="([^"]+)"[^>]*>\s*(?:More|Learn more)\s*<\/a>/gi,
+        /<a\b[^>]*href="([^"]+)"[^>]*>\s*(?:(?:View|Learn) )?more\s*<\/a>/gi,
       ),
     ].map((match) => match[1]),
-    ...[...hubMd.matchAll(/\[(?:More|Learn more)\]\(([^)\s]+)\)/gi)].map(
+    ...[...hubMd.matchAll(/\[(?:(?:View|Learn) )?more\]\(([^)\s]+)\)/gi)].map(
       (match) => match[1],
     ),
   ]
@@ -203,6 +203,24 @@ async function main() {
   console.log(`Discovered ${detailPages.length} detail pages`);
   assertParsed(detailPages.length, "alibaba (detail page discovery)");
 
+  const modelListUrl = new URL("model-studio-model-list", DOCS_MD).href;
+  const modelList = await fetchDoc(modelListUrl);
+  const modelListPages = discoverModelListPages(modelList);
+  console.log(`Discovered ${modelListPages.length} model list pages`);
+  assertParsed(modelListPages.length, "alibaba (model list discovery)");
+
+  // Read first: a model's own page is a better link than the category table.
+  const modelPages = new Map<string, string>();
+  for (const pageUrl of modelListPages) {
+    try {
+      for (const { id, url } of discoverModelLinks(await fetchDoc(pageUrl))) {
+        if (!modelPages.has(id)) modelPages.set(id, url);
+      }
+    } catch {
+      console.warn(`Could not fetch ${pageUrl}`);
+    }
+  }
+
   const seen = new Set<string>();
   const skipped = {
     invalid: new Set<string>(),
@@ -214,7 +232,6 @@ async function main() {
 
   for (const url of detailPages) {
     let html: string;
-    const finalUrl = url;
     try {
       html = await fetchDoc(url);
     } catch {
@@ -285,7 +302,7 @@ async function main() {
             name: id,
             created_by: "qwen",
             family: inferFamily(id),
-            page_url: finalUrl,
+            page_url: modelPages.get(id) ?? url,
             license: inferLicense(id),
             model_type: modelType,
             capabilities,
@@ -312,41 +329,23 @@ async function main() {
     }
   }
 
-  const modelListUrl = new URL("model-studio-model-list", DOCS_MD).href;
-  const modelList = await fetchDoc(modelListUrl);
-  const modelListPages = discoverModelListPages(modelList);
-  console.log(`Discovered ${modelListPages.length} model list pages`);
-  assertParsed(modelListPages.length, "alibaba (model list discovery)");
-
-  for (const pageUrl of modelListPages) {
-    let page: string;
-    try {
-      page = await fetchDoc(pageUrl);
-    } catch {
-      console.warn(`Could not fetch ${pageUrl}`);
+  for (const [id, url] of modelPages) {
+    if (seen.has(id) || /latest$/i.test(id) || /-\d{4}-\d{2}-\d{2}$/.test(id))
       continue;
-    }
-    for (const { id, url } of discoverModelLinks(page)) {
-      if (seen.has(id) || /latest$/i.test(id) || /-\d{4}-\d{2}-\d{2}$/.test(id))
-        continue;
-      seen.add(id);
-      const modelType = inferModelType(id) ?? "chat";
-      written += upsertWithSnapshot("alibaba", {
-        id,
-        name: id,
-        created_by: "qwen",
-        family: inferFamily(id),
-        page_url: url,
-        license: inferLicense(id),
-        model_type: modelType,
-        capabilities: { streaming: true },
-        modalities: modalitiesForType(
-          modelType as ModelEntry["model_type"],
-          id,
-        ),
-        ...(inferParameters(id) ?? {}),
-      });
-    }
+    seen.add(id);
+    const modelType = inferModelType(id) ?? "chat";
+    written += upsertWithSnapshot("alibaba", {
+      id,
+      name: id,
+      created_by: "qwen",
+      family: inferFamily(id),
+      page_url: url,
+      license: inferLicense(id),
+      model_type: modelType,
+      capabilities: { streaming: true },
+      modalities: modalitiesForType(modelType as ModelEntry["model_type"], id),
+      ...(inferParameters(id) ?? {}),
+    });
   }
 
   assertParsed(seen.size, "alibaba");
@@ -357,7 +356,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

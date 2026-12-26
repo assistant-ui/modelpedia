@@ -1,0 +1,50 @@
+{
+  "id": "nvidia/Nemotron-3_5-Lightning",
+  "name": "Nemotron-3.5-Lightning",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA's 30B-parameter hybrid MoE model with 3B active parameters per token, designed for efficient agentic reasoning, tool use, coding, and long-context workflows.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "parameters": 30,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/nvidia/Nemotron-3_5-Lightning",
+  "tagline": "NVIDIA's 30B-parameter hybrid MoE model with 3B active parameters per token, designed for efficient agentic reasoning, tool use, coding, and long-context workflows.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": false,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.06,
+    "output": 0.24,
+    "cached_input": 0.03
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "quantization": "bf16",
+  "_generated": {
+    "name": "da76be8d",
+    "description": "9f50f2a2",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "parameters": "34173cb3",
+    "page_url": "fb009dbc",
+    "tagline": "9f50f2a2",
+    "capabilities": "d212f312",
+    "modalities": "68e53d93",
+    "pricing": "69aae4fc",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e",
+    "quantization": "d1485d47"
+  },
+  "last_updated": "2026-12-26"
+}

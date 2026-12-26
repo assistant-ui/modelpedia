@@ -53,9 +53,11 @@
     "open_weight": "68934a3e",
     "endpoints": "20e16908",
     "description": "42ea60f0",
-    "tagline": "a32fb6c6"
+    "tagline": "a32fb6c6",
+    "release_date": "c48b287d"
   },
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "description": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space. The Gemini Embedding 2 model is best for cross-modal semantic search, document retrieval, and recommendation systems that require fast, scalable similarity calculations across large multimodal datasets.",
-  "tagline": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space."
+  "tagline": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space.",
+  "release_date": "2026-04-22"
 }

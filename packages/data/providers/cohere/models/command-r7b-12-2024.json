@@ -3,7 +3,7 @@
   "name": "command-r7b-12-2024",
   "created_by": "cohere",
   "source": "official",
-  "last_updated": "2026-03-24",
+  "last_updated": "2026-12-26",
   "description": "command-r7b-12-2024 is a small, fast update delivered in December 2024. It excels at RAG, tool use, agents, and similar tasks requiring complex reasoning and multiple steps.",
   "status": "active",
   "context_window": 128000,
@@ -21,8 +21,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 1,
-    "output": 2
+    "input": 0.0375,
+    "output": 0.15
   },
   "endpoints": ["chat"],
   "_generated": {
@@ -35,7 +35,7 @@
     "tagline": "01cfb07c",
     "capabilities": "4043afaa",
     "modalities": "68e53d93",
-    "pricing": "ac91204c",
+    "pricing": "4602d22c",
     "endpoints": "75df3f1c",
     "family": "439d5b76",
     "license": "2c8e76b8",

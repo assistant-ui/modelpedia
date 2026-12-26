@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemma-3",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-09-04",
   "context_window": 131072,
   "max_output_tokens": 8192,
@@ -25,7 +25,7 @@
   "_generated": {
     "name": "daaa374b",
     "family": "d9e10ad8",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "d9b57e93",
     "context_window": "f7de594e",
     "max_output_tokens": "77441296",
@@ -36,5 +36,5 @@
     "pricing": "4b69a83d",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

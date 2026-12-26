@@ -1,0 +1,39 @@
+{
+  "id": "claude-fable-5.1",
+  "name": "Claude Fable 5.1",
+  "created_by": "anthropic",
+  "source": "official",
+  "family": "claude-fable",
+  "status": "deprecated",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 10,
+    "output": 50,
+    "cached_input": 0.25,
+    "cache_write": 12.5
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "8c0d4a03",
+    "family": "127f43cd",
+    "status": "2e2f74dc",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "852d8be5",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

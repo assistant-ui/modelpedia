@@ -19,10 +19,6 @@
     "input": ["text"],
     "output": ["text"]
   },
-  "pricing": {
-    "input": 1,
-    "output": 2
-  },
   "endpoints": ["chat"],
   "_generated": {
     "name": "0e9cee97",
@@ -34,7 +30,6 @@
     "tagline": "5676e01d",
     "capabilities": "5780d00a",
     "modalities": "68e53d93",
-    "pricing": "ac91204c",
     "endpoints": "75df3f1c",
     "family": "8e3865ab",
     "license": "2c8e76b8",

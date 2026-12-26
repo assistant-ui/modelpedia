@@ -3,7 +3,7 @@
   "name": "pixtral-12b-2409",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "pixtral",
   "status": "deprecated",
   "deprecation_date": "2025-12-02",
@@ -13,10 +13,13 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
@@ -25,23 +28,34 @@
     "status": "2e2f74dc",
     "deprecation_date": "75f289bd",
     "context_window": "34434798",
-    "capabilities": "62b3fd83",
-    "modalities": "68e53d93",
+    "capabilities": "3a34b6a6",
+    "modalities": "6399757e",
     "model_type": "d669f408",
     "license": "60245731",
     "parameters": "c20ad4d7",
     "page_url": "8ccc2242",
     "open_weight": "b326b506",
-    "description": "36cb6627",
+    "description": "7eaf388e",
     "tagline": "36cb6627",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "88197f71",
+    "retirement_date": "89918172",
+    "active_parameters": "c20ad4d7",
+    "pricing": "16a72b67"
   },
   "model_type": "chat",
   "license": "apache-2.0",
   "parameters": 12,
   "page_url": "https://docs.mistral.ai/models/pixtral-12b-24-09",
   "open_weight": true,
-  "description": "A 12B model with image understanding capabilities in addition to text.",
+  "description": "Vision-capable small model.",
   "tagline": "A 12B model with image understanding capabilities in addition to text.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2024-09-11",
+  "retirement_date": "2025-12-31",
+  "active_parameters": 12,
+  "pricing": {
+    "input": 0.15,
+    "output": 0.15
+  }
 }

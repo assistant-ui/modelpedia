@@ -1,0 +1,42 @@
+{
+  "id": "mistral-ocr-4-0",
+  "name": "mistral-ocr-4-0",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
+  "status": "deprecated",
+  "release_date": "2026-06-23",
+  "deprecation_date": "2026-09-29",
+  "retirement_date": "2026-09-30",
+  "license": "proprietary",
+  "page_url": "https://docs.mistral.ai/models/ocr-4-0",
+  "model_type": "chat",
+  "tagline": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
+  "capabilities": {
+    "batch": true,
+    "vision": true
+  },
+  "modalities": {
+    "input": ["image"],
+    "output": ["text", "image"]
+  },
+  "open_weight": false,
+  "pricing_notes": ["Input: $4 /1000 Pages", "Input: $5 /1000 Annotated Pages"],
+  "_generated": {
+    "name": "9aa1e164",
+    "description": "7a029eb7",
+    "status": "2e2f74dc",
+    "release_date": "ecff9cc2",
+    "deprecation_date": "c9892cfb",
+    "retirement_date": "3bb8d4f3",
+    "license": "9186c466",
+    "page_url": "fc80e595",
+    "model_type": "d669f408",
+    "tagline": "7a029eb7",
+    "capabilities": "876406f8",
+    "modalities": "23f7d59a",
+    "open_weight": "68934a3e",
+    "pricing_notes": "7fc75b22"
+  },
+  "last_updated": "2026-12-26"
+}

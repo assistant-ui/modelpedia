@@ -14,6 +14,7 @@ export type {
   PricingTier,
   PricingTierRow,
   Provider,
+  ProviderFormerIdentity,
   ProviderType,
   ProviderWithModels,
 } from "../../data/src/types";

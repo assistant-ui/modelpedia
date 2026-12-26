@@ -3,7 +3,7 @@
   "name": "mistral-large-2407",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-10-08",
+  "last_updated": "2026-12-26",
   "family": "mistral-large",
   "status": "deprecated",
   "deprecation_date": "2024-11-30",
@@ -32,16 +32,24 @@
     "modalities": "68e53d93",
     "pricing": "2c3abb73",
     "model_type": "d669f408",
-    "license": "60245731",
+    "license": "8785d220",
     "page_url": "b6105f66",
     "open_weight": "b326b506",
     "description": "a2177e5f",
-    "tagline": "a2177e5f"
+    "tagline": "a2177e5f",
+    "release_date": "c01007e5",
+    "retirement_date": "df333527",
+    "parameters": "202cb962",
+    "active_parameters": "202cb962"
   },
   "model_type": "chat",
-  "license": "apache-2.0",
+  "license": "mrl",
   "page_url": "https://docs.mistral.ai/models/mistral-large-2-0-24-07",
   "open_weight": true,
   "description": "A powerfull model with open weights under a MRL license, competing agains SOTA much larger models.",
-  "tagline": "A powerfull model with open weights under a MRL license, competing agains SOTA much larger models."
+  "tagline": "A powerfull model with open weights under a MRL license, competing agains SOTA much larger models.",
+  "release_date": "2024-07-24",
+  "retirement_date": "2025-03-30",
+  "parameters": 123,
+  "active_parameters": 123
 }

@@ -3,23 +3,28 @@
   "name": "mistral-large",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "mistral-large",
-  "status": "deprecated",
-  "context_window": 32000,
+  "status": "active",
+  "context_window": 1000000,
   "capabilities": {
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "reasoning": true,
+    "json_mode": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.5,
-    "output": 1.5
+    "input": 0.7,
+    "output": 2.1,
+    "cached_input": 0.07
   },
   "snapshots": [
     "mistral-large-2512",
@@ -30,24 +35,30 @@
   "_generated": {
     "name": "70f9d51d",
     "family": "70f9d51d",
-    "status": "2e2f74dc",
-    "context_window": "10e4d788",
-    "capabilities": "62b3fd83",
-    "modalities": "68e53d93",
-    "pricing": "2c3abb73",
+    "status": "379ac110",
+    "context_window": "8155bc54",
+    "capabilities": "28ebdc7b",
+    "modalities": "6399757e",
+    "pricing": "195e4ec9",
     "model_type": "d669f408",
-    "license": "60245731",
-    "page_url": "aac7a2de",
+    "license": "8ad03125",
+    "page_url": "868279e2",
     "open_weight": "b326b506",
     "tools": "f0c1dc7e",
-    "description": "08cfb80c",
-    "tagline": "f7caa5c1"
+    "description": "db85c18a",
+    "tagline": "f7caa5c1",
+    "release_date": "5678bd8d",
+    "parameters": "5055cbf4",
+    "active_parameters": "9a115815"
   },
   "model_type": "chat",
-  "license": "apache-2.0",
-  "page_url": "https://docs.mistral.ai/models/mistral-large-1-0-24-02",
+  "license": "mistral-ecosystem-open-weight",
+  "page_url": "https://docs.mistral.ai/models/mistral-large-4-0",
   "open_weight": true,
   "tools": ["function_calling"],
-  "description": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
-  "tagline": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024."
+  "description": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.",
+  "tagline": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024.",
+  "release_date": "2026-10-05",
+  "parameters": 1050,
+  "active_parameters": 52
 }

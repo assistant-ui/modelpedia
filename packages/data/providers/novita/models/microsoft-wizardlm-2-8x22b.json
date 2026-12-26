@@ -4,7 +4,7 @@
   "created_by": "microsoft",
   "source": "official",
   "description": "WizardLM-2 8x22B is Microsoft AI's most advanced Wizard model.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2024-04-24",
   "context_window": 65535,
   "max_output_tokens": 8000,
@@ -27,7 +27,7 @@
   "_generated": {
     "name": "5a087ef4",
     "description": "cd6d35d2",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "1e489067",
     "context_window": "3c9b5f1c",
     "max_output_tokens": "67ff32d4",
@@ -38,5 +38,5 @@
     "pricing": "74e2e670",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2026-12-26"
 }

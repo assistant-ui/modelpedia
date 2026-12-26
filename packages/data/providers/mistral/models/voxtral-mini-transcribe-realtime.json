@@ -3,7 +3,7 @@
   "name": "voxtral-mini-transcribe-realtime",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-10-31",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "capabilities": {
     "streaming": true,
@@ -12,7 +12,7 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["audio"],
     "output": ["text"]
   },
   "snapshots": ["voxtral-mini-transcribe-realtime-2602"],
@@ -21,21 +21,33 @@
     "name": "858085a5",
     "status": "2e2f74dc",
     "capabilities": "62b3fd83",
-    "modalities": "68e53d93",
+    "modalities": "b8e84832",
     "model_type": "5e12d29a",
     "family": "88a5dabd",
     "license": "60245731",
     "page_url": "80076711",
     "open_weight": "b326b506",
-    "description": "9a7bb228",
+    "description": "6e6b2b56",
     "tagline": "c51d263e",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "release_date": "7e13f8bd",
+    "deprecation_date": "00fadcba",
+    "retirement_date": "82295497",
+    "parameters": "a87ff679",
+    "active_parameters": "a87ff679",
+    "pricing_notes": "b57f67a2"
   },
   "family": "voxtral",
   "license": "apache-2.0",
   "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
   "open_weight": true,
-  "description": "An efficient audio input model, pre-trained and optimized for live transcription purposes only.",
+  "description": "Streaming transcription with configurable latency.",
   "tagline": "An efficient audio input model, fine-tuned and optimized for live transcription purposes only.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "release_date": "2026-02-04",
+  "deprecation_date": "2026-10-31",
+  "retirement_date": "2027-04-30",
+  "parameters": 4,
+  "active_parameters": 4,
+  "pricing_notes": ["Input: $0.006 /Min"]
 }

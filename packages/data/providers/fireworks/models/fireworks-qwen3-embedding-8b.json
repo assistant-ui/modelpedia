@@ -10,9 +10,7 @@
     "streaming": true
   },
   "pricing": {
-    "input": 0.1,
-    "output": 1,
-    "cached_input": 1
+    "input": 0.1
   },
   "model_type": "embed",
   "_generated": {

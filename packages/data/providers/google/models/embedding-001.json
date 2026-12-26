@@ -3,7 +3,7 @@
   "name": "embedding-001",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-06-02",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "deprecation_date": "2025-10-30",
   "successor": "gemini-embedding-2",
@@ -21,9 +21,11 @@
     "modalities": "68e53d93",
     "family": "764cb3de",
     "license": "9186c466",
-    "open_weight": "68934a3e"
+    "open_weight": "68934a3e",
+    "release_date": "b283eaaa"
   },
   "family": "embed",
   "license": "proprietary",
-  "open_weight": false
+  "open_weight": false,
+  "release_date": "2024-04-09"
 }

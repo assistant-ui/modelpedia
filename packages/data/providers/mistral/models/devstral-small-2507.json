@@ -3,7 +3,7 @@
   "name": "devstral-small-2507",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "devstral",
   "status": "deprecated",
   "context_window": 128000,
@@ -12,7 +12,10 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text"],
@@ -28,23 +31,31 @@
     "family": "e626e93e",
     "status": "2e2f74dc",
     "context_window": "34434798",
-    "capabilities": "62b3fd83",
+    "capabilities": "3a34b6a6",
     "modalities": "68e53d93",
     "pricing": "53952343",
     "model_type": "b6cc3ff4",
     "license": "60245731",
     "page_url": "60d6db2c",
     "open_weight": "b326b506",
-    "description": "6e30158e",
+    "description": "d2c6a960",
     "tagline": "6e30158e",
     "tools": "f0c1dc7e",
-    "deprecation_date": "f538b4ff"
+    "deprecation_date": "f538b4ff",
+    "release_date": "2fde7c25",
+    "retirement_date": "da029f9b",
+    "parameters": "1ff1de77",
+    "active_parameters": "1ff1de77"
   },
   "license": "apache-2.0",
   "page_url": "https://docs.mistral.ai/models/devstral-small-1-1-25-07",
   "open_weight": true,
-  "description": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
+  "description": "An update to our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents. Learn more in our [blog post](https://mistral.ai/news/devstral-2507)",
   "tagline": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
   "tools": ["function_calling"],
-  "deprecation_date": "2026-02-27"
+  "deprecation_date": "2026-02-27",
+  "release_date": "2025-07-10",
+  "retirement_date": "2026-05-31",
+  "parameters": 24,
+  "active_parameters": 24
 }

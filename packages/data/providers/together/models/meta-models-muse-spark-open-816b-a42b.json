@@ -1,0 +1,48 @@
+{
+  "id": "meta-models/Muse-Spark-Open-816B-A42B",
+  "name": "Muse Spark Open 816B A42B",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Muse Spark Open, the coding-optimized open weights model from Meta, trained for agentic workflows with reliable tool calling, deep codebase understanding, multimodal perception, and a 1M-token context window.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "parameters": 816,
+  "active_parameters": 42,
+  "page_url": "https://www.together.ai/models/muse-spark-open",
+  "tagline": "Muse Spark Open, the coding-optimized open weights model from Meta, trained for agentic workflows with reliable tool calling, deep codebase understanding, multimodal perception, and a 1M-token context",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.25,
+    "output": 4.25,
+    "cached_input": 0.15
+  },
+  "tools": ["function_calling"],
+  "quantization": "nvfp4",
+  "_generated": {
+    "name": "a4756e27",
+    "description": "c10187d6",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "parameters": "43fa7f58",
+    "active_parameters": "a1d0c6e8",
+    "page_url": "1bc41c39",
+    "tagline": "b74534fb",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "a0f59bdb",
+    "tools": "f0c1dc7e",
+    "quantization": "3201ce2d"
+  },
+  "last_updated": "2026-12-26"
+}

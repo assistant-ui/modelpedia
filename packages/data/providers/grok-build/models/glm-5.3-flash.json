@@ -1,0 +1,36 @@
+{
+  "id": "glm-5.3-flash",
+  "name": "GLM 5.3 Flash",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-5.3",
+  "status": "deprecated",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.029
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "42f9a08b",
+    "family": "9f217d9a",
+    "status": "2e2f74dc",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "48995a4e",
+    "modalities": "68e53d93",
+    "pricing": "0d16e9fb",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

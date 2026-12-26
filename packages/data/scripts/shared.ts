@@ -347,6 +347,15 @@ export function parseMarkdownTable(lines: string[]): string[][] {
   return rows;
 }
 
+/**
+ * Index of the header cell matching `pattern`, or -1. Price tables gain and
+ * reorder columns without notice, and a fixed index then reads a neighbouring
+ * price that still looks plausible, so locate every price column by its label.
+ */
+export function columnIndex(header: string[], pattern: RegExp): number {
+  return header.findIndex((cell) => pattern.test(cell.trim()));
+}
+
 // ── HTTP cache ──
 
 /**
@@ -700,7 +709,7 @@ export function inferModelType(
   if (/^cogview/i.test(id)) return "image";
   if (/^cogvideo/i.test(id)) return "video";
   if (/^tts$|^tts-/i.test(id)) return "tts";
-  if (/^composer/i.test(id)) return "chat"; // cursor composer
+  if (/^composer/i.test(id)) return "chat"; // Grok Build, formerly Cursor
   // Reasoning
   if (/^(o\d+)(?:-|$)/.test(id)) return "reasoning";
   if (/^deepseek-r\d/i.test(id)) return "reasoning";

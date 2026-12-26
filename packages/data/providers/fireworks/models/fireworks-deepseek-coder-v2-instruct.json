@@ -9,17 +9,11 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "_generated": {
     "name": "9b11c620",
     "family": "4b81b92d",
     "context_window": "e1ea274b",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "page_url": "affe8cd4"
   },
   "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-v2-instruct"

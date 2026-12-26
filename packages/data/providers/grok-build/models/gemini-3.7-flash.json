@@ -1,0 +1,38 @@
+{
+  "id": "gemini-3.7-flash",
+  "name": "Gemini 3.7 Flash",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemini-3.7",
+  "status": "deprecated",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.75,
+    "output": 3.75,
+    "cached_input": 0.075
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "1e6c9b2e",
+    "family": "91a06ed1",
+    "status": "2e2f74dc",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "ba418c83",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

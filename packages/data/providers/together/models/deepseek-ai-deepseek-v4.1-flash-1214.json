@@ -1,0 +1,44 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "created_by": "deepseek",
+  "source": "official",
+  "description": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE with 1M context that uses parallel tool calls for shorter agent task times, plus stronger long-horizon coding and computer use.",
+  "status": "active",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/deepseek-v4-1-flash-1214",
+  "tagline": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE with 1M context that uses parallel tool calls for shorter agent task times, plus stronger long-horizon coding and computer use.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.24,
+    "output": 0.96,
+    "cached_input": 0.0048
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "be4d8bf1",
+    "description": "27f30bd8",
+    "status": "379ac110",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "page_url": "204d30be",
+    "tagline": "27f30bd8",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "b3ece1fe",
+    "tools": "f0c1dc7e",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-26"
+}

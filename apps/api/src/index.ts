@@ -7,6 +7,7 @@ import {
   getPriceHistory,
   getProvider,
   providers,
+  resolveProviderId,
 } from "@modelpedia/data";
 import { Hono } from "hono";
 import { cors } from "hono/cors";
@@ -134,7 +135,7 @@ app.get("/providers/compare", (c) => {
     const p = getProvider(id);
     if (!p) return null;
 
-    const models = allModels.filter((m) => m.provider === id);
+    const models = allModels.filter((m) => m.provider === p.id);
     const active = models.filter((m) => m.status !== "deprecated");
     const prices = models
       .map((m) => m.pricing?.input)
@@ -337,7 +338,7 @@ app.get("/models/:provider/:id{.+}/price-history", (c) => {
   const points = getPriceHistory(provider, id) ?? [];
   return c.json(
     ok(points, {
-      provider,
+      provider: model.provider,
       model: id,
       steps: points.length,
       current: model.pricing ?? null,
@@ -433,7 +434,10 @@ app.get("/pricing/changes", (c) => {
   const direction = c.req.query("direction");
 
   let entries = getPriceChanges(since);
-  if (provider) entries = entries.filter((e) => e.provider === provider);
+  if (provider) {
+    const id = resolveProviderId(provider);
+    entries = entries.filter((e) => e.provider === id);
+  }
 
   const moves = entries
     .map((e) => {
@@ -543,7 +547,10 @@ app.get("/export", (c) => {
   const modelId = c.req.query("model");
 
   let models = allModels.filter((m) => m.status !== "deprecated");
-  if (provider) models = models.filter((m) => m.provider === provider);
+  if (provider) {
+    const id = resolveProviderId(provider);
+    models = models.filter((m) => m.provider === id);
+  }
   if (modelId) models = models.filter((m) => m.id === modelId);
 
   if (format === "csv") {

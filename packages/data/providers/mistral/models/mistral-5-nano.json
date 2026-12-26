@@ -1,0 +1,58 @@
+{
+  "id": "mistral-5-nano",
+  "name": "mistral-5-nano",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for high-volume, latency- and cost-sensitive workloads, it delivers strong reasoning and agentic performance with a 1M-token context window.",
+  "status": "preview",
+  "release_date": "2026-12-17",
+  "context_window": 1000000,
+  "max_output_tokens": 256000,
+  "license": "mistral-ecosystem-open-weight",
+  "parameters": 95.2,
+  "active_parameters": 6.7,
+  "page_url": "https://docs.mistral.ai/models/mistral-5-nano",
+  "model_type": "chat",
+  "tagline": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "batch": true,
+    "vision": true,
+    "reasoning": true,
+    "fine_tuning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.105,
+    "output": 0.3,
+    "cached_input": 0.0125
+  },
+  "open_weight": true,
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "2e91b884",
+    "description": "28fd981e",
+    "status": "127aecde",
+    "release_date": "3738564a",
+    "context_window": "8155bc54",
+    "max_output_tokens": "2fd324cb",
+    "license": "8ad03125",
+    "parameters": "a3e0d19f",
+    "active_parameters": "c3e22f2a",
+    "page_url": "dc80e5cc",
+    "model_type": "d669f408",
+    "tagline": "bd39c3d7",
+    "capabilities": "8eb28d75",
+    "modalities": "6399757e",
+    "pricing": "564470a7",
+    "open_weight": "b326b506",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

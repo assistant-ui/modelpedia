@@ -3,18 +3,21 @@
   "name": "ministral-8b",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "family": "ministral",
-  "status": "deprecated",
-  "context_window": 128000,
+  "status": "active",
+  "context_window": 256000,
   "capabilities": {
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "structured_output": true,
+    "batch": true,
+    "json_mode": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "pricing": {
@@ -25,22 +28,30 @@
   "_generated": {
     "name": "f8200074",
     "family": "d6661e63",
-    "status": "2e2f74dc",
-    "context_window": "34434798",
-    "capabilities": "62b3fd83",
-    "modalities": "68e53d93",
+    "status": "379ac110",
+    "context_window": "2fd324cb",
+    "capabilities": "3a34b6a6",
+    "modalities": "6399757e",
     "pricing": "16a72b67",
     "model_type": "d669f408",
     "license": "60245731",
     "parameters": "c9f0f895",
-    "page_url": "539f2cd9",
+    "page_url": "079d29d5",
     "open_weight": "b326b506",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "description": "72dfeea3",
+    "release_date": "75f289bd",
+    "active_parameters": "c9f0f895",
+    "tagline": "72dfeea3"
   },
   "model_type": "chat",
   "license": "apache-2.0",
   "parameters": 8,
-  "page_url": "https://docs.mistral.ai/models/ministral-8b-24-1",
+  "page_url": "https://docs.mistral.ai/models/ministral-3-8b-25-12",
   "open_weight": true,
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "description": "Best-in-class frontier AI to the edge.",
+  "release_date": "2025-12-02",
+  "active_parameters": 8,
+  "tagline": "Best-in-class frontier AI to the edge."
 }

@@ -1,6 +1,7 @@
 import { fetchText } from "./parse.ts";
 import {
   assertParsed,
+  columnIndex,
   inferFamily,
   type ModelEntry,
   parseMarkdownTable,
@@ -68,21 +69,29 @@ interface PricingRow {
   outputCny?: number;
 }
 
-function parseTokenTable(lines: string[]): PricingRow[] {
+export function parseTokenTable(lines: string[]): PricingRow[] {
   const rows = parseMarkdownTable(lines);
   if (rows.length < 2 || rows[0][0] !== "Model ID") return [];
+  const input = columnIndex(rows[0], /输入.*未命中/);
+  const cached = columnIndex(rows[0], /输入.*(?<!未)命中/);
+  const output = columnIndex(rows[0], /^输出/);
+  if (input === -1 || cached === -1 || output === -1) {
+    throw new Error(
+      `stepfun: unrecognised price columns: ${rows[0].join(" | ")}`,
+    );
+  }
   const out: PricingRow[] = [];
   for (let i = 1; i < rows.length; i++) {
     const r = rows[i];
-    if (r.length < 4) continue;
+    if (r.length < rows[0].length) continue;
     const id = cleanId(r[0]);
     if (!/^step[a-z0-9.-]+$/.test(id)) continue;
     if (out.some((p) => p.id === id)) continue;
     out.push({
       id,
-      inputCny: parseCnyPrice(r[1]),
-      cachedCny: parseCnyPrice(r[2]),
-      outputCny: parseCnyPrice(r[3]),
+      inputCny: parseCnyPrice(r[input]),
+      cachedCny: parseCnyPrice(r[cached]),
+      outputCny: parseCnyPrice(r[output]),
     });
   }
   return out;
@@ -549,7 +558,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

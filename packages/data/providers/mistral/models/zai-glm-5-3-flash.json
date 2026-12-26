@@ -9,7 +9,12 @@
   "capabilities": {
     "streaming": true,
     "tool_call": true,
-    "vision": true
+    "vision": true,
+    "structured_output": true,
+    "batch": true,
+    "reasoning": true,
+    "fine_tuning": true,
+    "json_mode": true
   },
   "modalities": {
     "input": ["text", "image"],
@@ -21,9 +26,33 @@
     "status": "379ac110",
     "context_window": "8155bc54",
     "page_url": "e58aa55b",
-    "capabilities": "1a260abc",
+    "capabilities": "4338e46f",
     "modalities": "6399757e",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "description": "2139cd87",
+    "release_date": "59575a1a",
+    "max_output_tokens": "34434798",
+    "license": "3c4c3ba5",
+    "parameters": "32072254",
+    "active_parameters": "6f4922f4",
+    "tagline": "a30f9b06",
+    "pricing": "bd8fa987",
+    "open_weight": "b326b506",
+    "model_type": "d669f408"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-26",
+  "description": "Z.AI's GLM 5.3 Flash is a multimodal 320B-parameter (18B active) Mixture-of-Experts model. Built for developer agent workflows, visual coding, and complex tool-use tasks. The model is served without Mistral modifications.",
+  "release_date": "2026-10-22",
+  "max_output_tokens": 128000,
+  "license": "mit",
+  "parameters": 320,
+  "active_parameters": 18,
+  "tagline": "Z.AI's GLM 5.3 Flash is a multimodal 320B-parameter (18B active) Mixture-of-Experts model.",
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.03
+  },
+  "open_weight": true,
+  "model_type": "chat"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "shieldstral-1-0",
+  "name": "shieldstral-1-0",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Text and image safety classification against a supplied policy.",
+  "status": "preview",
+  "release_date": "2026-08-04",
+  "context_window": 32000,
+  "license": "apache-2.0",
+  "parameters": 3.8,
+  "active_parameters": 3.8,
+  "page_url": "https://docs.mistral.ai/models/shieldstral-1-0",
+  "tagline": "Text and image safety classification against a supplied policy.",
+  "capabilities": {
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "open_weight": true,
+  "_generated": {
+    "name": "2df21bc0",
+    "description": "64ec2f3f",
+    "status": "127aecde",
+    "release_date": "eb29ce77",
+    "context_window": "10e4d788",
+    "license": "60245731",
+    "parameters": "80a938c3",
+    "active_parameters": "80a938c3",
+    "page_url": "ff0a1b68",
+    "tagline": "64ec2f3f",
+    "capabilities": "ea60b262",
+    "modalities": "6399757e",
+    "open_weight": "b326b506"
+  },
+  "last_updated": "2026-12-26"
+}

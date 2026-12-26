@@ -1,5 +1,4 @@
 {
   "models": "https://docs.mistral.ai/models",
-  "details": "https://docs.mistral.ai/models/",
-  "api": "https://api.mistral.ai/v1/models"
+  "details": "https://docs.mistral.ai/models/"
 }

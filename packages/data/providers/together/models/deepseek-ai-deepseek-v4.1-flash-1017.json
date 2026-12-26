@@ -1,0 +1,44 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "created_by": "deepseek",
+  "source": "official",
+  "description": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE activating 8B-16B per token, with 1M context, faster task completion, and shorter outputs than the original V4.1 Flash.",
+  "status": "active",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/deepseek-v4-1-flash-1017",
+  "tagline": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE activating 8B-16B per token, with 1M context, faster task completion, and shorter outputs than the original V4.1 Flash.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "251e759a",
+    "description": "45c98fde",
+    "status": "379ac110",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "page_url": "37395f57",
+    "tagline": "45c98fde",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "a9b69dbc",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

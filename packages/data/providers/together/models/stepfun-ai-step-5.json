@@ -1,0 +1,43 @@
+{
+  "id": "stepfun-ai/Step-5",
+  "name": "StepFun Step 5",
+  "created_by": "stepfun",
+  "source": "official",
+  "description": "StepFun's upgraded flagship for agentic work, improving on Step 5 Preview in coding, knowledge work, science, and design while using about half the output tokens per task.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/step-5",
+  "tagline": "StepFun's upgraded flagship for agentic work, improving on Step 5 Preview in coding, knowledge work, science, and design while using about half the output tokens per task.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1,
+    "output": 2.7,
+    "cached_input": 0.1
+  },
+  "tools": ["function_calling"],
+  "quantization": "nvfp4",
+  "_generated": {
+    "name": "985e3823",
+    "description": "f7f0959b",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "page_url": "cd89ef2a",
+    "tagline": "f7f0959b",
+    "capabilities": "fc36814c",
+    "modalities": "6399757e",
+    "pricing": "0f531a95",
+    "tools": "f0c1dc7e",
+    "quantization": "3201ce2d"
+  },
+  "last_updated": "2026-12-26"
+}

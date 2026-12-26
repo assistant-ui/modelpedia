@@ -3,7 +3,7 @@
   "name": "veo-3.0-fast-generate-preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "deprecation_date": "2025-11-12",
   "successor": "gemini-omni-1.2-flash",
@@ -21,9 +21,11 @@
     "modalities": "94e5e9ab",
     "family": "adc96752",
     "license": "9186c466",
-    "open_weight": "68934a3e"
+    "open_weight": "68934a3e",
+    "release_date": "ae53f5de"
   },
   "family": "veo-3.0",
   "license": "proprietary",
-  "open_weight": false
+  "open_weight": false,
+  "release_date": "2025-07-31"
 }

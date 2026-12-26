@@ -1,0 +1,48 @@
+{
+  "id": "gemini-3-pro",
+  "name": "Gemini 3 Pro",
+  "created_by": "google",
+  "source": "official",
+  "last_updated": "2026-12-26",
+  "family": "gemini-3",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "vision": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 12,
+    "cached_input": 0.2
+  },
+  "context_window": 200000,
+  "max_context_window": 1000000,
+  "performance": 4,
+  "speed": 3,
+  "_generated": {
+    "name": "0981c7ac",
+    "family": "eb14e598",
+    "capabilities": "7ca28ec9",
+    "modalities": "6399757e",
+    "pricing": "871170f7",
+    "context_window": "03e6c616",
+    "max_context_window": "8155bc54",
+    "performance": "a87ff679",
+    "speed": "eccbc87e",
+    "model_type": "d669f408",
+    "tools": "f0c1dc7e",
+    "page_url": "7e62c043",
+    "pricing_notes": "963e4ad1",
+    "status": "2e2f74dc"
+  },
+  "model_type": "chat",
+  "tools": ["function_calling"],
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "pricing_notes": ["Hidden by default"],
+  "status": "deprecated"
+}

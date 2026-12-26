@@ -11,11 +11,6 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
@@ -28,7 +23,6 @@
     "page_url": "f04957c9",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "modalities": "68e53d93"
   },
   "last_updated": "2026-05-10"

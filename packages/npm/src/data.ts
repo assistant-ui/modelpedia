@@ -14,12 +14,12 @@ import { provider as cerebras } from './providers/cerebras';
 import { provider as cloudflare_ai_gateway } from './providers/cloudflare-ai-gateway';
 import { provider as cloudflare_workers_ai } from './providers/cloudflare-workers-ai';
 import { provider as cohere } from './providers/cohere';
-import { provider as cursor } from './providers/cursor';
 import { provider as deepinfra } from './providers/deepinfra';
 import { provider as deepseek } from './providers/deepseek';
 import { provider as fal } from './providers/fal';
 import { provider as fireworks } from './providers/fireworks';
 import { provider as google } from './providers/google';
+import { provider as grok_build } from './providers/grok-build';
 import { provider as groq } from './providers/groq';
 import { provider as huggingface } from './providers/huggingface';
 import { provider as inception } from './providers/inception';
@@ -54,7 +54,7 @@ import { provider as xai } from './providers/xai';
 import { provider as xiaomi } from './providers/xiaomi';
 import { provider as zai } from './providers/zai';
 
-export const providers: ProviderWithModels[] = [ai21, alibaba, amazon, anthropic, azure, baseten, black_forest_labs, bytedance, cerebras, cloudflare_ai_gateway, cloudflare_workers_ai, cohere, cursor, deepinfra, deepseek, fal, fireworks, google, groq, huggingface, inception, jina, meta, minimax, mistral, moonshot, nebius, novita, nvidia, ollama, openai, opencode, openrouter, parasail, perplexity, qwen, recraft, reka, replicate, sambanova, siliconflow, stability, stepfun, together, vercel, vertex, voyage, writer, xai, xiaomi, zai];
+export const providers: ProviderWithModels[] = [ai21, alibaba, amazon, anthropic, azure, baseten, black_forest_labs, bytedance, cerebras, cloudflare_ai_gateway, cloudflare_workers_ai, cohere, deepinfra, deepseek, fal, fireworks, google, grok_build, groq, huggingface, inception, jina, meta, minimax, mistral, moonshot, nebius, novita, nvidia, ollama, openai, opencode, openrouter, parasail, perplexity, qwen, recraft, reka, replicate, sambanova, siliconflow, stability, stepfun, together, vercel, vertex, voyage, writer, xai, xiaomi, zai];
 
 export const allModels: Model[] = providers.flatMap((p) =>
   p.models.map((m) => ({ ...m, provider: p.id }))

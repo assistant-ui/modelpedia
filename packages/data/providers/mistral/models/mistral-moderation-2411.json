@@ -3,7 +3,7 @@
   "name": "mistral-moderation-2411",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "context_window": 8000,
   "alias": "mistral-moderation",
@@ -11,7 +11,8 @@
     "streaming": true,
     "vision": true,
     "tool_call": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "batch": true
   },
   "modalities": {
     "input": ["text"],
@@ -22,24 +23,32 @@
     "name": "80d4ea00",
     "status": "2e2f74dc",
     "context_window": "67ff32d4",
-    "capabilities": "62b3fd83",
+    "capabilities": "ff84007c",
     "modalities": "68e53d93",
     "model_type": "1e7a7b87",
     "family": "cdc0334b",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "68432169",
     "open_weight": "b326b506",
-    "description": "d5f3c49f",
+    "description": "34c19c59",
     "tagline": "a47183ef",
     "tools": "f0c1dc7e",
-    "deprecation_date": "3c0c39b4"
+    "deprecation_date": "3c0c39b4",
+    "release_date": "22d886b1",
+    "retirement_date": "ebf8cb32",
+    "pricing": "7f90fb03"
   },
   "family": "mistral-moderation",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/mistral-moderation-24-11",
   "open_weight": true,
-  "description": "Our latest moderation model with 128k context window and jailbreaking detection. Strong performance on complex multilingual data including long multi-turn conversations.",
+  "description": "Our moderation service that enables our users to detect harmful text content",
   "tagline": "Our latest moderation model with 128k context window and jailbreaking detection, based on Ministral 3B.",
   "tools": ["function_calling"],
-  "deprecation_date": "2026-03-31"
+  "deprecation_date": "2026-03-31",
+  "release_date": "2024-11-06",
+  "retirement_date": "2026-06-30",
+  "pricing": {
+    "input": 0.1
+  }
 }

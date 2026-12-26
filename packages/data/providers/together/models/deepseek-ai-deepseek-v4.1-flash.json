@@ -1,0 +1,44 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "name": "DeepSeek V4.1 Flash",
+  "created_by": "deepseek",
+  "source": "official",
+  "description": "Multimodal 552B MoE with an encoder-decoder design activating 8B-16B per token, 1M context, continuously adjustable reasoning effort, and KV cache compressed to 890 bytes per token.",
+  "status": "active",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "page_url": "https://www.together.ai/models/deepseek-v4-1-flash",
+  "tagline": "Multimodal 552B MoE with an encoder-decoder design activating 8B-16B per token, 1M context, continuously adjustable reasoning effort, and KV cache compressed to 890 bytes per token.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+  },
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "b19b4a5a",
+    "description": "e359a3b4",
+    "status": "379ac110",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "page_url": "97245260",
+    "tagline": "e359a3b4",
+    "capabilities": "85ac183e",
+    "modalities": "68e53d93",
+    "pricing": "a9b69dbc",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

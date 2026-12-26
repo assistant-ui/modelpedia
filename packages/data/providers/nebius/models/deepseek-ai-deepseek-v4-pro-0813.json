@@ -1,0 +1,50 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "name": "DeepSeek-V4-Pro-0813",
+  "created_by": "deepseek",
+  "source": "official",
+  "description": "DeepSeek V4 Pro 0813 is DeepSeek's official V4 Pro release for advanced reasoning, coding, tool use, and long-horizon agentic workflows.",
+  "status": "active",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "parameters": 1700,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/deepseek-ai/DeepSeek-V4-Pro-0813",
+  "tagline": "DeepSeek V4 Pro 0813 is DeepSeek's official V4 Pro release for advanced reasoning, coding, tool use, and long-horizon agentic workflows.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": false,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.32,
+    "output": 3.96,
+    "cached_input": 0.04
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "quantization": "fp8",
+  "_generated": {
+    "name": "f03c4f0c",
+    "description": "7a5f11c1",
+    "status": "379ac110",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "parameters": "01e00f2f",
+    "page_url": "8462af65",
+    "tagline": "7a5f11c1",
+    "capabilities": "d212f312",
+    "modalities": "68e53d93",
+    "pricing": "300218fd",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e",
+    "quantization": "640679f9"
+  },
+  "last_updated": "2026-12-26"
+}

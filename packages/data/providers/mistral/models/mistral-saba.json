@@ -3,7 +3,7 @@
   "name": "mistral-saba",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "deprecation_date": "2025-06-10",
   "context_window": 32000,
@@ -25,17 +25,21 @@
     "modalities": "68e53d93",
     "model_type": "d669f408",
     "family": "27f7c201",
-    "license": "60245731",
+    "license": "9186c466",
     "page_url": "93d7cba2",
     "open_weight": "b326b506",
     "description": "81f57540",
-    "tagline": "81f57540"
+    "tagline": "81f57540",
+    "release_date": "788147b1",
+    "retirement_date": "4d697c88"
   },
   "model_type": "chat",
   "family": "mistral-saba",
-  "license": "apache-2.0",
+  "license": "proprietary",
   "page_url": "https://docs.mistral.ai/models/mistral-saba-25-02",
   "open_weight": true,
   "description": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia.",
-  "tagline": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia."
+  "tagline": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia.",
+  "release_date": "2025-02-17",
+  "retirement_date": "2025-09-30"
 }

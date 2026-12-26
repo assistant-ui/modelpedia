@@ -1,0 +1,23 @@
+{
+  "id": "hexgrad/Kokoro-82M",
+  "name": "Kokoro",
+  "created_by": "hexgrad",
+  "source": "official",
+  "status": "active",
+  "model_type": "tts",
+  "page_url": "https://www.together.ai/models",
+  "modalities": {
+    "input": ["text"],
+    "output": ["audio"]
+  },
+  "pricing_notes": ["$4.00 per 1M chars"],
+  "_generated": {
+    "name": "5f5213e5",
+    "status": "379ac110",
+    "model_type": "4e16a2cf",
+    "page_url": "faf42c41",
+    "modalities": "601e776d",
+    "pricing_notes": "ba928aa1"
+  },
+  "last_updated": "2026-12-26"
+}

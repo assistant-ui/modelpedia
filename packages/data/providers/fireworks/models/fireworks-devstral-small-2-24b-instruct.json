@@ -8,17 +8,11 @@
   "capabilities": {
     "streaming": true
   },
-  "pricing": {
-    "input": 1,
-    "output": 1,
-    "cached_input": 1
-  },
   "snapshots": ["fireworks/devstral-small-2-24b-instruct-2512"],
   "_generated": {
     "name": "5c9803dd",
     "family": "e626e93e",
     "capabilities": "0fa77dc6",
-    "pricing": "cb03f68e",
     "model_type": "b6cc3ff4",
     "parameters": "1ff1de77",
     "page_url": "a7c64047",
