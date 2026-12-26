@@ -14,12 +14,8 @@
   "open_weight": true,
   "tagline": "14B parameter text-to-video generation model from Wan AI.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "video"
-    ]
+    "input": ["text"],
+    "output": ["video"]
   },
   "_generated": {
     "name": "be1d2cf5",

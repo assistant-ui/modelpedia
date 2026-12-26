@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "Open-source speaker diarization model by pyannoteAI featuring improved counting, offline use, and exclusive single-speaker mode.",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "adfb9915",

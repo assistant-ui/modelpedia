@@ -10,12 +10,8 @@
   "page_url": "https://www.baseten.co/library/rime-mist-v3/",
   "tagline": "Rime Mist v3 is an updated inference engine for the Mist text-to-speech model.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "d0748127",

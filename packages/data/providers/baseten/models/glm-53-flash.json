@@ -20,14 +20,8 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": [
-      "text",
-      "image",
-      "video"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image", "video"],
+    "output": ["text"]
   },
   "pricing": {
     "input": 0.15,

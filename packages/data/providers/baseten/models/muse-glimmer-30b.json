@@ -18,13 +18,8 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "457c167e",

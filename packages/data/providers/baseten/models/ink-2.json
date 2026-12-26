@@ -10,12 +10,8 @@
   "page_url": "https://www.baseten.co/library/ink-2/",
   "tagline": "Real-time speech-to-text model, built for the lowest word error rate and native turn detection in streaming voice agents.",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "2dd195b0",

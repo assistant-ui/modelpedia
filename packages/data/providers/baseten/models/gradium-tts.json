@@ -12,12 +12,8 @@
   "open_weight": false,
   "tagline": "Gradium TTS is a proprietary text-to-speech model that converts text input into audio output.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "49e4e153",

@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "High-fidelity, tokenizer-free voice-cloning model from the VoxCPM family",
   "modalities": {
-    "input": [
-      "text",
-      "audio"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text", "audio"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "c093aaad",

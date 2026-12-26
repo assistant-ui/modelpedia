@@ -13,14 +13,8 @@
   "open_weight": true,
   "tagline": "A compact multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, without generating text.",
   "modalities": {
-    "input": [
-      "text",
-      "image",
-      "video"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image", "video"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "2706a9e4",

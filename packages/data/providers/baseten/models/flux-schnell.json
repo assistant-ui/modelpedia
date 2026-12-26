@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "state-of-the-art image generation model",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "bca77a3e",

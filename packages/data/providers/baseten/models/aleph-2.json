@@ -12,14 +12,8 @@
   "open_weight": false,
   "tagline": "A video editing model that applies precise changes across clips while preserving motion, lighting, backgrounds, and details.",
   "modalities": {
-    "input": [
-      "video",
-      "image",
-      "text"
-    ],
-    "output": [
-      "video"
-    ]
+    "input": ["video", "image", "text"],
+    "output": ["video"]
   },
   "_generated": {
     "name": "8114bc74",

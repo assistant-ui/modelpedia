@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "A variant of Stable Diffusion XL that generates 1024x1024 px images in 4 UNet steps, enabling near real-time image creation.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "2a2c187f",

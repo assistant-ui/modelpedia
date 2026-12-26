@@ -12,12 +12,8 @@
   "open_weight": false,
   "tagline": "Agentic search model that finds and ranks relevant documents.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "pricing": {
     "input": 0.25,

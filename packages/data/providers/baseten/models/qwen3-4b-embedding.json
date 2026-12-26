@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "A performant 4B embedding model",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "f3e5963e",

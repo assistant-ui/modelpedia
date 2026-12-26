@@ -13,15 +13,8 @@
   "open_weight": true,
   "tagline": "NVIDIA Cosmos 3 Nano (8B) world foundation model with six omni modes: text2image, text2video, image2video, forward/inverse dynamics, and policy.",
   "modalities": {
-    "input": [
-      "text",
-      "image",
-      "video"
-    ],
-    "output": [
-      "image",
-      "video"
-    ]
+    "input": ["text", "image", "video"],
+    "output": ["image", "video"]
   },
   "_generated": {
     "name": "d569e216",

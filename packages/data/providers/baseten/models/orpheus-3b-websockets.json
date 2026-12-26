@@ -20,12 +20,8 @@
   "parameters": 3,
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "page_url": "https://www.baseten.co/library/orpheus-3b-websockets/",
   "description": "State of the art, real time TTS streaming model",

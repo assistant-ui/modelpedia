@@ -13,13 +13,8 @@
   "open_weight": false,
   "tagline": "MARS8-Flash is an ultra-low latency model designed for real-time conversational AI agents offering multilingual support.",
   "modalities": {
-    "input": [
-      "text",
-      "audio"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text", "audio"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "a6f0075d",

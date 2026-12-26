@@ -28,12 +28,8 @@
   "parameters": 20,
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/gpt-oss-20b/",
   "description": "20B MoE open model by OpenAI",

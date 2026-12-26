@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "A 6B image-to-image model that decomposes flattened designs into independently editable RGBA layers using an image and layer plan.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text", "image"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "79f98bf1",

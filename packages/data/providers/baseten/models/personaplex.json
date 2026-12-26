@@ -11,12 +11,8 @@
   "page_url": "https://www.baseten.co/library/personaplex/",
   "tagline": "Personaplex is a real-time speech-to-speech conversational model that jointly performs streaming speech understanding and speech generation",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["audio"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "b47128f5",

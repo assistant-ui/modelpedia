@@ -10,12 +10,8 @@
   "page_url": "https://www.baseten.co/library/baseten-diarized-transcription/",
   "tagline": "Our offerings for speaker-attributed transcripts for your batch and real-time use cases.",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "5eab1c48",

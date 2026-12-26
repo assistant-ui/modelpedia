@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "A 9B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "pricing": {
     "input": 0.035

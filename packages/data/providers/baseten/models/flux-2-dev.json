@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "High-quality 32B parameter image generation model from Black Forest Labs.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text", "image"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "141d974c",

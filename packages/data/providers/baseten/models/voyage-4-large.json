@@ -10,12 +10,8 @@
   "page_url": "https://www.baseten.co/library/voyage-4-large/",
   "tagline": "General-purpose multilingual text embedding model with 32K context, approaching voyage-3-large's retrieval quality at mid-sized model efficiency.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "64033078",

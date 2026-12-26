@@ -15,12 +15,8 @@
     "streaming": true
   },
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "1f4bb933",

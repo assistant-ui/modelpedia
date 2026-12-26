@@ -9,12 +9,8 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "3d57a0a8",

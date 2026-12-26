@@ -28,12 +28,8 @@
   "parameters": 70,
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/llama-3-3-70b-instruct/",
   "description": "Meta's latest open source large language model",

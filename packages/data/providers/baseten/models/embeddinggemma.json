@@ -12,12 +12,8 @@
   "page_url": "https://www.baseten.co/library/embeddinggemma/",
   "tagline": "A 300-million-parameter embedding model by Google with leading size-adjusted performance",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "bef6c9c3",

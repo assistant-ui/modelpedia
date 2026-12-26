@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "A 6B text-to-image model for UIs, infographics, posters, and other text-rich designs, with RGBA output and transparent backgrounds.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "23f9e8ab",

@@ -11,12 +11,8 @@
   "page_url": "https://www.baseten.co/library/magpie-tts/",
   "tagline": "NVIDIA's 357M-parameter multilingual text-to-speech model",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "4ccda07f",

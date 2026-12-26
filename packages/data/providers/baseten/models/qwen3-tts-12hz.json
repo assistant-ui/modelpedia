@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "A multilingual streaming TTS model for fast, high-fidelity speech synthesis and voice cloning from a three-second audio sample.⁠",
   "modalities": {
-    "input": [
-      "text",
-      "audio"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text", "audio"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "d15fed74",

@@ -10,12 +10,8 @@
   "page_url": "https://www.baseten.co/library/zerank-2/",
   "tagline": "Zerank 2 is our state-of-the-art reranker.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "6c5e8368",

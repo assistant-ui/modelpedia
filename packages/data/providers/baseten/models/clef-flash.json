@@ -13,14 +13,8 @@
   "open_weight": true,
   "tagline": "Cloudflare’s 9B multimodal decision model scores choices, yes/no checks, and rating scales from text, images, and video without generating text.",
   "modalities": {
-    "input": [
-      "text",
-      "image",
-      "video"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image", "video"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "54865a5f",

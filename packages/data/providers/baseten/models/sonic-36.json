@@ -10,12 +10,8 @@
   "page_url": "https://www.baseten.co/library/sonic-36/",
   "tagline": "Real-time text-to-speech model, built on State Space Models (SSMs) for streaming speech generation.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "863c7a14",

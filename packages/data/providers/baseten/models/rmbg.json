@@ -12,12 +12,8 @@
   "open_weight": false,
   "tagline": "Removes backgrounds from product/people images.",
   "modalities": {
-    "input": [
-      "image"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["image"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "b7a92c81",

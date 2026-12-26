@@ -13,12 +13,8 @@
   "open_weight": false,
   "tagline": "A real-time Hindi text-to-speech model for natural, low-latency conversational voice experiences.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "87df0a61",

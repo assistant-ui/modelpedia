@@ -25,16 +25,10 @@
   "model_type": "image",
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text"],
+    "output": ["image"]
   },
-  "snapshots": [
-    "qwen-image-2512"
-  ],
+  "snapshots": ["qwen-image-2512"],
   "page_url": "https://www.baseten.co/library/qwen-image/",
   "description": "Ultra-realistic text-to-image model by Qwen",
   "status": "active",

@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "PolicyLM is a 1.7B-parameter guard classifier for content moderation.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "f0ee36ad",

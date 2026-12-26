@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "A long-context, multimodal decision model from Base Labs",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "pricing": {
     "input": 0.1

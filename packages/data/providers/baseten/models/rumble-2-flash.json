@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "State of art multilingual transcription model, with best-in-class performance in noisy environments",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "f7521f4b",

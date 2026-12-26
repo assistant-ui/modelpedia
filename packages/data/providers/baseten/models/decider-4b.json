@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "A 4B text decision model for classification, routing, yes/no checks, and scoring, returning probabilities over defined options without generating text.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "40b6744e",

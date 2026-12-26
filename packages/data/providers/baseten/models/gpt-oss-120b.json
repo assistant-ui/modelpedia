@@ -30,12 +30,8 @@
   "parameters": 117,
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/gpt-oss-120b/",
   "description": "120B MoE open model by OpenAI",

@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "A performant 4B reranker model",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "24995cae",

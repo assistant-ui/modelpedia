@@ -12,12 +12,8 @@
   "open_weight": false,
   "tagline": "Bria Eraser enables precise removal of unwanted objects from images while maintaining high-quality outputs.",
   "modalities": {
-    "input": [
-      "image"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["image"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "dcf22967",

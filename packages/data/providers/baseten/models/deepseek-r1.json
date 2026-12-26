@@ -27,12 +27,8 @@
   },
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/deepseek-r1/",
   "description": "A state-of-the-art 671B-parameter MoE LLM with o1-style reasoning licensed for commercial use",

@@ -20,15 +20,8 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": [
-      "text",
-      "image",
-      "audio",
-      "video"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image", "audio", "video"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "d265d347",

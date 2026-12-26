@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "BGE Embedding ICL is an excellent all-around model for text embedding.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "21c37400",

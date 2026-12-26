@@ -12,12 +12,8 @@
   "open_weight": false,
   "tagline": "Higher accuracy, advanced controls, and enterprise-grade tooling for production teams.",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "f07551b3",

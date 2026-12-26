@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "A state-of-the-art text embedding model built on Bert with under 1 billion parameters.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "c2b212f0",

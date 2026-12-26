@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "A SOTA open-source reranking model",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "f929e0ab",

@@ -14,12 +14,8 @@
   "open_weight": true,
   "tagline": "SOTA Multilingual ASR model from Alibaba.",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "b5e950c3",

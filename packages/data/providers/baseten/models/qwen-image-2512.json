@@ -11,12 +11,8 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "f6339ca8",

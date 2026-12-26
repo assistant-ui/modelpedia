@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "A small and performant embedding model",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "148de35b",

@@ -13,13 +13,8 @@
   "open_weight": true,
   "tagline": "A 27B decision model from Base Labs that returns probabilities over predefined options without generating text, built for classification, routing, and scoring.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "pricing": {
     "input": 0.1

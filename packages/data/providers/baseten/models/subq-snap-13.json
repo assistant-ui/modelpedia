@@ -12,13 +12,8 @@
   "open_weight": false,
   "tagline": "SubQ Snap 1.3 is a multimodal decision model for routing, ranking, and classification, delivering structured answers from up to 384K tokens of context.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "ac81ba52",

@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "state-of-the-art image generation model with cutting edge output quality, second only to FLUX.1 pro",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "6607b708",

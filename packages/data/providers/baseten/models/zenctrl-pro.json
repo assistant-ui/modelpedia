@@ -10,13 +10,8 @@
   "page_url": "https://www.baseten.co/library/zenctrl-pro/",
   "tagline": "High quality image-to-image model",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "image"
-    ]
+    "input": ["text", "image"],
+    "output": ["image"]
   },
   "_generated": {
     "name": "a5698eef",

@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "A compact model for classification, yes/no decisions, and scoring via the SystemOne API, with probability-based outputs.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "2cf47cfe",

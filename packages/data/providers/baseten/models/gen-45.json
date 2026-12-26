@@ -12,13 +12,8 @@
   "open_weight": false,
   "tagline": "A video generation model delivering cinematic motion, precise prompt adherence, realistic physics, and consistent visual quality.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "video"
-    ]
+    "input": ["text", "image"],
+    "output": ["video"]
   },
   "_generated": {
     "name": "a0e38183",

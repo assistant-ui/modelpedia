@@ -22,12 +22,8 @@
   "parameters": 4,
   "open_weight": true,
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/voxtral-mini-4b-realtime-2602/",
   "description": "SOTA streaming ASR model developed by Mistral",

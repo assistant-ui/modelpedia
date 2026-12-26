@@ -14,14 +14,8 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": [
-      "text",
-      "image",
-      "video"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image", "video"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "8b919f3f",

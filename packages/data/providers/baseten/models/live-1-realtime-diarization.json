@@ -12,12 +12,8 @@
   "open_weight": false,
   "tagline": "State of art real-time diarization from pyannote",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "b27af000",

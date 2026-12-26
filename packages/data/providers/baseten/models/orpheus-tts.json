@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "An incredibly lifelike speech synthesis model by Canopy Labs.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "0c96a38d",

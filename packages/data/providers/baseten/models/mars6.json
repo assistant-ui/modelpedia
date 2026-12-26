@@ -12,13 +12,8 @@
   "open_weight": false,
   "tagline": "MARS6 is a frontier text-to-speech model by CAMB.AI with voice/prosody cloning capabilities in 10 languages.",
   "modalities": {
-    "input": [
-      "text",
-      "audio"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text", "audio"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "00b1cf5c",

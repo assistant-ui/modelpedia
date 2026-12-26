@@ -24,12 +24,8 @@
   },
   "open_weight": true,
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/whisper-large-turbo/",
   "description": "The most performant Whisper Large V3 Turbo implementation, achieving 2400x real-time factor (1 hour of audio transcribed in 1.5 seconds).",

@@ -12,13 +12,8 @@
   "open_weight": false,
   "tagline": "Fast structured decisions from Inception.",
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "f4999574",

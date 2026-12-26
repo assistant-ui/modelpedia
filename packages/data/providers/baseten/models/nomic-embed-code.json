@@ -12,12 +12,8 @@
   "open_weight": true,
   "tagline": "SOTA text embedding model built for code.",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "d678cb7f",

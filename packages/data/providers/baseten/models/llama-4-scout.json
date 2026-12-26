@@ -28,13 +28,8 @@
   "model_type": "chat",
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/llama-4-scout/",
   "description": "A SOTA mixture-of-experts multi-modal LLM with 109 billion total parameters.",

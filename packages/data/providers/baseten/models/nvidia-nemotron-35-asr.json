@@ -13,12 +13,8 @@
   "open_weight": true,
   "tagline": "Nemotron 3.5 ASR is a real-time speech recognition model built for high-quality transcription in both low-latency real-time and batch workloads.",
   "modalities": {
-    "input": [
-      "audio"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["audio"],
+    "output": ["text"]
   },
   "_generated": {
     "name": "3fd7bff4",

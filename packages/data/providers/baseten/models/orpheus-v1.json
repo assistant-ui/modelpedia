@@ -6,12 +6,8 @@
   "open_weight": false,
   "model_type": "tts",
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "4f57547f",

@@ -28,12 +28,8 @@
   "parameters": 405,
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/llama-3-1-405b-instruct/",
   "description": "The best open source large language model",

@@ -10,13 +10,8 @@
   "page_url": "https://www.baseten.co/library/speech-28-turbo/",
   "tagline": "MiniMax Speech 2.8 Turbo delivers lifelike, studio-clear AI voices with native sound tags, 10-second voice cloning, and stronger cross-lingual speech worldwide.",
   "modalities": {
-    "input": [
-      "text",
-      "audio"
-    ],
-    "output": [
-      "audio"
-    ]
+    "input": ["text", "audio"],
+    "output": ["audio"]
   },
   "_generated": {
     "name": "bd160e8c",

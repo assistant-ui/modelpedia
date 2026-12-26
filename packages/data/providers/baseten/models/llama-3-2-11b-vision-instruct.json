@@ -29,13 +29,8 @@
   "parameters": 11,
   "open_weight": true,
   "modalities": {
-    "input": [
-      "text",
-      "image"
-    ],
-    "output": [
-      "text"
-    ]
+    "input": ["text", "image"],
+    "output": ["text"]
   },
   "page_url": "https://www.baseten.co/library/llama-3-2-11b-vision-instruct/",
   "description": "A vision-capable chat LLM from Meta",

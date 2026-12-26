@@ -12,12 +12,8 @@
   "open_weight": false,
   "tagline": "Automatically remove backgrounds from videos -perfect for creating clean, professional content without a green screen.",
   "modalities": {
-    "input": [
-      "video"
-    ],
-    "output": [
-      "video"
-    ]
+    "input": ["video"],
+    "output": ["video"]
   },
   "_generated": {
     "name": "1b501072",
