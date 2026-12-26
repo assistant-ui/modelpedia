@@ -3,7 +3,7 @@
   "name": "Codeformer",
   "created_by": "lucataco",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "code",
   "page_url": "https://replicate.com/lucataco/codeformer",
   "capabilities": {
@@ -16,12 +16,12 @@
   "endpoints": ["chat_completions"],
   "_generated": {
     "name": "f4b938db",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "b6cc3ff4",
     "page_url": "e98bbe94",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-26"
 }

@@ -1,0 +1,36 @@
+{
+  "id": "deepseek-coder-v2",
+  "name": "deepseek-coder-v2",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "An open-source Mixture-of-Experts code language model that achieves performance comparable to GPT4-Turbo in code-specific tasks.",
+  "context_window": 163840,
+  "license": "open-weight",
+  "parameters": 16,
+  "page_url": "https://ollama.com/library/deepseek-coder-v2",
+  "open_weight": true,
+  "tagline": "An open-source Mixture-of-Experts code language model that achieves performance comparable to GPT4-Turbo in code-specific tasks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "a0c9ce1e",
+    "family": "4b81b92d",
+    "description": "99b48584",
+    "context_window": "7edab444",
+    "license": "6327aaea",
+    "parameters": "c74d97b0",
+    "page_url": "e9d313d3",
+    "open_weight": "b326b506",
+    "tagline": "99b48584",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

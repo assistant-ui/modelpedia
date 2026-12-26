@@ -1,0 +1,42 @@
+{
+  "id": "mistral-small3.2",
+  "name": "mistral-small3.2",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "mistral-small",
+  "description": "An update to Mistral Small that improves on function calling, instruction following, and less repetition errors.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 24,
+  "page_url": "https://ollama.com/library/mistral-small3.2",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "An update to Mistral Small that improves on function calling, instruction following, and less repetition errors.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "29c62649",
+    "family": "275918a5",
+    "description": "08bd2e69",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "1ff1de77",
+    "page_url": "9593d870",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "08bd2e69",
+    "capabilities": "62b3fd83",
+    "modalities": "6399757e",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

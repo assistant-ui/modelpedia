@@ -3,14 +3,14 @@
   "name": "U Must Contin U",
   "created_by": "malerlab",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "other",
   "page_url": "https://replicate.com/malerlab/u-must-contin-u",
   "_generated": {
     "name": "79a0866a",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "ddb0b7bc",
     "page_url": "27c0ad8d"
   },
-  "last_updated": "2026-09-22"
+  "last_updated": "2026-12-26"
 }

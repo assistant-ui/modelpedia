@@ -1,0 +1,37 @@
+{
+  "id": "hermes3",
+  "name": "hermes3",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/hermes3",
+  "open_weight": true,
+  "tagline": "Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "22585942",
+    "description": "a76a270c",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "02230f01",
+    "open_weight": "b326b506",
+    "tagline": "a76a270c",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

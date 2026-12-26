@@ -3,14 +3,14 @@
   "name": "Yolo26 Obb",
   "created_by": "ultralytics",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "other",
   "page_url": "https://replicate.com/ultralytics/yolo26-obb",
   "_generated": {
     "name": "b900fc1b",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "ddb0b7bc",
     "page_url": "3bef7e6e"
   },
-  "last_updated": "2026-07-31"
+  "last_updated": "2026-12-26"
 }

@@ -1,0 +1,35 @@
+{
+  "id": "moondream",
+  "name": "moondream",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "moondream2 is a small vision language model designed to run efficiently on edge devices.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 1.8,
+  "page_url": "https://ollama.com/library/moondream",
+  "open_weight": true,
+  "tagline": "moondream2 is a small vision language model designed to run efficiently on edge devices.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b926dede",
+    "description": "6a06b5b4",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "f932bed2",
+    "page_url": "40e8d12f",
+    "open_weight": "b326b506",
+    "tagline": "6a06b5b4",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

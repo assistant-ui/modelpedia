@@ -3,18 +3,36 @@
   "name": "qwen3-embedding",
   "created_by": "qwen",
   "source": "official",
-  "last_updated": "2026-07-31",
+  "last_updated": "2026-12-26",
   "family": "qwen3",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "model_type": "embed",
   "_generated": {
     "name": "e36c7d5d",
     "family": "48c385a0",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "model_type": "764cb3de",
-    "status": "2e2f74dc"
+    "description": "331034ca",
+    "context_window": "a422a18c",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "ec47f357",
+    "open_weight": "b326b506",
+    "tagline": "331034ca",
+    "modalities": "68e53d93"
   },
-  "status": "deprecated"
+  "description": "Building upon the foundational models of the Qwen3 series, Qwen3 Embedding provides a comprehensive range of text embeddings models in various sizes",
+  "context_window": 40960,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/qwen3-embedding",
+  "open_weight": true,
+  "tagline": "Building upon the foundational models of the Qwen3 series, Qwen3 Embedding provides a comprehensive range of text embeddings models in various sizes",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  }
 }

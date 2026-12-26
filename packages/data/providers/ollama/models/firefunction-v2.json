@@ -1,0 +1,37 @@
+{
+  "id": "firefunction-v2",
+  "name": "firefunction-v2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 70,
+  "page_url": "https://ollama.com/library/firefunction-v2",
+  "open_weight": true,
+  "tagline": "An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "5ca9f72f",
+    "description": "9458a604",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "7cbbc409",
+    "page_url": "3e124925",
+    "open_weight": "b326b506",
+    "tagline": "9458a604",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

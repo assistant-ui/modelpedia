@@ -1,0 +1,34 @@
+{
+  "id": "medllama2",
+  "name": "medllama2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Fine-tuned Llama 2 model to answer medical questions based on an open source medical dataset.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/medllama2",
+  "open_weight": true,
+  "tagline": "Fine-tuned Llama 2 model to answer medical questions based on an open source medical dataset.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "ae429548",
+    "description": "2ef1d07b",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "6d3e30c2",
+    "open_weight": "b326b506",
+    "tagline": "2ef1d07b",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

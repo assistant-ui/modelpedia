@@ -3,7 +3,7 @@
   "name": "sora-2",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-07-31",
+  "last_updated": "2026-12-26",
   "capabilities": {
     "streaming": true
   },
@@ -17,9 +17,7 @@
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "model_type": "4d1b75ca",
-    "family": "3d185d44",
-    "status": "2e2f74dc"
+    "family": "3d185d44"
   },
-  "family": "sora-2",
-  "status": "deprecated"
+  "family": "sora-2"
 }

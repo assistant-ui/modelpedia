@@ -1,0 +1,42 @@
+{
+  "id": "granite4.1-guardian",
+  "name": "granite4.1-guardian",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.",
+  "context_window": 131072,
+  "reasoning_tokens": true,
+  "license": "apache-2.0",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/granite4.1-guardian",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "fab9450a",
+    "description": "40fab3bb",
+    "context_window": "f7de594e",
+    "reasoning_tokens": "b326b506",
+    "license": "60245731",
+    "parameters": "c9f0f895",
+    "page_url": "af04b002",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "40fab3bb",
+    "capabilities": "4043afaa",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

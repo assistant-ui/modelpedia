@@ -69,10 +69,12 @@
     "pricing": "39a9ab4c",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "6f12f3a8",
-    "tagline": "9fee8828"
+    "description": "434c447b",
+    "tagline": "9fee8828",
+    "release_date": "b7be5629"
   },
-  "last_updated": "2026-11-22",
-  "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases. * New output resolution options: * New support for 0.5K, 2K and 4K, default 1K * New Image Search Grounding: * Integration of both text and image search results to inform generation with real-time web data * Supported with Thinking on or off * New 1:4, 4:1, 1:8 and 8:1 aspect ratios * Improved aspect ratio adherence * Improved image quality and consistency * Improved i18n text rendering",
-  "tagline": "The Interactions API is now generally available."
+  "last_updated": "2026-12-26",
+  "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases.",
+  "tagline": "The Interactions API is now generally available.",
+  "release_date": "2026-05-28"
 }

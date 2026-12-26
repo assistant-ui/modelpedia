@@ -1,0 +1,39 @@
+{
+  "id": "nemotron",
+  "name": "nemotron",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "Llama-3.1-Nemotron-70B-Instruct is a large language model customized by NVIDIA to improve the helpfulness of LLM generated responses to user queries.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 70,
+  "page_url": "https://ollama.com/library/nemotron",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Llama-3.1-Nemotron-70B-Instruct is a large language model customized by NVIDIA to improve the helpfulness of LLM generated responses to user queries.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "968f6c63",
+    "description": "7cb99427",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "7cbbc409",
+    "page_url": "9f66c902",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "7cb99427",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

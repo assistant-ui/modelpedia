@@ -24,9 +24,11 @@
     "capabilities": "8a3b232e",
     "modalities": "6399757e",
     "deprecation_date": "be9f3d9f",
-    "successor": "18025669"
+    "successor": "18025669",
+    "release_date": "0890bbf8"
   },
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-26",
   "deprecation_date": "2026-12-10",
-  "successor": "gemini-omni-1.2-flash"
+  "successor": "gemini-omni-1.2-flash",
+  "release_date": "2026-08-27"
 }

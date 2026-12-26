@@ -1,0 +1,36 @@
+{
+  "id": "phi3",
+  "name": "phi3",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.",
+  "context_window": 131072,
+  "license": "mit",
+  "parameters": 3.8,
+  "page_url": "https://ollama.com/library/phi3",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "a9043dd6",
+    "description": "89f132df",
+    "context_window": "f7de594e",
+    "license": "3c4c3ba5",
+    "parameters": "80a938c3",
+    "page_url": "d4c0844c",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "89f132df",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

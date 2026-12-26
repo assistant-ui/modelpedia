@@ -1,0 +1,34 @@
+{
+  "id": "codebooga",
+  "name": "codebooga",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A high-performing code instruct model created by merging two existing code models.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 34,
+  "page_url": "https://ollama.com/library/codebooga",
+  "open_weight": true,
+  "tagline": "A high-performing code instruct model created by merging two existing code models.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b347b4b0",
+    "description": "00240462",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "e369853d",
+    "page_url": "62d643f2",
+    "open_weight": "b326b506",
+    "tagline": "00240462",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

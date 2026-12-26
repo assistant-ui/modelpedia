@@ -1,0 +1,34 @@
+{
+  "id": "duckdb-nsql",
+  "name": "duckdb-nsql",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/duckdb-nsql",
+  "open_weight": true,
+  "tagline": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "798155cd",
+    "description": "d45fd58b",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "c4952faa",
+    "open_weight": "b326b506",
+    "tagline": "d45fd58b",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

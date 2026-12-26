@@ -1,0 +1,35 @@
+{
+  "id": "llava",
+  "name": "llava",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "🌋 LLaVA is a novel end-to-end trained large multimodal model that combines a vision encoder and Vicuna for general-purpose visual and language understanding. Updated to version 1.6.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/llava",
+  "open_weight": true,
+  "tagline": "🌋 LLaVA is a novel end-to-end trained large multimodal model that combines a vision encoder and Vicuna for general-purpose visual and language understanding.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "02081ca0",
+    "description": "8854d934",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "e027e6e3",
+    "open_weight": "b326b506",
+    "tagline": "3a90089d",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

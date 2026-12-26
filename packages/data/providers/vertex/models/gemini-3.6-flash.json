@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-3.6",
-  "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+  "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
   "status": "active",
   "context_window": 1048576,
   "max_output_tokens": 65536,
@@ -58,7 +58,7 @@
   "_generated": {
     "name": "53a6c3eb",
     "family": "7715664f",
-    "description": "8658d0eb",
+    "description": "3cad492a",
     "status": "379ac110",
     "context_window": "7d28a051",
     "max_output_tokens": "297ce0b3",
@@ -70,7 +70,9 @@
     "modalities": "c569b149",
     "pricing": "d32bbaca",
     "tools": "f0c1dc7e",
-    "endpoints": "20e16908"
+    "endpoints": "20e16908",
+    "release_date": "db9f0f5f"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-07-21"
 }

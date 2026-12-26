@@ -1,0 +1,41 @@
+{
+  "id": "qwq",
+  "name": "qwq",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwq",
+  "description": "QwQ is the reasoning model of the Qwen series.",
+  "context_window": 40960,
+  "license": "open-weight",
+  "parameters": 32,
+  "page_url": "https://ollama.com/library/qwq",
+  "open_weight": true,
+  "model_type": "reasoning",
+  "tagline": "QwQ is the reasoning model of the Qwen series.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "3a976110",
+    "family": "3a976110",
+    "description": "d02cf4a6",
+    "context_window": "a422a18c",
+    "license": "6327aaea",
+    "parameters": "6364d3f0",
+    "page_url": "dd0b071b",
+    "open_weight": "b326b506",
+    "model_type": "17475f7f",
+    "tagline": "d02cf4a6",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

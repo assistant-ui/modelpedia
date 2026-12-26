@@ -1,0 +1,37 @@
+{
+  "id": "aya-expanse",
+  "name": "aya-expanse",
+  "created_by": "cohere",
+  "source": "official",
+  "description": "Cohere For AI's language models trained to perform well across 23 different languages.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/aya-expanse",
+  "open_weight": true,
+  "tagline": "Cohere For AI's language models trained to perform well across 23 different languages.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "5d7f34d1",
+    "description": "cfd512a9",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "82cc882c",
+    "open_weight": "b326b506",
+    "tagline": "cfd512a9",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

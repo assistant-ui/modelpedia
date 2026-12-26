@@ -1,0 +1,34 @@
+{
+  "id": "zephyr",
+  "name": "zephyr",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Zephyr is a series of fine-tuned versions of the Mistral and Mixtral models that are trained to act as helpful assistants.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/zephyr",
+  "open_weight": true,
+  "tagline": "Zephyr is a series of fine-tuned versions of the Mistral and Mixtral models that are trained to act as helpful assistants.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "dbbcb0f9",
+    "description": "c1c654f8",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "4005884c",
+    "open_weight": "b326b506",
+    "tagline": "c1c654f8",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

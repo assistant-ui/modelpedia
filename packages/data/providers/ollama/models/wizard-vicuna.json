@@ -1,0 +1,34 @@
+{
+  "id": "wizard-vicuna",
+  "name": "wizard-vicuna",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 13,
+  "page_url": "https://ollama.com/library/wizard-vicuna",
+  "open_weight": true,
+  "tagline": "Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "969d9266",
+    "description": "6a4490b3",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "c51ce410",
+    "page_url": "a062ac90",
+    "open_weight": "b326b506",
+    "tagline": "6a4490b3",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

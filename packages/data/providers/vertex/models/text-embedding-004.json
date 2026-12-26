@@ -3,7 +3,7 @@
   "name": "text-embedding-004",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-06-02",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "deprecation_date": "2026-01-14",
   "model_type": "embed",
@@ -21,9 +21,11 @@
     "modalities": "68e53d93",
     "family": "41411f76",
     "license": "9186c466",
-    "open_weight": "68934a3e"
+    "open_weight": "68934a3e",
+    "release_date": "b283eaaa"
   },
   "family": "text-embedding",
   "license": "proprietary",
-  "open_weight": false
+  "open_weight": false,
+  "release_date": "2024-04-09"
 }

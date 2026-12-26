@@ -1,0 +1,41 @@
+{
+  "id": "command-r-plus",
+  "name": "command-r-plus",
+  "created_by": "cohere",
+  "source": "official",
+  "family": "command-r-plus",
+  "description": "Command R+ is a powerful, scalable large language model purpose-built to excel at real-world enterprise use cases.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 104,
+  "page_url": "https://ollama.com/library/command-r-plus",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Command R+ is a powerful, scalable large language model purpose-built to excel at real-world enterprise use cases.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "5880851e",
+    "family": "5880851e",
+    "description": "4885592e",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c9e1074f",
+    "page_url": "c2dbca1a",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "4885592e",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

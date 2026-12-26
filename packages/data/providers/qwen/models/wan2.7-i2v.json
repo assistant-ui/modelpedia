@@ -29,9 +29,7 @@
     "open_weight": "68934a3e",
     "capabilities": "0fa77dc6",
     "modalities": "94e5e9ab",
-    "endpoints": "75df3f1c",
-    "status": "2e2f74dc"
+    "endpoints": "75df3f1c"
   },
-  "last_updated": "2026-10-29",
-  "status": "deprecated"
+  "last_updated": "2026-12-26"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "granite3.1-moe",
+  "name": "granite3.1-moe",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
+  "context_window": 131072,
+  "license": "apache-2.0",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/granite3.1-moe",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "3c9f4fd9",
+    "description": "8eca4cd1",
+    "context_window": "f7de594e",
+    "license": "60245731",
+    "parameters": "eccbc87e",
+    "page_url": "63d9c05f",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "8eca4cd1",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "phi4-mini",
+  "name": "phi4-mini",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 3.8,
+  "page_url": "https://ollama.com/library/phi4-mini",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "b65f5a7b",
+    "description": "471dbdac",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "80a938c3",
+    "page_url": "f0515fd0",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "471dbdac",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

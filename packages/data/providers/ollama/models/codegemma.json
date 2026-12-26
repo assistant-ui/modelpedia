@@ -1,0 +1,34 @@
+{
+  "id": "codegemma",
+  "name": "codegemma",
+  "created_by": "google",
+  "source": "official",
+  "description": "CodeGemma is a collection of powerful, lightweight models that can perform a variety of coding tasks like fill-in-the-middle code completion, code generation, natural language understanding, mathematical reasoning, and instruction following.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/codegemma",
+  "open_weight": true,
+  "tagline": "CodeGemma is a collection of powerful, lightweight models that can perform a variety of coding tasks like fill-in-the-middle code completion, code generation, natural language understanding, mathemati",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "efb71b24",
+    "description": "e918a38a",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "ae9f5438",
+    "open_weight": "b326b506",
+    "tagline": "66a1f3fb",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

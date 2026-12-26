@@ -1,0 +1,34 @@
+{
+  "id": "openthinker",
+  "name": "openthinker",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A fully open-source family of reasoning models built using a dataset derived by distilling DeepSeek-R1.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/openthinker",
+  "open_weight": true,
+  "tagline": "A fully open-source family of reasoning models built using a dataset derived by distilling DeepSeek-R1.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "338e3980",
+    "description": "756eb11f",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "d65cb6b6",
+    "open_weight": "b326b506",
+    "tagline": "756eb11f",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

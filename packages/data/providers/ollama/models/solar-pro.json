@@ -1,0 +1,34 @@
+{
+  "id": "solar-pro",
+  "name": "solar-pro",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 22,
+  "page_url": "https://ollama.com/library/solar-pro",
+  "open_weight": true,
+  "tagline": "Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "e95c41d7",
+    "description": "5f72bbe1",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "b6d767d2",
+    "page_url": "af480946",
+    "open_weight": "b326b506",
+    "tagline": "5f72bbe1",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -3,7 +3,7 @@
   "name": "Mistral: Pixtral Large 2502",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-11-20",
+  "last_updated": "2026-12-26",
   "family": "pixtral",
   "description": "Pixtral Large 2502 is the February 2025 version of Mistral AI's large multimodal model, following [Pixtral Large 2411](https://openrouter.ai/mistralai/pixtral-large-2411).",
   "release_date": "2026-11-20",
@@ -38,9 +38,7 @@
     "modalities": "6399757e",
     "pricing": "9277b5ca",
     "tools": "f0c1dc7e",
-    "status": "2e2f74dc",
     "max_output_tokens": "c0cae821"
   },
-  "status": "deprecated",
   "max_output_tokens": 102400
 }

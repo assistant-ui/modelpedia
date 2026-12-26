@@ -3,7 +3,7 @@
   "name": "GLM-4.7-Flash",
   "created_by": "zai",
   "source": "official",
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-26",
   "context_window": 200000,
   "max_output_tokens": 128000,
   "capabilities": {
@@ -33,8 +33,7 @@
     "description": "b51cfad7",
     "page_url": "5b393369",
     "tagline": "b51cfad7",
-    "pricing": "d7e97780",
-    "status": "2e2f74dc"
+    "pricing": "d7e97780"
   },
   "family": "glm-4.7",
   "model_type": "chat",
@@ -48,6 +47,5 @@
     "input": 0,
     "output": 0,
     "cached_input": 0
-  },
-  "status": "deprecated"
+  }
 }

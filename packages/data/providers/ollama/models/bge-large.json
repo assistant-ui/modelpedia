@@ -1,0 +1,32 @@
+{
+  "id": "bge-large",
+  "name": "bge-large",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Embedding model from BAAI mapping texts to vectors.",
+  "model_type": "embed",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/bge-large",
+  "open_weight": true,
+  "tagline": "Embedding model from BAAI mapping texts to vectors.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "02f66af5",
+    "description": "b9fa2b4a",
+    "model_type": "764cb3de",
+    "license": "6327aaea",
+    "page_url": "986a9ad2",
+    "open_weight": "b326b506",
+    "tagline": "b9fa2b4a",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

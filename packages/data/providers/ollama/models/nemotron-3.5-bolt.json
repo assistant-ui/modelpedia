@@ -7,7 +7,7 @@
   "context_window": 262144,
   "reasoning_tokens": true,
   "license": "open-weight",
-  "parameters": 74,
+  "parameters": 5,
   "page_url": "https://ollama.com/library/nemotron-3.5-bolt",
   "open_weight": true,
   "model_type": "chat",
@@ -30,16 +30,14 @@
     "context_window": "4a1d32eb",
     "reasoning_tokens": "b326b506",
     "license": "6327aaea",
-    "parameters": "ad61ab14",
+    "parameters": "e4da3b7f",
     "page_url": "0c6662b8",
     "open_weight": "b326b506",
     "model_type": "d669f408",
     "tagline": "12e0584c",
     "capabilities": "f7041f91",
     "modalities": "6399757e",
-    "tools": "f0c1dc7e",
-    "status": "2e2f74dc"
+    "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-10-22",
-  "status": "deprecated"
+  "last_updated": "2026-12-26"
 }

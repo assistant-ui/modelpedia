@@ -94,6 +94,22 @@ function parseAgentModels(md: string): ModelEntry[] {
   return models;
 }
 
+/** Read "`a` and `b` are deprecated. They sunset on January 22, 2027". */
+export function parseSunsets(md: string): Map<string, string> {
+  const sunsets = new Map<string, string>();
+  for (const line of md.split("\n")) {
+    const notice = line.match(
+      /^(.*?)\b(?:is|are) deprecated\b.*?\bsunsets? on ([A-Z][a-z]+ \d{1,2}, \d{4})/,
+    );
+    if (!notice) continue;
+    const date = new Date(`${notice[2]} UTC`).toISOString().slice(0, 10);
+    for (const [, id] of notice[1].matchAll(/`([^`]+)`/g)) {
+      sunsets.set(id, date);
+    }
+  }
+  return sunsets;
+}
+
 function parseOtherModels(md: string): ModelEntry[] {
   const models: ModelEntry[] = [];
 
@@ -174,8 +190,14 @@ async function main() {
     throw new Error("Perplexity model names are not unique");
   }
 
+  const sunsets = parseSunsets(agentMd);
   let written = 0;
   for (const model of unique.values()) {
+    const sunset = sunsets.get(model.id);
+    if (sunset) {
+      model.status = "deprecated";
+      model.deprecation_date = sunset;
+    }
     written += upsertWithSnapshot("perplexity", model);
   }
 
@@ -183,7 +205,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

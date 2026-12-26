@@ -1,0 +1,36 @@
+{
+  "id": "gemma",
+  "name": "gemma",
+  "created_by": "google",
+  "source": "official",
+  "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/gemma",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "3fe02b16",
+    "description": "e6d42887",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "e3f71a6f",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "b38a2e1b",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

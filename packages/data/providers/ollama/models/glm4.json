@@ -1,0 +1,38 @@
+{
+  "id": "glm4",
+  "name": "glm4",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm",
+  "description": "A strong multi-lingual general language model with competitive performance to Llama 3.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 9,
+  "page_url": "https://ollama.com/library/glm4",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A strong multi-lingual general language model with competitive performance to Llama 3.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "7e498026",
+    "family": "cb6bfc11",
+    "description": "17365753",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "45c48cce",
+    "page_url": "7ff2e00e",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "17365753",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

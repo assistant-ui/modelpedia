@@ -1,0 +1,36 @@
+{
+  "id": "deepseek-coder",
+  "name": "deepseek-coder",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "DeepSeek Coder is a capable coding model trained on two trillion code and natural language tokens.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 1.3,
+  "page_url": "https://ollama.com/library/deepseek-coder",
+  "open_weight": true,
+  "tagline": "DeepSeek Coder is a capable coding model trained on two trillion code and natural language tokens.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "8d29f15b",
+    "family": "4b81b92d",
+    "description": "602a15c0",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "0b0ec9f1",
+    "page_url": "3c961433",
+    "open_weight": "b326b506",
+    "tagline": "602a15c0",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

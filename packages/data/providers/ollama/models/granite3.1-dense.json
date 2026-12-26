@@ -1,0 +1,39 @@
+{
+  "id": "granite3.1-dense",
+  "name": "granite3.1-dense",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "The IBM Granite 2B and 8B models are text-only dense LLMs trained on over 12 trillion tokens of data, demonstrated significant improvements over their predecessors in performance and speed in IBM’s initial testing.",
+  "context_window": 131072,
+  "license": "apache-2.0",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/granite3.1-dense",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "The IBM Granite 2B and 8B models are text-only dense LLMs trained on over 12 trillion tokens of data, demonstrated significant improvements over their predecessors in performance and speed in IBM’s in",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "9e60c7de",
+    "description": "a2c82a29",
+    "context_window": "f7de594e",
+    "license": "60245731",
+    "parameters": "c9f0f895",
+    "page_url": "a04bcdd5",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "472d68e8",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

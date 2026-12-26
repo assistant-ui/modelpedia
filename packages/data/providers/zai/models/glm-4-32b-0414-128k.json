@@ -3,7 +3,7 @@
   "name": "GLM-4-32B-0414-128K",
   "created_by": "zai",
   "source": "official",
-  "last_updated": "2026-08-31",
+  "last_updated": "2026-12-26",
   "context_window": 128000,
   "max_output_tokens": 16000,
   "capabilities": {
@@ -32,8 +32,7 @@
     "page_url": "64d4549b",
     "pricing": "dabb026f",
     "description": "4db83603",
-    "tagline": "d6058184",
-    "status": "2e2f74dc"
+    "tagline": "d6058184"
   },
   "model_type": "chat",
   "family": "glm-4",
@@ -47,6 +46,5 @@
     "output": 0.1
   },
   "description": "GLM-4-32B-0414-128K is a highly cost-effective foundation language model. It can efficiently perform complex tasks and has significantly enhanced capabilities in tool use, online search, and code-related intelligent tasks.",
-  "tagline": "GLM-4-32B-0414-128K is a highly cost-effective foundation language model.",
-  "status": "deprecated"
+  "tagline": "GLM-4-32B-0414-128K is a highly cost-effective foundation language model."
 }

@@ -27,11 +27,9 @@
     "capabilities": "91e36286",
     "modalities": "6399757e",
     "description": "7b08404e",
-    "tagline": "7b08404e",
-    "status": "2e2f74dc"
+    "tagline": "7b08404e"
   },
-  "last_updated": "2026-07-31",
+  "last_updated": "2026-12-26",
   "description": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone",
-  "tagline": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone",
-  "status": "deprecated"
+  "tagline": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone"
 }

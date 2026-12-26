@@ -1,0 +1,34 @@
+{
+  "id": "sqlcoder",
+  "name": "sqlcoder",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "SQLCoder is a code completion model fined-tuned on StarCoder for SQL generation tasks",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/sqlcoder",
+  "open_weight": true,
+  "tagline": "SQLCoder is a code completion model fined-tuned on StarCoder for SQL generation tasks",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "db7dc17b",
+    "description": "2390b5b7",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "19af1d4c",
+    "open_weight": "b326b506",
+    "tagline": "2390b5b7",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

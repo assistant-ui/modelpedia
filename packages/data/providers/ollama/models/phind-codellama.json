@@ -1,0 +1,36 @@
+{
+  "id": "phind-codellama",
+  "name": "phind-codellama",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Code generation model based on Code Llama.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 34,
+  "page_url": "https://ollama.com/library/phind-codellama",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Code generation model based on Code Llama.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "3d5f9be9",
+    "description": "86adfc88",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "e369853d",
+    "page_url": "df7e6090",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "86adfc88",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

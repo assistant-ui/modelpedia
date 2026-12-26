@@ -1,0 +1,34 @@
+{
+  "id": "starcoder",
+  "name": "starcoder",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "StarCoder is a code generation model trained on 80+ programming languages.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/starcoder",
+  "open_weight": true,
+  "tagline": "StarCoder is a code generation model trained on 80+ programming languages.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "26646d44",
+    "description": "6cade4af",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "70251976",
+    "open_weight": "b326b506",
+    "tagline": "6cade4af",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

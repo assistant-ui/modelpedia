@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-5 Mini",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-26",
   "family": "gpt-5",
   "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks.",
   "context_window": 400000,
@@ -36,13 +36,11 @@
     "release_date": "79c30d0c",
     "tagline": "d15a2da1",
     "tools": "f0c1dc7e",
-    "status": "2e2f74dc",
-    "deprecation_date": "d0164be5"
+    "status": "379ac110"
   },
   "model_type": "chat",
   "release_date": "2025-08-07",
   "tagline": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks.",
   "tools": ["function_calling"],
-  "status": "deprecated",
-  "deprecation_date": "2026-12-11"
+  "status": "active"
 }

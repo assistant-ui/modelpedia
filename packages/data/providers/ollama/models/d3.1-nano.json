@@ -1,0 +1,35 @@
+{
+  "id": "d3.1-nano",
+  "name": "d3.1-nano",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.",
+  "context_window": 262144,
+  "license": "apache-2.0",
+  "parameters": 2,
+  "page_url": "https://ollama.com/library/d3.1-nano",
+  "open_weight": true,
+  "tagline": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9e9b2ceb",
+    "description": "0cbc4b2e",
+    "context_window": "4a1d32eb",
+    "license": "60245731",
+    "parameters": "c81e728d",
+    "page_url": "2a338946",
+    "open_weight": "b326b506",
+    "tagline": "0cbc4b2e",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

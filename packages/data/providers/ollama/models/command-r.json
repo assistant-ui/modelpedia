@@ -1,0 +1,41 @@
+{
+  "id": "command-r",
+  "name": "command-r",
+  "created_by": "cohere",
+  "source": "official",
+  "family": "command-r",
+  "description": "Command R is a Large Language Model optimized for conversational interaction and long context tasks.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 35,
+  "page_url": "https://ollama.com/library/command-r",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Command R is a Large Language Model optimized for conversational interaction and long context tasks.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "439d5b76",
+    "family": "439d5b76",
+    "description": "3b88792a",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "1c383cd3",
+    "page_url": "06613c58",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "3b88792a",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

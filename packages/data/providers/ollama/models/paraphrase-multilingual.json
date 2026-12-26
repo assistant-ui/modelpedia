@@ -1,0 +1,32 @@
+{
+  "id": "paraphrase-multilingual",
+  "name": "paraphrase-multilingual",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Sentence-transformers model that can be used for tasks like clustering or semantic search.",
+  "model_type": "embed",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/paraphrase-multilingual",
+  "open_weight": true,
+  "tagline": "Sentence-transformers model that can be used for tasks like clustering or semantic search.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "3700be9a",
+    "description": "c84a4988",
+    "model_type": "764cb3de",
+    "license": "6327aaea",
+    "page_url": "1f43d8a3",
+    "open_weight": "b326b506",
+    "tagline": "c84a4988",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

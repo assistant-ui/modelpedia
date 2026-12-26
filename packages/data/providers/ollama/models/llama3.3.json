@@ -1,0 +1,39 @@
+{
+  "id": "llama3.3",
+  "name": "llama3.3",
+  "created_by": "meta",
+  "source": "official",
+  "description": "New state of the art 70B model. Llama 3.3 70B offers similar performance compared to the Llama 3.1 405B model.",
+  "context_window": 131072,
+  "license": "llama-community",
+  "parameters": 70,
+  "page_url": "https://ollama.com/library/llama3.3",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "New state of the art 70B model.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "4be9601c",
+    "description": "82fa8db0",
+    "context_window": "f7de594e",
+    "license": "09394ed2",
+    "parameters": "7cbbc409",
+    "page_url": "16003878",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "1ceaec8c",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

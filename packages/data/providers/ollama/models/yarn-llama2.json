@@ -1,0 +1,34 @@
+{
+  "id": "yarn-llama2",
+  "name": "yarn-llama2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "An extension of Llama 2 that supports a context of up to 128k tokens.",
+  "context_window": 65536,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/yarn-llama2",
+  "open_weight": true,
+  "tagline": "An extension of Llama 2 that supports a context of up to 128k tokens.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "e1fb66c3",
+    "description": "9b4fc70a",
+    "context_window": "297ce0b3",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "44205844",
+    "open_weight": "b326b506",
+    "tagline": "9b4fc70a",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "mistral",
+  "name": "mistral",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "The 7B model released by Mistral AI, updated to version 0.3.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/mistral",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "The 7B model released by Mistral AI, updated to version 0.3.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "a609ac21",
+    "description": "f604a4aa",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "71f0c34e",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "f604a4aa",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

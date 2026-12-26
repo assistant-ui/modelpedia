@@ -3,16 +3,18 @@
   "name": "deepseek-v3.1",
   "created_by": "deepseek",
   "source": "official",
-  "last_updated": "2026-07-31",
+  "last_updated": "2026-12-26",
   "family": "deepseek",
   "capabilities": {
     "streaming": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "tool_call": true,
+    "reasoning": true
   },
   "_generated": {
     "name": "dc24e73d",
     "family": "4b81b92d",
-    "capabilities": "9c665f5d",
+    "capabilities": "dcffc891",
     "description": "ee3ca03c",
     "release_date": "38dc8373",
     "parameters": "5dd9db5e",
@@ -23,7 +25,8 @@
     "open_weight": "b326b506",
     "model_type": "d669f408",
     "modalities": "68e53d93",
-    "status": "2e2f74dc"
+    "reasoning_tokens": "b326b506",
+    "tools": "f0c1dc7e"
   },
   "description": "DeepSeek-V3.1-Terminus is a hybrid model that supports both thinking mode and non-thinking mode.",
   "release_date": "2025-11-20",
@@ -38,5 +41,6 @@
     "input": ["text"],
     "output": ["text"]
   },
-  "status": "deprecated"
+  "reasoning_tokens": true,
+  "tools": ["function_calling"]
 }

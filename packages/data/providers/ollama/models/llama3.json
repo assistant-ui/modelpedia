@@ -1,0 +1,36 @@
+{
+  "id": "llama3",
+  "name": "llama3",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Meta Llama 3: The most capable openly available LLM to date",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/llama3",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Meta Llama 3: The most capable openly available LLM to date",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "c1eeabcd",
+    "description": "8ddff648",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "03211a75",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "8ddff648",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

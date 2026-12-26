@@ -1,0 +1,34 @@
+{
+  "id": "openchat",
+  "name": "openchat",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A family of open-source models trained on a wide variety of data, surpassing ChatGPT on various benchmarks. Updated to version 3.5-0106.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/openchat",
+  "open_weight": true,
+  "tagline": "A family of open-source models trained on a wide variety of data, surpassing ChatGPT on various benchmarks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "3ea7900f",
+    "description": "2ebc0292",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "188d092a",
+    "open_weight": "b326b506",
+    "tagline": "bad6ca1e",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

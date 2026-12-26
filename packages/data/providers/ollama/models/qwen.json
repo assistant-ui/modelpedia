@@ -1,0 +1,38 @@
+{
+  "id": "qwen",
+  "name": "qwen",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen",
+  "description": "Qwen 1.5 is a series of large language models by Alibaba Cloud spanning from 0.5B to 110B parameters",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 4,
+  "page_url": "https://ollama.com/library/qwen",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Qwen 1.5 is a series of large language models by Alibaba Cloud spanning from 0.5B to 110B parameters",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "a3af76f3",
+    "family": "a3af76f3",
+    "description": "f05c04ef",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "a87ff679",
+    "page_url": "e24b8097",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "f05c04ef",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

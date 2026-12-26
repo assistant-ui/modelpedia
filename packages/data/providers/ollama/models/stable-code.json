@@ -1,0 +1,34 @@
+{
+  "id": "stable-code",
+  "name": "stable-code",
+  "created_by": "stability",
+  "source": "official",
+  "description": "Stable Code 3B is a coding model with instruct and code completion variants on par with models such as Code Llama 7B that are 2.5x larger.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/stable-code",
+  "open_weight": true,
+  "tagline": "Stable Code 3B is a coding model with instruct and code completion variants on par with models such as Code Llama 7B that are 2.5x larger.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "98bf781a",
+    "description": "653427b3",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "b692b888",
+    "open_weight": "b326b506",
+    "tagline": "653427b3",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

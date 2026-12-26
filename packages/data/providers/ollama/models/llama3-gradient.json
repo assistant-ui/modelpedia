@@ -1,0 +1,36 @@
+{
+  "id": "llama3-gradient",
+  "name": "llama3-gradient",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "This model extends LLama-3 8B's context length from 8k to over 1m tokens.",
+  "context_window": 262144,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/llama3-gradient",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "This model extends LLama-3 8B's context length from 8k to over 1m tokens.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "c661cd74",
+    "description": "21929f74",
+    "context_window": "4a1d32eb",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "613d532b",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "21929f74",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

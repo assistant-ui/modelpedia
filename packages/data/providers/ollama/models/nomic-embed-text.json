@@ -1,0 +1,34 @@
+{
+  "id": "nomic-embed-text",
+  "name": "nomic-embed-text",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A high-performing open embedding model with a large token context window.",
+  "context_window": 2048,
+  "model_type": "embed",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/nomic-embed-text",
+  "open_weight": true,
+  "tagline": "A high-performing open embedding model with a large token context window.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "26817f9e",
+    "description": "ced37c0d",
+    "context_window": "05192834",
+    "model_type": "764cb3de",
+    "license": "6327aaea",
+    "page_url": "563d0878",
+    "open_weight": "b326b506",
+    "tagline": "ced37c0d",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

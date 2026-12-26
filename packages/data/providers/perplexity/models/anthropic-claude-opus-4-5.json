@@ -3,7 +3,7 @@
   "name": "Claude Opus 4 5",
   "created_by": "anthropic",
   "source": "official",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "family": "claude-opus",
   "capabilities": {
     "streaming": true
@@ -22,7 +22,8 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "modalities": "68e53d93",
-    "status": "2e2f74dc"
+    "status": "2e2f74dc",
+    "deprecation_date": "c927164d"
   },
   "model_type": "chat",
   "license": "proprietary",
@@ -31,5 +32,6 @@
     "input": ["text"],
     "output": ["text"]
   },
-  "status": "deprecated"
+  "status": "deprecated",
+  "deprecation_date": "2027-01-22"
 }

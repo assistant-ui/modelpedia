@@ -1,0 +1,39 @@
+{
+  "id": "llama3.1",
+  "name": "llama3.1",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/llama3.1",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "2464c384",
+    "description": "ee473bca",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "c94433c0",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "ee473bca",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

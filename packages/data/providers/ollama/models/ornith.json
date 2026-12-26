@@ -32,11 +32,9 @@
     "capabilities": "dcffc891",
     "modalities": "68e53d93",
     "tools": "f0c1dc7e",
-    "reasoning_tokens": "b326b506",
-    "status": "2e2f74dc"
+    "reasoning_tokens": "b326b506"
   },
-  "last_updated": "2026-10-16",
+  "last_updated": "2026-12-26",
   "tools": ["function_calling"],
-  "reasoning_tokens": true,
-  "status": "deprecated"
+  "reasoning_tokens": true
 }

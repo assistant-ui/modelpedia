@@ -1,0 +1,34 @@
+{
+  "id": "smallthinker",
+  "name": "smallthinker",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/smallthinker",
+  "open_weight": true,
+  "tagline": "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "ec296311",
+    "description": "cc13fb8f",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "7351179c",
+    "open_weight": "b326b506",
+    "tagline": "cc13fb8f",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

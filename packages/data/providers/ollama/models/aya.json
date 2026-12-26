@@ -1,0 +1,34 @@
+{
+  "id": "aya",
+  "name": "aya",
+  "created_by": "cohere",
+  "source": "official",
+  "description": "Aya 23, released by Cohere, is a new family of state-of-the-art, multilingual models that support 23 languages.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/aya",
+  "open_weight": true,
+  "tagline": "Aya 23, released by Cohere, is a new family of state-of-the-art, multilingual models that support 23 languages.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "581e4682",
+    "description": "ed76d331",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "46fdfb6e",
+    "open_weight": "b326b506",
+    "tagline": "ed76d331",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

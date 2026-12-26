@@ -5,9 +5,8 @@
   "source": "official",
   "family": "glm-5.3",
   "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks.",
-  "status": "deprecated",
+  "status": "active",
   "release_date": "2026-08-18",
-  "deprecation_date": "2098-12-31",
   "context_window": 1048576,
   "max_output_tokens": 943718,
   "model_type": "chat",
@@ -32,9 +31,8 @@
     "name": "4a74f2c3",
     "family": "9f217d9a",
     "description": "6c436eaf",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "release_date": "d4b26be2",
-    "deprecation_date": "a93a4314",
     "context_window": "7d28a051",
     "max_output_tokens": "7843f47e",
     "model_type": "d669f408",
@@ -44,5 +42,5 @@
     "pricing": "81552672",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-25"
+  "last_updated": "2026-12-26"
 }

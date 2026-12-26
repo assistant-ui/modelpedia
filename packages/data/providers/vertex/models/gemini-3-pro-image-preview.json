@@ -3,7 +3,7 @@
   "name": "gemini-3-pro-image-preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-3",
   "status": "deprecated",
   "knowledge_cutoff": "2025-01",
@@ -68,11 +68,13 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "deprecation_date": "247162b6",
-    "successor": "1f41d2e6"
+    "successor": "1f41d2e6",
+    "release_date": "38dc8373"
   },
   "model_type": "chat",
   "license": "proprietary",
   "open_weight": false,
   "deprecation_date": "2026-06-25",
-  "successor": "gemini-3-pro-image"
+  "successor": "gemini-3-pro-image",
+  "release_date": "2025-11-20"
 }

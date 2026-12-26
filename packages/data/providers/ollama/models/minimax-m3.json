@@ -4,7 +4,7 @@
   "created_by": "minimax",
   "source": "official",
   "family": "minimax",
-  "description": "MiniMax M3: Coding &amp; Agentic Frontier. 1M context window. Native Multimodality.",
+  "description": "MiniMax M3: Coding & Agentic Frontier. 1M context window. Native Multimodality.",
   "release_date": "2026-06-01",
   "context_window": 524288,
   "reasoning_tokens": true,
@@ -12,7 +12,7 @@
   "page_url": "https://ollama.com/library/minimax-m3",
   "open_weight": true,
   "model_type": "chat",
-  "tagline": "MiniMax M3: Coding &amp; Agentic Frontier.",
+  "tagline": "MiniMax M3: Coding & Agentic Frontier.",
   "capabilities": {
     "streaming": true,
     "vision": true,
@@ -21,14 +21,14 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "tools": ["function_calling"],
   "_generated": {
     "name": "648ccc75",
     "family": "c85916f0",
-    "description": "bf4aae48",
+    "description": "93c0000a",
     "release_date": "80eaf594",
     "context_window": "bcabf6a1",
     "reasoning_tokens": "b326b506",
@@ -36,10 +36,10 @@
     "page_url": "9327f1d4",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "tagline": "b304eef6",
+    "tagline": "d151dbf6",
     "capabilities": "f7041f91",
-    "modalities": "68e53d93",
+    "modalities": "6399757e",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-10-15"
+  "last_updated": "2026-12-26"
 }

@@ -1,0 +1,34 @@
+{
+  "id": "nous-hermes",
+  "name": "nous-hermes",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "General use models based on Llama and Llama 2 from Nous Research.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/nous-hermes",
+  "open_weight": true,
+  "tagline": "General use models based on Llama and Llama 2 from Nous Research.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "ac87a2e1",
+    "description": "de39ea29",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "d41d5998",
+    "open_weight": "b326b506",
+    "tagline": "de39ea29",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

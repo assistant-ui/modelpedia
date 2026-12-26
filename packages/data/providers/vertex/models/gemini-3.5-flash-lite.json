@@ -70,7 +70,9 @@
     "modalities": "c569b149",
     "pricing": "15697d57",
     "tools": "f0c1dc7e",
-    "endpoints": "20e16908"
+    "endpoints": "20e16908",
+    "release_date": "db9f0f5f"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-07-21"
 }

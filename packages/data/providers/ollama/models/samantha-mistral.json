@@ -1,0 +1,34 @@
+{
+  "id": "samantha-mistral",
+  "name": "samantha-mistral",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A companion assistant trained in philosophy, psychology, and personal relationships. Based on Mistral.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/samantha-mistral",
+  "open_weight": true,
+  "tagline": "A companion assistant trained in philosophy, psychology, and personal relationships.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "144ff345",
+    "description": "84a42da0",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "f59bd673",
+    "open_weight": "b326b506",
+    "tagline": "a9d8e328",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

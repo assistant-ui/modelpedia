@@ -1,0 +1,35 @@
+{
+  "id": "functiongemma",
+  "name": "functiongemma",
+  "created_by": "google",
+  "source": "official",
+  "description": "FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/functiongemma",
+  "open_weight": true,
+  "tagline": "FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "651555b5",
+    "description": "3b032d47",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "page_url": "1906e2cf",
+    "open_weight": "b326b506",
+    "tagline": "3b032d47",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mathstral",
+  "name": "mathstral",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "MathΣtral: a 7B model designed for math reasoning and scientific discovery by Mistral AI.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/mathstral",
+  "open_weight": true,
+  "tagline": "MathΣtral: a 7B model designed for math reasoning and scientific discovery by Mistral AI.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "c6e534a2",
+    "description": "2a133109",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "88edde2e",
+    "open_weight": "b326b506",
+    "tagline": "2a133109",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

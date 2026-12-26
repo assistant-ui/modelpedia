@@ -1,0 +1,34 @@
+{
+  "id": "alfred",
+  "name": "alfred",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A robust conversational model designed to be used for both chat and instruct use cases.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 40,
+  "page_url": "https://ollama.com/library/alfred",
+  "open_weight": true,
+  "tagline": "A robust conversational model designed to be used for both chat and instruct use cases.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "6bc7c0fc",
+    "description": "6a6f3ac8",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "d645920e",
+    "page_url": "deb63e66",
+    "open_weight": "b326b506",
+    "tagline": "6a6f3ac8",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

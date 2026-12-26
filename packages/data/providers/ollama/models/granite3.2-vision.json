@@ -1,0 +1,40 @@
+{
+  "id": "granite3.2-vision",
+  "name": "granite3.2-vision",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "A compact and efficient vision-language model, specifically designed for visual document understanding, enabling automated content extraction from tables, charts, infographics, plots, diagrams, and more.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 2,
+  "page_url": "https://ollama.com/library/granite3.2-vision",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A compact and efficient vision-language model, specifically designed for visual document understanding, enabling automated content extraction from tables, charts, infographics, plots, diagrams, and mo",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "f5b6b568",
+    "description": "67905e10",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "c81e728d",
+    "page_url": "b094b3e1",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "7251d5a9",
+    "capabilities": "62b3fd83",
+    "modalities": "6399757e",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

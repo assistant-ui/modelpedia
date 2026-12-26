@@ -1,0 +1,38 @@
+{
+  "id": "codellama",
+  "name": "codellama",
+  "created_by": "meta",
+  "source": "official",
+  "family": "codellama",
+  "description": "A large language model that can use text prompts to generate and discuss code.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/codellama",
+  "open_weight": true,
+  "model_type": "code",
+  "tagline": "A large language model that can use text prompts to generate and discuss code.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "cf323e30",
+    "family": "cf323e30",
+    "description": "2701771c",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "b704141d",
+    "open_weight": "b326b506",
+    "model_type": "b6cc3ff4",
+    "tagline": "2701771c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

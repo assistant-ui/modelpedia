@@ -1,0 +1,34 @@
+{
+  "id": "dolphin-phi",
+  "name": "dolphin-phi",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "2.7B uncensored Dolphin model by Eric Hartford, based on the Phi language model by Microsoft Research.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 2.7,
+  "page_url": "https://ollama.com/library/dolphin-phi",
+  "open_weight": true,
+  "tagline": "2.7B uncensored Dolphin model by Eric Hartford, based on the Phi language model by Microsoft Research.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "43e651ce",
+    "description": "12a0aec2",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "23cb05d4",
+    "page_url": "aaeefa0f",
+    "open_weight": "b326b506",
+    "tagline": "12a0aec2",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

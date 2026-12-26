@@ -1,0 +1,36 @@
+{
+  "id": "phi3.5",
+  "name": "phi3.5",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "A lightweight AI model with 3.8 billion parameters with performance overtaking similarly and larger sized models.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 3.8,
+  "page_url": "https://ollama.com/library/phi3.5",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A lightweight AI model with 3.8 billion parameters with performance overtaking similarly and larger sized models.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "11b685a1",
+    "description": "dcf3d0f3",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "80a938c3",
+    "page_url": "3ee3220e",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "dcf3d0f3",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

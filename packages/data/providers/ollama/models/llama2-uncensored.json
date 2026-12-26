@@ -1,0 +1,36 @@
+{
+  "id": "llama2-uncensored",
+  "name": "llama2-uncensored",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Uncensored Llama 2 model by George Sung and Jarrad Hope.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/llama2-uncensored",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Uncensored Llama 2 model by George Sung and Jarrad Hope.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "96e1a01e",
+    "description": "caf249da",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "452dcb79",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "caf249da",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "orca2",
+  "name": "orca2",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Orca 2 is built by Microsoft research, and are a fine-tuned version of Meta's Llama 2 models.  The model is designed to excel particularly in reasoning.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/orca2",
+  "open_weight": true,
+  "tagline": "Orca 2 is built by Microsoft research, and are a fine-tuned version of Meta's Llama 2 models.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "76874d31",
+    "description": "86d55beb",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "7e5a2857",
+    "open_weight": "b326b506",
+    "tagline": "5f90d505",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

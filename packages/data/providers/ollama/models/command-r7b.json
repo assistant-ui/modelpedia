@@ -1,0 +1,41 @@
+{
+  "id": "command-r7b",
+  "name": "command-r7b",
+  "created_by": "cohere",
+  "source": "official",
+  "family": "command-r",
+  "description": "The smallest model in Cohere's R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/command-r7b",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "The smallest model in Cohere's R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "4c54e271",
+    "family": "439d5b76",
+    "description": "36bd0e33",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "ab352c9e",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "36bd0e33",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

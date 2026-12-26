@@ -4,7 +4,7 @@
   "created_by": "zai",
   "source": "official",
   "family": "glm-5.3",
-  "description": "Z.ai&#39;s first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
+  "description": "Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
   "release_date": "2026-08-26",
   "reasoning_tokens": true,
   "license": "mit",
@@ -13,7 +13,7 @@
   "page_url": "https://ollama.com/library/glm-5.3-flash",
   "open_weight": true,
   "model_type": "chat",
-  "tagline": "Z.ai&#39;s first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
+  "tagline": "Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
   "capabilities": {
     "streaming": true,
     "vision": true,
@@ -29,7 +29,7 @@
   "_generated": {
     "name": "c99f2343",
     "family": "9f217d9a",
-    "description": "133fa15c",
+    "description": "1255a771",
     "release_date": "7d843204",
     "reasoning_tokens": "b326b506",
     "license": "3c4c3ba5",
@@ -38,10 +38,10 @@
     "page_url": "17556ded",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "tagline": "133fa15c",
+    "tagline": "1255a771",
     "capabilities": "f7041f91",
     "modalities": "6399757e",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-10-08"
+  "last_updated": "2026-12-26"
 }

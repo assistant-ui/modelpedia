@@ -1,0 +1,34 @@
+{
+  "id": "reader-lm",
+  "name": "reader-lm",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A series of models that convert HTML content to Markdown content, which is useful for content conversion tasks.",
+  "context_window": 256000,
+  "license": "open-weight",
+  "parameters": 1.5,
+  "page_url": "https://ollama.com/library/reader-lm",
+  "open_weight": true,
+  "tagline": "A series of models that convert HTML content to Markdown content, which is useful for content conversion tasks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "8468e8f1",
+    "description": "e9512a15",
+    "context_window": "2fd324cb",
+    "license": "6327aaea",
+    "parameters": "60086472",
+    "page_url": "4e13aa98",
+    "open_weight": "b326b506",
+    "tagline": "e9512a15",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

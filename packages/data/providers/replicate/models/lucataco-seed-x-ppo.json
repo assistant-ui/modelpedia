@@ -3,14 +3,14 @@
   "name": "Seed X Ppo",
   "created_by": "lucataco",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "other",
   "page_url": "https://replicate.com/lucataco/seed-x-ppo",
   "_generated": {
     "name": "6501e537",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "ddb0b7bc",
     "page_url": "030f5283"
   },
-  "last_updated": "2026-10-01"
+  "last_updated": "2026-12-26"
 }

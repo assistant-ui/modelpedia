@@ -3,7 +3,7 @@
   "name": "gemini-3.1-flash-lite-preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-3.1",
   "status": "deprecated",
   "knowledge_cutoff": "2025-01",
@@ -70,7 +70,8 @@
     "description": "17a43e1b",
     "tagline": "f4b5576e",
     "deprecation_date": "8068951b",
-    "successor": "d9e5c54d"
+    "successor": "d9e5c54d",
+    "release_date": "381df44b"
   },
   "model_type": "chat",
   "license": "proprietary",
@@ -78,5 +79,6 @@
   "description": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks. Gemini 3.1 Flash-Lite is best for high-volume agentic tasks, simple data extraction, and extremely low-latency applications where budget and speed are the primary constraints.",
   "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks.",
   "deprecation_date": "2026-05-25",
-  "successor": "gemini-3.1-flash-lite"
+  "successor": "gemini-3.1-flash-lite",
+  "release_date": "2026-03-03"
 }

@@ -1,0 +1,37 @@
+{
+  "id": "athene-v2",
+  "name": "athene-v2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 72,
+  "page_url": "https://ollama.com/library/athene-v2",
+  "open_weight": true,
+  "tagline": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "d5551cf8",
+    "description": "738342df",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "32bb90e8",
+    "page_url": "481dfef0",
+    "open_weight": "b326b506",
+    "tagline": "738342df",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

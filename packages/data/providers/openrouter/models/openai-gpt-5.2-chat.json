@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-5.2 Chat",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-08-13",
+  "last_updated": "2026-12-26",
   "family": "gpt-5.2",
   "description": "GPT-5.2 Chat (AKA Instant) is the fast, lightweight member of the 5.2 family, optimized for low-latency chat while retaining strong general intelligence.",
   "context_window": 128000,
@@ -35,13 +35,11 @@
     "release_date": "7b4e98b0",
     "tagline": "d18521ec",
     "tools": "f0c1dc7e",
-    "status": "2e2f74dc",
-    "deprecation_date": "a2454697"
+    "status": "379ac110"
   },
   "model_type": "chat",
   "release_date": "2025-12-10",
   "tagline": "GPT-5.2 Chat (AKA Instant) is the fast, lightweight member of the 5.2 family, optimized for low-latency chat while retaining strong general intelligence.",
   "tools": ["function_calling"],
-  "status": "deprecated",
-  "deprecation_date": "2026-08-10"
+  "status": "active"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "nous-hermes2-mixtral",
+  "name": "nous-hermes2-mixtral",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "The Nous Hermes 2 model from Nous Research, now trained over Mixtral.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/nous-hermes2-mixtral",
+  "open_weight": true,
+  "tagline": "The Nous Hermes 2 model from Nous Research, now trained over Mixtral.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "220dff06",
+    "description": "e8902a1d",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "page_url": "6969465a",
+    "open_weight": "b326b506",
+    "tagline": "e8902a1d",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

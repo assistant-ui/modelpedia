@@ -1,0 +1,41 @@
+{
+  "id": "qwen2.5-coder",
+  "name": "qwen2.5-coder",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen2.5",
+  "description": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/qwen2.5-coder",
+  "open_weight": true,
+  "model_type": "code",
+  "tagline": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "9e5770cd",
+    "family": "45d84b68",
+    "description": "a1d91fbc",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "5b071229",
+    "open_weight": "b326b506",
+    "model_type": "b6cc3ff4",
+    "tagline": "a1d91fbc",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

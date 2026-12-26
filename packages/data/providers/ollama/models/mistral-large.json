@@ -1,0 +1,41 @@
+{
+  "id": "mistral-large",
+  "name": "mistral-large",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "mistral-large",
+  "description": "Mistral Large 2 is Mistral's new flagship model that is significantly more capable in code generation, mathematics, and reasoning with 128k context window and support for dozens of languages.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 123,
+  "page_url": "https://ollama.com/library/mistral-large",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Mistral Large 2 is Mistral's new flagship model that is significantly more capable in code generation, mathematics, and reasoning with 128k context window and support for dozens of languages.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "70f9d51d",
+    "family": "70f9d51d",
+    "description": "b89a49cc",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "202cb962",
+    "page_url": "2ed5dcb0",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "b89a49cc",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "shieldgemma",
+  "name": "shieldgemma",
+  "created_by": "google",
+  "source": "official",
+  "description": "ShieldGemma is set of instruction tuned models for evaluating the safety of text prompt input and text output responses against a set of defined safety policies.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 9,
+  "page_url": "https://ollama.com/library/shieldgemma",
+  "open_weight": true,
+  "tagline": "ShieldGemma is set of instruction tuned models for evaluating the safety of text prompt input and text output responses against a set of defined safety policies.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "05469c98",
+    "description": "d8234c89",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "45c48cce",
+    "page_url": "f95ff29b",
+    "open_weight": "b326b506",
+    "tagline": "d8234c89",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "deepseek-r1",
+  "name": "deepseek-r1",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek-r1",
+  "description": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
+  "context_window": 131072,
+  "reasoning_tokens": true,
+  "license": "apache-2.0",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/deepseek-r1",
+  "open_weight": true,
+  "model_type": "reasoning",
+  "tagline": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "c74cfb8e",
+    "family": "c74cfb8e",
+    "description": "be9055ca",
+    "context_window": "f7de594e",
+    "reasoning_tokens": "b326b506",
+    "license": "60245731",
+    "parameters": "c9f0f895",
+    "page_url": "d6b46aad",
+    "open_weight": "b326b506",
+    "model_type": "17475f7f",
+    "tagline": "be9055ca",
+    "capabilities": "4043afaa",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

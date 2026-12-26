@@ -1,0 +1,32 @@
+{
+  "id": "all-minilm",
+  "name": "all-minilm",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Embedding models on very large sentence level datasets.",
+  "model_type": "embed",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/all-minilm",
+  "open_weight": true,
+  "tagline": "Embedding models on very large sentence level datasets.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "d8712482",
+    "description": "d197f0f3",
+    "model_type": "764cb3de",
+    "license": "6327aaea",
+    "page_url": "3d7b84bf",
+    "open_weight": "b326b506",
+    "tagline": "d197f0f3",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}
