@@ -192,6 +192,24 @@ providers/
 
 4. Run `pnpm generate && pnpm validate`.
 
+### Renaming a Provider
+
+When a product changes its name, move its directory and record the old identity instead of starting a new provider:
+
+1. Move `providers/<old>/` to `providers/<new>/`, set `id` and `name`, and add the old ones to `formerly`:
+
+```json
+{
+  "id": "grok-build",
+  "name": "Grok Build",
+  "formerly": [{ "id": "cursor", "name": "Cursor", "until": "2026-11-30" }]
+}
+```
+
+2. Rename its fetch script, its `fetch:<id>` entry in `package.json` and in `fetch-models.yml`, and its key in `baseline.json`.
+
+`formerly` does the rest: `/cursor/...` redirects, API and package lookups by the old id resolve, search finds the old name, and the change log and price history carry over. Leave `changes.jsonl` as it is.
+
 ## Writing a Fetch Script
 
 Fetch scripts auto-update model data from provider docs/APIs. They live in `packages/data/scripts/fetch-<provider>.ts`.

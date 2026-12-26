@@ -1,6 +1,7 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { writePriceHistory } from "./price-history";
+import { readProviderRenames } from "./renames";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const PROVIDERS_DIR = path.join(ROOT, "providers");
@@ -223,6 +224,20 @@ function generate() {
     fs.writeFileSync(
       path.join(PROVIDERS_OUT_DIR, `${id}.ts`),
       providerLines.join("\n"),
+      "utf-8",
+    );
+  }
+
+  // A renamed provider keeps its old entry point (modelpedia/cursor)
+  for (const [former, current] of readProviderRenames(PROVIDERS_DIR)) {
+    fs.writeFileSync(
+      path.join(PROVIDERS_OUT_DIR, `${former}.ts`),
+      [
+        ...HEADER,
+        `/** @deprecated Renamed: import "modelpedia/${current}" instead. */`,
+        `export { models, provider } from "./${current}";`,
+        "",
+      ].join("\n"),
       "utf-8",
     );
   }

@@ -6,7 +6,7 @@ import * as path from "node:path";
  *
  * A script that exists but is never invoked drifts with no signal at all: the
  * fail-loud guards only fire on a run, so a missing workflow entry is invisible.
- * fetch-cursor.ts went 96 days without running for exactly this reason.
+ * fetch-grok-build.ts (then fetch-cursor.ts) went 96 days without running for exactly this reason.
  */
 
 const SCRIPTS_DIR = import.meta.dirname;

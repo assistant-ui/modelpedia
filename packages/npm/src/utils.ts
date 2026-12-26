@@ -2,12 +2,22 @@ import { allModels, providers } from "./data";
 import { priceHistory } from "./price-history";
 import type { Model, PricePoint, ProviderWithModels } from "./types";
 
+/**
+ * Current id of a provider given any id it has been known by: its own, an
+ * alias, or one from before a rename. Unknown ids come back unchanged.
+ */
+export function resolveProviderId(id: string): string {
+  return getProvider(id)?.id ?? id;
+}
+
 export function getModel(provider: string, id: string): Model | undefined {
-  return allModels.find((m) => m.provider === provider && m.id === id);
+  const current = resolveProviderId(provider);
+  return allModels.find((m) => m.provider === current && m.id === id);
 }
 
 export function getModelsByProvider(provider: string): Model[] {
-  return allModels.filter((m) => m.provider === provider);
+  const current = resolveProviderId(provider);
+  return allModels.filter((m) => m.provider === current);
 }
 
 export function getActiveModels(): Model[] {
@@ -23,7 +33,12 @@ export function getModelsByCreator(creator: string): Model[] {
 }
 
 export function getProvider(id: string): ProviderWithModels | undefined {
-  return providers.find((p) => p.id === id);
+  return (
+    providers.find((p) => p.id === id) ??
+    providers.find(
+      (p) => p.aliases?.includes(id) || p.formerly?.some((f) => f.id === id),
+    )
+  );
 }
 
 export function getAllProviders(): ProviderWithModels[] {
@@ -32,7 +47,7 @@ export function getAllProviders(): ProviderWithModels[] {
 
 /** Get the inline SVG icon string for a provider. */
 export function getProviderIcon(id: string): string | undefined {
-  return providers.find((p) => p.id === id)?.icon;
+  return getProvider(id)?.icon;
 }
 
 /**
@@ -43,10 +58,11 @@ export function getPriceHistory(
   provider: string,
   id: string,
 ): PricePoint[] | undefined {
-  const own = priceHistory[`${provider}/${id}`];
+  const current = resolveProviderId(provider);
+  const own = priceHistory[`${current}/${id}`];
   if (own) return own;
-  const alias = getModel(provider, id)?.alias;
-  return alias ? priceHistory[`${provider}/${alias}`] : undefined;
+  const alias = getModel(current, id)?.alias;
+  return alias ? priceHistory[`${current}/${alias}`] : undefined;
 }
 
 /** Every model whose price moved on or after `since` (YYYY-MM-DD). */

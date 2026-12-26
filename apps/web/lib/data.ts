@@ -5,6 +5,7 @@ import {
   getPriceHistory as _getPriceHistory,
   getProvider as _getProvider,
   providers as _providers,
+  resolveProviderId,
   getActiveModels,
   getAllProviders,
   getModelsByCreator,
@@ -33,7 +34,9 @@ export function getModel(provider: string, id: string): Model | undefined {
   return (
     _getModel(provider, decoded) ??
     allModels.find(
-      (m) => m.provider === provider && m.snapshots?.includes(decoded),
+      (m) =>
+        m.provider === resolveProviderId(provider) &&
+        m.snapshots?.includes(decoded),
     )
   );
 }
@@ -47,6 +50,7 @@ export {
   getPriceChanges,
   priceHistory,
   _getPriceHistory as getPriceHistory,
+  resolveProviderId,
 };
 
 const INHERITABLE_FIELDS = [
@@ -170,7 +174,12 @@ export function getChanges(): ChangeEntry[] {
       .trim()
       .split("\n")
       .filter(Boolean)
-      .map((line: string) => JSON.parse(line))
+      .map((line: string) => JSON.parse(line) as ChangeEntry)
+      // Entries from before a rename carry the provider's former id.
+      .map((e: ChangeEntry) => ({
+        ...e,
+        provider: resolveProviderId(e.provider),
+      }))
       .reverse();
     _changes = entries;
     return entries;

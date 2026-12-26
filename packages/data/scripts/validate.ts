@@ -274,6 +274,23 @@ function validateProvider(filePath: string): Result {
     }
   }
 
+  const former = data.formerly ?? [];
+  if (!Array.isArray(former)) {
+    errors.push("formerly: must be an array");
+  } else {
+    for (const entry of former as Record<string, unknown>[]) {
+      if (typeof entry.id !== "string" || typeof entry.name !== "string") {
+        errors.push("formerly: each entry needs a string id and name");
+      } else if (fs.existsSync(path.join(PROVIDERS_DIR, entry.id))) {
+        // Lookups prefer a live id, so the former one would never resolve.
+        errors.push(`formerly: "${entry.id}" is still a provider directory`);
+      }
+      if (typeof entry.until !== "string" || !DATE_RE.test(entry.until)) {
+        errors.push("formerly: until must be a date string (YYYY-MM-DD)");
+      }
+    }
+  }
+
   return { file: relative, errors, warnings: [], completeness: 100 };
 }
 

@@ -17,6 +17,13 @@ function toIconProp(icon?: string) {
   return icon ? { icon } : null;
 }
 
+/** Provider names to search by, including those from before a rename. */
+function providerSearchName(id: string): string {
+  const provider = getProvider(id);
+  const former = provider?.formerly?.map((f) => f.name) ?? [];
+  return [provider?.name ?? id, ...former].join(" ");
+}
+
 export function ModelPicker({
   models,
   selected,
@@ -41,8 +48,7 @@ export function ModelPicker({
 
   const filtered = query
     ? multiSearch(models, query, {
-        target: (m) =>
-          `${getProvider(m.provider)?.name ?? m.provider} ${m.name} ${m.id}`,
+        target: (m) => `${providerSearchName(m.provider)} ${m.name} ${m.id}`,
         bonus: (m) =>
           PROVIDER_TYPE_TIER[getProvider(m.provider)?.type ?? "direct"] ?? 0,
         limit: 30,

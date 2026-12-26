@@ -1,5 +1,6 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
+import { readProviderRenames } from "./renames";
 import type { PriceField, PricePoint } from "../src/types";
 
 /**
@@ -67,6 +68,7 @@ function day(ts: string): string {
 export function buildPriceHistory(
   providers: Array<{ id: string; models: Record<string, unknown>[] }>,
   changesPath: string,
+  renames: Map<string, string> = new Map(),
 ): Record<string, PricePoint[]> {
   if (!fs.existsSync(changesPath)) return {};
 
@@ -81,7 +83,7 @@ export function buildPriceHistory(
   const priceChanges = new Map<string, RawChange[]>();
 
   for (const e of raw) {
-    const key = `${e.provider}/${e.model}`;
+    const key = `${renames.get(e.provider) ?? e.provider}/${e.model}`;
     const seen = firstSeen.get(key);
     if (!seen || e.ts < seen) firstSeen.set(key, e.ts);
     if (e.action !== "update" || !e.changes?.pricing) continue;
@@ -165,6 +167,7 @@ export function writePriceHistory(
   const index = buildPriceHistory(
     providers,
     path.join(root, "changes", "changes.jsonl"),
+    readProviderRenames(path.join(root, "providers")),
   );
 
   const lines = [

@@ -10,6 +10,7 @@ const ICONS: Record<string, string> = {
   ai21: `${LOBE_RAW}/ai21.svg`,
   bytedance: `${LOBE_RAW}/bytedance.svg`,
   fal: `${LOBE_RAW}/fal.svg`,
+  "grok-build": `${LOBE_RAW}/grok.svg`,
   nebius: `${LOBE_RAW}/nebius.svg`,
   novita: `${LOBE_RAW}/novita.svg`,
   parasail: `${LOBE_RAW}/parasail.svg`,

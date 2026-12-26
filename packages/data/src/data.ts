@@ -734,6 +734,94 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-29"
       },
       {
+        "id": "happyoyster-1.5-adventure",
+        "name": "happyoyster-1.5-adventure",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happyoyster-1-5-adventure",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": false,
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "happywan-prime-us",
+        "name": "happywan-prime-us",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime-us",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": false,
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "happywan-prime",
+        "name": "happywan-prime",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": false,
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "happywan",
+        "name": "happywan",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happywan",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": false,
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "image-erase-completion",
         "name": "image-erase-completion",
         "created_by": "qwen",
@@ -1044,7 +1132,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-0-realtime-flash",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -1054,7 +1142,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.0-realtime-plus",
@@ -1064,7 +1152,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-0-realtime-plus",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -1074,7 +1162,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.0-tts-flash",
@@ -1252,7 +1340,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-realtime-flash",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -1262,7 +1350,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.1-realtime-plus",
@@ -1272,7 +1360,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-realtime-plus",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -1282,7 +1370,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.1-tts-flash",
@@ -1355,6 +1443,30 @@ export const providers: ProviderWithModels[] = [
         },
         "open_weight": true,
         "last_updated": "2026-10-29"
+      },
+      {
+        "id": "qwen-audio-3.1-understanding",
+        "name": "qwen-audio-3.1-understanding",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-understanding",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": true,
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-deep-research",
@@ -1932,7 +2044,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "qwen",
         "source": "official",
         "family": "qwen",
-        "context_window": 128000,
+        "context_window": 32000,
         "model_type": "chat",
         "reasoning_tokens": true,
         "license": "proprietary",
@@ -1957,7 +2069,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-mt-flash",
@@ -4173,7 +4285,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-livetranslate-flash",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "context_window": 53248,
         "max_output_tokens": 4096,
@@ -4196,7 +4308,7 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "open_weight": true,
         "description": "Qwen3-LiveTranslate-Flash is an audio and video translation model based on the Qwen3-Omni architecture. It supports translation between 18 languages, including Chinese, English, Russian, and French. The model can use visual context to improve translation accuracy and outputs both text and speech. [Usage](https://www.alibabacloud.com/help/en/document_detail/2999748.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2999751.html) #### **International** If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/model-qwen3-livetranslate-flash",
         "tagline": "Qwen3-LiveTranslate-Flash is an audio and video translation model based on the Qwen3-Omni architecture."
       },
       {
@@ -4432,7 +4544,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-omni-flash",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "context_window": 65536,
         "max_output_tokens": 32768,
@@ -4459,7 +4571,7 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "open_weight": true,
         "description": "The Qwen-Omni model accepts multimodal inputs including text, images, audio, and video, and generates text or speech responses. It offers a variety of expressive human-like voices and supports multilingual and dialect speech output, applicable to scenarios such as visual recognition, emotion sensing, and educational training. [Usage](https://www.alibabacloud.com/help/en/document_detail/2867839.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-omni-flash",
         "tagline": "Qwen-Omni accepts multimodal inputs, such as text, images, audio, and video, and generates text or speech responses.",
         "reasoning_tokens": true,
         "tools": [
@@ -5248,13 +5360,13 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen3.5",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-6",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
         },
         "open_weight": true,
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.5-ocr",
@@ -5290,7 +5402,7 @@ export const providers: ProviderWithModels[] = [
         "context_window": 262144,
         "max_output_tokens": 65536,
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-flash-realtime",
         "model_type": "audio",
         "tagline": "Compared to Qwen-Omni, Qwen-Omni-Realtime supports streaming audio input and includes built-in VAD (Voice Activity Detection) to automatically detect speech start and end points.[Usage](https://www.alibabacloud.com/help/en/document_detail/2880812.html) \\| [Client-side events](https://www.alibabacloud.com/help/en/document_detail/2922854.html) \\| [Server-side events](https://www.alibabacloud.com/help/en/document_detail/2922855.html) #### International When the service deployment scope is [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh), data storage is in the **Singapore access region**.",
         "capabilities": {
@@ -5312,7 +5424,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ]
@@ -5326,7 +5438,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The Qwen-Omni model accepts multimodal inputs including text, images, audio, and video, and generates text or speech responses. It offers a variety of expressive human-like voices and supports multilingual and dialect speech output, applicable to scenarios such as visual recognition, emotion sensing, and educational training. [Usage](https://www.alibabacloud.com/help/en/document_detail/2867839.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "context_window": 262144,
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-flash",
         "model_type": "chat",
         "tagline": "The Qwen-Omni model accepts multimodal inputs---including text, images, audio, and video---and generates responses in text or speech form.",
         "capabilities": {
@@ -5349,7 +5461,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ]
@@ -5364,7 +5476,7 @@ export const providers: ProviderWithModels[] = [
         "context_window": 262144,
         "max_output_tokens": 65536,
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-plus-realtime",
         "model_type": "audio",
         "tagline": "Compared to Qwen-Omni, Qwen-Omni-Realtime supports streaming audio input and includes built-in VAD (Voice Activity Detection) to automatically detect speech start and end points.[Usage](https://www.alibabacloud.com/help/en/document_detail/2880812.html) \\| [Client-side events](https://www.alibabacloud.com/help/en/document_detail/2922854.html) \\| [Server-side events](https://www.alibabacloud.com/help/en/document_detail/2922855.html) #### International When the service deployment scope is [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh), data storage is in the **Singapore access region**.",
         "capabilities": {
@@ -5386,7 +5498,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ]
@@ -5400,7 +5512,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The Qwen-Omni model accepts multimodal inputs including text, images, audio, and video, and generates text or speech responses. It offers a variety of expressive human-like voices and supports multilingual and dialect speech output, applicable to scenarios such as visual recognition, emotion sensing, and educational training. [Usage](https://www.alibabacloud.com/help/en/document_detail/2867839.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "context_window": 256000,
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-plus",
         "model_type": "chat",
         "tagline": "The Qwen-Omni model accepts multimodal inputs---including text, images, audio, and video---and generates responses in text or speech form.",
         "capabilities": {
@@ -5428,7 +5540,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.5-plus",
@@ -5529,7 +5641,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -5539,7 +5652,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 64000,
         "tools": [
           "function_calling"
@@ -5569,7 +5682,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -5579,11 +5693,12 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "max_output_tokens": 64000
       },
       {
         "id": "qwen3.6-max-preview",
@@ -5649,7 +5764,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -5659,7 +5775,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 64000,
         "tools": [
           "function_calling"
@@ -5917,13 +6033,13 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen3.8",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-livetranslate-flash-realtime",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
         },
         "open_weight": true,
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.8-max-0902",
@@ -6000,14 +6116,14 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen3.8",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash-realtime",
         "capabilities": {
           "streaming": true,
           "vision": true,
           "fine_tuning": true
         },
         "open_weight": true,
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.8-omni-flash",
@@ -6018,7 +6134,7 @@ export const providers: ProviderWithModels[] = [
         "context_window": 1000000,
         "model_type": "chat",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -6037,7 +6153,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen4-35b-a3b",
@@ -6052,7 +6168,11 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "reasoning": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -6063,7 +6183,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "context_window": 1000000,
+        "reasoning_tokens": true,
+        "tools": [
+          "function_calling"
+        ]
       },
       {
         "id": "qwen4-max-preview",
@@ -17991,7 +18116,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -18003,8 +18131,11 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "parameters": 3,
-        "context_window": 128000,
+        "description": "Best-in-class frontier AI to the edge.",
+        "tagline": "Best-in-class frontier AI to the edge.",
+        "context_window": 256000,
         "license": "apache-2.0",
+        "active_parameters": 3,
         "open_weight": true
       },
       {
@@ -18157,7 +18288,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "json_mode": true
+          "json_mode": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -18172,10 +18307,12 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-06-29",
-        "description": "Our frontier-class multimodal model optimized for agentic and coding use cases. Released as open weights under a Modified MIT license.",
+        "description": "Merged dense model unifying instruction, reasoning, and coding; configurable reasoning effort with multimodal input.",
         "tagline": "Our frontier-class multimodal model optimized for agentic and coding use cases.",
         "context_window": 256000,
-        "license": "proprietary",
+        "license": "modified-mit",
+        "parameters": 128,
+        "active_parameters": 128,
         "open_weight": false
       },
       {
@@ -18188,7 +18325,8 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "json_mode": true
+          "json_mode": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -18202,7 +18340,11 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-06-29"
+        "last_updated": "2026-06-29",
+        "description": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
+        "tagline": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "muse-glimmer-30b",
@@ -21394,7 +21536,11 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "reasoning": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -21405,6 +21551,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-15",
+        "context_window": 1000000,
         "license": "apache-2.0"
       },
       {
@@ -25351,7 +25498,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
         "tagline": "The Interactions API is now generally available.",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25417,7 +25564,7 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.125
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -25453,7 +25600,7 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.125
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -25499,7 +25646,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25575,7 +25722,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25613,7 +25760,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25651,7 +25798,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-02",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -25687,7 +25834,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-21",
-        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens: * **Yes/no:** Returns a calibrated probability from 0.01 to 0.99 and a confidence score. * **Single-select:** Evaluates 2 to 255 options and returns the top option, per-option probabilities, and confidence. * **Rubric rating:** Evaluates 2 to 255 ordered rubric levels and returns the probability-weighted expected score, per-level probabilities, and confidence.",
+        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
         "tagline": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API.",
         "license": "proprietary",
         "open_weight": false,
@@ -25712,7 +25859,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-22"
+        "last_updated": "2026-12-22",
+        "description": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API. Compared with Gemini Decision 1, it delivers higher accuracy and lower latency at the same price, extends yes/no (`noul`) probabilities across the full 0 to 1 range, and uses spread-aware confidence for rubric scoring (`score`). It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass with zero output tokens. Use Gemini Decision 2 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
+        "tagline": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API.",
+        "license": "proprietary",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        }
       },
       {
         "id": "google-ai-studio/gemini-helium",
@@ -25730,7 +25885,21 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-22"
+        "last_updated": "2026-12-22",
+        "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+        "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "batch": true,
+          "vision": true,
+          "json_mode": true
+        }
       },
       {
         "id": "google-ai-studio/gemini-omni-1.1-flash",
@@ -25773,7 +25942,7 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "video",
         "last_updated": "2026-11-21",
-        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation. Use your coding agent to migrate to Gemini Omni 1.2 Flash: ```prompt Migrate this project's video generation code to gemini-omni-1.2-flash using https://aistudio.google.com/docs/models/gemini-omni-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation.",
         "tagline": "The Interactions API is now generally available.",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -25813,7 +25982,7 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "audio",
         "last_updated": "2026-11-21",
-        "description": "Lyria 3.5 is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 44.1 kHz stereo audio from text prompts or image inputs.",
+        "description": "Lyria 3.5 is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo audio from text prompts or image inputs. For 48 kHz audio, instrumental audio references, and multi-turn song and stem editing, see Lyria 4.",
         "tagline": "Lyria 3.5 is Google's flagship music generation model.",
         "context_window": 131072,
         "license": "proprietary",
@@ -25855,7 +26024,27 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "context_window": 1048576,
         "model_type": "audio",
-        "last_updated": "2026-12-23"
+        "last_updated": "2026-12-23",
+        "description": "Lyria 4 (`lyria-4`) is Google's music generation and editing model. It creates 48 kHz stereo songs (roughly 45 seconds to 5 minutes) alongside a labeled song plan and lyrics. It accepts purely instrumental audio references and supports multi-turn editing on the Interactions API and the `generateContent` API.",
+        "tagline": "Lyria 4 (`lyria-4`) is Google's music generation and editing model.",
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        }
       },
       {
         "id": "google-ai-studio/nano-banana-2-lite",
@@ -29505,12 +29694,12 @@ export const providers: ProviderWithModels[] = [
         "name": "stable-diffusion-xl-lightning",
         "created_by": "bytedance",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
         "model_type": "image",
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#stable-diffusion-xl-lightning"
       },
       {
@@ -29769,7 +29958,7 @@ export const providers: ProviderWithModels[] = [
         "name": "deepseek-r1-distill-qwen-32b",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-07-24",
+        "last_updated": "2026-12-26",
         "family": "deepseek-r1",
         "capabilities": {
           "streaming": true,
@@ -29778,7 +29967,7 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "parameters": 32,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#deepseek-r1-distill-qwen-32b",
         "tools": [
           "function_calling"
@@ -29798,7 +29987,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
-        "status": "preview",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#deepseek-v4-flash-0731",
         "capabilities": {
@@ -29817,7 +30006,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "@cf/deepseek-ai/deepseek-v4-pro-0813",
@@ -29825,7 +30014,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#deepseek-v4-pro-0813",
         "capabilities": {
@@ -29844,7 +30033,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
@@ -30004,13 +30193,13 @@ export const providers: ProviderWithModels[] = [
         "name": "embeddinggemma-300m",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "model_type": "embed",
         "capabilities": {
           "streaming": true
         },
         "family": "embed",
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#embeddinggemma-300m"
       },
       {
@@ -30018,14 +30207,14 @@ export const providers: ProviderWithModels[] = [
         "name": "gemma-2b-it-lora",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "gemma-2b",
         "capabilities": {
           "streaming": true
         },
         "model_type": "chat",
         "parameters": 2,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#gemma-2b-it-lora",
         "modalities": {
           "input": [
@@ -30099,7 +30288,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemma-7b-it-lora",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-09-12",
+        "last_updated": "2026-12-26",
         "family": "gemma-7b",
         "capabilities": {
           "streaming": true,
@@ -30107,7 +30296,7 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "parameters": 7,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#gemma-7b-it-lora",
         "tools": [
           "function_calling"
@@ -30199,14 +30388,14 @@ export const providers: ProviderWithModels[] = [
         "name": "llava-1.5-7b-hf",
         "created_by": "llava-hf",
         "source": "official",
-        "last_updated": "2026-05-06",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "vision": true
         },
         "parameters": 7,
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#llava-1.5-7b-hf",
         "tools": [
@@ -30226,11 +30415,11 @@ export const providers: ProviderWithModels[] = [
         "name": "dreamshaper-8-lcm",
         "created_by": "lykon",
         "source": "official",
-        "last_updated": "2026-09-12",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
-        "status": "active",
+        "status": "deprecated",
         "model_type": "image",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#dreamshaper-8-lcm"
       },
@@ -30432,7 +30621,7 @@ export const providers: ProviderWithModels[] = [
         "name": "llama-3.1-8b-instruct-fp8",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-3.1",
         "capabilities": {
           "streaming": true,
@@ -30440,7 +30629,7 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "parameters": 8,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#llama-3.1-8b-instruct-fp8",
         "tools": [
           "function_calling"
@@ -30515,7 +30704,7 @@ export const providers: ProviderWithModels[] = [
         "name": "llama-3.2-1b-instruct",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-04-16",
+        "last_updated": "2026-12-26",
         "family": "llama-3.2",
         "capabilities": {
           "streaming": true,
@@ -30524,7 +30713,7 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "parameters": 1,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#llama-3.2-1b-instruct",
         "tools": [
           "function_calling"
@@ -30543,7 +30732,7 @@ export const providers: ProviderWithModels[] = [
         "name": "llama-3.2-3b-instruct",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-3.2",
         "capabilities": {
           "streaming": true,
@@ -30551,7 +30740,7 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "parameters": 3,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#llama-3.2-3b-instruct",
         "tools": [
           "function_calling"
@@ -30653,7 +30842,7 @@ export const providers: ProviderWithModels[] = [
         "name": "llama-2-7b-chat-hf-lora",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-09-12",
+        "last_updated": "2026-12-26",
         "family": "llama-2",
         "capabilities": {
           "streaming": true,
@@ -30661,7 +30850,7 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "parameters": 7,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#llama-2-7b-chat-hf-lora",
         "tools": [
           "function_calling"
@@ -30886,7 +31075,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "moonshot",
         "source": "official",
         "family": "kimi-k2.6",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#kimi-k2.6",
         "capabilities": {
@@ -30906,7 +31095,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "@cf/moonshotai/kimi-k2.7-code",
@@ -30914,7 +31103,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "moonshot",
         "source": "official",
         "family": "kimi-k2.7",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#kimi-k2.7-code",
         "capabilities": {
@@ -30934,18 +31123,18 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-06-18"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "@cf/myshell-ai/melotts",
         "name": "melotts",
         "created_by": "myshell",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
-        "status": "active",
+        "status": "deprecated",
         "model_type": "tts",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#melotts"
       },
@@ -30954,7 +31143,7 @@ export const providers: ProviderWithModels[] = [
         "name": "nemotron-3-120b-a12b",
         "created_by": "nvidia",
         "source": "official",
-        "last_updated": "2026-07-24",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -30964,7 +31153,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "parameters": 120,
         "active_parameters": 12,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#nemotron-3-120b-a12b",
         "tools": [
           "function_calling"
@@ -31054,13 +31243,13 @@ export const providers: ProviderWithModels[] = [
         "name": "whisper-tiny-en",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "whisper",
         "capabilities": {
           "streaming": true
         },
         "model_type": "transcription",
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#whisper-tiny-en"
       },
       {
@@ -31274,7 +31463,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-30b-a3b-fp8",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true,
@@ -31284,7 +31473,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "parameters": 30,
         "active_parameters": 3,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#qwen3-30b-a3b-fp8",
         "tools": [
           "function_calling"
@@ -31352,7 +31541,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwq-32b",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-08-30",
+        "last_updated": "2026-12-26",
         "family": "qwq",
         "capabilities": {
           "streaming": true,
@@ -31362,7 +31551,7 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "reasoning",
         "parameters": 32,
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#qwq-32b",
         "modalities": {
           "input": [
@@ -31398,12 +31587,12 @@ export const providers: ProviderWithModels[] = [
         "name": "stable-diffusion-v1-5-inpainting",
         "created_by": "runway",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
         "model_type": "image",
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#stable-diffusion-v1-5-inpainting"
       },
       {
@@ -31411,12 +31600,12 @@ export const providers: ProviderWithModels[] = [
         "name": "stable-diffusion-xl-base-1.0",
         "created_by": "stability",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
         "model_type": "image",
-        "status": "active",
+        "status": "deprecated",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#stable-diffusion-xl-base-1.0"
       },
       {
@@ -31616,7 +31805,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "zai",
         "source": "official",
         "family": "glm-5.2",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#glm-5.2",
         "capabilities": {
@@ -31635,7 +31824,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "@cf/zai-org/glm-5.3-flash",
@@ -31643,7 +31832,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "zai",
         "source": "official",
         "family": "glm-5.3",
-        "status": "active",
+        "status": "deprecated",
         "model_type": "chat",
         "page_url": "https://developers.cloudflare.com/workers-ai/models/#glm-5.3-flash",
         "capabilities": {
@@ -31663,7 +31852,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "@cf/zai-org/glm-5.3",
@@ -32047,7 +32236,7 @@ export const providers: ProviderWithModels[] = [
         "name": "c4ai-aya-expanse-32b",
         "created_by": "cohere",
         "source": "official",
-        "last_updated": "2026-03-24",
+        "last_updated": "2026-12-26",
         "description": "Aya Expanse is a highly performant 32B multilingual model, designed to rival monolingual performance through innovations in instruction tuning with data arbitrage, preference training, and model merging. Serves 23 languages.",
         "status": "active",
         "context_window": 128000,
@@ -32073,14 +32262,18 @@ export const providers: ProviderWithModels[] = [
         "license": "cc-by-nc-4.0",
         "parameters": 32,
         "open_weight": true,
-        "page_url": "https://docs.cohere.com/docs/models#c4ai-aya-expanse-32b"
+        "page_url": "https://docs.cohere.com/docs/models#c4ai-aya-expanse-32b",
+        "pricing": {
+          "input": 0.5,
+          "output": 1.5
+        }
       },
       {
         "id": "c4ai-aya-expanse-8b",
         "name": "c4ai-aya-expanse-8b",
         "created_by": "cohere",
         "source": "official",
-        "last_updated": "2026-04-07",
+        "last_updated": "2026-12-26",
         "description": "Aya Expanse is a highly performant 8B multilingual model, designed to rival monolingual performance through innovations in instruction tuning with data arbitrage, preference training, and model merging. Serves 23 languages.",
         "status": "active",
         "context_window": 8000,
@@ -32106,7 +32299,11 @@ export const providers: ProviderWithModels[] = [
         "license": "cc-by-nc-4.0",
         "parameters": 8,
         "open_weight": true,
-        "page_url": "https://docs.cohere.com/docs/models#c4ai-aya-expanse-8b"
+        "page_url": "https://docs.cohere.com/docs/models#c4ai-aya-expanse-8b",
+        "pricing": {
+          "input": 0.5,
+          "output": 1.5
+        }
       },
       {
         "id": "c4ai-aya-vision-32b",
@@ -32291,10 +32488,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "pricing": {
-          "input": 1,
-          "output": 2
-        },
         "endpoints": [
           "chat"
         ],
@@ -32334,15 +32527,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "pricing": {
-          "input": 1,
-          "output": 2
-        },
         "open_weight": true,
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-05-23"
+        "last_updated": "2026-12-26",
+        "pricing": {
+          "input": 2.5,
+          "output": 10
+        }
       },
       {
         "id": "command-a-reasoning-08-2025",
@@ -32368,10 +32561,6 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "pricing": {
-          "input": 1,
-          "output": 2
         },
         "endpoints": [
           "chat"
@@ -32404,10 +32593,6 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "pricing": {
-          "input": 1,
-          "output": 2
         },
         "endpoints": [
           "chat"
@@ -32442,10 +32627,6 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "pricing": {
-          "input": 1,
-          "output": 2
         },
         "endpoints": [
           "chat"
@@ -32559,7 +32740,7 @@ export const providers: ProviderWithModels[] = [
         "name": "command-r-08-2024",
         "created_by": "cohere",
         "source": "official",
-        "last_updated": "2026-08-13",
+        "last_updated": "2026-12-26",
         "description": "command-r-08-2024 is an update of the Command R model, delivered in August 2024. Find more information in the changelog",
         "status": "active",
         "context_window": 128000,
@@ -32579,8 +32760,8 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 2.5,
-          "output": 10
+          "input": 0.15,
+          "output": 0.6
         },
         "endpoints": [
           "chat"
@@ -32595,7 +32776,7 @@ export const providers: ProviderWithModels[] = [
         "name": "command-r-plus-04-2024",
         "created_by": "cohere",
         "source": "official",
-        "last_updated": "2026-03-24",
+        "last_updated": "2026-12-26",
         "description": "Command R+ is an instruction-following conversational model that performs language tasks at a higher quality, more reliably, and with a longer context than previous models. It is best suited for complex RAG workflows and multi-step tool use.",
         "status": "deprecated",
         "context_window": 128000,
@@ -32617,8 +32798,8 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 1,
-          "output": 2
+          "input": 3,
+          "output": 15
         },
         "endpoints": [
           "chat"
@@ -32636,7 +32817,7 @@ export const providers: ProviderWithModels[] = [
         "name": "command-r-plus-08-2024",
         "created_by": "cohere",
         "source": "official",
-        "last_updated": "2026-08-13",
+        "last_updated": "2026-12-26",
         "description": "command-r-plus-08-2024 is an update of the Command R+ model, delivered in August 2024. Find more information in the changelog",
         "status": "active",
         "context_window": 128000,
@@ -32656,8 +32837,8 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 1,
-          "output": 2
+          "input": 2.5,
+          "output": 10
         },
         "endpoints": [
           "chat"
@@ -32672,7 +32853,7 @@ export const providers: ProviderWithModels[] = [
         "name": "command-r7b-12-2024",
         "created_by": "cohere",
         "source": "official",
-        "last_updated": "2026-03-24",
+        "last_updated": "2026-12-26",
         "description": "command-r7b-12-2024 is a small, fast update delivered in December 2024. It excels at RAG, tool use, agents, and similar tasks requiring complex reasoning and multiple steps.",
         "status": "active",
         "context_window": 128000,
@@ -32694,8 +32875,8 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 1,
-          "output": 2
+          "input": 0.0375,
+          "output": 0.15
         },
         "endpoints": [
           "chat"
@@ -33510,2476 +33691,6 @@ export const providers: ProviderWithModels[] = [
           "chat"
         ],
         "last_updated": "2026-04-21"
-      }
-    ]
-  },
-  {
-    "id": "cursor",
-    "name": "Cursor",
-    "region": "US",
-    "headquarters": "San Francisco, CA",
-    "founded": 2022,
-    "url": "https://cursor.com",
-    "api_url": "https://api.cursor.com",
-    "docs_url": "https://cursor.com/docs",
-    "pricing_url": "https://cursor.com/docs/models-and-pricing",
-    "description": "AI-powered code editor providing access to multiple frontier models for software development.",
-    "type": "cloud",
-    "openai_compatible": false,
-    "free_tier": true,
-    "models_url": "https://cursor.com/docs/models-and-pricing",
-    "twitter_url": "https://x.com/cursor_ai",
-    "discord_url": "https://discord.com/invite/cursor",
-    "blog_url": "https://cursor.com/blog",
-    "terms_url": "https://cursor.com/terms-of-service",
-    "support_url": "https://cursor.com/help",
-    "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path fill-rule=\"evenodd\" d=\"M22.106 5.68L12.5.135a.998.998 0 00-.998 0L1.893 5.68a.84.84 0 00-.419.726v11.186c0 .3.16.577.42.727l9.607 5.547a.999.999 0 00.998 0l9.608-5.547a.84.84 0 00.42-.727V6.407a.84.84 0 00-.42-.726zm-.603 1.176L12.228 22.92c-.063.108-.228.064-.228-.061V12.34a.59.59 0 00-.295-.51l-9.11-5.26c-.107-.062-.063-.228.062-.228h18.55c.264 0 .428.286.296.514z\"/></svg>",
-    "models": [
-      {
-        "id": "auto",
-        "name": "Auto",
-        "created_by": "cursor",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.25,
-          "output": 6,
-          "cached_input": 0.25
-        },
-        "page_url": "https://cursor.com/docs/models-and-pricing#auto",
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4-sonnet-1m",
-        "name": "Claude 4 Sonnet 1M",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "claude-sonnet",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 6,
-          "output": 22.5,
-          "cached_input": 0.6,
-          "cache_write": 7.5
-        },
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-4-sonnet-1m",
-        "pricing_notes": [
-          "Hidden by default; Thinking variant counts as 2 requests in legacy pricing; This model can be very expensive due to the large context window; The cost is 2x when the input exceeds 200k tokens"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4-sonnet",
-        "name": "Claude 4 Sonnet",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "claude-sonnet",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 3,
-          "output": 15,
-          "cached_input": 0.3,
-          "cache_write": 3.75
-        },
-        "context_window": 200000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-4-sonnet",
-        "pricing_notes": [
-          "Hidden by default; Thinking variant counts as 2 requests in legacy pricing"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4.5-haiku",
-        "name": "Claude 4.5 Haiku",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "claude-haiku",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1,
-          "output": 5,
-          "cached_input": 0.1,
-          "cache_write": 1.25
-        },
-        "context_window": 200000,
-        "performance": 3,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-4-5-haiku",
-        "pricing_notes": [
-          "Hidden by default; Bedrock/Vertex: regional endpoints +10% surcharge; Cache: writes 1.25x, reads 0.1x"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4.5-opus",
-        "name": "Claude 4.5 Opus",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "claude-opus",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 5,
-          "output": 25,
-          "cached_input": 0.5,
-          "cache_write": 6.25
-        },
-        "context_window": 200000,
-        "performance": 5,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-4-5",
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4.5-sonnet",
-        "name": "Claude 4.5 Sonnet",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "claude-sonnet",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 3,
-          "output": 15,
-          "cached_input": 0.3,
-          "cache_write": 3.75
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-4-5-sonnet",
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4.6-opus-fast",
-        "name": "Claude 4.6 Opus (Fast mode)",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "claude-opus",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 30,
-          "output": 150,
-          "cached_input": 3,
-          "cache_write": 37.5
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-4-6-fast",
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on request-based plans; Limited research preview; Up to 1M tokens in Max Mode at the same per-token rates as shorter context"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4.6-opus",
-        "name": "Claude 4.6 Opus",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "claude-opus",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 5,
-          "output": 25,
-          "cached_input": 0.5,
-          "cache_write": 6.25
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-4-6",
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4.6-sonnet",
-        "name": "Claude 4.6 Sonnet",
-        "created_by": "anthropic",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "claude-sonnet",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 3,
-          "output": 15,
-          "cached_input": 0.3,
-          "cache_write": 3.75
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-4-6-sonnet",
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-4.7-opus",
-        "name": "Claude 4.7 Opus",
-        "created_by": "anthropic",
-        "source": "official",
-        "family": "claude-opus",
-        "context_window": 300000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-4-7",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 5,
-          "output": 25,
-          "cache_write": 6.25,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-fable-5",
-        "name": "Claude Fable 5",
-        "created_by": "anthropic",
-        "source": "official",
-        "family": "claude-fable",
-        "context_window": 300000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-fable-5",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "batch": true,
-          "structured_output": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 10,
-          "output": 50,
-          "cache_write": 12.5,
-          "cached_input": 1
-        },
-        "pricing_notes": [
-          "Requires data retention approval for Enterprise customers, Teams and individual customers with Privacy Mode enabled; Anthropic stores agent input and output data for harm-prevention processes; this data is not used to train or improve Anthropic models or products; Requests that trip a security guardrail are automatically routed to Claude Opus; About 2x the cost of Claude Opus 5; Requires Max Mode on legacy request-based plans"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "Anthropic's most capable widely released model, for the most demanding reasoning and long-horizon agentic work",
-        "tagline": "Anthropic's most capable widely released model, for the most demanding reasoning and long-horizon agentic work",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2026-01",
-        "training_data_cutoff": "2026-01",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "claude-opus-4.7-fast",
-        "name": "Claude Opus 4.7 (fast mode)",
-        "created_by": "anthropic",
-        "source": "official",
-        "family": "claude-opus",
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 4,
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-4-7-fast",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 30,
-          "output": 150,
-          "cache_write": 37.5,
-          "cached_input": 3
-        },
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Limited research preview; Up to 1M tokens with extended context at the same per-token rates as shorter context"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-opus-4.8",
-        "name": "Claude Opus 4.8",
-        "created_by": "anthropic",
-        "source": "official",
-        "family": "claude-opus",
-        "context_window": 300000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-4-8",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 5,
-          "output": 25,
-          "cache_write": 6.25,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Fast mode (\\`claude-opus-4-8-fast\\`) requires Max Mode on legacy request-based plans; Fast mode is 3x lower per-token pricing than Opus 4.7 fast mode; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated"
-      },
-      {
-        "id": "claude-opus-5",
-        "name": "Claude Opus 5",
-        "created_by": "anthropic",
-        "source": "official",
-        "family": "claude-opus",
-        "context_window": 300000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-5",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "batch": true,
-          "structured_output": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 5,
-          "output": 25,
-          "cache_write": 6.25,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Requires Max Mode on legacy request-based plans; Fast mode (\\`claude-opus-5-fast\\`) requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2026-05",
-        "training_data_cutoff": "2026-05",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "claude-sonnet-5",
-        "name": "Claude Sonnet 5",
-        "created_by": "anthropic",
-        "source": "official",
-        "family": "claude-sonnet",
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#claude-sonnet-5",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "batch": true,
-          "structured_output": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 3,
-          "output": 15,
-          "cache_write": 3.75,
-          "cached_input": 0.3
-        },
-        "pricing_notes": [
-          "Launch promotion: $2/M input and $10/M output through August 31, 2026; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge); Uses an updated tokenizer, so the same input can map to more tokens"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "The best combination of speed and intelligence",
-        "tagline": "The best combination of speed and intelligence",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2026-01",
-        "training_data_cutoff": "2026-01",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "composer-1.5",
-        "name": "Composer 1.5",
-        "created_by": "cursor",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 3.5,
-          "output": 17.5,
-          "cached_input": 0.35
-        },
-        "context_window": 200000,
-        "performance": 4,
-        "speed": 4,
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#cursor-composer-1-5",
-        "model_type": "chat",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "composer-1",
-        "name": "Composer 1",
-        "created_by": "cursor",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.25,
-          "output": 10,
-          "cached_input": 0.125
-        },
-        "context_window": 200000,
-        "performance": 4,
-        "speed": 3,
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#cursor-composer-1",
-        "model_type": "chat",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "composer-2.5-fast",
-        "name": "Composer 2.5 (Fast)",
-        "created_by": "cursor",
-        "source": "official",
-        "page_url": "https://cursor.com/docs/models-and-pricing#composer-2.5-fast",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 3,
-          "output": 15,
-          "cached_input": 0.5
-        },
-        "last_updated": "2026-08-13"
-      },
-      {
-        "id": "composer-2.5",
-        "name": "Composer 2.5",
-        "created_by": "cursor",
-        "source": "official",
-        "context_window": 200000,
-        "performance": 5,
-        "speed": 4,
-        "page_url": "https://cursor.com/docs/models-and-pricing#composer-2.5",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 2.5,
-          "cached_input": 0.2
-        },
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-10-19"
-      },
-      {
-        "id": "composer-2",
-        "name": "Composer 2",
-        "created_by": "cursor",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 2.5,
-          "cached_input": 0.2
-        },
-        "context_window": 200000,
-        "performance": 5,
-        "speed": 4,
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#cursor-composer-2",
-        "model_type": "chat",
-        "status": "deprecated"
-      },
-      {
-        "id": "gemini-2.5-flash",
-        "name": "Gemini 2.5 Flash",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gemini-2.5",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": true,
-          "batch": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.3,
-          "output": 2.5,
-          "cached_input": 0.03
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 3,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gemini-2-5-flash",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated",
-        "description": "Our best model in terms of price-performance, offering well-rounded capabilities. 2.5 Flash is best for large scale processing, low-latency, high volume tasks that require thinking, and agentic use cases.",
-        "tagline": "Our best model in terms of price-performance, offering well-rounded capabilities.",
-        "max_output_tokens": 65536,
-        "knowledge_cutoff": "2025-01",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gemini-3-flash",
-        "name": "Gemini 3 Flash",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gemini-3",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 3,
-          "cached_input": 0.05
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 3,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gemini-3-flash",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "gemini-3-pro-image-preview",
-        "name": "Gemini 3 Pro Image Preview",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gemini-3",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "structured_output": true,
-          "reasoning": true,
-          "batch": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text",
-            "image"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 12,
-          "cached_input": 0.2
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gemini-3-pro-image-preview",
-        "pricing_notes": [
-          "Hidden by default; Native image generation model optimized for speed, flexibility, and contextual understanding; Text input and output priced the same as Gemini 3 Pro; Image output: $120/1M tokens (\\~$0.134 per 1K/2K image, \\~$0.24 per 4K image); Preview models may change before becoming stable and have more restrictive rate limits"
-        ],
-        "status": "deprecated",
-        "max_output_tokens": 32768,
-        "knowledge_cutoff": "2025-01",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gemini-3-pro",
-        "name": "Gemini 3 Pro",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gemini-3",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 12,
-          "cached_input": 0.2
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gemini-3-pro",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "gemini-3.1-pro",
-        "name": "Gemini 3.1 Pro",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gemini-3.1",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 12,
-          "cached_input": 0.2
-        },
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gemini-3-1-pro",
-        "status": "deprecated"
-      },
-      {
-        "id": "gemini-3.5-flash",
-        "name": "Gemini 3.5 Flash",
-        "created_by": "google",
-        "source": "official",
-        "family": "gemini-3.5",
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 4,
-        "page_url": "https://cursor.com/docs/models-and-pricing#gemini-3-5-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": true,
-          "batch": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.5,
-          "output": 9,
-          "cached_input": 0.15
-        },
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "The Interactions API is now generally available. We recommend using this API for access to all the latest features and models. Home Gemini API Docs Send feedback Gemini 3.5 Flash Gemini 3.5 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at sub-agent deployment, multi-step workflows, and long-horizon tasks at scale. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
-        "tagline": "The Interactions API is now generally available.",
-        "max_output_tokens": 65536,
-        "knowledge_cutoff": "2025-01",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gemini-3.6-flash",
-        "name": "Gemini 3.6 Flash",
-        "created_by": "google",
-        "source": "official",
-        "family": "gemini-3.6",
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 4,
-        "page_url": "https://cursor.com/docs/models-and-pricing#gemini-3-6-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": true,
-          "batch": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.5,
-          "output": 7.5,
-          "cached_input": 0.15
-        },
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
-        "tagline": "The Interactions API is now generally available.",
-        "max_output_tokens": 65536,
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "glm-5.2",
-        "name": "GLM 5.2",
-        "created_by": "z.ai",
-        "source": "official",
-        "family": "glm-5.2",
-        "context_window": 200000,
-        "performance": 4,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#glm-5-2",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.4,
-          "output": 4.4,
-          "cached_input": 0.26
-        },
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated"
-      },
-      {
-        "id": "gpt-5-codex",
-        "name": "GPT-5-Codex",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.25,
-          "output": 10,
-          "cached_input": 0.125
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-codex",
-        "pricing_notes": [
-          "Hidden by default; Agentic and reasoning capabilities"
-        ],
-        "status": "deprecated",
-        "description": "Status: Shut down",
-        "tagline": "A version of GPT-5 optimized for agentic coding in Codex",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 272000,
-        "knowledge_cutoff": "2024-09",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5-fast",
-        "name": "GPT-5 Fast",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2.5,
-          "output": 20,
-          "cached_input": 0.25
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-fast",
-        "pricing_notes": [
-          "Hidden by default; Faster speed but 2x price; Available reasoning effort variants are gpt-5-high-fast, gpt-5-low-fast"
-        ],
-        "status": "deprecated"
-      },
-      {
-        "id": "gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.25,
-          "output": 2,
-          "cached_input": 0.025
-        },
-        "context_window": 272000,
-        "performance": 3,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-mini",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated",
-        "description": "Status: Shut down",
-        "tagline": "Strong intelligence for cost sensitive, low latency, high volume workloads",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 272000,
-        "knowledge_cutoff": "2024-05",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.1-codex-max",
-        "name": "GPT-5.1 Codex Max",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.1",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.25,
-          "output": 10,
-          "cached_input": 0.125
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-1-codex-max",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated",
-        "description": "Status: Shut down",
-        "tagline": "A version of GPT-5.1-Codex optimized for long running tasks.",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2024-09",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.1-codex-mini",
-        "name": "GPT-5.1 Codex Mini",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.1",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.25,
-          "output": 2,
-          "cached_input": 0.025
-        },
-        "context_window": 272000,
-        "performance": 3,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-1-codex-mini",
-        "pricing_notes": [
-          "Hidden by default; Agentic and reasoning capabilities; 4x rate limits compared to GPT-5.1 Codex"
-        ],
-        "status": "deprecated",
-        "description": "Status: Shut down",
-        "tagline": "Smaller, more cost-effective, less-capable version of GPT-5.1-Codex",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2024-09",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.1-codex",
-        "name": "GPT-5.1 Codex",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.1",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.25,
-          "output": 10,
-          "cached_input": 0.125
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-1-codex",
-        "pricing_notes": [
-          "Hidden by default; Agentic and reasoning capabilities"
-        ],
-        "status": "deprecated",
-        "description": "Status: Shut down",
-        "tagline": "A version of GPT-5.1 optimized for agentic coding in Codex.",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2024-09",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.2-codex",
-        "name": "GPT-5.2 Codex",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.2",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.75,
-          "output": 14,
-          "cached_input": 0.175
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-2-codex",
-        "pricing_notes": [
-          "Hidden by default; Agentic and reasoning capabilities"
-        ],
-        "status": "deprecated",
-        "description": "Status: Shut down",
-        "tagline": "Our most intelligent coding model optimized for long-horizon, agentic coding tasks.",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 272000,
-        "knowledge_cutoff": "2025-08",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.2",
-        "name": "GPT-5.2",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.2",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.75,
-          "output": 14,
-          "cached_input": 0.175
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-2",
-        "pricing_notes": [
-          "Hidden by default; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5.2-high"
-        ],
-        "status": "deprecated",
-        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
-        "tagline": "Previous flagship model for professional work with configurable reasoning effort",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2025-08",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.3-codex",
-        "name": "GPT-5.3 Codex",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.3",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.75,
-          "output": 14,
-          "cached_input": 0.175
-        },
-        "context_window": 272000,
-        "performance": 5,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-3-codex",
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5.3-codex-high"
-        ],
-        "status": "deprecated",
-        "description": "Status: Deprecated",
-        "tagline": "The most capable agentic coding model to date.",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 272000,
-        "knowledge_cutoff": "2025-08",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.4-mini",
-        "name": "GPT-5.4 Mini",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.4",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.75,
-          "output": 4.5,
-          "cached_input": 0.075
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-4-mini",
-        "pricing_notes": [
-          "Hidden by default; Smaller, faster variant of GPT-5.4; 90% discount on cached input tokens"
-        ],
-        "status": "deprecated",
-        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
-        "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 272000,
-        "knowledge_cutoff": "2025-08",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.4-nano",
-        "name": "GPT-5.4 Nano",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.4",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 1.25,
-          "cached_input": 0.02
-        },
-        "context_window": 272000,
-        "performance": 3,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-4-nano",
-        "pricing_notes": [
-          "Hidden by default; Smallest GPT-5.4 variant, optimized for cost; 90% discount on cached input tokens"
-        ],
-        "status": "deprecated",
-        "description": "Status: Deprecated",
-        "tagline": "Our cheapest GPT-5.4-class model for simple high-volume tasks",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 272000,
-        "knowledge_cutoff": "2025-08",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.4",
-        "name": "GPT-5.4",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5.4",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2.5,
-          "output": 15,
-          "cached_input": 0.25
-        },
-        "context_window": 272000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-4",
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; 90% discount on cached input tokens; Fast mode is 15% faster with 2x pricing; Long context supports up to 1M tokens with 2x input pricing"
-        ],
-        "status": "deprecated",
-        "description": "GPT-5.4 is a flagship model for complex professional work. Learn more in our GPT-5.4 model guidance. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
-        "tagline": "A more affordable model for coding and professional work.",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2025-08",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.5",
-        "name": "GPT-5.5",
-        "created_by": "openai",
-        "source": "official",
-        "family": "gpt-5.5",
-        "context_window": 272000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-5",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 5,
-          "output": 30,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; More token-efficient than GPT-5.4 on comparable tasks; Improved persistence on long-running tasks; Fast mode is available at higher rates; Long context supports up to 1M tokens with 2x input pricing"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "GPT-5.5 is a flagship model for the most complex professional work. Learn more in our GPT-5.5 model guidance. Reasoning.effort supports: none, low, medium (default), high and xhigh.",
-        "tagline": "A new class of intelligence for coding and professional work.",
-        "max_output_tokens": 128000,
-        "knowledge_cutoff": "2025-12",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.6-luna",
-        "name": "GPT-5.6 Luna",
-        "created_by": "openai",
-        "source": "official",
-        "family": "gpt-5.6",
-        "context_window": 272000,
-        "performance": 3,
-        "speed": 4,
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-6-luna",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 1.2,
-          "cache_write": 0.25,
-          "cached_input": 0.02
-        },
-        "pricing_notes": [
-          "Smallest GPT-5.6 variant, optimized for cost and speed; Agentic and reasoning capabilities; Fast mode is available at 2x pricing; Cache writes are billed at 1.25x the uncached input rate"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "A rate-limit entry for your usage tier does not confirm model access. If GPT-5.6 Luna is missing from Playground or the API model list, check model availability.",
-        "tagline": "GPT-5.6 model optimized for cost-sensitive workloads",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 922000,
-        "knowledge_cutoff": "2026-02",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.6-sol",
-        "name": "GPT-5.6 Sol",
-        "created_by": "openai",
-        "source": "official",
-        "family": "gpt-5.6",
-        "context_window": 272000,
-        "max_context_window": 1000000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-6-sol",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 5,
-          "output": 30,
-          "cache_write": 6.25,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; Fast mode is available at 2x pricing; Long context supports up to 1M tokens with 2x input pricing; Cache writes are billed at 1.25x the uncached input rate"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "GPT-5.6 Sol is a flagship model in the GPT-5.6 family. It roughly corresponds to the unsuffixed model tier used in earlier GPT-5 families. The `gpt-5.6` alias routes requests to GPT-5.6 Sol. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
-        "tagline": "GPT-5.6 flagship model for complex professional work",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 922000,
-        "knowledge_cutoff": "2026-02",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5.6-terra",
-        "name": "GPT-5.6 Terra",
-        "created_by": "openai",
-        "source": "official",
-        "family": "gpt-5.6",
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 4,
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-6-terra",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 12,
-          "cache_write": 2.5,
-          "cached_input": 0.2
-        },
-        "pricing_notes": [
-          "Mid-tier GPT-5.6 variant between Sol and Luna; Agentic and reasoning capabilities; Fast mode is available at 2x pricing; Cache writes are billed at 1.25x the uncached input rate"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "description": "GPT-5.6 Terra is designed for workloads that balance intelligence and cost. It roughly corresponds to the mini model tier used in earlier GPT-5 families. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
-        "tagline": "GPT-5.6 model that balances intelligence and cost",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 922000,
-        "knowledge_cutoff": "2026-02",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "gpt-5",
-        "name": "GPT-5",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-08-16",
-        "family": "gpt-5",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "vision": true,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "batch": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.25,
-          "output": 10,
-          "cached_input": 0.125
-        },
-        "context_window": 272000,
-        "performance": 4,
-        "speed": 3,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5",
-        "pricing_notes": [
-          "Hidden by default; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5-high"
-        ],
-        "status": "deprecated",
-        "description": "Status: Shut down",
-        "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
-        "max_output_tokens": 128000,
-        "max_input_tokens": 272000,
-        "knowledge_cutoff": "2024-09",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "grok-4.20",
-        "name": "Grok 4.20",
-        "created_by": "xai",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "grok-4.20",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 6,
-          "cached_input": 0.2
-        },
-        "context_window": 200000,
-        "max_context_window": 2000000,
-        "performance": 4,
-        "speed": 4,
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4-20",
-        "pricing_notes": [
-          "The cost is 2x when the input exceeds 200k tokens"
-        ],
-        "status": "deprecated",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "grok-4.5-fast",
-        "name": "Grok 4.5 (Fast)",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.5",
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.5-fast",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 4,
-          "output": 18,
-          "cached_input": 1
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI"
-        ],
-        "last_updated": "2026-08-30"
-      },
-      {
-        "id": "grok-4.5",
-        "name": "Grok 4.5",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.5",
-        "context_window": 256000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.5",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 6,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-10-19"
-      },
-      {
-        "id": "grok-4.6-fast",
-        "name": "Grok 4.6 (Fast)",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.6",
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.6-fast",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 4,
-          "output": 12,
-          "cached_input": 1
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI"
-        ],
-        "last_updated": "2026-08-30"
-      },
-      {
-        "id": "grok-4.6",
-        "name": "Grok 4.6",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.6",
-        "context_window": 256000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.6",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 6,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-10-19"
-      },
-      {
-        "id": "grok-4.7-500k-fast",
-        "name": "Grok 4.7 500k (Fast)",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.7",
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.7-500k-fast",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 6,
-          "output": 18,
-          "cached_input": 1.5
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
-        ],
-        "last_updated": "2026-09-22"
-      },
-      {
-        "id": "grok-4.7-500k",
-        "name": "Grok 4.7 500k",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.7",
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.7-500k",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 4,
-          "output": 12,
-          "cached_input": 1
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
-        ],
-        "last_updated": "2026-09-22"
-      },
-      {
-        "id": "grok-4.7-fast",
-        "name": "Grok 4.7 (Fast)",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.7",
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.7-fast",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 4,
-          "output": 12,
-          "cached_input": 1
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
-        ],
-        "last_updated": "2026-09-22"
-      },
-      {
-        "id": "grok-4.7",
-        "name": "Grok 4.7",
-        "created_by": "cursor",
-        "source": "official",
-        "family": "grok-4.7",
-        "context_window": 256000,
-        "max_context_window": 500000,
-        "performance": 5,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4.7",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 2,
-          "output": 6,
-          "cached_input": 0.5
-        },
-        "pricing_notes": [
-          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-10-19"
-      },
-      {
-        "id": "kimi-k2.5",
-        "name": "Kimi K2.5",
-        "created_by": "moonshot",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.6,
-          "output": 3,
-          "cached_input": 0.1
-        },
-        "context_window": 262000,
-        "performance": 4,
-        "speed": 3,
-        "family": "kimi-k2.5",
-        "model_type": "chat",
-        "tools": [
-          "function_calling"
-        ],
-        "page_url": "https://cursor.com/docs/models-and-pricing#kimi-k2-5",
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "status": "deprecated",
-        "description": "Kimi's most intelligent model with native multimodal support, thinking/non-thinking modes.",
-        "tagline": "Kimi's most intelligent model with native multimodal support, thinking/non-thinking modes.",
-        "max_output_tokens": 32768,
-        "license": "mit",
-        "open_weight": true
-      },
-      {
-        "id": "kimi-k2.7-code",
-        "name": "Kimi K2.7 Code",
-        "created_by": "moonshot",
-        "source": "official",
-        "family": "kimi-k2.7",
-        "context_window": 262000,
-        "performance": 4,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#kimi-k2-7-code",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.95,
-          "output": 4,
-          "cached_input": 0.19
-        },
-        "pricing_notes": [
-          "Hidden by default"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "kimi-k3",
-        "name": "Kimi K3",
-        "created_by": "moonshot",
-        "source": "official",
-        "family": "kimi-k3",
-        "context_window": 200000,
-        "max_context_window": 1000000,
-        "performance": 4,
-        "speed": 3,
-        "page_url": "https://cursor.com/docs/models-and-pricing#kimi-k3",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "reasoning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 3,
-          "output": 15,
-          "cached_input": 0.3
-        },
-        "pricing_notes": [
-          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge); No separate cache-write fee"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-08-16",
-        "status": "deprecated",
-        "license": "proprietary",
-        "open_weight": false
       }
     ]
   },
@@ -96953,11 +94664,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 671,
         "page_url": "https://fireworks.ai/models/cogito/cogito-671b-v2-p1",
         "model_type": "chat",
@@ -96981,11 +94687,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/deepseek-ai/deepseek-v3p1-terminus",
         "model_type": "chat",
         "modalities": {
@@ -97008,11 +94709,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -97039,11 +94735,6 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "reasoning": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -97108,11 +94799,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -97254,11 +94940,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-11-10"
       },
       {
@@ -97273,11 +94954,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-10-17"
       },
       {
@@ -97290,11 +94966,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-07-12"
       },
       {
@@ -97306,11 +94977,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/chronos-hermes-13b-v2"
@@ -97325,11 +94991,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-13b-instruct"
       },
@@ -97342,11 +95003,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-13b-python"
@@ -97361,11 +95017,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-13b"
       },
@@ -97378,11 +95029,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-34b-instruct"
@@ -97397,11 +95043,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-34b-python"
       },
@@ -97414,11 +95055,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-34b"
@@ -97433,11 +95069,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-70b-instruct"
       },
@@ -97450,11 +95081,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-70b-python"
@@ -97469,11 +95095,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-70b"
       },
@@ -97486,11 +95107,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-7b-instruct"
@@ -97505,11 +95121,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-7b-python"
       },
@@ -97522,11 +95133,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/code-llama-7b"
@@ -97541,11 +95147,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/code-qwen-1p5-7b"
       },
@@ -97558,11 +95159,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 2,
         "page_url": "https://fireworks.ai/models/fireworks/codegemma-2b"
@@ -97577,11 +95173,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/codegemma-7b"
       },
@@ -97594,11 +95185,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/cogito-v1-preview-llama-3b",
@@ -97622,11 +95208,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/cogito-v1-preview-llama-70b",
         "model_type": "chat",
@@ -97648,11 +95229,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/cogito-v1-preview-llama-8b",
@@ -97676,11 +95252,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 14,
         "page_url": "https://fireworks.ai/models/fireworks/cogito-v1-preview-qwen-14b",
         "model_type": "chat",
@@ -97702,11 +95273,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 32,
         "page_url": "https://fireworks.ai/models/fireworks/cogito-v1-preview-qwen-32b",
@@ -97730,11 +95296,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/dbrx-instruct"
       },
       {
@@ -97747,11 +95308,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 1,
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-1b-base"
@@ -97767,11 +95323,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 33,
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-33b-instruct"
       },
@@ -97785,11 +95336,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-7b-base-v1p5"
@@ -97805,11 +95351,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-7b-base"
       },
@@ -97823,11 +95364,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-7b-instruct-v1p5"
@@ -97843,11 +95379,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-v2-instruct"
       },
       {
@@ -97860,11 +95391,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 163000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-v2-lite-base"
       },
@@ -97879,11 +95405,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-coder-v2-lite-instruct"
       },
       {
@@ -97897,11 +95418,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-prover-v2"
       },
       {
@@ -97914,11 +95430,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "reasoning",
         "parameters": 8,
@@ -97943,11 +95454,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "reasoning",
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-r1-0528",
         "modalities": {
@@ -97970,11 +95476,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "reasoning",
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-r1-basic",
         "modalities": {
@@ -97996,11 +95497,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "reasoning",
         "parameters": 70,
@@ -98025,11 +95521,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "reasoning",
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-r1-distill-llama-8b",
@@ -98052,11 +95543,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "reasoning",
         "parameters": 14,
@@ -98081,11 +95567,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "reasoning",
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-r1-distill-qwen-1p5b",
         "modalities": {
@@ -98107,11 +95588,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "reasoning",
         "parameters": 32,
@@ -98136,11 +95612,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "reasoning",
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-r1-distill-qwen-7b",
@@ -98164,11 +95635,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "reasoning",
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-r1",
         "modalities": {
@@ -98190,11 +95656,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 163000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-v2-lite-chat",
         "model_type": "chat",
@@ -98218,11 +95679,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-v2p5",
         "model_type": "chat",
         "modalities": {
@@ -98244,11 +95700,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 163000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-v3-0324",
         "model_type": "chat",
@@ -98272,11 +95723,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-v3",
         "model_type": "chat",
         "modalities": {
@@ -98299,11 +95745,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-v3p1",
         "model_type": "chat",
         "modalities": {
@@ -98325,11 +95766,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 163000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/fireworks/deepseek-v3p2",
         "model_type": "chat",
@@ -98357,11 +95793,6 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "reasoning": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -98394,11 +95825,6 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true,
           "fine_tuning": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -98425,11 +95851,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 24,
         "page_url": "https://fireworks.ai/models/fireworks/devstral-small-2-24b-instruct-2512",
@@ -98451,11 +95872,6 @@ export const providers: ProviderWithModels[] = [
         "family": "devstral",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/devstral-small-2-24b-instruct-2512"
@@ -98484,11 +95900,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "page_url": "https://fireworks.ai/models/fireworks/devstral-small-2505",
         "modalities": {
@@ -98510,11 +95921,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/devstral-small-2505"
@@ -98540,11 +95946,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 72,
         "page_url": "https://fireworks.ai/models/fireworks/dolphin-2-9-2-qwen2-72b"
       },
@@ -98558,11 +95959,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/dolphin-2p6-mixtral-8x7b"
       },
       {
@@ -98574,11 +95970,6 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://fireworks.ai/models/fireworks/drex-v2-0",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-10-13"
       },
@@ -98609,11 +96000,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 21,
         "active_parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/ernie-4p5-21b-a3b-pt"
@@ -98626,11 +96012,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-09-15",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 300,
         "active_parameters": 47,
@@ -98647,11 +96028,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 20,
         "page_url": "https://fireworks.ai/models/fireworks/fare-20b"
       },
@@ -98665,11 +96041,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/firefunction-v1"
       },
       {
@@ -98680,11 +96051,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-03-23",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/fireworks/firefunction-v2"
       },
@@ -98697,11 +96063,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/firellava-13b"
@@ -98716,11 +96077,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-10-29",
         "status": "deprecated"
       },
@@ -98733,11 +96089,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/firesearch-ocr-v6",
@@ -98793,11 +96144,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "image",
         "page_url": "https://fireworks.ai/models/fireworks/flux-1-dev-controlnet-union"
       },
@@ -98809,11 +96155,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-07-31",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "image",
         "page_url": "https://fireworks.ai/models/fireworks/flux-1-dev-fp8",
@@ -98829,11 +96170,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-10-29",
         "description": "Open-weight 12B FLUX.1 [dev] checkpoint distributed on Hugging Face for non-commercial use. Hosted inference is exposed via /v1/flux-dev.",
@@ -98858,11 +96194,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "image",
         "page_url": "https://fireworks.ai/models/fireworks/flux-1-schnell-fp8",
         "status": "deprecated"
@@ -98876,11 +96207,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "image",
         "page_url": "https://fireworks.ai/models/fireworks/flux-1-schnell",
@@ -98944,11 +96270,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 2,
         "page_url": "https://fireworks.ai/models/fireworks/gemma-2b-it",
@@ -98971,11 +96292,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 12,
@@ -99001,11 +96317,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -99026,11 +96337,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 27,
@@ -99054,11 +96360,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 4,
@@ -99086,11 +96387,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -99113,11 +96409,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -99142,11 +96433,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -99169,11 +96455,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -99194,11 +96475,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 7,
@@ -99223,11 +96499,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/gemma-7b",
@@ -99249,11 +96520,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 9,
@@ -99277,11 +96543,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "family": "glm-4",
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/glm-4p5-air",
@@ -99303,11 +96564,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "glm-4",
         "model_type": "chat",
@@ -99331,11 +96587,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "family": "glm-4",
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/glm-4p5v",
@@ -99357,11 +96608,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 202000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "glm-4",
         "model_type": "chat",
@@ -99385,11 +96631,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "family": "glm-4",
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/glm-4p7-flash",
@@ -99411,11 +96652,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 202000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "glm-4",
         "model_type": "chat",
@@ -99444,11 +96680,6 @@ export const providers: ProviderWithModels[] = [
           "prompt_caching": true,
           "fine_tuning": true,
           "json_mode": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "glm-5",
         "model_type": "chat",
@@ -99481,11 +96712,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -99508,11 +96734,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -99534,11 +96755,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -99622,11 +96838,6 @@ export const providers: ProviderWithModels[] = [
           "vision": false,
           "batch": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 120,
         "page_url": "https://fireworks.ai/models/fireworks/gpt-oss-120b",
@@ -99663,11 +96874,6 @@ export const providers: ProviderWithModels[] = [
           "vision": false,
           "batch": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 20,
         "page_url": "https://fireworks.ai/models/fireworks/gpt-oss-20b",
@@ -99697,11 +96903,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "moderation",
         "parameters": 120,
         "page_url": "https://fireworks.ai/models/fireworks/gpt-oss-safeguard-120b",
@@ -99725,11 +96926,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "moderation",
         "parameters": 20,
         "page_url": "https://fireworks.ai/models/fireworks/gpt-oss-safeguard-20b",
@@ -99751,11 +96947,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/hermes-2-pro-mistral-7b"
@@ -99821,11 +97012,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-08-02"
       },
       {
@@ -99838,11 +97024,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-11-08"
       },
       {
@@ -99854,11 +97035,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 38,
         "page_url": "https://fireworks.ai/models/fireworks/internvl3-38b"
@@ -99873,11 +97049,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 78,
         "page_url": "https://fireworks.ai/models/fireworks/internvl3-78b"
       },
@@ -99891,11 +97062,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/internvl3-8b"
       },
@@ -99907,11 +97073,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-07-31",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/fireworks/japanese-stable-diffusion-xl",
         "status": "deprecated"
@@ -99925,11 +97086,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-10-21"
       },
       {
@@ -99942,11 +97098,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/kat-coder"
       },
       {
@@ -99958,11 +97109,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 32,
         "page_url": "https://fireworks.ai/models/fireworks/kat-dev-32b"
@@ -99977,11 +97123,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 72,
         "page_url": "https://fireworks.ai/models/fireworks/kat-dev-72b-exp"
       },
@@ -99994,11 +97135,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 262000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "kimi-k2",
         "model_type": "chat",
@@ -100021,11 +97157,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "kimi-k2",
         "model_type": "chat",
@@ -100051,11 +97182,6 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "reasoning": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "kimi-k2",
         "model_type": "chat",
@@ -100084,11 +97210,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "family": "kimi-k2",
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/kimi-k2p5",
@@ -100113,11 +97234,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -100139,11 +97255,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -100223,11 +97334,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -100249,11 +97355,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-09-06"
       },
       {
@@ -100265,11 +97366,6 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://fireworks.ai/models/fireworks/ling-3-flash",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-07-24"
       },
@@ -100283,11 +97379,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "moderation",
         "parameters": 8,
@@ -100313,11 +97404,6 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "moderation",
         "parameters": 1,
@@ -100346,11 +97432,6 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "fine_tuning": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "moderation",
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/llama-guard-3-8b",
@@ -100375,11 +97456,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v2-13b-chat",
@@ -100401,11 +97477,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 13,
@@ -100429,11 +97500,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v2-70b-chat",
@@ -100455,11 +97521,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 70,
@@ -100483,11 +97544,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v2-7b-chat",
@@ -100509,11 +97565,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 7,
@@ -100537,11 +97588,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3-70b-instruct-hf",
@@ -100563,11 +97609,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 70,
@@ -100591,11 +97632,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3-8b-instruct-hf",
@@ -100618,11 +97654,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3-8b",
@@ -100643,11 +97674,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-03-23",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 405,
@@ -100671,11 +97697,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 405,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3p1-405b-instruct",
@@ -100696,11 +97717,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-03-23",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 70,
@@ -100724,11 +97740,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3p1-70b-instruct",
@@ -100750,11 +97761,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 8,
@@ -100778,11 +97784,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3p1-nemotron-70b-instruct",
@@ -100804,11 +97805,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 11,
@@ -100832,11 +97828,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 1,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3p2-1b-instruct",
@@ -100858,11 +97849,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 1,
@@ -100886,11 +97872,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3p2-3b-instruct",
@@ -100912,11 +97893,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 3,
@@ -100940,11 +97916,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 90,
         "page_url": "https://fireworks.ai/models/fireworks/llama-v3p2-90b-vision-instruct",
@@ -100966,11 +97937,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 70,
@@ -100994,11 +97960,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/llama4-maverick-instruct-basic",
         "modalities": {
@@ -101019,11 +97980,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 1040000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/llama4-scout-instruct-basic",
@@ -101047,11 +98003,6 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "moderation",
         "family": "llama-guard",
@@ -101078,11 +98029,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/llava-yi-34b"
       },
@@ -101097,11 +98043,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -101121,11 +98062,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-03-23",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "minimax",
         "model_type": "chat",
@@ -101149,11 +98085,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "tool_call": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "minimax",
         "model_type": "chat",
@@ -101181,11 +98112,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "family": "minimax",
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/minimax-m2p1",
@@ -101207,11 +98133,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 196000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "family": "minimax",
         "model_type": "chat",
@@ -101236,11 +98157,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -101353,11 +98269,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 14,
         "page_url": "https://fireworks.ai/models/fireworks/ministral-3-14b-instruct-2512",
@@ -101380,11 +98291,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 256000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/ministral-3-14b-instruct-2512"
@@ -101413,11 +98319,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/ministral-3-3b-instruct-2512",
@@ -101440,11 +98341,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 256000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/ministral-3-3b-instruct-2512"
@@ -101473,11 +98369,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/ministral-3-8b-instruct-2512",
@@ -101500,11 +98391,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 256000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/ministral-3-8b-instruct-2512"
@@ -101531,11 +98417,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-05-17"
       },
       {
@@ -101547,11 +98428,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "family": "mistral-7b",
@@ -101576,11 +98452,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "family": "mistral-7b",
         "parameters": 7,
@@ -101603,11 +98474,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "family": "mistral-7b",
@@ -101632,11 +98498,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "family": "mistral-7b",
         "parameters": 7,
@@ -101659,11 +98520,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "family": "mistral-7b",
@@ -101689,11 +98545,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/mistral-large-3-fp8",
         "modalities": {
@@ -101716,11 +98567,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "family": "mistral-nemo",
         "page_url": "https://fireworks.ai/models/fireworks/mistral-nemo-base-2407",
@@ -101742,11 +98588,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 128000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/mistral-nemo-base-2407"
@@ -101774,11 +98615,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "family": "mistral-nemo",
         "page_url": "https://fireworks.ai/models/fireworks/mistral-nemo-instruct-2407",
@@ -101800,11 +98636,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 128000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/mistral-nemo-instruct-2407"
@@ -101833,11 +98664,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 24,
         "page_url": "https://fireworks.ai/models/fireworks/mistral-small-24b-instruct-2501",
@@ -101860,11 +98686,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/mistral-small-24b-instruct-2501"
@@ -101892,11 +98713,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/mixtral-8x22b-instruct",
         "modalities": {
@@ -101918,11 +98734,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 65500,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/mixtral-8x22b",
@@ -101946,11 +98757,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/mixtral-8x7b-instruct-hf",
         "modalities": {
@@ -101972,11 +98778,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/mixtral-8x7b-instruct",
@@ -102000,11 +98801,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/mixtral-8x7b",
         "modalities": {
@@ -102026,11 +98822,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 4,
         "page_url": "https://fireworks.ai/models/fireworks/molmo2-4b"
       },
@@ -102043,11 +98834,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 36800,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/molmo2-8b"
@@ -102063,12 +98849,12 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
+        "last_updated": "2026-12-26",
         "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
-        "last_updated": "2026-10-01"
+          "input": 0.35,
+          "output": 1.5,
+          "cached_input": 0.04
+        }
       },
       {
         "id": "fireworks/muse-spark-open-nvfp4",
@@ -102079,11 +98865,6 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://fireworks.ai/models/fireworks/muse-spark-open-nvfp4",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-10-16"
       },
@@ -102114,11 +98895,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/mythomax-l2-13b"
       },
@@ -102134,11 +98910,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-08-30"
       },
       {
@@ -102153,11 +98924,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -102179,11 +98945,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -102259,11 +99020,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 30,
         "active_parameters": 3,
@@ -102287,11 +99043,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 12,
         "page_url": "https://fireworks.ai/models/fireworks/nemotron-nano-v2-12b-vl",
@@ -102314,11 +99065,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/nous-capybara-7b-v1p9"
       },
@@ -102332,11 +99078,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/nous-hermes-2-mixtral-8x7b-dpo"
       },
       {
@@ -102348,11 +99089,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/nous-hermes-2-yi-34b"
@@ -102367,11 +99103,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 13,
         "page_url": "https://fireworks.ai/models/fireworks/nous-hermes-llama2-13b"
       },
@@ -102385,11 +99116,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/fireworks/nous-hermes-llama2-70b"
       },
@@ -102402,11 +99128,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/nous-hermes-llama2-7b"
@@ -102423,11 +99144,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-05-10"
       },
       {
@@ -102439,11 +99155,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 262000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 120,
         "active_parameters": 12,
@@ -102461,11 +99172,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-05-10"
       },
       {
@@ -102479,11 +99185,6 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://fireworks.ai/models/fireworks/nvidia-nemotron-3p5-super-vl-120b-a12b-bf16",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-10-16"
       },
@@ -102499,11 +99200,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-10-16"
       },
       {
@@ -102515,11 +99211,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 128000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 12,
         "page_url": "https://fireworks.ai/models/fireworks/nvidia-nemotron-nano-12b-v2"
@@ -102534,11 +99225,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 9,
         "page_url": "https://fireworks.ai/models/fireworks/nvidia-nemotron-nano-9b-v2"
       },
@@ -102551,11 +99237,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/openchat-3p5-0106-7b"
@@ -102570,11 +99251,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/openhermes-2-mistral-7b"
       },
@@ -102587,11 +99263,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/openhermes-2p5-mistral-7b"
@@ -102606,11 +99277,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/openorca-7b"
       },
@@ -102624,11 +99290,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-06-20"
       },
       {
@@ -102640,11 +99301,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 2040,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/phi-2-3b",
@@ -102668,11 +99324,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/phi-3-mini-128k-instruct",
         "model_type": "chat",
         "modalities": {
@@ -102694,11 +99345,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "page_url": "https://fireworks.ai/models/fireworks/phi-3-vision-128k-instruct",
         "model_type": "chat",
         "modalities": {
@@ -102719,11 +99365,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/phind-code-llama-34b-python-v1",
@@ -102747,11 +99388,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/phind-code-llama-34b-v1",
         "model_type": "chat",
@@ -102773,11 +99409,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/phind-code-llama-34b-v2",
@@ -102801,11 +99432,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 12,
         "page_url": "https://fireworks.ai/models/fireworks/pythia-12b"
       },
@@ -102819,11 +99445,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 32,
@@ -102848,11 +99469,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 14,
         "page_url": "https://fireworks.ai/models/fireworks/qwen-v2p5-14b-instruct",
@@ -102875,11 +99491,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 7,
@@ -102904,11 +99515,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 72,
         "page_url": "https://fireworks.ai/models/fireworks/qwen1p5-72b-chat",
@@ -102932,11 +99538,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 72,
@@ -102967,11 +99568,6 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "fine_tuning": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2-7b-instruct",
@@ -102999,11 +99595,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 2,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2-vl-2b-instruct",
@@ -103026,11 +99617,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 72,
@@ -103055,11 +99641,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2-vl-7b-instruct",
@@ -103083,11 +99664,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-0p5b-instruct",
         "modalities": {
@@ -103109,11 +99685,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 14,
@@ -103138,11 +99709,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-1p5b-instruct",
         "modalities": {
@@ -103164,11 +99730,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 32,
@@ -103193,11 +99754,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 32,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-32b",
@@ -103220,11 +99776,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 72,
@@ -103249,11 +99800,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 72,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-72b",
@@ -103276,11 +99822,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 7,
@@ -103305,11 +99846,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-0p5b-instruct",
         "modalities": {
@@ -103332,11 +99868,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-0p5b",
         "modalities": {
@@ -103358,11 +99889,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "code",
         "parameters": 14,
@@ -103387,11 +99913,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 14,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-14b",
@@ -103415,11 +99936,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-1p5b-instruct",
         "modalities": {
@@ -103442,11 +99958,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-1p5b",
         "modalities": {
@@ -103468,11 +99979,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "code",
         "parameters": 32,
@@ -103497,11 +100003,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 32,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-32b-instruct-32k-rope",
@@ -103524,11 +100025,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 65500,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "code",
         "parameters": 32,
@@ -103553,11 +100049,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 32,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-32b-instruct",
@@ -103580,11 +100071,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "code",
         "parameters": 32,
@@ -103609,11 +100095,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-3b-instruct",
@@ -103636,11 +100117,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "code",
         "parameters": 3,
@@ -103665,11 +100141,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-coder-7b-instruct",
@@ -103692,11 +100163,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "code",
         "parameters": 7,
@@ -103721,11 +100187,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 72,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-math-72b-instruct",
@@ -103748,11 +100209,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 128000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 32,
@@ -103777,11 +100233,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-vl-3b-instruct",
@@ -103804,11 +100255,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 128000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 72,
@@ -103833,11 +100279,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/qwen2p5-vl-7b-instruct",
@@ -103860,11 +100301,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 40900,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-0p6b",
@@ -103894,11 +100330,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 14,
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-14b",
@@ -103924,11 +100355,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-1p7b-fp8-draft-131072",
         "modalities": {
@@ -103950,11 +100376,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 40900,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-1p7b-fp8-draft-40960",
@@ -103978,11 +100399,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-1p7b-fp8-draft",
         "modalities": {
@@ -104004,11 +100420,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-1p7b",
@@ -104038,11 +100449,6 @@ export const providers: ProviderWithModels[] = [
           "batch": true,
           "fine_tuning": true,
           "json_mode": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 235,
@@ -104075,11 +100481,6 @@ export const providers: ProviderWithModels[] = [
           "batch": true,
           "fine_tuning": true,
           "json_mode": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/qwen3-235b-a22b-instruct-2507"
@@ -104194,11 +100595,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 235,
         "active_parameters": 22,
@@ -104232,11 +100628,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 30,
         "active_parameters": 3,
@@ -104268,11 +100659,6 @@ export const providers: ProviderWithModels[] = [
           "batch": true,
           "fine_tuning": true,
           "json_mode": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/qwen3-30b-a3b-instruct-2507"
@@ -104310,11 +100696,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 30,
         "active_parameters": 3,
@@ -104346,11 +100727,6 @@ export const providers: ProviderWithModels[] = [
           "batch": true,
           "fine_tuning": true,
           "json_mode": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/qwen3-30b-a3b-thinking-2507"
@@ -104387,11 +100763,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 30,
         "active_parameters": 3,
@@ -104424,11 +100795,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 32,
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-32b",
@@ -104455,11 +100821,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 4,
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-4b-instruct-2507",
@@ -104482,11 +100843,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 262000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "snapshots": [
           "fireworks/qwen3-4b-instruct-2507"
@@ -104520,11 +100876,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 4,
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-4b",
@@ -104556,11 +100907,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-8b",
@@ -104591,11 +100937,6 @@ export const providers: ProviderWithModels[] = [
           "batch": true,
           "fine_tuning": true,
           "json_mode": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "code",
         "parameters": 30,
@@ -104629,11 +100970,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 480,
         "active_parameters": 35,
@@ -104660,11 +100996,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "code",
         "parameters": 480,
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-coder-480b-instruct-bf16",
@@ -104688,11 +101019,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "embed",
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-embedding-0p6b"
       },
@@ -104706,11 +101032,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 40900,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "embed",
         "parameters": 4,
@@ -104728,9 +101049,7 @@ export const providers: ProviderWithModels[] = [
           "streaming": true
         },
         "pricing": {
-          "input": 0.1,
-          "output": 1,
-          "cached_input": 1
+          "input": 0.1
         },
         "model_type": "embed",
         "parameters": 8,
@@ -104751,11 +101070,6 @@ export const providers: ProviderWithModels[] = [
           "batch": true,
           "fine_tuning": true,
           "json_mode": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 80,
@@ -104789,11 +101103,6 @@ export const providers: ProviderWithModels[] = [
           "fine_tuning": true,
           "json_mode": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 80,
         "active_parameters": 3,
@@ -104821,11 +101130,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 30,
         "active_parameters": 3,
@@ -104850,11 +101154,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "rerank",
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-reranker-0p6b"
       },
@@ -104868,11 +101167,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 40900,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "rerank",
         "parameters": 4,
@@ -104890,9 +101184,7 @@ export const providers: ProviderWithModels[] = [
           "streaming": true
         },
         "pricing": {
-          "input": 0.2,
-          "output": 1,
-          "cached_input": 1
+          "input": 0.2
         },
         "model_type": "rerank",
         "parameters": 8,
@@ -104911,11 +101203,6 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "reasoning": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 235,
@@ -104948,11 +101235,6 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true,
           "fine_tuning": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 235,
         "active_parameters": 22,
@@ -104983,11 +101265,6 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "reasoning": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 30,
@@ -105020,11 +101297,6 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true,
           "fine_tuning": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 30,
         "active_parameters": 3,
@@ -105054,11 +101326,6 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "reasoning": true,
           "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "model_type": "chat",
         "parameters": 32,
@@ -105091,11 +101358,6 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true,
           "fine_tuning": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "chat",
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/fireworks/qwen3-vl-8b-instruct",
@@ -105126,11 +101388,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105153,11 +101410,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105183,11 +101435,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105212,11 +101459,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105239,11 +101481,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105268,11 +101505,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105295,11 +101527,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105325,11 +101552,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105350,11 +101572,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105377,11 +101594,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105402,11 +101614,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105429,11 +101636,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105454,11 +101656,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105481,11 +101678,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105507,11 +101699,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105536,11 +101723,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105564,11 +101746,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105577,7 +101754,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26",
+        "pricing": {
+          "input": 0.35,
+          "output": 1.5,
+          "cached_input": 0.04
+        }
       },
       {
         "id": "fireworks/qwen3p8-2p4t-a95b",
@@ -105590,11 +101772,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105618,11 +101795,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "modalities": {
           "input": [
             "text"
@@ -105644,11 +101816,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "modalities": {
           "input": [
@@ -105700,12 +101867,11 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
+          "fine_tuning": true,
+          "reasoning": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -105764,11 +101930,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "reasoning",
         "parameters": 32,
         "page_url": "https://fireworks.ai/models/fireworks/qwq-32b",
@@ -105792,11 +101953,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-11-05"
       },
       {
@@ -105808,11 +101964,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 128000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/fireworks/rolm-ocr"
       },
@@ -105828,10 +101979,10 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.042,
-          "output": 1,
-          "cached_input": 0.008
+          "output": 0,
+          "cached_input": 0.0084
         },
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "fireworks/seed-oss-36b-instruct",
@@ -105842,11 +101993,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 524000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 36,
         "page_url": "https://fireworks.ai/models/fireworks/seed-oss-36b-instruct"
@@ -105861,11 +102007,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/snorkel-mistral-7b-pairrm-dpo"
       },
@@ -105877,11 +102018,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-07-31",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 1,
         "page_url": "https://fireworks.ai/models/fireworks/SSD-1B",
@@ -105896,11 +102032,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "model_type": "image",
         "page_url": "https://fireworks.ai/models/fireworks/stable-diffusion-xl-1024-v1-0",
         "status": "deprecated"
@@ -105913,11 +102044,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-03-23",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/stablecode-3b"
@@ -105932,11 +102058,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 16,
         "page_url": "https://fireworks.ai/models/fireworks/starcoder-16b"
       },
@@ -105949,11 +102070,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 8190,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/starcoder-7b"
@@ -105968,11 +102084,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 15,
         "page_url": "https://fireworks.ai/models/fireworks/starcoder2-15b"
       },
@@ -105985,11 +102096,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 16300,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 3,
         "page_url": "https://fireworks.ai/models/fireworks/starcoder2-3b"
@@ -106004,11 +102110,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/starcoder2-7b"
       },
@@ -106022,11 +102123,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-06-02"
       },
       {
@@ -106039,11 +102135,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-10-17"
       },
       {
@@ -106055,11 +102146,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/toppy-m-7b"
@@ -106109,11 +102195,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-06-20"
       },
       {
@@ -106125,11 +102206,6 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://fireworks.ai/models/fireworks/voyage-4-lite",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-06-18"
       },
@@ -106143,11 +102219,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-05-10"
       },
       {
@@ -106159,11 +102230,6 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://fireworks.ai/models/fireworks/voyage-4",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-06-18"
       },
@@ -106177,11 +102243,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "last_updated": "2026-06-18"
       },
       {
@@ -106194,11 +102255,6 @@ export const providers: ProviderWithModels[] = [
         "model_type": "rerank",
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "last_updated": "2026-06-18"
       },
@@ -106250,11 +102306,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/fireworks/yi-34b-200k-capybara"
       },
@@ -106267,11 +102318,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 7,
         "page_url": "https://fireworks.ai/models/fireworks/zephyr-7b-beta"
@@ -106286,11 +102332,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 70,
         "page_url": "https://fireworks.ai/models/sentientfoundation/dobby-unhinged-llama-3-3-70b-new"
       },
@@ -106303,11 +102344,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131000,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 8,
         "page_url": "https://fireworks.ai/models/sentientfoundation-serverless/dobby-mini-unhinged-plus-llama-3-1-8b"
@@ -106322,11 +102358,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/yi-01-ai/yi-34b-chat"
       },
@@ -106339,11 +102370,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 4090,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "parameters": 34,
         "page_url": "https://fireworks.ai/models/yi-01-ai/yi-34b"
@@ -106358,11 +102384,6 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true
         },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
-        },
         "parameters": 6,
         "page_url": "https://fireworks.ai/models/yi-01-ai/yi-6b"
       },
@@ -106375,11 +102396,6 @@ export const providers: ProviderWithModels[] = [
         "context_window": 32700,
         "capabilities": {
           "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 1,
-          "cached_input": 1
         },
         "page_url": "https://fireworks.ai/models/yi-01-ai/yi-large"
       }
@@ -106597,7 +102613,7 @@ export const providers: ProviderWithModels[] = [
         "name": "embedding-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-06-02",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-10-30",
         "successor": "gemini-embedding-2",
@@ -106612,7 +102628,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "embed",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2024-04-09"
       },
       {
         "id": "embedding-2-preview",
@@ -106663,7 +102680,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-2.0-flash-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-07-24",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "capabilities": {
@@ -106683,14 +102700,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.6-flash"
+        "successor": "gemini-3.6-flash",
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.0-flash-lite-001",
         "name": "gemini-2.0-flash-lite-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-06-02",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "capabilities": {
@@ -106710,14 +102728,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2025-02-25"
       },
       {
         "id": "gemini-2.0-flash-lite-preview-02-05",
         "name": "gemini-2.0-flash-lite-preview-02-05",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-10-20",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
@@ -106737,14 +102756,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.0-flash-lite-preview",
         "name": "gemini-2.0-flash-lite-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-10-20",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
@@ -106764,14 +102784,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.0-flash-lite",
         "name": "gemini-2.0-flash-lite",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "knowledge_cutoff": "2024-08",
@@ -106844,14 +102865,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-2.0-flash-lite",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2025-02-25"
       },
       {
         "id": "gemini-2.0-flash-live-001",
         "name": "gemini-2.0-flash-live-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-03",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
@@ -106871,14 +102893,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-04-09"
       },
       {
         "id": "gemini-2.0-flash-preview-image-generation",
         "name": "gemini-2.0-flash-preview-image-generation",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-11-14",
@@ -106898,14 +102921,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-07"
       },
       {
         "id": "gemini-2.0-flash",
         "name": "gemini-2.0-flash",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "knowledge_cutoff": "2024-08",
@@ -106979,14 +103003,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-2.0-flash",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.6-flash"
+        "successor": "gemini-3.6-flash",
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.5-computer-use-preview-10-2025",
         "name": "gemini-2.5-computer-use-preview-10-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "context_window": 128000,
@@ -107055,15 +103080,16 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "deprecation_date": "2026-07-28",
         "successor": "gemini-3.8-flash",
-        "description": "This model was shut down on **July 28, 2026**; migrate to Gemini 3.8 Flash or other Gemini 3 models with built-in computer use support to avoid service interruptions. An agentic capability model designed for direct interface interaction, allowing Gemini to perceive and navigate digital environments. Gemini 2.5 Computer Use is best for browser automation, multi-step software tasks, and UI testing that requires visual reasoning and precise cursor control.",
-        "tagline": "This model was shut down on **July 28, 2026**; migrate to Gemini 3.8 Flash or other Gemini 3 models with built-in computer use support to avoid service interruptions."
+        "description": "An agentic capability model designed for direct interface interaction, allowing Gemini to perceive and navigate digital environments. Gemini 2.5 Computer Use is best for browser automation, multi-step software tasks, and UI testing that requires visual reasoning and precise cursor control.",
+        "tagline": "This model was shut down on **July 28, 2026**; migrate to Gemini 3.8 Flash or other Gemini 3 models with built-in computer use support to avoid service interruptions.",
+        "release_date": "2025-10-07"
       },
       {
         "id": "gemini-2.5-flash-image-preview",
         "name": "gemini-2.5-flash-image-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2026-01-15",
@@ -107083,14 +103109,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-07"
       },
       {
         "id": "gemini-2.5-flash-image",
         "name": "gemini-2.5-flash-image",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "knowledge_cutoff": "2025-06",
@@ -107117,9 +103144,7 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.3,
-          "output": 0.039,
           "batch_input": 0.15,
-          "batch_output": 0.0195,
           "tiers": [
             {
               "label": "Text tokens",
@@ -107135,7 +103160,7 @@ export const providers: ProviderWithModels[] = [
                   "values": [
                     0.3,
                     null,
-                    0.039
+                    null
                   ]
                 },
                 {
@@ -107143,7 +103168,7 @@ export const providers: ProviderWithModels[] = [
                   "values": [
                     0.15,
                     null,
-                    0.0195
+                    null
                   ]
                 }
               ]
@@ -107162,14 +103187,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-image",
         "open_weight": false,
         "description": "Our best engine for high-velocity visual creation, offering state-of-the-art speed and efficiency. Gemini 2.5 Flash Image, also known as Nano Banana, is best for high-volume generation, conversational image editing, and low-latency creative workflows that require native multimodal understanding.",
-        "tagline": "Our best engine for high-velocity visual creation, offering state-of-the-art speed and efficiency."
+        "tagline": "Our best engine for high-velocity visual creation, offering state-of-the-art speed and efficiency.",
+        "release_date": "2025-10-02"
       },
       {
         "id": "gemini-2.5-flash-lite-preview-09-2025",
         "name": "gemini-2.5-flash-lite-preview-09-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -107205,14 +103231,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-lite-preview-09-2025",
         "open_weight": false,
         "deprecation_date": "2026-03-31",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2025-09-25"
       },
       {
         "id": "gemini-2.5-flash-lite",
         "name": "gemini-2.5-flash-lite",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -107286,14 +103313,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite",
         "open_weight": false,
         "description": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks. Gemini 2.5 Flash-Lite is best for high-volume classification, simple data extraction, and extremely low-latency applications where budget and speed are the primary constraints.",
-        "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks."
+        "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks.",
+        "release_date": "2025-07-22"
       },
       {
         "id": "gemini-2.5-flash-native-audio-preview-12-2025",
         "name": "gemini-2.5-flash-native-audio-preview-12-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -107356,14 +103384,15 @@ export const providers: ProviderWithModels[] = [
               ]
             }
           ]
-        }
+        },
+        "release_date": "2025-12-12"
       },
       {
         "id": "gemini-2.5-flash-preview-05-20",
         "name": "gemini-2.5-flash-preview-05-20",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-07-24",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-11-18",
@@ -107383,14 +103412,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-20"
       },
       {
         "id": "gemini-2.5-flash-preview-09-2025",
         "name": "gemini-2.5-flash-preview-09-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -107426,7 +103456,8 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-preview-09-2025",
         "open_weight": false,
         "deprecation_date": "2026-02-17",
-        "successor": "gemini-3.5-flash-lite"
+        "successor": "gemini-3.5-flash-lite",
+        "release_date": "2025-09-25"
       },
       {
         "id": "gemini-2.5-flash-preview-09-25",
@@ -107460,7 +103491,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-2.5-flash-preview-tts",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "context_window": 8192,
@@ -107529,14 +103560,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-tts",
         "open_weight": false,
         "description": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation. Gemini 2.5 Flash TTS is best for real-time assistants, high-volume narration, and conversational use cases that require fine-grained control over voice style and pacing.",
-        "tagline": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation."
+        "tagline": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation.",
+        "release_date": "2025-05-20"
       },
       {
         "id": "gemini-2.5-flash",
         "name": "gemini-2.5-flash",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -107610,14 +103642,15 @@ export const providers: ProviderWithModels[] = [
         "description": "Our best model in terms of price-performance, offering well-rounded capabilities. 2.5 Flash is best for large scale processing, low-latency, high volume tasks that require thinking, and agentic use cases.",
         "tagline": "Our best model in terms of price-performance, offering well-rounded capabilities.",
         "deprecation_date": "2026-12-01",
-        "successor": "gemini-3.5-flash-lite"
+        "successor": "gemini-3.5-flash-lite",
+        "release_date": "2025-06-17"
       },
       {
         "id": "gemini-2.5-pro-preview-03-25",
         "name": "gemini-2.5-pro-preview-03-25",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -107637,14 +103670,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-03-03"
       },
       {
         "id": "gemini-2.5-pro-preview-05-06",
         "name": "gemini-2.5-pro-preview-05-06",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -107664,14 +103698,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-06"
       },
       {
         "id": "gemini-2.5-pro-preview-06-05",
         "name": "gemini-2.5-pro-preview-06-05",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -107691,14 +103726,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-05"
       },
       {
         "id": "gemini-2.5-pro-preview-tts",
         "name": "gemini-2.5-pro-preview-tts",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "context_window": 8192,
@@ -107767,14 +103803,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-2.5-pro-preview-tts",
         "open_weight": false,
         "description": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation. Gemini 2.5 Pro TTS is best for long-form content, professional narrations, and complex creative workflows that require the highest level of vocal clarity and natural prosody.",
-        "tagline": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation."
+        "tagline": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation.",
+        "release_date": "2025-05-20"
       },
       {
         "id": "gemini-2.5-pro",
         "name": "gemini-2.5-pro",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -107848,14 +103885,15 @@ export const providers: ProviderWithModels[] = [
         "description": "Our state-of-the-art thinking model, capable of reasoning over complex problems in code, math, and STEM, as well as analyzing large datasets, codebases, and documents using long context.",
         "tagline": "Our state-of-the-art thinking model, capable of reasoning over complex problems in code, math, and STEM, as well as analyzing large datasets, codebases, and documents using long context.",
         "deprecation_date": "2026-12-01",
-        "successor": "gemini-3.8-flash"
+        "successor": "gemini-3.8-flash",
+        "release_date": "2025-06-17"
       },
       {
         "id": "gemini-3-flash-preview",
         "name": "gemini-3-flash-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -107929,14 +103967,15 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-3-flash-preview",
         "open_weight": false,
         "description": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of state-of-the-art reasoning.",
-        "tagline": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of stat"
+        "tagline": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of stat",
+        "release_date": "2025-12-17"
       },
       {
         "id": "gemini-3-pro-image-preview",
         "name": "gemini-3-pro-image-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-06-29",
+        "last_updated": "2026-12-26",
         "family": "gemini-3",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -108007,7 +104046,8 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image-preview",
         "open_weight": false,
         "deprecation_date": "2026-06-25",
-        "successor": "gemini-3-pro-image"
+        "successor": "gemini-3-pro-image",
+        "release_date": "2025-11-20"
       },
       {
         "id": "gemini-3-pro-image",
@@ -108076,16 +104116,17 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "**Nano Banana Pro** is a sophisticated reasoning-driven engine for professional-grade image editing and generation, offering studio-quality precision and advanced creative control. Nano Banana Pro is best for complex graphic design, high-fidelity product mockups, and factual data visualizations that require accurate text rendering and real-world grounding via Google Search.",
-        "tagline": "The Interactions API is now generally available."
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-05-28"
       },
       {
         "id": "gemini-3-pro-preview",
         "name": "gemini-3-pro-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3",
         "status": "deprecated",
         "deprecation_date": "2026-03-09",
@@ -108123,14 +104164,15 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "license": "proprietary",
         "page_url": "https://aistudio.google.com/docs/models/gemini-3-pro-preview",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-11-18"
       },
       {
         "id": "gemini-3.1-flash-image-preview",
         "name": "gemini-3.1-flash-image-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "family": "gemini-3.1",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -108201,7 +104243,8 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image-preview",
         "open_weight": false,
         "deprecation_date": "2026-06-25",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2026-02-26"
       },
       {
         "id": "gemini-3.1-flash-image",
@@ -108271,9 +104314,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases. * New output resolution options: * New support for 0.5K, 2K and 4K, default 1K * New Image Search Grounding: * Integration of both text and image search results to inform generation with real-time web data * Supported with Thinking on or off * New 1:4, 4:1, 1:8 and 8:1 aspect ratios * Improved aspect ratio adherence * Improved image quality and consistency * Improved i18n text rendering",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases.",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-05-28"
       },
       {
         "id": "gemini-3.1-flash-lite-image",
@@ -108281,7 +104325,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-3.1",
-        "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:** * **Sub-2 second end-to-end latency** * **Interleaved generation and editing** with native support for Text -> Text + Image(s) and Image + Text -> Text + Image(s). * **Optimized for lower resolutions** of 1K (1024x1024px). * Supports a discrete set of **14 aspect ratios** including standard formats. * **Fast multi-turn local edits** (swapping colors, sticker creation, background adjustments). * Maintains high character alignment matching original Nano Banana standards. * New `1:1`, `3:2`, `2:3`, `3:4`, `4:3`, `4:5`, `5:4`, `9:16`, `16:9`, `21:9` aspect ratios. * Supported `image_size` values: `1024px` (1K). *(Note: 2K and 4K are unsupported).* * **SynthID watermarking (Always On) + C2PA**.",
+        "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:**",
         "status": "active",
         "knowledge_cutoff": "2025-01",
         "context_window": 65536,
@@ -108353,14 +104397,15 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-06-30"
       },
       {
         "id": "gemini-3.1-flash-lite-preview",
         "name": "gemini-3.1-flash-lite-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3.1",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -108436,7 +104481,8 @@ export const providers: ProviderWithModels[] = [
         "description": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks. Gemini 3.1 Flash-Lite is best for high-volume agentic tasks, simple data extraction, and extremely low-latency applications where budget and speed are the primary constraints.",
         "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks.",
         "deprecation_date": "2026-05-25",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2026-03-03"
       },
       {
         "id": "gemini-3.1-flash-lite",
@@ -108517,7 +104563,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-05-07"
       },
       {
         "id": "gemini-3.1-flash-live-preview",
@@ -108585,9 +104632,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.1 Flash Live Preview is our legacy preview audio-to-audio model for real-time dialogue and voice-first AI applications. For new applications and production workloads, we recommend migrating to Gemini 3.8 Live (`gemini-3.8-live`) or Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`).",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.1 Flash Live Preview is our legacy preview audio-to-audio model for real-time dialogue and voice-first AI applications.",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-03-11"
       },
       {
         "id": "gemini-3.1-flash-tts-preview",
@@ -108595,7 +104643,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-3.1",
-        "description": "`gemini-3.1-flash-tts-preview` is a legacy preview model. For new and production workloads, migrate to Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) or Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`). See the migration guide. The Gemini 3.1 Flash TTS Preview model provides powerful, low-latency speech generation with natural outputs, steerable prompts, and expressive audio tags for precise narration control.",
+        "description": "The Gemini 3.1 Flash TTS Preview model provides powerful, low-latency speech generation with natural outputs, steerable prompts, and expressive audio tags for precise narration control.",
         "status": "active",
         "knowledge_cutoff": "2025-01",
         "context_window": 8192,
@@ -108664,14 +104712,15 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-02-26"
       },
       {
         "id": "gemini-3.1-pro-preview",
         "name": "gemini-3.1-pro-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3.1",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -108745,7 +104794,8 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview",
         "open_weight": false,
         "description": "Built to refine the performance and reliability of the Gemini 3 Pro series, Gemini 3.1 Pro Preview provides better thinking, improved token efficiency, and a more grounded, factually consistent experience. It's optimized for software engineering behavior and usability, as well as agentic workflows requiring precise tool usage and reliable multi-step execution across real-world domains.",
-        "tagline": "The Interactions API is now generally available."
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-02-19"
       },
       {
         "id": "gemini-3.5-flash-lite",
@@ -108825,7 +104875,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-07-21"
       },
       {
         "id": "gemini-3.5-flash",
@@ -108974,8 +105025,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03",
-        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is now available with roughly half the initial wait time, over 2,000 selectable preset voices, and improved echo handling. See the migration guide. Gemini 3.5 Live Translate is our low-latency, audio-to-audio model optimized for real-time translation of spoken conversations. It enables seamless, bidirectional translation with high accuracy and natural voice output.",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.5 Live Translate is our low-latency, audio-to-audio model optimized for real-time translation of spoken conversations. It enables seamless, bidirectional translation with high accuracy and natural voice output.",
         "tagline": "The Interactions API is now generally available."
       },
       {
@@ -109036,8 +105087,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11",
-        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) and Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) are now available. See the Gemini Transcribe 1 and Gemini Transcribe Live 1 migration guides to upgrade. Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
         "tagline": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities."
       },
       {
@@ -109046,7 +105097,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-3.6",
-        "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -109118,7 +105169,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-07-21"
       },
       {
         "id": "gemini-3.7-flash",
@@ -109275,9 +105327,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
-        "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w"
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
+        "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
+        "release_date": "2026-09-22"
       },
       {
         "id": "gemini-3.8-flash-tts",
@@ -109352,9 +105405,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
-        "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so"
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
+        "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
+        "release_date": "2026-09-22"
       },
       {
         "id": "gemini-3.8-flash",
@@ -109432,9 +105486,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
-        "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl"
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
+        "release_date": "2026-09-02"
       },
       {
         "id": "gemini-3.8-live-extended-thinking",
@@ -109476,8 +105531,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available, unifying fast default mode and configurable thinking levels (`LOW`, `MEDIUM`, `HIGH`) on a single endpoint. See the migration guide. Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
         "tagline": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions.",
         "pricing": {
           "input": 0.75,
@@ -109503,7 +105558,8 @@ export const providers: ProviderWithModels[] = [
               ]
             }
           ]
-        }
+        },
+        "release_date": "2026-09-15"
       },
       {
         "id": "gemini-3.8-live",
@@ -109570,9 +105626,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking. Use your coding agent to migrate to Gemini 3.8 Live: ```prompt Migrate this project's Live API code to gemini-3.8-live using https://aistudio.google.com/docs/models/gemini-3.8-live.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
-        "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays."
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking.",
+        "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays.",
+        "release_date": "2026-09-15"
       },
       {
         "id": "gemini-4-argon",
@@ -109648,13 +105705,14 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-15",
+        "last_updated": "2026-12-26",
         "description": "Both models share the same API schema, rate limits, and Standard, Batch, Flex, and Priority rates. `gemini-4-carbon` can spend more thinking tokens. Review the Gemini 4 Carbon migration guide or the Gemini 4 Neon migration guide before December 15, 2026. Update your model string to `gemini-4-carbon`, or use Gemini 4 Neon (`gemini-4-neon`) for faster responses.",
         "context_window": 1048576,
         "max_output_tokens": 65536,
         "tagline": "Gemini 4 Argon (`gemini-4-argon`) is our efficient Gemini 4 frontier reasoning model.",
         "deprecation_date": "2026-12-15",
-        "successor": "gemini-4-carbon"
+        "successor": "gemini-4-carbon",
+        "release_date": "2026-10-13"
       },
       {
         "id": "gemini-4-carbon",
@@ -109662,7 +105720,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -109734,7 +105792,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-11-10"
       },
       {
         "id": "gemini-4-hydrogen",
@@ -109742,7 +105801,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -109814,7 +105873,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-11-12"
       },
       {
         "id": "gemini-4-live-translate",
@@ -109822,7 +105882,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables. **Live API (WebSocket) and audio-only input:** `gemini-4-live-translate` is only available through the Live API (`BidiGenerateContent` / `BidiGenerateContentConstrained` over WebSockets) and accepts **audio input only**. Unary `generateContent`, `streamGenerateContent`, and the Interactions API are **not supported** and return `400`.",
+        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables.",
         "status": "active",
         "context_window": 16384,
         "max_output_tokens": 32768,
@@ -109873,7 +105933,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-02"
       },
       {
         "id": "gemini-4-live",
@@ -109881,7 +105942,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Live (`gemini-4-live`) is a unified real-time audio model on the Gemini Live API. It runs fast voice conversations by default and adds deeper reasoning on the same endpoint when you set `thinking_level`. * **Fast default mode** (omit `thinking_level` or set `MINIMAL`): Cuts Time to First Audio by over 3x compared to Gemini 3.8 Live. Supports both asynchronous (`NON_BLOCKING`) and synchronous (`BLOCKING`) function calls, as well as function response scheduling. * **Deeper thinking mode** (`thinking_level` set to `LOW`, `MEDIUM`, or `HIGH`): Runs background reasoning for multi-step tasks while speaking updates. Requires `NON_BLOCKING` function declarations and `server_content.interaction_status` tracking. Does not support `BLOCKING` calls or function response scheduling. Gemini 4 Live also adds the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects, Proactive Video, mid-session instruction and tool updates (`send_context_update`), and upgraded telephony Voice Activity Detection (VAD). Designed voices are not supported.",
+        "description": "Gemini 4 Live (`gemini-4-live`) is a unified real-time audio model on the Gemini Live API. It runs fast voice conversations by default and adds deeper reasoning on the same endpoint when you set `thinking_level`. Gemini 4 Live also adds the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects, Proactive Video, mid-session instruction and tool updates (`send_context_update`), and upgraded telephony Voice Activity Detection (VAD). Designed voices are not supported.",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -109940,7 +106001,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-02"
       },
       {
         "id": "gemini-4-neon",
@@ -109948,7 +106010,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -110020,14 +106082,15 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-11-18"
       },
       {
         "id": "gemini-decision-1",
         "name": "gemini-decision-1",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens: * **Yes/no:** Returns a calibrated probability from 0.01 to 0.99 and a confidence score. * **Single-select:** Evaluates 2 to 255 options and returns the top option, per-option probabilities, and confidence. * **Rubric rating:** Evaluates 2 to 255 ordered rubric levels and returns the probability-weighted expected score, per-level probabilities, and confidence.",
+        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
         "status": "active",
         "context_window": 262144,
         "license": "proprietary",
@@ -110078,14 +106141,72 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "gemini-decision-2",
+        "name": "gemini-decision-2",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API. Compared with Gemini Decision 1, it delivers higher accuracy and lower latency at the same price, extends yes/no (`noul`) probabilities across the full 0 to 1 range, and uses spread-aware confidence for rubric scoring (`score`). It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass with zero output tokens. Use Gemini Decision 2 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
+        "status": "active",
+        "context_window": 262144,
+        "license": "proprietary",
+        "page_url": "https://aistudio.google.com/docs/models/gemini-decision-2",
+        "model_type": "chat",
+        "tagline": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    0.1,
+                    null,
+                    null
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "open_weight": false,
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gemini-embedding-001",
         "name": "gemini-embedding-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "active",
         "context_window": 2048,
         "model_type": "embed",
@@ -110142,14 +106263,15 @@ export const providers: ProviderWithModels[] = [
               ]
             }
           ]
-        }
+        },
+        "release_date": "2025-07-14"
       },
       {
         "id": "gemini-embedding-2-preview",
         "name": "gemini-embedding-2-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 8192,
         "model_type": "embed",
@@ -110173,7 +106295,8 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ai.google.dev/gemini-api/docs/models/gemini-embedding-2-preview",
         "open_weight": false,
         "deprecation_date": "2026-11-06",
-        "successor": "gemini-embedding-2"
+        "successor": "gemini-embedding-2",
+        "release_date": "2026-03-10"
       },
       {
         "id": "gemini-embedding-2",
@@ -110238,9 +106361,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space. The Gemini Embedding 2 model is best for cross-modal semantic search, document retrieval, and recommendation systems that require fast, scalable similarity calculations across large multimodal datasets.",
-        "tagline": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space."
+        "tagline": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space.",
+        "release_date": "2026-04-22"
       },
       {
         "id": "gemini-embedding-exp-03-07",
@@ -110287,11 +106411,160 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false
       },
       {
+        "id": "gemini-helium",
+        "name": "gemini-helium",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+        "status": "active",
+        "release_date": "2026-12-18",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "page_url": "https://aistudio.google.com/docs/models/gemini-helium",
+        "model_type": "chat",
+        "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "batch": true,
+          "vision": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.5,
+          "output": 7.5,
+          "cached_input": 0.075,
+          "batch_input": 0.75,
+          "batch_output": 3.75,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    1.5,
+                    0.075,
+                    7.5
+                  ]
+                },
+                {
+                  "label": "Batch",
+                  "values": [
+                    0.75,
+                    null,
+                    3.75
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "open_weight": false,
+        "tools": [
+          "function_calling"
+        ],
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "gemini-live-1",
+        "name": "gemini-live-1",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-1",
+        "description": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model. It runs on both the Live Interactions API (WebRTC and WebSocket) and the existing Live API (`BidiGenerateContent` WebSocket).",
+        "status": "active",
+        "release_date": "2026-12-16",
+        "context_window": 131072,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "page_url": "https://aistudio.google.com/docs/models/gemini-live-1",
+        "model_type": "chat",
+        "tagline": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "pricing": {
+          "input": 0.75,
+          "output": 4.5,
+          "cached_input": 0.0375,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    0.75,
+                    0.0375,
+                    4.5
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "open_weight": false,
+        "tools": [
+          "function_calling"
+        ],
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "gemini-live-2.5-flash-preview",
         "name": "gemini-live-2.5-flash-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-03",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
         "successor": "gemini-4-live",
@@ -110311,14 +106584,52 @@ export const providers: ProviderWithModels[] = [
         "family": "gemini-2.5",
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-17"
+      },
+      {
+        "id": "gemini-live-duplex-1",
+        "name": "gemini-live-duplex-1",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Live Duplex 1 (`gemini-live-duplex-1`) is a full-duplex audio-visual model released on `v1beta` via the Live Interactions API. It listens, sees, thinks, and speaks on a single continuous timeline so users can backchannel, barge in smoothly, and collaborate over live 1 FPS camera or screen feeds without turn boundaries.",
+        "status": "active",
+        "license": "proprietary",
+        "page_url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+        "model_type": "chat",
+        "tagline": "Gemini Live Duplex 1 (`gemini-live-duplex-1`) is a full-duplex audio-visual model released on `v1beta` via the Live Interactions API.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "open_weight": false,
+        "tools": [
+          "function_calling"
+        ],
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gemini-nano-banana-2.1",
         "name": "gemini-nano-banana-2.1",
         "created_by": "google",
         "source": "official",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`).",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -110389,14 +106700,15 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-10-06"
       },
       {
         "id": "gemini-nano-banana-3",
         "name": "gemini-nano-banana-3",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API. * Native alpha transparency for RGBA PNG generation and alpha-preserving edits with the `response_format.background` field (`\"auto\"`, `\"opaque\"`, or `\"transparent\"`) in the Interactions API or the `imageConfig.background` field in the `generateContent` API * Layer decomposition that splits an image into 3 to 6 full-canvas raster layers in one request * Object segmentation for single-object, multi-object, and visual-markup cutouts onto transparent backgrounds * Promptable dense visual perception for pixel-aligned RGB maps, including dense instance segmentation, steerable monocular metric depth, and camera-space 3D surface normals * Direct upsampling to `2K`, `4K`, or `8K` while preserving composition and aspect ratio with `generation_config.image_config.task: \"upscale\"` in the Interactions API or `imageConfig.task: \"UPSCALE\"` in the `generateContent` API * Layered SVG generation returning self-contained editable `image/svg+xml` (with live `<text>` and `<g>` groups) plus a flattened PNG preview with `generation_config.image_config.task: \"svg_layering\"` in the Interactions API or `imageConfig.task: \"SVG_LAYERING\"` in the `generateContent` API * Hard mask-based editing that preserves unmasked pixels using binary PNG masks with `ImageMetadata` (`reference_type: \"base_image\"` and `\"mask\"` in the Interactions API, or `Part.image_metadata.reference_type: \"BASE_IMAGE\"` and `\"MASK\"` in the `generateContent` API) * `1K` (default), `2K`, `4K`, and `8K` output resolutions * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API.",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -110461,7 +106773,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-08"
       },
       {
         "id": "gemini-omni-1.1-flash",
@@ -110510,9 +106823,10 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": false,
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-12-10",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2026-08-27"
       },
       {
         "id": "gemini-omni-flash-preview",
@@ -110561,16 +106875,17 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": false,
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2026-06-30"
       },
       {
         "id": "gemini-omni-flash",
         "name": "gemini-omni-flash",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation. Use your coding agent to migrate to Gemini Omni 1.2 Flash: ```prompt Migrate this project's video generation code to gemini-omni-1.2-flash using https://aistudio.google.com/docs/models/gemini-omni-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation.",
         "status": "active",
         "context_window": 131072,
         "license": "proprietary",
@@ -110598,7 +106913,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 65536,
         "pricing": {
           "input": 1.5,
@@ -110631,7 +106946,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-robotics-er-1.5-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
         "context_window": 1048576,
@@ -110669,7 +106984,8 @@ export const providers: ProviderWithModels[] = [
         "deprecation_date": "2026-04-30",
         "successor": "gemini-robotics-er-2-preview",
         "description": "The Interactions API is now generally available. We recommend using this API for access to all the latest features and models. Home Gemini API Docs Send feedback Gemini Robotics ER 1.5 Note: This version is planned for deprecation soon . See the models page for the latest model version. Gemini Robotics ER 1.5 is a vision-language model (VLM) that brings Gemini&#39;s agentic capabilities to robotics. It&#39;s designed for advanced reasoning in the physical world, allowing robots to interpret complex visual data, perform spatial reasoning, and plan actions from natural language commands.",
-        "tagline": "The Interactions API is now generally available."
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2025-09-25"
       },
       {
         "id": "gemini-robotics-er-1.6-preview",
@@ -110712,11 +107028,12 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "Gemini Robotics ER 1.6 is a vision-language model (VLM) that brings Gemini's agentic capabilities to robotics. It's designed for advanced reasoning in the physical world, allowing robots to interpret complex visual data, perform spatial reasoning, and plan actions from natural language commands.",
         "tagline": "The Interactions API is now generally available.",
         "deprecation_date": "2026-08-31",
-        "successor": "gemini-robotics-er-2-preview"
+        "successor": "gemini-robotics-er-2-preview",
+        "release_date": "2026-04-14"
       },
       {
         "id": "gemini-robotics-er-2-preview",
@@ -110867,7 +107184,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-10"
       },
       {
         "id": "gemini-transcribe-live-1",
@@ -110924,7 +107242,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-10"
       },
       {
         "id": "genie-4",
@@ -110987,7 +107306,7 @@ export const providers: ProviderWithModels[] = [
         "name": "imagen-3.0-generate-002",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-11-10",
         "successor": "gemini-nano-banana-3",
@@ -111002,14 +107321,15 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "imagen-3.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-02-06"
       },
       {
         "id": "imagen-4.0-fast-generate-001",
         "name": "imagen-4.0-fast-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "image",
         "modalities": {
@@ -111024,14 +107344,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-08-17",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-generate-001",
         "name": "imagen-4.0-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "image",
         "modalities": {
@@ -111046,14 +107367,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-08-17",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-generate-preview-06-06",
         "name": "imagen-4.0-generate-preview-06-06",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2026-02-17",
         "successor": "gemini-nano-banana-3",
@@ -111068,14 +107390,15 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "imagen-4.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-ultra-generate-001",
         "name": "imagen-4.0-ultra-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "image",
         "modalities": {
@@ -111090,14 +107413,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-08-17",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-ultra-generate-preview-06-06",
         "name": "imagen-4.0-ultra-generate-preview-06-06",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2026-02-17",
         "successor": "gemini-nano-banana-3",
@@ -111112,7 +107436,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "imagen-4.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen",
@@ -111191,9 +107516,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Lyria 3 Clip Preview is Google's model optimized for generating short musical clips, loops, and previews. It generates 30-second high-quality, 48kHz stereo audio from text prompts or image inputs.",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "Lyria 3 Clip Preview is Google's model optimized for generating short musical clips, loops, and previews. It generates 30-second, 44.1 kHz stereo MP3 audio from text prompts or image inputs.",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-03-25"
       },
       {
         "id": "lyria-3-pro-preview",
@@ -111232,9 +107558,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Lyria 3 Pro Preview is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 48kHz stereo audio from text prompts or image inputs.",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "Lyria 3 Pro Preview is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo MP3 audio from text prompts or image inputs. For new full-length song generation and editing, use Lyria 4 (or Lyria 3.5 for image-to-music).",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-03-25"
       },
       {
         "id": "lyria-3.5-clip-preview",
@@ -111347,17 +107674,53 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Lyria 3.5 is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 44.1 kHz stereo audio from text prompts or image inputs.",
-        "tagline": "Lyria 3.5 is Google's flagship music generation model."
+        "last_updated": "2026-12-26",
+        "description": "Lyria 3.5 is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo audio from text prompts or image inputs. For 48 kHz audio, instrumental audio references, and multi-turn song and stem editing, see Lyria 4.",
+        "tagline": "Lyria 3.5 is Google's flagship music generation model.",
+        "release_date": "2026-09-03"
+      },
+      {
+        "id": "lyria-4",
+        "name": "lyria-4",
+        "created_by": "google",
+        "source": "official",
+        "description": "Lyria 4 (`lyria-4`) is Google's music generation and editing model. It creates 48 kHz stereo songs (roughly 45 seconds to 5 minutes) alongside a labeled song plan and lyrics. It accepts purely instrumental audio references and supports multi-turn editing on the Interactions API and the `generateContent` API.",
+        "status": "active",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "page_url": "https://aistudio.google.com/docs/models/lyria-4",
+        "model_type": "tts",
+        "tagline": "Lyria 4 (`lyria-4`) is Google's music generation and editing model.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "open_weight": false,
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lyria-realtime-exp",
         "name": "lyria-realtime-exp",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
-        "status": "active",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "model_type": "tts",
         "capabilities": {
           "streaming": true,
@@ -111386,15 +107749,17 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "page_url": "https://aistudio.google.com/docs/models/lyria-realtime-exp",
         "open_weight": false,
-        "description": "The Live Music API (`BidiGenerateMusic` endpoint) supports only the `lyria-realtime-exp` model. Real-time streaming music generation will end, and the Google GenAI SDK `live.music.connect` methods will no longer work on the same date. Remove or disable calls to `lyria-realtime-exp` before December 15, 2026. For non-real-time music generation, use the `lyria-3.5` or `lyria-3-clip-preview` models. See Generate music with Lyria 3.5.",
-        "tagline": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content."
+        "description": "Lyria RealTime (`lyria-realtime-exp`) was an experimental model for real-time streaming music generation that was shut down on December 15, 2026. It streamed 48 kHz stereo PCM audio over WebSockets with weighted prompt steering, generating instrumental audio by default with an optional `VOCALIZATION` generation mode.",
+        "tagline": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content.",
+        "release_date": "2025-05-20",
+        "deprecation_date": "2026-12-15"
       },
       {
         "id": "text-embedding-004",
         "name": "text-embedding-004",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-06-02",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2026-01-14",
         "successor": "gemini-embedding-2",
@@ -111409,14 +107774,15 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "text-embedding",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2024-04-09"
       },
       {
         "id": "veo-2.0-generate-001",
         "name": "veo-2.0-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "video",
         "capabilities": {
@@ -111450,7 +107816,8 @@ export const providers: ProviderWithModels[] = [
         "description": "A models available through the Gemini Enterprise Agent Platform to avoid service interruptions. Our robust and reliable stable video generation model, providing consistent performance for production-ready workflows. Veo 2.0 is best for standard 1080p content creation, social media assets, and high-volume video tasks that prioritize reliable character consistency and predictable sub-second generation speeds.",
         "tagline": "Our robust and reliable stable video generation model, providing consistent performance for production-ready workflows.",
         "deprecation_date": "2026-06-30",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-04-09"
       },
       {
         "id": "veo-3.0-fast-generate-001",
@@ -111470,16 +107837,17 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": false,
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-06-30",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-09-09"
       },
       {
         "id": "veo-3.0-fast-generate-preview",
         "name": "veo-3.0-fast-generate-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-11-12",
         "successor": "gemini-omni-1.2-flash",
@@ -111494,7 +107862,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "veo-3.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-07-31"
       },
       {
         "id": "veo-3.0-generate-001",
@@ -111514,16 +107883,17 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": false,
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-06-30",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-09-09"
       },
       {
         "id": "veo-3.0-generate-preview",
         "name": "veo-3.0-generate-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-11-12",
         "successor": "gemini-omni-1.2-flash",
@@ -111538,7 +107908,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "veo-3.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-07-31"
       },
       {
         "id": "veo-3.1-fast-generate-preview",
@@ -111558,16 +107929,17 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": false,
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-10-15"
       },
       {
         "id": "veo-3.1-generate-preview",
         "name": "veo-3.1-generate-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 1024,
         "model_type": "video",
@@ -111602,7 +107974,8 @@ export const providers: ProviderWithModels[] = [
         "description": "A models available through the Gemini Enterprise Agent Platform to avoid service interruptions. A state-of-the-art cinematic engine designed for high-end creative storytelling and experimental video production. Veo 3.1 is best for professional-grade 4K output, natively synchronized audio generation, and complex camera movements that require the highest level of temporal consistency and artistic control.",
         "tagline": "A state-of-the-art cinematic engine designed for high-end creative storytelling and experimental video production.",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-10-15"
       },
       {
         "id": "veo-3.1-lite-generate-preview",
@@ -111632,11 +108005,3742 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "A models available through the Gemini Enterprise Agent Platform to avoid service interruptions. Veo 3.1 Lite Preview is a high-efficiency, developer-first video model providing high-fidelity video generation, editing, and cinematic control. It leverages the state-of-the-art Veo 3.1 model to democratize professional-grade video AI by offering a scalable, programmable interface for creators and enterprises.",
         "tagline": "The Interactions API is now generally available.",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2026-03-31"
+      }
+    ]
+  },
+  {
+    "id": "grok-build",
+    "name": "Grok Build",
+    "formerly": [
+      {
+        "id": "cursor",
+        "name": "Cursor",
+        "until": "2026-11-30"
+      }
+    ],
+    "region": "US",
+    "headquarters": "San Francisco, CA",
+    "founded": 2022,
+    "url": "https://grok.com/product/build",
+    "api_url": "https://api.cursor.com",
+    "docs_url": "https://docs.grok.com/build",
+    "pricing_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+    "description": "AI coding agent and editor from SpaceXSI, known as Cursor until November 2026, with its own Grok and Composer models and frontier models from other labs.",
+    "type": "cloud",
+    "openai_compatible": false,
+    "free_tier": true,
+    "models_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+    "changelog_url": "https://cursor.com/changelog",
+    "twitter_url": "https://x.com/cursor_ai",
+    "discord_url": "https://discord.com/invite/cursor",
+    "blog_url": "https://cursor.com/blog",
+    "terms_url": "https://cursor.com/terms-of-service",
+    "support_url": "https://cursor.com/help",
+    "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" fill-rule=\"evenodd\">\n  <path d=\"M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815\"></path>\n</svg>",
+    "models": [
+      {
+        "id": "amazon-ergo",
+        "name": "Amazon Ergo",
+        "created_by": "amazon",
+        "source": "official",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.1,
+          "output": 3.3,
+          "cached_input": 0.033
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "auto",
+        "name": "Auto",
+        "created_by": "grok-build",
+        "source": "official",
+        "last_updated": "2026-07-31",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 6,
+          "cached_input": 0.25
+        },
+        "page_url": "https://cursor.com/docs/models-and-pricing#auto",
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4-sonnet-1m",
+        "name": "Claude 4 Sonnet 1M",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "claude-sonnet",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 6,
+          "output": 22.5,
+          "cached_input": 0.6,
+          "cache_write": 7.5
+        },
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Thinking variant counts as 2 requests in legacy pricing; This model can be very expensive due to the large context window; The cost is 2x when the input exceeds 200k tokens"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4-sonnet",
+        "name": "Claude 4 Sonnet",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "claude-sonnet",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.3,
+          "cache_write": 3.75
+        },
+        "context_window": 200000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Thinking variant counts as 2 requests in legacy pricing"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4.5-haiku",
+        "name": "Claude 4.5 Haiku",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "claude-haiku",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1,
+          "output": 5,
+          "cached_input": 0.1,
+          "cache_write": 1.25
+        },
+        "context_window": 200000,
+        "performance": 3,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Bedrock/Vertex: regional endpoints +10% surcharge; Cache: writes 1.25x, reads 0.1x"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4.5-opus",
+        "name": "Claude 4.5 Opus",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "claude-opus",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 5,
+          "output": 25,
+          "cached_input": 0.5,
+          "cache_write": 6.25
+        },
+        "context_window": 200000,
+        "performance": 5,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4.5-sonnet",
+        "name": "Claude 4.5 Sonnet",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "claude-sonnet",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.3,
+          "cache_write": 3.75
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4.6-opus-fast",
+        "name": "Claude 4.6 Opus (Fast mode)",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-07-31",
+        "family": "claude-opus",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 30,
+          "output": 150,
+          "cached_input": 3,
+          "cache_write": 37.5
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#claude-opus-4-6-fast",
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on request-based plans; Limited research preview; Up to 1M tokens in Max Mode at the same per-token rates as shorter context"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4.6-opus",
+        "name": "Claude 4.6 Opus",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "claude-opus",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 5,
+          "output": 25,
+          "cached_input": 0.5,
+          "cache_write": 6.25
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4.6-sonnet",
+        "name": "Claude 4.6 Sonnet",
+        "created_by": "anthropic",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "claude-sonnet",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.3,
+          "cache_write": 3.75
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-4.7-opus",
+        "name": "Claude 4.7 Opus",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-opus",
+        "context_window": 300000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 5,
+          "output": 25,
+          "cache_write": 6.25,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-fable-5.1",
+        "name": "Claude Fable 5.1",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-fable",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 10,
+          "output": 50,
+          "cached_input": 0.25,
+          "cache_write": 12.5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "claude-fable-5.2",
+        "name": "Claude Fable 5.2",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-fable",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40,
+          "cached_input": 0.2,
+          "cache_write": 10
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-fable",
+        "context_window": 300000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "batch": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 10,
+          "output": 50,
+          "cache_write": 12.5,
+          "cached_input": 1
+        },
+        "pricing_notes": [
+          "Requires data retention approval for Enterprise customers, Teams and individual customers with Privacy Mode enabled; Anthropic stores agent input and output data for harm-prevention processes; this data is not used to train or improve Anthropic models or products; Requests that trip a security guardrail are automatically routed to Claude Opus; About 2x the cost of Claude Opus 5; Requires Max Mode on legacy request-based plans"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "description": "Anthropic's most capable widely released model, for the most demanding reasoning and long-horizon agentic work",
+        "tagline": "Anthropic's most capable widely released model, for the most demanding reasoning and long-horizon agentic work",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2026-01",
+        "training_data_cutoff": "2026-01",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-haiku",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1,
+          "output": 0.5,
+          "cached_input": 0.01,
+          "cache_write": 0.125
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "claude-opus-4.7-fast",
+        "name": "Claude Opus 4.7 (fast mode)",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-opus",
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 4,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 30,
+          "output": 150,
+          "cache_write": 37.5,
+          "cached_input": 3
+        },
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Limited research preview; Up to 1M tokens with extended context at the same per-token rates as shorter context"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-opus-4.8",
+        "name": "Claude Opus 4.8",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-opus",
+        "context_window": 300000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 5,
+          "output": 25,
+          "cache_write": 6.25,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Fast mode (\\`claude-opus-4-8-fast\\`) requires Max Mode on legacy request-based plans; Fast mode is 3x lower per-token pricing than Opus 4.7 fast mode; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
+      },
+      {
+        "id": "claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-opus",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 20,
+          "cached_input": 0.2,
+          "cache_write": 5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "claude-opus-5.6",
+        "name": "Claude Opus 5.6",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-opus",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 20,
+          "cached_input": 0.2,
+          "cache_write": 5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-opus",
+        "context_window": 300000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "batch": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 5,
+          "output": 25,
+          "cache_write": 6.25,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Requires Max Mode on legacy request-based plans; Fast mode (\\`claude-opus-5-fast\\`) requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge)"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2026-05",
+        "training_data_cutoff": "2026-05",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-sonnet",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cached_input": 0.1,
+          "cache_write": 2.5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "claude-sonnet-5.6",
+        "name": "Claude Sonnet 5.6",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-sonnet",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cached_input": 0.1,
+          "cache_write": 2.5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "claude-sonnet-5",
+        "name": "Claude Sonnet 5",
+        "created_by": "anthropic",
+        "source": "official",
+        "family": "claude-sonnet",
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "batch": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cache_write": 2.5,
+          "cached_input": 0.2
+        },
+        "pricing_notes": [
+          "Launch promotion: $2/M input and $10/M output through August 31, 2026; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge); Uses an updated tokenizer, so the same input can map to more tokens"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "description": "The best combination of speed and intelligence",
+        "tagline": "The best combination of speed and intelligence",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2026-01",
+        "training_data_cutoff": "2026-01",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "composer-1.5",
+        "name": "Composer 1.5",
+        "created_by": "grok-build",
+        "source": "official",
+        "last_updated": "2026-07-31",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3.5,
+          "output": 17.5,
+          "cached_input": 0.35
+        },
+        "context_window": 200000,
+        "performance": 4,
+        "speed": 4,
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#cursor-composer-1-5",
+        "model_type": "chat",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "composer-1",
+        "name": "Composer 1",
+        "created_by": "grok-build",
+        "source": "official",
+        "last_updated": "2026-07-31",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 10,
+          "cached_input": 0.125
+        },
+        "context_window": 200000,
+        "performance": 4,
+        "speed": 3,
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#cursor-composer-1",
+        "model_type": "chat",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "composer-2.5-fast",
+        "name": "Composer 2.5 (Fast)",
+        "created_by": "grok-build",
+        "source": "official",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.5
+        },
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "composer-2.5",
+        "name": "Composer 2.5",
+        "created_by": "grok-build",
+        "source": "official",
+        "context_window": 200000,
+        "performance": 5,
+        "speed": 4,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.5,
+          "output": 2.5,
+          "cached_input": 0.2
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active"
+      },
+      {
+        "id": "composer-2",
+        "name": "Composer 2",
+        "created_by": "grok-build",
+        "source": "official",
+        "last_updated": "2026-07-31",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.5,
+          "output": 2.5,
+          "cached_input": 0.2
+        },
+        "context_window": 200000,
+        "performance": 5,
+        "speed": 4,
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#cursor-composer-2",
+        "model_type": "chat",
+        "status": "deprecated"
+      },
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.006
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "gemini-2.5-flash",
+        "name": "Gemini 2.5 Flash",
+        "created_by": "google",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "gemini-2.5",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 2.5,
+          "cached_input": 0.03
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 3,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated",
+        "description": "Our best model in terms of price-performance, offering well-rounded capabilities. 2.5 Flash is best for large scale processing, low-latency, high volume tasks that require thinking, and agentic use cases.",
+        "tagline": "Our best model in terms of price-performance, offering well-rounded capabilities.",
+        "max_output_tokens": 65536,
+        "knowledge_cutoff": "2025-01",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-3-flash",
+        "name": "Gemini 3 Flash",
+        "created_by": "google",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "gemini-3",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.5,
+          "output": 3,
+          "cached_input": 0.05
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 3,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "gemini-3-pro-image-preview",
+        "name": "Gemini 3 Pro Image Preview",
+        "created_by": "google",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "gemini-3",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 12,
+          "cached_input": 0.2
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default; Native image generation model optimized for speed, flexibility, and contextual understanding; Text input and output priced the same as Gemini 3 Pro; Image output: $120/1M tokens (\\~$0.134 per 1K/2K image, \\~$0.24 per 4K image); Preview models may change before becoming stable and have more restrictive rate limits"
+        ],
+        "status": "deprecated",
+        "max_output_tokens": 32768,
+        "knowledge_cutoff": "2025-01",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-3-pro",
+        "name": "Gemini 3 Pro",
+        "created_by": "google",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "gemini-3",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 12,
+          "cached_input": 0.2
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "gemini-3.1-pro",
+        "name": "Gemini 3.1 Pro",
+        "created_by": "google",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "gemini-3.1",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 12,
+          "cached_input": 0.2
+        },
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "status": "active"
+      },
+      {
+        "id": "gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash Lite",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-3.5",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 2.5,
+          "cached_input": 0.03
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.5 Flash-Lite is a low-latency, cost-effective multimodal model optimized for high-throughput, low-cost execution for subagent tasks and document parsing. The model supports text, image, video, audio, and PDF inputs, and is designed for high-volume agentic workflows, simple data extraction, and applications where latency and API cost are the primary constraints.",
+        "tagline": "The Interactions API is now generally available.",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-3.5-flash",
+        "name": "Gemini 3.5 Flash",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-3.5",
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 4,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.5,
+          "output": 9,
+          "cached_input": 0.15
+        },
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "description": "The Interactions API is now generally available. We recommend using this API for access to all the latest features and models. Home Gemini API Docs Send feedback Gemini 3.5 Flash Gemini 3.5 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at sub-agent deployment, multi-step workflows, and long-horizon tasks at scale. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "tagline": "The Interactions API is now generally available.",
+        "max_output_tokens": 65536,
+        "knowledge_cutoff": "2025-01",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-3.6-flash",
+        "name": "Gemini 3.6 Flash",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-3.6",
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 4,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.5,
+          "output": 7.5,
+          "cached_input": 0.15
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "tagline": "The Interactions API is now generally available.",
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-3.7-flash",
+        "name": "Gemini 3.7 Flash",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-3.7",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.75,
+          "output": 3.75,
+          "cached_input": 0.075
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "The Interactions API is now generally available. We recommend using this API for access to all the latest features and models. Home Gemini API Docs Send feedback Gemini 3.7 Flash Gemini 3.7 Flash is the next iteration in the Gemini 3 series of highly-capable, natively multimodal, reasoning models.",
+        "tagline": "The Interactions API is now generally available.",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-3.8",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.75,
+          "output": 3.75,
+          "cached_input": 0.075
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
+        "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-4",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 20,
+          "cached_input": 0.2
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Both models share the same API schema, rate limits, and Standard, Batch, Flex, and Priority rates. `gemini-4-carbon` can spend more thinking tokens. Review the Gemini 4 Carbon migration guide or the Gemini 4 Neon migration guide before December 15, 2026. Update your model string to `gemini-4-carbon`, or use Gemini 4 Neon (`gemini-4-neon`) for faster responses.",
+        "tagline": "Gemini 4 Argon (`gemini-4-argon`) is our efficient Gemini 4 frontier reasoning model.",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-4",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 20,
+          "cached_input": 0.2
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
+        "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-4",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.5,
+          "output": 7.5,
+          "cached_input": 0.075
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Gemini Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-4",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.15
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
+        "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gemini-helium",
+        "name": "Gemini Helium",
+        "created_by": "google",
+        "source": "official",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.5,
+          "output": 7.5,
+          "cached_input": 0.075
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+        "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "glm-5.2",
+        "name": "GLM 5.2",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-5.2",
+        "context_window": 200000,
+        "performance": 4,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "structured_output": true,
+          "prompt_caching": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.4,
+          "output": 4.4,
+          "cached_input": 0.26
+        },
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "description": "GLM-5.2 is a flagship model built for the era of long-horizon tasks. With truly usable 1M-token context, it has been tested to handle project-scale engineering context, delivering more stable long-task execution, more reliable adherence to engineering standards, and higher success rates in development scenarios. A single task can complete the full development workflow—from requirements to deployable products across multiple platforms.",
+        "tagline": "GLM-5.2 is a flagship model built for the era of long-horizon tasks.",
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "open_weight": true
+      },
+      {
+        "id": "glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-5.3",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "prompt_caching": true,
+          "fine_tuning": true,
+          "json_mode": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.5,
+          "cached_input": 0.029
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "GLM-5.3-Flash/GLM-5.3-FlashX is the first native multimodal model in the GLM-5 series, delivering stronger intelligence than GLM-5.2 at an exceptionally low cost.",
+        "tagline": "GLM-5.3-Flash is the first native multimodal model in the GLM-5 series, delivering stronger intelligence than GLM-5.2 at an exceptionally low cost.",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "parameters": 320,
+        "active_parameters": 18,
+        "open_weight": true
+      },
+      {
+        "id": "glm-5.3",
+        "name": "GLM 5.3",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-5.3",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "prompt_caching": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.4,
+          "output": 4.4,
+          "cached_input": 0.26
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "GLM-5.3 is Z.ai's flagship model, delivering comprehensive advancements in complex software engineering and agent capabilities. It uses the same base model as GLM-5.2, with all improvements driven by post-training. Compared with GLM-5.2, it delivers significantly stronger performance in complex programming and long-horizon tasks:",
+        "tagline": "GLM-5.3 is Z.ai's latest flagship model, delivering major advances in complex software engineering and agent tasks.",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "open_weight": true
+      },
+      {
+        "id": "gpt-5-codex",
+        "name": "GPT-5-Codex",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 10,
+          "cached_input": 0.125
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-codex",
+        "pricing_notes": [
+          "Hidden by default; Agentic and reasoning capabilities"
+        ],
+        "status": "deprecated",
+        "description": "Status: Shut down",
+        "tagline": "A version of GPT-5 optimized for agentic coding in Codex",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 272000,
+        "knowledge_cutoff": "2024-09",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5-fast",
+        "name": "GPT-5 Fast",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2.5,
+          "output": 20,
+          "cached_input": 0.25
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-fast",
+        "pricing_notes": [
+          "Hidden by default; Faster speed but 2x price; Available reasoning effort variants are gpt-5-high-fast, gpt-5-low-fast"
+        ],
+        "status": "deprecated"
+      },
+      {
+        "id": "gpt-5-mini",
+        "name": "GPT-5 Mini",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.25,
+          "output": 2,
+          "cached_input": 0.025
+        },
+        "context_window": 272000,
+        "performance": 3,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-mini",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated",
+        "description": "Status: Shut down",
+        "tagline": "Strong intelligence for cost sensitive, low latency, high volume workloads",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 272000,
+        "knowledge_cutoff": "2024-05",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.1-codex-max",
+        "name": "GPT-5.1 Codex Max",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.1",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 10,
+          "cached_input": 0.125
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-1-codex-max",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated",
+        "description": "Status: Shut down",
+        "tagline": "A version of GPT-5.1-Codex optimized for long running tasks.",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2024-09",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.1-codex-mini",
+        "name": "GPT-5.1 Codex Mini",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.1",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.25,
+          "output": 2,
+          "cached_input": 0.025
+        },
+        "context_window": 272000,
+        "performance": 3,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-1-codex-mini",
+        "pricing_notes": [
+          "Hidden by default; Agentic and reasoning capabilities; 4x rate limits compared to GPT-5.1 Codex"
+        ],
+        "status": "deprecated",
+        "description": "Status: Shut down",
+        "tagline": "Smaller, more cost-effective, less-capable version of GPT-5.1-Codex",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2024-09",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.1-codex",
+        "name": "GPT-5.1 Codex",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.1",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 10,
+          "cached_input": 0.125
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-1-codex",
+        "pricing_notes": [
+          "Hidden by default; Agentic and reasoning capabilities"
+        ],
+        "status": "deprecated",
+        "description": "Status: Shut down",
+        "tagline": "A version of GPT-5.1 optimized for agentic coding in Codex.",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2024-09",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.2-codex",
+        "name": "GPT-5.2 Codex",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.2",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.75,
+          "output": 14,
+          "cached_input": 0.175
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-2-codex",
+        "pricing_notes": [
+          "Hidden by default; Agentic and reasoning capabilities"
+        ],
+        "status": "deprecated",
+        "description": "Status: Shut down",
+        "tagline": "Our most intelligent coding model optimized for long-horizon, agentic coding tasks.",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 272000,
+        "knowledge_cutoff": "2025-08",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.2",
+        "name": "GPT-5.2",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.2",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.75,
+          "output": 14,
+          "cached_input": 0.175
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-2",
+        "pricing_notes": [
+          "Hidden by default; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5.2-high"
+        ],
+        "status": "deprecated",
+        "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
+        "tagline": "Previous flagship model for professional work with configurable reasoning effort",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2025-08",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.3-codex",
+        "name": "GPT-5.3 Codex",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.3",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.75,
+          "output": 14,
+          "cached_input": 0.175
+        },
+        "context_window": 272000,
+        "performance": 5,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-3-codex",
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5.3-codex-high"
+        ],
+        "status": "deprecated",
+        "description": "Status: Deprecated",
+        "tagline": "The most capable agentic coding model to date.",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 272000,
+        "knowledge_cutoff": "2025-08",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.4-mini",
+        "name": "GPT-5.4 Mini",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.4",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.75,
+          "output": 4.5,
+          "cached_input": 0.075
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-4-mini",
+        "pricing_notes": [
+          "Hidden by default; Smaller, faster variant of GPT-5.4; 90% discount on cached input tokens"
+        ],
+        "status": "deprecated",
+        "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
+        "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 272000,
+        "knowledge_cutoff": "2025-08",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.4-nano",
+        "name": "GPT-5.4 Nano",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.4",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.2,
+          "output": 1.25,
+          "cached_input": 0.02
+        },
+        "context_window": 272000,
+        "performance": 3,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-4-nano",
+        "pricing_notes": [
+          "Hidden by default; Smallest GPT-5.4 variant, optimized for cost; 90% discount on cached input tokens"
+        ],
+        "status": "deprecated",
+        "description": "Status: Deprecated",
+        "tagline": "Our cheapest GPT-5.4-class model for simple high-volume tasks",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 272000,
+        "knowledge_cutoff": "2025-08",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5.4",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2.5,
+          "output": 15,
+          "cached_input": 0.25
+        },
+        "context_window": 272000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-4",
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; 90% discount on cached input tokens; Fast mode is 15% faster with 2x pricing; Long context supports up to 1M tokens with 2x input pricing"
+        ],
+        "status": "deprecated",
+        "description": "GPT-5.4 is a flagship model for complex professional work. Learn more in our GPT-5.4 model guidance. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+        "tagline": "A more affordable model for coding and professional work.",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2025-08",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.5",
+        "name": "GPT-5.5",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-5.5",
+        "context_window": 272000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-5",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 5,
+          "output": 30,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; More token-efficient than GPT-5.4 on comparable tasks; Improved persistence on long-running tasks; Fast mode is available at higher rates; Long context supports up to 1M tokens with 2x input pricing"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-08-16",
+        "status": "deprecated",
+        "description": "GPT-5.5 is a flagship model for the most complex professional work. Learn more in our GPT-5.5 model guidance. Reasoning.effort supports: none, low, medium (default), high and xhigh.",
+        "tagline": "A new class of intelligence for coding and professional work.",
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2025-12",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-5.6",
+        "context_window": 272000,
+        "performance": 3,
+        "speed": 4,
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-6-luna",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.2,
+          "output": 1.2,
+          "cache_write": 0.25,
+          "cached_input": 0.02
+        },
+        "pricing_notes": [
+          "Smallest GPT-5.6 variant, optimized for cost and speed; Agentic and reasoning capabilities; Fast mode is available at 2x pricing; Cache writes are billed at 1.25x the uncached input rate"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-08-16",
+        "status": "deprecated",
+        "description": "A rate-limit entry for your usage tier does not confirm model access. If GPT-5.6 Luna is missing from Playground or the API model list, check model availability.",
+        "tagline": "GPT-5.6 model optimized for cost-sensitive workloads",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-02",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-5.6",
+        "context_window": 272000,
+        "max_context_window": 1000000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-6-sol",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 5,
+          "output": 30,
+          "cache_write": 6.25,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Requires Max Mode on legacy request-based plans; Agentic and reasoning capabilities; Fast mode is available at 2x pricing; Long context supports up to 1M tokens with 2x input pricing; Cache writes are billed at 1.25x the uncached input rate"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-08-16",
+        "status": "deprecated",
+        "description": "GPT-5.6 Sol is a flagship model in the GPT-5.6 family. It roughly corresponds to the unsuffixed model tier used in earlier GPT-5 families. The `gpt-5.6` alias routes requests to GPT-5.6 Sol. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
+        "tagline": "GPT-5.6 flagship model for complex professional work",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-02",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5.6-terra",
+        "name": "GPT-5.6 Terra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-5.6",
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 4,
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5-6-terra",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 12,
+          "cache_write": 2.5,
+          "cached_input": 0.2
+        },
+        "pricing_notes": [
+          "Mid-tier GPT-5.6 variant between Sol and Luna; Agentic and reasoning capabilities; Fast mode is available at 2x pricing; Cache writes are billed at 1.25x the uncached input rate"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-08-16",
+        "status": "deprecated",
+        "description": "GPT-5.6 Terra is designed for workloads that balance intelligence and cost. It roughly corresponds to the mini model tier used in earlier GPT-5 families. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
+        "tagline": "GPT-5.6 model that balances intelligence and cost",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-02",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-5",
+        "name": "GPT-5",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-08-16",
+        "family": "gpt-5",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 10,
+          "cached_input": 0.125
+        },
+        "context_window": 272000,
+        "performance": 4,
+        "speed": 3,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#gpt-5",
+        "pricing_notes": [
+          "Hidden by default; Agentic and reasoning capabilities; Available reasoning effort variant is gpt-5-high"
+        ],
+        "status": "deprecated",
+        "description": "Status: Shut down",
+        "tagline": "Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort",
+        "max_output_tokens": 128000,
+        "max_input_tokens": 272000,
+        "knowledge_cutoff": "2024-09",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 10,
+          "output": 50,
+          "cached_input": 1,
+          "cache_write": 12.5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Use GPT-6 Astra for complex reasoning, coding, computer use, research, and document creation. `reasoning.effort` supports `low`, `medium`, `high`, `xhigh`, and `max`.",
+        "tagline": "A reasoning model for complex coding and professional work.",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-04",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1,
+          "output": 0.5,
+          "cached_input": 0.01,
+          "cache_write": 0.125
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "GPT-6 Luna is our most efficient model for focused, high-volume tasks.",
+        "tagline": "Our most efficient model for focused, high-volume tasks.",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cached_input": 0.2,
+          "cache_write": 2.5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "GPT-6 Sol is built for complex coding and agentic workflows. See GPT-6.1 Sol for the newer Sol model.",
+        "tagline": "Built to power complex coding and agentic workflows.",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-04",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6.1-sol",
+        "name": "GPT-6.1 Sol",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.1",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cached_input": 0.1,
+          "cache_write": 2.5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Use GPT-6.1 Sol for complex coding, computer use, and professional work.",
+        "tagline": "Near-Astra performance for complex work at a lower cost.",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-04",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6.1-terra",
+        "name": "GPT-6.1 Terra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.1",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1,
+          "output": 5,
+          "cached_input": 0.05,
+          "cache_write": 1.25
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "Use GPT-6.1 Terra to match product photos to catalog entries, interpret technical drawings, act on application screens, or draft and revise text.",
+        "tagline": "A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-06",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.2",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40,
+          "cached_input": 0.4,
+          "cache_write": 10
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "GPT-6.2 Astra can build and revise software, use a computer, and work with documents. It accepts text and images and responds with text. In the Responses API, use the Multi-agent beta to delegate work to subagents.",
+        "tagline": "A reasoning model for coding, computer use, and document editing.",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.2",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cached_input": 0.1,
+          "cache_write": 2.5
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "GPT-6.2 Sol accepts text and image inputs and produces text. Use it with the Responses API to call tools such as web search and computer use, or to delegate work to subagents with the Multi-agent beta.",
+        "tagline": "Our go-to model for everyday work, from coding to powering agents at scale.",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-06",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-6.3",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "structured_output": false,
+          "json_mode": false,
+          "fine_tuning": false,
+          "batch": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 8,
+          "output": 40,
+          "cached_input": 0.4,
+          "cache_write": 10
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "description": "GPT-6.3 Astra is a reasoning model for complex coding, visual design, and research. It can follow your project’s conventions, check its work, and try a different approach when a check fails.",
+        "tagline": "Our flagship model for your hardest projects",
+        "context_window": 1050000,
+        "max_output_tokens": 128000,
+        "max_input_tokens": 922000,
+        "knowledge_cutoff": "2026-05",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "grok-4.20",
+        "name": "Grok 4.20",
+        "created_by": "xai",
+        "source": "official",
+        "last_updated": "2026-07-31",
+        "family": "grok-4.20",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 6,
+          "cached_input": 0.2
+        },
+        "context_window": 200000,
+        "max_context_window": 2000000,
+        "performance": 4,
+        "speed": 4,
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#grok-4-20",
+        "pricing_notes": [
+          "The cost is 2x when the input exceeds 200k tokens"
+        ],
+        "status": "deprecated",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "grok-4.5-fast",
+        "name": "Grok 4.5 (Fast)",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.5",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 18,
+          "cached_input": 1
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "grok-4.5",
+        "name": "Grok 4.5",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.5",
+        "context_window": 256000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "batch": true,
+          "structured_output": true,
+          "vision": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 6,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "knowledge_cutoff": "2026-02-01",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "grok-4.6-fast",
+        "name": "Grok 4.6 (Fast)",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.6",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 12,
+          "cached_input": 1
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "grok-4.6",
+        "name": "Grok 4.6",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.6",
+        "context_window": 256000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 6,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "knowledge_cutoff": "2026-02-01",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "grok-4.7-500k-fast",
+        "name": "Grok 4.7 500k (Fast)",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.7",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 6,
+          "output": 18,
+          "cached_input": 1.5
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "grok-4.7-500k",
+        "name": "Grok 4.7 500k",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.7",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 12,
+          "cached_input": 1
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "grok-4.7-fast",
+        "name": "Grok 4.7 (Fast)",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.7",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 12,
+          "cached_input": 1
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "grok-4.7",
+        "name": "Grok 4.7",
+        "created_by": "xai",
+        "source": "official",
+        "family": "grok-4.7",
+        "context_window": 256000,
+        "max_context_window": 500000,
+        "performance": 5,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 6,
+          "cached_input": 0.5
+        },
+        "pricing_notes": [
+          "Jointly trained by Cursor and SpaceXAI; Long context (>256k input tokens) is billed at 2x standard rates, up to 500k; Fast mode is available at 2x pricing; Fast mode for long context (>256k) is billed at 3x standard rates"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "knowledge_cutoff": "2026-05",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "kimi-k2.5",
+        "name": "Kimi K2.5",
+        "created_by": "moonshot",
+        "source": "official",
+        "last_updated": "2026-07-31",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.6,
+          "output": 3,
+          "cached_input": 0.1
+        },
+        "context_window": 262000,
+        "performance": 4,
+        "speed": 3,
+        "family": "kimi-k2.5",
+        "model_type": "chat",
+        "tools": [
+          "function_calling"
+        ],
+        "page_url": "https://cursor.com/docs/models-and-pricing#kimi-k2-5",
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "status": "deprecated",
+        "description": "Kimi's most intelligent model with native multimodal support, thinking/non-thinking modes.",
+        "tagline": "Kimi's most intelligent model with native multimodal support, thinking/non-thinking modes.",
+        "max_output_tokens": 32768,
+        "license": "mit",
+        "open_weight": true
+      },
+      {
+        "id": "kimi-k2.7-code",
+        "name": "Kimi K2.7 Code",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "kimi-k2.7",
+        "context_window": 262000,
+        "performance": 4,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.95,
+          "output": 4,
+          "cached_input": 0.19
+        },
+        "pricing_notes": [
+          "Hidden by default"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "kimi-k3",
+        "context_window": 200000,
+        "max_context_window": 1000000,
+        "performance": 4,
+        "speed": 3,
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "vision": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.3
+        },
+        "pricing_notes": [
+          "Hidden by default; Requires Max Mode on legacy request-based plans; Up to 1M tokens with extended context at the same per-token rates (no long-context surcharge); No separate cache-write fee"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "created_by": "meta",
+        "source": "official",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0,
+          "output": 0,
+          "cached_input": 0
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "muse-spark-1.3",
+        "name": "Muse Spark 1.3",
+        "created_by": "meta",
+        "source": "official",
+        "status": "deprecated",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 4.25,
+          "cached_input": 0.15
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "muse-wonder",
+        "name": "Muse Wonder",
+        "created_by": "meta",
+        "source": "official",
+        "status": "active",
+        "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 4,
+          "output": 20,
+          "cached_input": 0.2
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       }
     ]
   },
@@ -125424,7 +125528,7 @@ export const providers: ProviderWithModels[] = [
         "name": "codestral-2405",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-08",
+        "last_updated": "2026-12-26",
         "family": "codestral",
         "status": "deprecated",
         "deprecation_date": "2024-12-02",
@@ -125452,14 +125556,18 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://docs.mistral.ai/models/codestral-24-05",
         "open_weight": true,
         "description": "Our first cutting-edge language model for coding and FIM, released under the MNPL license.",
-        "tagline": "Our first cutting-edge language model for coding and FIM, released under the MNPL license."
+        "tagline": "Our first cutting-edge language model for coding and FIM, released under the MNPL license.",
+        "release_date": "2024-05-29",
+        "retirement_date": "2025-06-16",
+        "parameters": 22,
+        "active_parameters": 22
       },
       {
         "id": "codestral-2501",
         "name": "codestral-2501",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "codestral",
         "status": "deprecated",
         "deprecation_date": "2025-11-06",
@@ -125469,7 +125577,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125484,30 +125595,35 @@ export const providers: ProviderWithModels[] = [
           "input": 0.3,
           "output": 0.9
         },
-        "license": "mnpl",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/codestral-25-01",
         "open_weight": true,
         "description": "Our cutting-edge language model for coding. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.",
         "tagline": "Our cutting-edge language model for coding.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-01-13",
+        "retirement_date": "2025-11-30"
       },
       {
         "id": "codestral-2508",
         "name": "codestral-2508",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "codestral",
-        "status": "active",
+        "status": "deprecated",
         "context_window": 128000,
         "alias": "codestral",
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125522,21 +125638,24 @@ export const providers: ProviderWithModels[] = [
           "output": 0.9
         },
         "model_type": "code",
-        "license": "mnpl",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/codestral-25-08",
         "open_weight": true,
-        "description": "Our cutting-edge language model for code completion released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM) and code generation.",
+        "description": "Low-latency coding model optimized for high-frequency completion, fill-in-the-middle, and code generation tasks.",
         "tagline": "Our cutting-edge language model for code completion released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM) and code generation.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-07-30",
+        "deprecation_date": "2026-11-30",
+        "retirement_date": "2026-12-31"
       },
       {
         "id": "codestral-embed-2505",
         "name": "codestral-embed-2505",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "codestral",
         "status": "active",
         "context_window": 8000,
@@ -125545,7 +125664,8 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -125556,19 +125676,25 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "model_type": "embed",
-        "license": "mnpl",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/codestral-embed-25-05",
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "State-of-the-art embeddings for code and natural language queries.",
+        "release_date": "2025-05-28",
+        "tagline": "State-of-the-art embeddings for code and natural language queries.",
+        "pricing": {
+          "input": 0.15
+        }
       },
       {
         "id": "codestral-embed",
         "name": "codestral-embed",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "codestral",
         "status": "active",
         "context_window": 8000,
@@ -125576,7 +125702,8 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -125590,57 +125717,36 @@ export const providers: ProviderWithModels[] = [
           "codestral-embed-2505"
         ],
         "model_type": "embed",
-        "license": "mnpl",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/codestral-embed-25-05",
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
-      },
-      {
-        "id": "codestral-mamba-7b-01",
-        "name": "codestral-mamba-7b-01",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-10-08",
-        "family": "codestral",
-        "status": "active",
-        "context_window": 256000,
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "model_type": "code",
-        "license": "apache-2.0",
-        "parameters": 7,
-        "page_url": "https://docs.mistral.ai/models/codestral-mamba-7b-0-1",
-        "open_weight": true,
-        "description": "A coding dedicated model using a mamba 2 architecture for research purposes under an open license.",
-        "tagline": "A coding dedicated model using a mamba 2 architecture for research purposes under an open license."
+        ],
+        "description": "State-of-the-art embeddings for code and natural language queries.",
+        "release_date": "2025-05-28",
+        "tagline": "State-of-the-art embeddings for code and natural language queries.",
+        "pricing": {
+          "input": 0.15
+        }
       },
       {
         "id": "codestral",
         "name": "codestral",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-08",
+        "last_updated": "2026-12-26",
         "family": "codestral",
         "status": "deprecated",
-        "context_window": 32000,
+        "context_window": 128000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125660,31 +125766,38 @@ export const providers: ProviderWithModels[] = [
           "codestral-2405"
         ],
         "model_type": "code",
-        "license": "mnpl",
-        "page_url": "https://docs.mistral.ai/models/codestral-24-05",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/codestral-25-08",
         "open_weight": true,
-        "description": "Our first cutting-edge language model for coding and FIM, released under the MNPL license.",
+        "description": "Low-latency coding model optimized for high-frequency completion, fill-in-the-middle, and code generation tasks.",
         "tagline": "Our cutting-edge language model for code completion released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM) and code generation.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-07-30",
+        "deprecation_date": "2026-11-30",
+        "retirement_date": "2026-12-31"
       },
       {
         "id": "deepseek-v4-1-flash-1017",
         "name": "deepseek-v4-1-flash-1017",
-        "created_by": "mistral",
+        "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
-        "status": "active",
+        "status": "preview",
         "context_window": 1000000,
-        "license": "apache-2.0",
+        "license": "mit",
         "page_url": "https://docs.mistral.ai/models/deepseek-v4-flash-1017",
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "fine_tuning": true,
-          "vision": true
+          "vision": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125699,14 +125812,70 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-31"
+        "last_updated": "2026-12-26",
+        "description": "DeepSeek V4.1 Flash 1017 is a third-party open weight model from DeepSeek, hosted by Mistral, with support for text and image inputs. Ideal for long-context coding and agentic workflows. The model is served without Mistral modifications. It has a 552B-parameter backbone that activates 8B parameters on input and 16B on output.",
+        "release_date": "2026-10-28",
+        "max_output_tokens": 128000,
+        "parameters": 552,
+        "active_parameters": 16,
+        "tagline": "DeepSeek V4.1 Flash 1017 is a third-party open weight model from DeepSeek, hosted by Mistral, with support for text and image inputs.",
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.007
+        }
+      },
+      {
+        "id": "devstral-2512",
+        "name": "devstral-2512",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "devstral",
+        "description": "Open-weights agentic coding model for autonomous software engineering.",
+        "status": "deprecated",
+        "release_date": "2025-12-09",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-07-31",
+        "context_window": 256000,
+        "license": "modified-mit",
+        "parameters": 123,
+        "active_parameters": 123,
+        "alias": "devstral",
+        "page_url": "https://docs.mistral.ai/models/devstral-2-25-12",
+        "model_type": "code",
+        "tagline": "Open-weights agentic coding model for autonomous software engineering.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.4,
+          "output": 2
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "devstral-medium-2507",
         "name": "devstral-medium-2507",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "devstral",
         "status": "deprecated",
         "context_window": 128000,
@@ -125714,7 +125883,10 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125737,21 +125909,27 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-02-27"
+        "deprecation_date": "2026-02-27",
+        "release_date": "2025-07-10",
+        "retirement_date": "2026-05-31"
       },
       {
         "id": "devstral-medium-latest",
         "name": "devstral-medium-latest",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "devstral",
-        "status": "active",
+        "status": "deprecated",
         "context_window": 256000,
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125766,28 +125944,36 @@ export const providers: ProviderWithModels[] = [
           "output": 2
         },
         "model_type": "code",
-        "license": "proprietary",
+        "license": "modified-mit",
         "page_url": "https://docs.mistral.ai/models/devstral-2-25-12",
         "open_weight": false,
-        "description": "Our frontier code agents model for solving software engineering tasks; excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
+        "description": "Open-weights agentic coding model for autonomous software engineering.",
         "tagline": "Our frontier code agents model for solving software engineering tasks; excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-12-09",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-07-31",
+        "parameters": 123,
+        "active_parameters": 123
       },
       {
         "id": "devstral-medium",
         "name": "devstral-medium",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "devstral",
         "status": "deprecated",
         "context_window": 128000,
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125813,14 +125999,16 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-02-27"
+        "deprecation_date": "2026-02-27",
+        "release_date": "2025-07-10",
+        "retirement_date": "2026-05-31"
       },
       {
         "id": "devstral-small-2505",
         "name": "devstral-small-2505",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "devstral",
         "status": "deprecated",
         "deprecation_date": "2025-10-31",
@@ -125830,7 +126018,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125852,14 +126043,18 @@ export const providers: ProviderWithModels[] = [
         "tagline": "A 24B text model, open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-05-21",
+        "retirement_date": "2025-11-30",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "devstral-small-2507",
         "name": "devstral-small-2507",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "devstral",
         "status": "deprecated",
         "context_window": 128000,
@@ -125868,7 +126063,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125886,57 +126084,23 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/devstral-small-1-1-25-07",
         "open_weight": true,
-        "description": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
+        "description": "An update to our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents. Learn more in our [blog post](https://mistral.ai/news/devstral-2507)",
         "tagline": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-02-27"
-      },
-      {
-        "id": "devstral-small-2512",
-        "name": "devstral-small-2512",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-09-24",
-        "family": "devstral",
-        "status": "active",
-        "context_window": 256000,
-        "alias": "devstral-small",
-        "capabilities": {
-          "streaming": true,
-          "vision": true,
-          "tool_call": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.1,
-          "output": 0.3
-        },
-        "model_type": "code",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
-        "open_weight": true,
-        "description": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
-        "tagline": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
-        "tools": [
-          "function_calling"
-        ]
+        "deprecation_date": "2026-02-27",
+        "release_date": "2025-07-10",
+        "retirement_date": "2026-05-31",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "devstral-small",
         "name": "devstral-small",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "devstral",
         "status": "deprecated",
         "context_window": 128000,
@@ -125944,7 +126108,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -125965,62 +126132,44 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "code",
         "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/devstral-small-1-0-25-05",
+        "page_url": "https://docs.mistral.ai/models/devstral-small-1-1-25-07",
         "open_weight": true,
-        "description": "A 24B text model, open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
+        "description": "An update to our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents. Learn more in our [blog post](https://mistral.ai/news/devstral-2507)",
         "tagline": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
         "tools": [
           "function_calling"
-        ]
-      },
-      {
-        "id": "leanstral-15",
-        "name": "leanstral-15",
-        "created_by": "mistral",
-        "source": "official",
-        "description": "An updated Lean 4 formal proof engineering model optimised for automated theorem proving and autoformalization. 119B total parameters, 6.5B active.",
-        "status": "active",
-        "context_window": 256000,
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/leanstral-1-5",
-        "tagline": "An updated Lean 4 formal proof engineering model optimised for automated theorem proving and autoformalization.",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "tools": [
-          "function_calling"
         ],
-        "last_updated": "2026-09-24"
+        "release_date": "2025-07-10",
+        "deprecation_date": "2026-02-27",
+        "retirement_date": "2026-05-31",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
-        "id": "leanstral-2603",
-        "name": "leanstral-2603",
+        "id": "devstral",
+        "name": "devstral",
         "created_by": "mistral",
         "source": "official",
-        "description": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories. 119B parameters with 6.5B active.",
-        "status": "active",
+        "family": "devstral",
+        "description": "Open-weights agentic coding model for autonomous software engineering.",
+        "status": "deprecated",
+        "release_date": "2025-12-09",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-07-31",
         "context_window": 256000,
-        "license": "apache-2.0",
-        "alias": "leanstral",
-        "page_url": "https://docs.mistral.ai/models/leanstral-26-03",
-        "tagline": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories.",
+        "license": "modified-mit",
+        "parameters": 123,
+        "active_parameters": 123,
+        "page_url": "https://docs.mistral.ai/models/devstral-2-25-12",
+        "model_type": "code",
+        "tagline": "Open-weights agentic coding model for autonomous software engineering.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
-          "vision": true,
-          "fine_tuning": true
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -126030,52 +126179,294 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "open_weight": true,
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-09-24"
-      },
-      {
-        "id": "leanstral",
-        "name": "leanstral",
-        "created_by": "mistral",
-        "source": "official",
-        "description": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories. 119B parameters with 6.5B active.",
-        "status": "active",
-        "context_window": 256000,
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/leanstral-26-03",
-        "tagline": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories.",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
+        "pricing": {
+          "input": 0.4,
+          "output": 2
         },
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
         "snapshots": [
-          "leanstral-2603"
+          "devstral-2512"
         ],
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "labs-devstral-small-2512",
+        "name": "labs-devstral-small-2512",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "The best lightweight, open model for coding agents.",
+        "status": "deprecated",
+        "release_date": "2025-12-09",
+        "deprecation_date": "2026-02-27",
+        "retirement_date": "2026-03-31",
+        "context_window": 256000,
+        "license": "apache-2.0",
+        "parameters": 24,
+        "active_parameters": 24,
+        "alias": "labs-devstral-small",
+        "page_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
+        "tagline": "The best lightweight, open model for coding agents.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "vision": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1,
+          "output": 0.3
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
+      },
+      {
+        "id": "labs-devstral-small",
+        "name": "labs-devstral-small",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "The best lightweight, open model for coding agents.",
+        "status": "deprecated",
+        "release_date": "2025-12-09",
+        "deprecation_date": "2026-02-27",
+        "retirement_date": "2026-03-31",
+        "context_window": 256000,
+        "license": "apache-2.0",
+        "parameters": 24,
+        "active_parameters": 24,
+        "page_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
+        "tagline": "The best lightweight, open model for coding agents.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "vision": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1,
+          "output": 0.3
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "snapshots": [
+          "labs-devstral-small-2512"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
+      },
+      {
+        "id": "labs-leanstral-1-5",
+        "name": "labs-leanstral-1-5",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Proof engineering and verification in Lean 4.",
+        "status": "deprecated",
+        "release_date": "2026-06-30",
+        "deprecation_date": "2026-09-29",
+        "retirement_date": "2026-09-30",
+        "context_window": 256000,
+        "max_output_tokens": 128000,
+        "license": "apache-2.0",
+        "parameters": 119,
+        "active_parameters": 6.5,
+        "page_url": "https://docs.mistral.ai/models/leanstral-1-5",
+        "tagline": "Proof engineering and verification in Lean 4.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "vision": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0,
+          "output": 0
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
+      },
+      {
+        "id": "labs-leanstral-2603",
+        "name": "labs-leanstral-2603",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories. 119B parameters with 6.5B active.",
+        "status": "deprecated",
+        "release_date": "2026-03-16",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-06-30",
+        "context_window": 256000,
+        "license": "apache-2.0",
+        "parameters": 119,
+        "active_parameters": 6.5,
+        "alias": "labs-leanstral",
+        "page_url": "https://docs.mistral.ai/models/leanstral-26-03",
+        "tagline": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "vision": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0,
+          "output": 0
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
+      },
+      {
+        "id": "labs-leanstral",
+        "name": "labs-leanstral",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories. 119B parameters with 6.5B active.",
+        "status": "deprecated",
+        "release_date": "2026-03-16",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-06-30",
+        "context_window": 256000,
+        "license": "apache-2.0",
+        "parameters": 119,
+        "active_parameters": 6.5,
+        "page_url": "https://docs.mistral.ai/models/leanstral-26-03",
+        "tagline": "Our first open-source code agent designed for Lean 4, built for formal proof engineering in realistic repositories.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "vision": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0,
+          "output": 0
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "snapshots": [
+          "labs-leanstral-2603"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
+      },
+      {
+        "id": "labs-mistral-small-creative",
+        "name": "labs-mistral-small-creative",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "A fine-tuned small model for creative writing, roleplay, and chat—trained on curated data.",
+        "status": "deprecated",
+        "release_date": "2025-12-11",
+        "deprecation_date": "2026-03-31",
+        "retirement_date": "2026-04-30",
+        "context_window": 32000,
+        "page_url": "https://docs.mistral.ai/models/mistral-small-creative-25-12",
+        "tagline": "A fine-tuned small model for creative writing, roleplay, and chat—trained on curated data.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1,
+          "output": 0.3
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
       },
       {
         "id": "magistral-medium-2506",
         "name": "magistral-medium-2506",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-10-31",
         "context_window": 40000,
@@ -126083,7 +126474,9 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
@@ -126102,18 +126495,20 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/magistral-medium-1-0-25-06",
         "open_weight": false,
-        "description": "Our first frontier-class reasoning model released June 2025.",
+        "description": "Our first frontier-class reasoning model released June 2025. ",
         "tagline": "Our first frontier-class reasoning model released June 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-06-10",
+        "retirement_date": "2025-11-30"
       },
       {
         "id": "magistral-medium-2507",
         "name": "magistral-medium-2507",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-10-31",
         "context_window": 40000,
@@ -126121,7 +126516,9 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
@@ -126144,21 +126541,25 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Our frontier-class reasoning model released July 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-07-24",
+        "retirement_date": "2025-11-30"
       },
       {
         "id": "magistral-medium-2509",
         "name": "magistral-medium-2509",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 128000,
         "alias": "magistral-medium",
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
@@ -126182,24 +126583,30 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Our frontier-class multimodal reasoning model update of September 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-09-18",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-07-31"
       },
       {
         "id": "magistral-medium",
         "name": "magistral-medium",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
-        "context_window": 40000,
+        "context_window": 128000,
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -126217,20 +126624,23 @@ export const providers: ProviderWithModels[] = [
         "model_type": "reasoning",
         "family": "magistral",
         "license": "proprietary",
-        "page_url": "https://docs.mistral.ai/models/magistral-medium-1-0-25-06",
+        "page_url": "https://docs.mistral.ai/models/magistral-medium-1-2-25-09",
         "open_weight": false,
-        "description": "Our first frontier-class reasoning model released June 2025.",
+        "description": "Our frontier-class multimodal reasoning model update of September 2025.",
         "tagline": "Our frontier-class multimodal reasoning model update of September 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-09-18",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-07-31"
       },
       {
         "id": "magistral-small-2506",
         "name": "magistral-small-2506",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-10-31",
         "context_window": 40000,
@@ -126239,7 +126649,9 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
@@ -126258,18 +126670,22 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/magistral-small-1-0-25-06",
         "open_weight": true,
-        "description": "Our small reasoning model released July 2025.",
+        "description": "Our first small reasoning model released June 2025. Learn more in our [blog post](https://mistral.ai/news/magistral/)",
         "tagline": "Our small reasoning model released July 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-06-10",
+        "retirement_date": "2025-11-30",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "magistral-small-2507",
         "name": "magistral-small-2507",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-10-31",
         "context_window": 40000,
@@ -126278,7 +126694,9 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
@@ -126301,14 +126719,18 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Our small reasoning model released July 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-07-24",
+        "retirement_date": "2025-11-30",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "magistral-small-2509",
         "name": "magistral-small-2509",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 128000,
         "alias": "magistral-small",
@@ -126316,7 +126738,9 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
@@ -126340,25 +126764,33 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Our small multimodal reasoning model update of September 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-09-18",
+        "deprecation_date": "2026-04-30",
+        "retirement_date": "2026-07-31",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "magistral-small",
         "name": "magistral-small",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
-        "context_window": 40000,
+        "context_window": 128000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true,
+          "reasoning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -126373,34 +126805,36 @@ export const providers: ProviderWithModels[] = [
           "magistral-small-2507",
           "magistral-small-2506"
         ],
-        "deprecation_date": "2025-10-31",
+        "deprecation_date": "2026-04-30",
         "model_type": "reasoning",
         "family": "magistral",
         "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/magistral-small-1-0-25-06",
+        "page_url": "https://docs.mistral.ai/models/magistral-small-1-2-25-09",
         "open_weight": true,
-        "description": "Our small reasoning model released July 2025.",
+        "description": "Our small multimodal reasoning model update of September 2025.",
         "tagline": "Our small multimodal reasoning model update of September 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-09-18",
+        "retirement_date": "2026-07-31",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
-        "id": "mathstral-7b-01",
-        "name": "mathstral-7b-01",
+        "id": "mathstral-7b-0-1",
+        "name": "mathstral-7b-0-1",
         "created_by": "mistral",
         "source": "official",
         "description": "A math dedicated model for research purposes under an open license.",
-        "status": "active",
+        "status": "deprecated",
+        "release_date": "2024-07-16",
         "context_window": 32000,
         "license": "apache-2.0",
+        "parameters": 7,
+        "active_parameters": 7,
         "page_url": "https://docs.mistral.ai/models/mathstral-7b-0-1",
         "tagline": "A math dedicated model for research purposes under an open license.",
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "vision": true
-        },
         "modalities": {
           "input": [
             "text"
@@ -126410,14 +126844,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-08"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ministral-14b-2512",
         "name": "ministral-14b-2512",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
         "status": "active",
         "context_window": 256000,
@@ -126426,11 +126860,15 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -126447,14 +126885,18 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "Best-in-class frontier AI to the edge.",
+        "release_date": "2025-12-02",
+        "active_parameters": 14,
+        "tagline": "Best-in-class frontier AI to the edge."
       },
       {
         "id": "ministral-14b",
         "name": "ministral-14b",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
         "status": "active",
         "context_window": 256000,
@@ -126462,11 +126904,15 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -126486,14 +126932,18 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "Best-in-class frontier AI to the edge.",
+        "release_date": "2025-12-02",
+        "active_parameters": 14,
+        "tagline": "Best-in-class frontier AI to the edge."
       },
       {
         "id": "ministral-3b-2410",
         "name": "ministral-3b-2410",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -126503,7 +126953,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -126514,24 +126967,28 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.1,
-          "output": 0.1
+          "input": 0.04,
+          "output": 0.04
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "parameters": 3,
         "page_url": "https://docs.mistral.ai/models/ministral-3b-24-1",
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "World’s best edge model.",
+        "release_date": "2024-10-09",
+        "retirement_date": "2025-12-31",
+        "tagline": "World’s best edge model."
       },
       {
         "id": "ministral-3b-2512",
         "name": "ministral-3b-2512",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
         "status": "active",
         "context_window": 256000,
@@ -126540,7 +126997,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -126562,26 +127022,34 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "Best-in-class frontier AI to the edge.",
+        "release_date": "2025-12-02",
+        "active_parameters": 3,
+        "tagline": "Best-in-class frontier AI to the edge."
       },
       {
         "id": "ministral-3b",
         "name": "ministral-3b",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
-        "status": "deprecated",
-        "context_window": 128000,
+        "status": "active",
+        "context_window": 256000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -126598,18 +127066,22 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "license": "apache-2.0",
         "parameters": 3,
-        "page_url": "https://docs.mistral.ai/models/ministral-3b-24-1",
+        "page_url": "https://docs.mistral.ai/models/ministral-3-3b-25-12",
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "Best-in-class frontier AI to the edge.",
+        "release_date": "2025-12-02",
+        "active_parameters": 3,
+        "tagline": "Best-in-class frontier AI to the edge."
       },
       {
         "id": "ministral-8b-2410",
         "name": "ministral-8b-2410",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -126619,7 +127091,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -126630,24 +127105,29 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.15
+          "input": 0.1,
+          "output": 0.1
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "mrl",
         "parameters": 8,
         "page_url": "https://docs.mistral.ai/models/ministral-8b-24-1",
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "Powerful edge model with extremely high performance/price ratio. Learn more in our [blog post](https://mistral.ai/news/ministraux/)",
+        "release_date": "2024-10-09",
+        "retirement_date": "2025-12-31",
+        "active_parameters": 8,
+        "tagline": "Powerful edge model with extremely high performance/price ratio."
       },
       {
         "id": "ministral-8b-2512",
         "name": "ministral-8b-2512",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
         "status": "active",
         "context_window": 256000,
@@ -126656,7 +127136,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -126678,26 +127161,34 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "Best-in-class frontier AI to the edge.",
+        "release_date": "2025-12-02",
+        "active_parameters": 8,
+        "tagline": "Best-in-class frontier AI to the edge."
       },
       {
         "id": "ministral-8b",
         "name": "ministral-8b",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "ministral",
-        "status": "deprecated",
-        "context_window": 128000,
+        "status": "active",
+        "context_window": 256000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -126714,55 +127205,126 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "license": "apache-2.0",
         "parameters": 8,
-        "page_url": "https://docs.mistral.ai/models/ministral-8b-24-1",
+        "page_url": "https://docs.mistral.ai/models/ministral-3-8b-25-12",
         "open_weight": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "description": "Best-in-class frontier AI to the edge.",
+        "release_date": "2025-12-02",
+        "active_parameters": 8,
+        "tagline": "Best-in-class frontier AI to the edge."
       },
       {
-        "id": "mistral-7b-01",
-        "name": "mistral-7b-01",
+        "id": "mistral-5-flash",
+        "name": "mistral-5-flash",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-08",
-        "status": "active",
-        "context_window": 8000,
+        "description": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combines frontier reasoning with high serving efficiency and a 1M-token context window.",
+        "status": "preview",
+        "release_date": "2026-12-17",
+        "context_window": 1000000,
+        "max_output_tokens": 256000,
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 422.1,
+        "active_parameters": 24.1,
+        "page_url": "https://docs.mistral.ai/models/mistral-5-flash",
+        "model_type": "chat",
+        "tagline": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral.",
         "capabilities": {
           "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "vision": true,
+          "reasoning": true,
           "fine_tuning": true,
-          "vision": true
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "model_type": "chat",
-        "family": "mistral-7b",
-        "license": "apache-2.0",
-        "parameters": 7,
-        "page_url": "https://docs.mistral.ai/models/mistral-7b-0-1",
+        "pricing": {
+          "input": 0.21,
+          "output": 0.6,
+          "cached_input": 0.025
+        },
         "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-5-nano",
+        "name": "mistral-5-nano",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for high-volume, latency- and cost-sensitive workloads, it delivers strong reasoning and agentic performance with a 1M-token context window.",
+        "status": "preview",
+        "release_date": "2026-12-17",
+        "context_window": 1000000,
+        "max_output_tokens": 256000,
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 95.2,
+        "active_parameters": 6.7,
+        "page_url": "https://docs.mistral.ai/models/mistral-5-nano",
+        "model_type": "chat",
+        "tagline": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "vision": true,
+          "reasoning": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.105,
+          "output": 0.3,
+          "cached_input": 0.0125
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-7b-0-1",
+        "name": "mistral-7b-0-1",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mistral-7b",
         "description": "Our very first open model, SOTA competing against models up to 2 to 3x larger.",
-        "tagline": "Our very first open model, SOTA competing against models up to 2 to 3x larger."
-      },
-      {
-        "id": "mistral-7b-02",
-        "name": "mistral-7b-02",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-10-08",
-        "status": "active",
-        "context_window": 32000,
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "vision": true
-        },
+        "status": "deprecated",
+        "release_date": "2023-09-27",
+        "deprecation_date": "2024-11-30",
+        "retirement_date": "2025-03-30",
+        "context_window": 8000,
+        "license": "apache-2.0",
+        "parameters": 7,
+        "active_parameters": 7,
+        "page_url": "https://docs.mistral.ai/models/mistral-7b-0-1",
+        "model_type": "chat",
+        "tagline": "Our very first open model, SOTA competing against models up to 2 to 3x larger.",
         "modalities": {
           "input": [
             "text"
@@ -126771,28 +127333,27 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "model_type": "chat",
-        "family": "mistral-7b",
-        "license": "apache-2.0",
-        "parameters": 7,
-        "page_url": "https://docs.mistral.ai/models/mistral-7b-0-2",
         "open_weight": true,
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-7b-0-2",
+        "name": "mistral-7b-0-2",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mistral-7b",
         "description": "An update to our first open model with better context.",
-        "tagline": "An update to our first open model with better context."
-      },
-      {
-        "id": "mistral-7b-03",
-        "name": "mistral-7b-03",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-10-08",
-        "status": "active",
+        "status": "deprecated",
+        "release_date": "2023-12-11",
+        "deprecation_date": "2024-11-30",
+        "retirement_date": "2025-03-30",
         "context_window": 32000,
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "vision": true
-        },
+        "license": "apache-2.0",
+        "parameters": 7,
+        "active_parameters": 7,
+        "page_url": "https://docs.mistral.ai/models/mistral-7b-0-2",
+        "model_type": "chat",
+        "tagline": "An update to our first open model with better context.",
         "modalities": {
           "input": [
             "text"
@@ -126801,21 +127362,35 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "model_type": "chat",
-        "family": "mistral-7b",
-        "license": "apache-2.0",
-        "parameters": 7,
-        "page_url": "https://docs.mistral.ai/models/mistral-7b-0-3",
         "open_weight": true,
-        "description": "A minor update to our first open model.",
-        "tagline": "A minor update to our first open model."
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-crash-dynamics-0-1",
+        "name": "mistral-crash-dynamics-0-1",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Mistral Crash Dynamics (Crashtral) is a 1.5-billion-parameter physics foundation model that predicts full-vehicle frontal crash behaviour from finite-element meshes. It produces node displacement, von Mises stress and plastic strain predictions to help engineers explore and compare vehicle designs faster. Crashtral complements validated simulation and physical testing; it is not intended for certification or homologation.",
+        "status": "active",
+        "page_url": "https://docs.mistral.ai/models/mistral-crash-dynamics-0-1",
+        "model_type": "other",
+        "tagline": "Mistral Crash Dynamics (Crashtral) is a 1.5-billion-parameter physics foundation model that predicts full-vehicle frontal crash behaviour from finite-element meshes.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mistral-embed-2312",
         "name": "mistral-embed-2312",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "status": "active",
         "context_window": 8000,
         "alias": "mistral-embed",
@@ -126823,7 +127398,8 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -126835,28 +127411,33 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "embed",
         "family": "mistral-embed",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-embed-23-12",
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "description": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
-        "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search."
+        "description": "State-of-the-art semantic model for extracting representation of text extracts.",
+        "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
+        "release_date": "2023-12-11",
+        "pricing": {
+          "input": 0.1
+        }
       },
       {
         "id": "mistral-embed",
         "name": "mistral-embed",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "status": "active",
         "context_window": 8000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -126871,21 +127452,25 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "embed",
         "family": "mistral-embed",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-embed-23-12",
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "description": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
-        "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search."
+        "description": "State-of-the-art semantic model for extracting representation of text extracts.",
+        "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
+        "release_date": "2023-12-11",
+        "pricing": {
+          "input": 0.1
+        }
       },
       {
         "id": "mistral-large-2402",
         "name": "mistral-large-2402",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-large",
         "status": "deprecated",
         "deprecation_date": "2024-11-30",
@@ -126908,18 +127493,20 @@ export const providers: ProviderWithModels[] = [
           "output": 1.5
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-large-1-0-24-02",
         "open_weight": true,
         "description": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
-        "tagline": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities."
+        "tagline": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
+        "release_date": "2024-02-26",
+        "retirement_date": "2025-06-16"
       },
       {
         "id": "mistral-large-2407",
         "name": "mistral-large-2407",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-08",
+        "last_updated": "2026-12-26",
         "family": "mistral-large",
         "status": "deprecated",
         "deprecation_date": "2024-11-30",
@@ -126943,18 +127530,22 @@ export const providers: ProviderWithModels[] = [
           "output": 1.5
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "mrl",
         "page_url": "https://docs.mistral.ai/models/mistral-large-2-0-24-07",
         "open_weight": true,
         "description": "A powerfull model with open weights under a MRL license, competing agains SOTA much larger models.",
-        "tagline": "A powerfull model with open weights under a MRL license, competing agains SOTA much larger models."
+        "tagline": "A powerfull model with open weights under a MRL license, competing agains SOTA much larger models.",
+        "release_date": "2024-07-24",
+        "retirement_date": "2025-03-30",
+        "parameters": 123,
+        "active_parameters": 123
       },
       {
         "id": "mistral-large-2411",
         "name": "mistral-large-2411",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-large",
         "status": "deprecated",
         "context_window": 128000,
@@ -126963,7 +127554,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -126974,11 +127568,11 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.5,
-          "output": 1.5
+          "input": 2,
+          "output": 6
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "mrl",
         "page_url": "https://docs.mistral.ai/models/mistral-large-2-1-24-11",
         "open_weight": true,
         "description": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024.",
@@ -126986,14 +127580,18 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-02-27"
+        "deprecation_date": "2026-02-27",
+        "release_date": "2024-11-18",
+        "retirement_date": "2026-05-31",
+        "parameters": 123,
+        "active_parameters": 123
       },
       {
         "id": "mistral-large-2512",
         "name": "mistral-large-2512",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-31",
+        "last_updated": "2026-12-26",
         "family": "mistral-large",
         "status": "deprecated",
         "context_window": 256000,
@@ -127002,7 +127600,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127024,8 +127625,13 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "description": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
-        "tagline": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities."
+        "description": "Multimodal mixture-of-experts architecture; base and instruct releases.",
+        "tagline": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
+        "release_date": "2025-12-02",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "parameters": 675,
+        "active_parameters": 41
       },
       {
         "id": "mistral-large-4",
@@ -127035,14 +127641,18 @@ export const providers: ProviderWithModels[] = [
         "family": "mistral-large",
         "status": "active",
         "context_window": 1000000,
-        "license": "apache-2.0",
+        "license": "mistral-ecosystem-open-weight",
         "page_url": "https://docs.mistral.ai/models/mistral-large-4-0",
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127054,41 +127664,53 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.68,
-          "output": 0.07
+          "input": 0.7,
+          "output": 2.1,
+          "cached_input": 0.07
         },
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-07"
+        "last_updated": "2026-12-26",
+        "description": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.",
+        "release_date": "2026-10-05",
+        "parameters": 1050,
+        "active_parameters": 52,
+        "tagline": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, f"
       },
       {
         "id": "mistral-large",
         "name": "mistral-large",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-large",
-        "status": "deprecated",
-        "context_window": 32000,
+        "status": "active",
+        "context_window": 1000000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "pricing": {
-          "input": 0.5,
-          "output": 1.5
+          "input": 0.7,
+          "output": 2.1,
+          "cached_input": 0.07
         },
         "snapshots": [
           "mistral-large-2512",
@@ -127097,21 +127719,24 @@ export const providers: ProviderWithModels[] = [
           "mistral-large-2402"
         ],
         "model_type": "chat",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mistral-large-1-0-24-02",
+        "license": "mistral-ecosystem-open-weight",
+        "page_url": "https://docs.mistral.ai/models/mistral-large-4-0",
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "description": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
-        "tagline": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024."
+        "description": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.",
+        "tagline": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024.",
+        "release_date": "2026-10-05",
+        "parameters": 1050,
+        "active_parameters": 52
       },
       {
         "id": "mistral-medium-2312",
         "name": "mistral-medium-2312",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-medium",
         "status": "deprecated",
         "deprecation_date": "2024-11-30",
@@ -127137,14 +127762,16 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://docs.mistral.ai/models/mistral-medium-1-0-23-12",
         "open_weight": false,
         "description": "Our first SOTA enterprise grade model.",
-        "tagline": "Our first SOTA enterprise grade model."
+        "tagline": "Our first SOTA enterprise grade model.",
+        "release_date": "2023-12-11",
+        "retirement_date": "2025-06-16"
       },
       {
         "id": "mistral-medium-2505",
         "name": "mistral-medium-2505",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-medium",
         "status": "deprecated",
         "context_window": 128000,
@@ -127152,7 +127779,10 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127171,18 +127801,21 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-medium-3-25-05",
         "open_weight": false,
-        "description": "Our frontier-class multimodal model released August 2025. Improving tone and performance.",
+        "description": "State-of-the-art performance. Simplified enterprise deployments. Cost-efficient.",
         "tagline": "Our frontier-class multimodal model released August 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-05-07",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-08-31"
       },
       {
         "id": "mistral-medium-2508",
         "name": "mistral-medium-2508",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-medium",
         "status": "deprecated",
         "context_window": 128000,
@@ -127190,7 +127823,10 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127213,45 +127849,10 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Our frontier-class multimodal model released August 2025.",
         "tools": [
           "function_calling"
-        ]
-      },
-      {
-        "id": "mistral-medium-3-5-2604",
-        "name": "mistral-medium-3-5-2604",
-        "created_by": "mistral",
-        "source": "official",
-        "family": "mistral-medium",
-        "description": "Our frontier-class multimodal model optimized for agentic and coding use cases. Released as open weights under a Modified MIT license.",
-        "status": "deprecated",
-        "context_window": 256000,
-        "model_type": "chat",
-        "license": "proprietary",
-        "alias": "mistral-medium-3-5",
-        "page_url": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
-        "tagline": "Our frontier-class multimodal model optimized for agentic and coding use cases.",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.5,
-          "output": 7.5
-        },
-        "open_weight": false,
-        "tools": [
-          "function_calling"
         ],
-        "last_updated": "2026-07-31"
+        "release_date": "2025-08-12",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-08-31"
       },
       {
         "id": "mistral-medium-3-5",
@@ -127259,17 +127860,22 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "mistral-medium",
-        "description": "Our frontier-class multimodal model optimized for agentic and coding use cases. Released as open weights under a Modified MIT license.",
+        "description": "Merged dense model unifying instruction, reasoning, and coding; configurable reasoning effort with multimodal input.",
         "status": "deprecated",
         "context_window": 256000,
-        "license": "proprietary",
-        "page_url": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
+        "license": "modified-mit",
+        "page_url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
         "model_type": "chat",
         "tagline": "Our frontier-class multimodal model optimized for agentic and coding use cases.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
-          "vision": true
+          "vision": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127291,7 +127897,12 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "mistral-medium-3-5-2604"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-04-28",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "parameters": 128,
+        "active_parameters": 128
       },
       {
         "id": "mistral-medium-latest",
@@ -127299,17 +127910,22 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "mistral-medium",
-        "description": "Our frontier-class multimodal model optimized for agentic and coding use cases. Released as open weights under a Modified MIT license.",
-        "status": "active",
+        "description": "Merged dense model unifying instruction, reasoning, and coding; configurable reasoning effort with multimodal input.",
+        "status": "deprecated",
         "context_window": 256000,
-        "license": "proprietary",
+        "license": "modified-mit",
         "page_url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
         "model_type": "chat",
         "tagline": "Our frontier-class multimodal model optimized for agentic and coding use cases.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
-          "vision": true
+          "vision": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127328,25 +127944,34 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-04-28",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "parameters": 128,
+        "active_parameters": 128
       },
       {
         "id": "mistral-medium",
         "name": "mistral-medium",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-medium",
         "status": "deprecated",
-        "context_window": 32000,
+        "context_window": 128000,
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -127363,20 +127988,23 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "chat",
         "license": "proprietary",
-        "page_url": "https://docs.mistral.ai/models/mistral-medium-1-0-23-12",
+        "page_url": "https://docs.mistral.ai/models/mistral-medium-3-1-25-08",
         "open_weight": false,
-        "description": "Our first SOTA enterprise grade model.",
+        "description": "Our frontier-class multimodal model released August 2025. Improving tone and performance.",
         "tagline": "Our frontier-class multimodal model released August 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-08-12",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-08-31"
       },
       {
         "id": "mistral-moderation-2411",
         "name": "mistral-moderation-2411",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 8000,
         "alias": "mistral-moderation",
@@ -127384,7 +128012,8 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -127396,22 +128025,27 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "moderation",
         "family": "mistral-moderation",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-moderation-24-11",
         "open_weight": true,
-        "description": "Our latest moderation model with 128k context window and jailbreaking detection. Strong performance on complex multilingual data including long multi-turn conversations.",
+        "description": "Our moderation service that enables our users to detect harmful text content",
         "tagline": "Our latest moderation model with 128k context window and jailbreaking detection, based on Ministral 3B.",
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-03-31"
+        "deprecation_date": "2026-03-31",
+        "release_date": "2024-11-06",
+        "retirement_date": "2026-06-30",
+        "pricing": {
+          "input": 0.1
+        }
       },
       {
         "id": "mistral-moderation-2603",
         "name": "mistral-moderation-2603",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "active",
         "context_window": 128000,
         "alias": "mistral-moderation",
@@ -127419,7 +128053,8 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -127431,28 +128066,33 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "moderation",
         "family": "mistral-moderation",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-moderation-26-03",
         "open_weight": true,
-        "description": "Our latest moderation model with 128k context window and jailbreaking detection. Strong performance on complex multilingual data including long multi-turn conversations.",
+        "description": "A classifier service for text content moderation.",
         "tagline": "Our latest moderation model with 128k context window and jailbreaking detection, based on Ministral 3B.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2026-03-01",
+        "pricing": {
+          "input": 0
+        }
       },
       {
         "id": "mistral-moderation",
         "name": "mistral-moderation",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
-        "status": "deprecated",
-        "context_window": 8000,
+        "last_updated": "2026-12-26",
+        "status": "active",
+        "context_window": 128000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -127468,100 +128108,56 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "moderation",
         "family": "mistral-moderation",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mistral-moderation-24-11",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/mistral-moderation-26-03",
         "open_weight": true,
-        "description": "Our latest moderation model with 128k context window and jailbreaking detection. Strong performance on complex multilingual data including long multi-turn conversations.",
+        "description": "A classifier service for text content moderation.",
         "tagline": "Our latest moderation model with 128k context window and jailbreaking detection, based on Ministral 3B.",
         "tools": [
           "function_calling"
-        ]
-      },
-      {
-        "id": "mistral-nemo-2407",
-        "name": "mistral-nemo-2407",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-09-24",
-        "status": "active",
-        "context_window": 128000,
-        "alias": "mistral-nemo",
-        "capabilities": {
-          "streaming": true,
-          "vision": true,
-          "tool_call": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.15
-        },
-        "model_type": "chat",
-        "family": "mistral-nemo",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mistral-nemo-12b-24-07",
-        "open_weight": true,
-        "description": "Our best multilingual open source model released July 2024.",
-        "tagline": "Our best multilingual open source model released July 2024.",
-        "tools": [
-          "function_calling"
-        ]
-      },
-      {
-        "id": "mistral-nemo",
-        "name": "mistral-nemo",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-09-24",
-        "status": "active",
-        "context_window": 128000,
-        "capabilities": {
-          "streaming": true,
-          "vision": true,
-          "tool_call": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.15
-        },
-        "snapshots": [
-          "mistral-nemo-2407"
         ],
-        "model_type": "chat",
-        "family": "mistral-nemo",
+        "release_date": "2026-03-01",
+        "pricing": {
+          "input": 0
+        }
+      },
+      {
+        "id": "mistral-multimodal-embed",
+        "name": "mistral-multimodal-embed",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Mistral Multimodal Embed, also known as Clipstral, is a 1.24B-parameter open-weight model that embeds images, videos, and multilingual text into a shared 1,024-dimensional space. Use it for cross-modal retrieval, zero-shot image and video classification, visual search, deduplication, and dataset curation. It preserves image aspect ratios, supports variable-resolution visual inputs, and has no fixed text context limit.",
+        "status": "active",
+        "release_date": "2026-11-30",
+        "model_type": "embed",
         "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mistral-nemo-12b-24-07",
+        "parameters": 1.24,
+        "page_url": "https://docs.mistral.ai/models/mistral-multimodal-embed",
+        "tagline": "Mistral Multimodal Embed, also known as Clipstral, is a 1.24B-parameter open-weight model that embeds images, videos, and multilingual text into a shared 1,024-dimensional space.",
+        "capabilities": {
+          "batch": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
         "open_weight": true,
-        "description": "Our best multilingual open source model released July 2024.",
-        "tagline": "Our best multilingual open source model released July 2024.",
-        "tools": [
-          "function_calling"
-        ]
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mistral-next",
         "name": "mistral-next",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
-        "status": "active",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
@@ -127575,11 +128171,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-next",
         "open_weight": true,
         "description": "A prototype model, designed to be brief and concise.",
-        "tagline": "A prototype model, designed to be brief and concise."
+        "tagline": "A prototype model, designed to be brief and concise.",
+        "release_date": "2024-02-26"
       },
       {
         "id": "mistral-ocr-2503",
@@ -127589,7 +128186,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Our first OCR optimized model.",
         "status": "deprecated",
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "alias": "mistral-ocr",
         "page_url": "https://docs.mistral.ai/models/ocr-25-03",
         "tagline": "Our first OCR optimized model.",
@@ -127600,15 +128197,18 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text",
             "image"
           ],
           "output": [
-            "text"
+            "text",
+            "image"
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26",
+        "release_date": "2025-03-06",
+        "deprecation_date": "2025-12-02",
+        "retirement_date": "2025-12-31"
       },
       {
         "id": "mistral-ocr-2505",
@@ -127617,31 +128217,39 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "status": "deprecated",
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "alias": "mistral-ocr",
         "page_url": "https://docs.mistral.ai/models/ocr-2-25-05",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
-            "text",
             "image"
           ],
           "output": [
-            "text"
+            "text",
+            "image"
           ]
         },
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-24",
-        "description": "Our OCR service powering our Document AI stack that enables our users to extract interleaved text and images. OCR 4 is available as the newer model. OCR 3 remains available for existing integrations and production workloads.",
-        "tagline": "Our first OCR optimized model."
+        "last_updated": "2026-12-26",
+        "description": "Our OCR service powering our Document AI stack that enables our users to extract interleaved text and images",
+        "tagline": "Our first OCR optimized model.",
+        "release_date": "2025-05-22",
+        "deprecation_date": "2026-02-27",
+        "retirement_date": "2026-05-31",
+        "pricing_notes": [
+          "Input: $1 /1000 Pages",
+          "Input: $3 /1000 Annotated Pages"
+        ]
       },
       {
         "id": "mistral-ocr-2512",
@@ -127650,114 +128258,167 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "status": "active",
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "alias": "mistral-ocr",
         "page_url": "https://docs.mistral.ai/models/ocr-3-25-12",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
-            "text",
             "image"
           ],
           "output": [
-            "text"
+            "text",
+            "image"
           ]
         },
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-24",
-        "description": "Our OCR service powering our Document AI stack that enables our users to extract interleaved text and images. OCR 4 is available as the newer model. OCR 3 remains available for existing integrations and production workloads.",
-        "tagline": "Our first OCR optimized model."
+        "last_updated": "2026-12-26",
+        "description": "The world's best document extraction and understanding model.",
+        "tagline": "Our first OCR optimized model.",
+        "release_date": "2025-12-18",
+        "pricing_notes": [
+          "Input: $2 /1000 Pages",
+          "Input: $3 /1000 Annotated Pages"
+        ]
+      },
+      {
+        "id": "mistral-ocr-4-0",
+        "name": "mistral-ocr-4-0",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
+        "status": "deprecated",
+        "release_date": "2026-06-23",
+        "deprecation_date": "2026-09-29",
+        "retirement_date": "2026-09-30",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/ocr-4-0",
+        "model_type": "chat",
+        "tagline": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
+        "capabilities": {
+          "batch": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        },
+        "open_weight": false,
+        "pricing_notes": [
+          "Input: $4 /1000 Pages",
+          "Input: $5 /1000 Annotated Pages"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mistral-ocr-4-1",
         "name": "mistral-ocr-4-1",
         "created_by": "mistral",
         "source": "official",
-        "description": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction, structural block labels, and block-level confidence scores.",
+        "description": "Our latest OCR service with paragraph-level bounding boxes, structural block labels, and block-level confidence scores.",
         "status": "active",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/ocr-4-1",
         "model_type": "chat",
         "tagline": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction, structural block labels, and block-level confidence scores.",
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
-            "text",
             "image"
           ],
           "output": [
-            "text"
+            "text",
+            "image"
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-07-16",
+        "pricing_notes": [
+          "Input: $4 /1000 Pages",
+          "Input: $5 /1000 Annotated Pages"
+        ]
       },
       {
         "id": "mistral-ocr-latest",
         "name": "mistral-ocr-latest",
         "created_by": "mistral",
         "source": "official",
-        "description": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
+        "description": "Our latest OCR service with paragraph-level bounding boxes, structural block labels, and block-level confidence scores.",
         "status": "active",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/ocr-4-0",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/ocr-4-1",
         "model_type": "chat",
         "tagline": "Our latest OCR service powering our Document AI stack, with native paragraph-level bounding box extraction and structural block labels.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
-            "text",
             "image"
           ],
           "output": [
-            "text"
+            "text",
+            "image"
           ]
         },
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-07-16",
+        "pricing_notes": [
+          "Input: $4 /1000 Pages",
+          "Input: $5 /1000 Annotated Pages"
+        ]
       },
       {
         "id": "mistral-ocr",
         "name": "mistral-ocr",
         "created_by": "mistral",
         "source": "official",
-        "status": "deprecated",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/ocr-25-03",
+        "status": "active",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/ocr-3-25-12",
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
-            "text",
             "image"
           ],
           "output": [
-            "text"
+            "text",
+            "image"
           ]
         },
         "open_weight": true,
@@ -127769,16 +128430,21 @@ export const providers: ProviderWithModels[] = [
           "mistral-ocr-2505",
           "mistral-ocr-2503"
         ],
-        "last_updated": "2026-09-24",
-        "description": "Our first OCR optimized model.",
-        "tagline": "Our first OCR optimized model."
+        "last_updated": "2026-12-26",
+        "description": "The world's best document extraction and understanding model.",
+        "tagline": "Our first OCR optimized model.",
+        "release_date": "2025-12-18",
+        "pricing_notes": [
+          "Input: $2 /1000 Pages",
+          "Input: $3 /1000 Annotated Pages"
+        ]
       },
       {
         "id": "mistral-saba-2502",
         "name": "mistral-saba-2502",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-06-10",
         "context_window": 32000,
@@ -127797,18 +128463,20 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "family": "mistral-saba",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-saba-25-02",
         "open_weight": true,
         "description": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia.",
-        "tagline": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia."
+        "tagline": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia.",
+        "release_date": "2025-02-17",
+        "retirement_date": "2025-09-30"
       },
       {
         "id": "mistral-saba",
         "name": "mistral-saba",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-06-10",
         "context_window": 32000,
@@ -127829,18 +128497,20 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "chat",
         "family": "mistral-saba",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-saba-25-02",
         "open_weight": true,
         "description": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia.",
-        "tagline": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia."
+        "tagline": "A finetuned Small model trained on meticulously curated datasets from across the Middle East and South Asia.",
+        "release_date": "2025-02-17",
+        "retirement_date": "2025-09-30"
       },
       {
         "id": "mistral-small-2402",
         "name": "mistral-small-2402",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-small",
         "status": "deprecated",
         "deprecation_date": "2024-11-30",
@@ -127863,18 +128533,20 @@ export const providers: ProviderWithModels[] = [
           "output": 0.6
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/mistral-small-1-0-24-02",
         "open_weight": true,
         "description": "An enterprise grade small model for efficiency.",
-        "tagline": "An enterprise grade small model for efficiency."
+        "tagline": "An enterprise grade small model for efficiency.",
+        "release_date": "2024-02-26",
+        "retirement_date": "2025-06-16"
       },
       {
         "id": "mistral-small-2409",
         "name": "mistral-small-2409",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-small",
         "status": "deprecated",
         "deprecation_date": "2025-11-06",
@@ -127884,7 +128556,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127895,25 +128570,29 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.6
+          "input": 0.1,
+          "output": 0.3
         },
         "model_type": "chat",
-        "license": "apache-2.0",
+        "license": "mrl",
         "page_url": "https://docs.mistral.ai/models/mistral-small-2-0-24-09",
         "open_weight": true,
         "description": "An update to our efficient small model with open weights under an MRL license.",
         "tagline": "An update to our efficient small model with open weights under an MRL license.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2024-09-17",
+        "retirement_date": "2025-11-30",
+        "parameters": 22,
+        "active_parameters": 22
       },
       {
         "id": "mistral-small-2501",
         "name": "mistral-small-2501",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-small",
         "status": "deprecated",
         "deprecation_date": "2025-11-06",
@@ -127923,7 +128602,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -127934,8 +128616,8 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.6
+          "input": 0.1,
+          "output": 0.3
         },
         "model_type": "chat",
         "license": "apache-2.0",
@@ -127945,14 +128627,18 @@ export const providers: ProviderWithModels[] = [
         "tagline": "A small efficient and powerfull 24B open model for personal or commercial use.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-01-30",
+        "retirement_date": "2025-11-30",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "mistral-small-2503",
         "name": "mistral-small-2503",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-small",
         "status": "deprecated",
         "deprecation_date": "2025-11-06",
@@ -127962,19 +128648,23 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.6
+          "input": 0.1,
+          "output": 0.3
         },
         "model_type": "chat",
         "license": "apache-2.0",
@@ -127984,14 +128674,18 @@ export const providers: ProviderWithModels[] = [
         "tagline": "A new leader in the small models category with image understanding capabilities, released March 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-03-17",
+        "retirement_date": "2025-11-30",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "mistral-small-2506",
         "name": "mistral-small-2506",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-small",
         "status": "deprecated",
         "context_window": 128000,
@@ -128000,36 +128694,45 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.6
+          "input": 0.1,
+          "output": 0.3
         },
         "model_type": "chat",
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/mistral-small-3-2-25-06",
         "open_weight": true,
-        "description": "An update to our previous small model, released June 2025.",
+        "description": "SOTA. Multimodal. Multilingual. Apache 2.0.",
         "tagline": "An update to our previous small model, released June 2025.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2025-06-20",
+        "deprecation_date": "2026-04-30",
+        "retirement_date": "2026-07-31",
+        "parameters": 24,
+        "active_parameters": 24
       },
       {
         "id": "mistral-small-2603",
         "name": "mistral-small-2603",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-small",
         "status": "active",
         "context_window": 256000,
@@ -128038,11 +128741,16 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -128056,108 +128764,38 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
         "open_weight": true,
-        "description": "Our powerful hybrid model unifying instruct, reasoning, and coding capabilities in a single model. 119B parameters with 6.5B active.",
+        "description": "Hybrid instruct and reasoning MoE; unifies Instruct, Magistral, and Devstral into one model with multimodal input.",
         "tagline": "Our powerful hybrid model unifying instruct, reasoning, and coding capabilities in a single model.",
         "tools": [
           "function_calling"
-        ]
-      },
-      {
-        "id": "mistral-small-creative-2512",
-        "name": "mistral-small-creative-2512",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-09-24",
-        "family": "mistral-small",
-        "status": "active",
-        "context_window": 32000,
-        "alias": "mistral-small-creative",
-        "capabilities": {
-          "streaming": true,
-          "vision": true,
-          "tool_call": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.1,
-          "output": 0.3
-        },
-        "model_type": "chat",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mistral-small-creative-25-12",
-        "open_weight": true,
-        "description": "An experimental specialized small model trained on meticulously curated data, designed for creative writing, narrative generation, roleplay and character-driven dialog, general-purpose instruction following and conversational agents.",
-        "tagline": "An experimental specialized small model trained on meticulously curated data, designed for creative writing, narrative generation, roleplay and character-driven dialog, general-purpose instruction fol",
-        "tools": [
-          "function_calling"
-        ]
-      },
-      {
-        "id": "mistral-small-creative",
-        "name": "mistral-small-creative",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-09-24",
-        "family": "mistral-small",
-        "status": "active",
-        "context_window": 32000,
-        "capabilities": {
-          "streaming": true,
-          "vision": true,
-          "tool_call": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.1,
-          "output": 0.3
-        },
-        "snapshots": [
-          "mistral-small-creative-2512"
         ],
-        "model_type": "chat",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mistral-small-creative-25-12",
-        "open_weight": true,
-        "description": "An experimental specialized small model trained on meticulously curated data, designed for creative writing, narrative generation, roleplay and character-driven dialog, general-purpose instruction following and conversational agents.",
-        "tagline": "An experimental specialized small model trained on meticulously curated data, designed for creative writing, narrative generation, roleplay and character-driven dialog, general-purpose instruction fol",
-        "tools": [
-          "function_calling"
-        ]
+        "release_date": "2026-03-16",
+        "parameters": 119,
+        "active_parameters": 6.5
       },
       {
         "id": "mistral-small",
         "name": "mistral-small",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "mistral-small",
-        "status": "deprecated",
-        "context_window": 32000,
+        "status": "active",
+        "context_window": 256000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -128177,32 +128815,33 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "chat",
         "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mistral-small-1-0-24-02",
+        "page_url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
         "open_weight": true,
-        "description": "An enterprise grade small model for efficiency.",
+        "description": "Hybrid instruct and reasoning MoE; unifies Instruct, Magistral, and Devstral into one model with multimodal input.",
         "tagline": "Our powerful hybrid model unifying instruct, reasoning, and coding capabilities in a single model.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2026-03-16",
+        "parameters": 119,
+        "active_parameters": 6.5
       },
       {
-        "id": "mixtral-8x22b-0-1-03",
-        "name": "mixtral-8x22b-0-1-03",
+        "id": "open-codestral-mamba",
+        "name": "open-codestral-mamba",
         "created_by": "mistral",
         "source": "official",
-        "family": "mixtral",
-        "description": "A large open MoE model competing with much larger dense models.",
-        "status": "active",
-        "context_window": 64000,
+        "description": "A coding dedicated model using a mamba 2 architecture for research purposes under an open license.",
+        "status": "deprecated",
+        "release_date": "2024-07-16",
+        "deprecation_date": "2025-06-06",
+        "retirement_date": "2025-06-06",
+        "context_window": 256000,
         "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mixtral-8x22b-0-1-0-3",
-        "model_type": "chat",
-        "tagline": "A large open MoE model competing with much larger dense models.",
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "vision": true
-        },
+        "parameters": 7,
+        "active_parameters": 7,
+        "page_url": "https://docs.mistral.ai/models/codestral-mamba-7b-0-1",
+        "tagline": "A coding dedicated model using a mamba 2 architecture for research purposes under an open license.",
         "modalities": {
           "input": [
             "text"
@@ -128212,26 +128851,24 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-08"
+        "last_updated": "2026-12-26"
       },
       {
-        "id": "mixtral-8x7b-01",
-        "name": "mixtral-8x7b-01",
+        "id": "open-mistral-7b",
+        "name": "open-mistral-7b",
         "created_by": "mistral",
         "source": "official",
-        "family": "mixtral",
-        "description": "Our first open MoE model, SOTA competing against models up to 2 to 3x larger.",
-        "status": "active",
+        "description": "A minor update to our first open model.",
+        "status": "deprecated",
+        "release_date": "2024-05-22",
+        "deprecation_date": "2024-11-30",
+        "retirement_date": "2025-03-30",
         "context_window": 32000,
         "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/mixtral-8x7b-0-1",
-        "model_type": "chat",
-        "tagline": "Our first open MoE model, SOTA competing against models up to 2 to 3x larger.",
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "vision": true
-        },
+        "parameters": 7,
+        "active_parameters": 7,
+        "page_url": "https://docs.mistral.ai/models/mistral-7b-0-3",
+        "tagline": "A minor update to our first open model.",
         "modalities": {
           "input": [
             "text"
@@ -128241,14 +128878,166 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-08"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "open-mistral-nemo-2407",
+        "name": "open-mistral-nemo-2407",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "State-of-the-art Mistral model trained specifically for code tasks.",
+        "status": "deprecated",
+        "release_date": "2024-07-18",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-07-31",
+        "context_window": 128000,
+        "license": "apache-2.0",
+        "parameters": 12,
+        "active_parameters": 12,
+        "alias": "open-mistral-nemo",
+        "page_url": "https://docs.mistral.ai/models/mistral-nemo-12b-24-07",
+        "tagline": "State-of-the-art Mistral model trained specifically for code tasks.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.15
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
+      },
+      {
+        "id": "open-mistral-nemo",
+        "name": "open-mistral-nemo",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "State-of-the-art Mistral model trained specifically for code tasks.",
+        "status": "deprecated",
+        "release_date": "2024-07-18",
+        "deprecation_date": "2026-05-22",
+        "retirement_date": "2026-07-31",
+        "context_window": 128000,
+        "license": "apache-2.0",
+        "parameters": 12,
+        "active_parameters": 12,
+        "page_url": "https://docs.mistral.ai/models/mistral-nemo-12b-24-07",
+        "tagline": "State-of-the-art Mistral model trained specifically for code tasks.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.15
+        },
+        "open_weight": true,
+        "tools": [
+          "function_calling"
+        ],
+        "snapshots": [
+          "open-mistral-nemo-2407"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
+      },
+      {
+        "id": "open-mixtral-8x22b",
+        "name": "open-mixtral-8x22b",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Mixtral 8x22B is currently the most performant open model. A performant, 22B sparse Mixture-of-Experts (SMoE). Uses only 39B active parameters out of 141B.",
+        "status": "deprecated",
+        "release_date": "2024-04-17",
+        "deprecation_date": "2024-11-30",
+        "retirement_date": "2025-03-30",
+        "context_window": 64000,
+        "license": "apache-2.0",
+        "parameters": 141,
+        "active_parameters": 39,
+        "page_url": "https://docs.mistral.ai/models/mixtral-8x22b-0-1-0-3",
+        "tagline": "Mixtral 8x22B is currently the most performant open model.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 6
+        },
+        "open_weight": true,
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "open-mixtral-8x7b",
+        "name": "open-mixtral-8x7b",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "A 7B sparse Mixture-of-Experts (SMoE). Uses 12.9B active parameters out of 45B total.",
+        "status": "deprecated",
+        "release_date": "2023-12-11",
+        "deprecation_date": "2024-11-30",
+        "retirement_date": "2025-03-30",
+        "context_window": 32000,
+        "license": "apache-2.0",
+        "parameters": 47,
+        "active_parameters": 13,
+        "page_url": "https://docs.mistral.ai/models/mixtral-8x7b-0-1",
+        "tagline": "A 7B sparse Mixture-of-Experts (SMoE).",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.7,
+          "output": 0.7
+        },
+        "open_weight": true,
+        "last_updated": "2026-12-26"
       },
       {
         "id": "pixtral-12b-2409",
         "name": "pixtral-12b-2409",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "pixtral",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -128258,11 +129047,15 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -128273,18 +129066,25 @@ export const providers: ProviderWithModels[] = [
         "parameters": 12,
         "page_url": "https://docs.mistral.ai/models/pixtral-12b-24-09",
         "open_weight": true,
-        "description": "A 12B model with image understanding capabilities in addition to text.",
+        "description": "Vision-capable small model.",
         "tagline": "A 12B model with image understanding capabilities in addition to text.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2024-09-11",
+        "retirement_date": "2025-12-31",
+        "active_parameters": 12,
+        "pricing": {
+          "input": 0.15,
+          "output": 0.15
+        }
       },
       {
         "id": "pixtral-12b",
         "name": "pixtral-12b",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "pixtral",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -128293,11 +129093,15 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -128311,18 +129115,25 @@ export const providers: ProviderWithModels[] = [
         "parameters": 12,
         "page_url": "https://docs.mistral.ai/models/pixtral-12b-24-09",
         "open_weight": true,
-        "description": "A 12B model with image understanding capabilities in addition to text.",
+        "description": "Vision-capable small model.",
         "tagline": "A 12B model with image understanding capabilities in addition to text.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "release_date": "2024-09-11",
+        "retirement_date": "2025-12-31",
+        "active_parameters": 12,
+        "pricing": {
+          "input": 0.15,
+          "output": 0.15
+        }
       },
       {
         "id": "pixtral-large-2411",
         "name": "pixtral-large-2411",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "pixtral",
         "status": "deprecated",
         "context_window": 128000,
@@ -128331,7 +129142,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -128347,20 +129161,26 @@ export const providers: ProviderWithModels[] = [
           "output": 6
         },
         "model_type": "chat",
-        "license": "mnpl",
+        "license": "mrl",
         "page_url": "https://docs.mistral.ai/models/pixtral-large-24-11",
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-02-27"
+        "deprecation_date": "2026-02-27",
+        "description": "Vision-capable large model with frontier reasoning capabilities.",
+        "release_date": "2024-11-18",
+        "retirement_date": "2026-05-31",
+        "parameters": 124,
+        "active_parameters": 124,
+        "tagline": "Vision-capable large model with frontier reasoning capabilities."
       },
       {
         "id": "pixtral-large",
         "name": "pixtral-large",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "family": "pixtral",
         "status": "deprecated",
         "context_window": 128000,
@@ -128368,7 +129188,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -128387,27 +129210,35 @@ export const providers: ProviderWithModels[] = [
           "pixtral-large-2411"
         ],
         "model_type": "chat",
-        "license": "mnpl",
+        "license": "mrl",
         "page_url": "https://docs.mistral.ai/models/pixtral-large-24-11",
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-02-27"
+        "deprecation_date": "2026-02-27",
+        "description": "Vision-capable large model with frontier reasoning capabilities.",
+        "release_date": "2024-11-18",
+        "retirement_date": "2026-05-31",
+        "parameters": 124,
+        "active_parameters": 124,
+        "tagline": "Vision-capable large model with frontier reasoning capabilities."
       },
       {
-        "id": "shieldstral-10",
-        "name": "shieldstral-10",
+        "id": "shieldstral-1-0",
+        "name": "shieldstral-1-0",
         "created_by": "mistral",
         "source": "official",
-        "description": "A compact multimodal moderation model for prompt moderation, response moderation, prompt-response pair classification, refusal detection, and safety filtering across text and image inputs. It uses natural-language policy questions and returns a yes or no classification.",
-        "status": "active",
+        "description": "Text and image safety classification against a supplied policy.",
+        "status": "preview",
+        "release_date": "2026-08-04",
         "context_window": 32000,
         "license": "apache-2.0",
+        "parameters": 3.8,
+        "active_parameters": 3.8,
         "page_url": "https://docs.mistral.ai/models/shieldstral-1-0",
-        "tagline": "A compact multimodal moderation model for prompt moderation, response moderation, prompt-response pair classification, refusal detection, and safety filtering across text and image inputs.",
+        "tagline": "Text and image safety classification against a supplied policy.",
         "capabilities": {
-          "streaming": true,
           "vision": true,
           "fine_tuning": true
         },
@@ -128421,7 +129252,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "timestral-1-0-123m",
@@ -128430,7 +129261,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "status": "active",
         "context_window": 32000,
-        "license": "apache-2.0",
+        "license": "modified-mit",
         "page_url": "https://docs.mistral.ai/models/timestral-1-0-123m",
         "capabilities": {
           "streaming": true,
@@ -128445,7 +129276,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26",
+        "description": "Timestral 1.0 123M is a time series foundation model for zero-shot forecasting. Part of the Timestral family, it offers a balance of forecast accuracy and efficiency, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.",
+        "model_type": "other",
+        "parameters": 0.123,
+        "active_parameters": 0.123,
+        "tagline": "Timestral 1.0 123M is a time series foundation model for zero-shot forecasting."
       },
       {
         "id": "timestral-1-0-209m",
@@ -128454,7 +129290,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "status": "active",
         "context_window": 32000,
-        "license": "apache-2.0",
+        "license": "modified-mit",
         "page_url": "https://docs.mistral.ai/models/timestral-1-0-209m",
         "capabilities": {
           "streaming": true,
@@ -128469,7 +129305,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-17"
+        "last_updated": "2026-12-26",
+        "description": "Timestral 1.0 209M is a time series foundation model for zero-shot forecasting. It ranks first among pretrained and zero-shot models on GIFT-Eval, TIME, and fev-bench, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.",
+        "model_type": "other",
+        "parameters": 0.209,
+        "active_parameters": 0.209,
+        "tagline": "Timestral 1.0 209M is a time series foundation model for zero-shot forecasting."
       },
       {
         "id": "timestral-1-0-28m",
@@ -128478,7 +129319,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "status": "active",
         "context_window": 32000,
-        "license": "apache-2.0",
+        "license": "modified-mit",
         "page_url": "https://docs.mistral.ai/models/timestral-1-0-28m",
         "capabilities": {
           "streaming": true,
@@ -128493,7 +129334,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26",
+        "description": "Timestral 1.0 28M is a time series foundation model for zero-shot forecasting. Part of the Timestral family, it is optimised for low-latency forecasting, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.",
+        "model_type": "other",
+        "parameters": 0.028,
+        "active_parameters": 0.028,
+        "tagline": "Timestral 1.0 28M is a time series foundation model for zero-shot forecasting."
       },
       {
         "id": "timestral-1-0-5m",
@@ -128502,7 +129348,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "status": "active",
         "context_window": 32000,
-        "license": "apache-2.0",
+        "license": "modified-mit",
         "page_url": "https://docs.mistral.ai/models/timestral-1-0-5m",
         "capabilities": {
           "streaming": true,
@@ -128517,7 +129363,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26",
+        "description": "Timestral 1.0 5M is a time series foundation model for zero-shot forecasting. The smallest model in the Timestral family, it delivers fast, lightweight forecasts, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.",
+        "model_type": "other",
+        "parameters": 0.005,
+        "active_parameters": 0.005,
+        "tagline": "Timestral 1.0 5M is a time series foundation model for zero-shot forecasting."
       },
       {
         "id": "timestral-1-0",
@@ -128544,11 +129395,55 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-17"
       },
       {
+        "id": "voxtral-mini-25-07",
+        "name": "voxtral-mini-25-07",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "voxtral",
+        "description": "Low-latency speech recognition for edge and devices.",
+        "status": "deprecated",
+        "release_date": "2025-07-15",
+        "deprecation_date": "2026-02-27",
+        "retirement_date": "2026-05-31",
+        "context_window": 32000,
+        "license": "apache-2.0",
+        "parameters": 4,
+        "active_parameters": 4,
+        "page_url": "https://docs.mistral.ai/models/voxtral-mini-25-07",
+        "model_type": "audio",
+        "tagline": "Low-latency speech recognition for edge and devices.",
+        "capabilities": {
+          "streaming": true,
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.04,
+          "output": 0.04
+        },
+        "open_weight": true,
+        "pricing_notes": [
+          "Input: $0.001 /Min"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "voxtral-mini-2507",
         "name": "voxtral-mini-2507",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 32000,
         "alias": "voxtral-mini",
@@ -128560,30 +129455,35 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
-        "model_type": "audio",
+        "model_type": "transcription",
         "family": "voxtral",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/voxtral-mini-25-07",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-25-07",
         "open_weight": true,
-        "description": "A mini version of our first audio input model.",
+        "description": "An efficient audio input model, pre-trained and optimized for transcription purposes only.",
         "tagline": "An efficient audio input model, fine-tuned and optimized for transcription purposes only.",
         "tools": [
           "function_calling"
         ],
-        "deprecation_date": "2026-02-27"
+        "deprecation_date": "2026-02-27",
+        "release_date": "2025-07-15",
+        "retirement_date": "2026-05-31",
+        "pricing_notes": [
+          "Input: $0.002 /Min"
+        ]
       },
       {
         "id": "voxtral-mini-2602",
         "name": "voxtral-mini-2602",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-31",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "alias": "voxtral-mini",
         "capabilities": {
@@ -128594,22 +129494,28 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
         "context_window": 32000,
-        "model_type": "audio",
+        "model_type": "transcription",
         "family": "voxtral",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
         "open_weight": true,
-        "description": "An efficient audio input model, pre-trained and optimized for transcription purposes only.",
+        "description": "State-of-the-art batch audio transcription.",
         "tagline": "An efficient audio input model, fine-tuned and optimized for transcription purposes only.",
         "tools": [
           "function_calling"
+        ],
+        "release_date": "2026-02-04",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "pricing_notes": [
+          "Input: $0.003 /Min"
         ]
       },
       {
@@ -128618,32 +129524,66 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "voxtral",
-        "status": "active",
+        "status": "preview",
         "context_window": 32000,
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0",
-        "model_type": "audio",
+        "model_type": "transcription",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-21"
+        "last_updated": "2026-12-26",
+        "description": "Efficient, low-latency speech transcription model. Supports multilingual transcription, diarization and context biasing in over 50 languages.",
+        "release_date": "2026-10-20",
+        "tagline": "Efficient, low-latency speech transcription model.",
+        "pricing_notes": [
+          "Input: $0.0035 /Min"
+        ]
+      },
+      {
+        "id": "voxtral-mini-transcribe-3-1",
+        "name": "voxtral-mini-transcribe-3-1",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "voxtral",
+        "description": "Fast, cost-effective speech transcription model with diarization, speaker references, multi-language forcing, context biasing, and long-audio support across 54 languages.",
+        "status": "preview",
+        "release_date": "2026-12-21",
+        "context_window": 64000,
+        "model_type": "transcription",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+        "tagline": "Fast, cost-effective speech transcription model with diarization, speaker references, multi-language forcing, context biasing, and long-audio support across 54 languages.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": false,
+        "pricing_notes": [
+          "Input: $0.0035 /Min"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "voxtral-mini-transcribe-realtime-2602",
         "name": "voxtral-mini-transcribe-realtime-2602",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-31",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "alias": "voxtral-mini-transcribe-realtime",
         "capabilities": {
@@ -128654,7 +129594,7 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
@@ -128665,10 +129605,18 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
         "open_weight": true,
-        "description": "An efficient audio input model, pre-trained and optimized for live transcription purposes only.",
+        "description": "Streaming transcription with configurable latency.",
         "tagline": "An efficient audio input model, fine-tuned and optimized for live transcription purposes only.",
         "tools": [
           "function_calling"
+        ],
+        "release_date": "2026-02-04",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "parameters": 4,
+        "active_parameters": 4,
+        "pricing_notes": [
+          "Input: $0.006 /Min"
         ]
       },
       {
@@ -128677,31 +129625,65 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "voxtral",
-        "status": "active",
-        "license": "apache-2.0",
+        "status": "preview",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0",
-        "model_type": "audio",
+        "model_type": "transcription",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-21"
+        "last_updated": "2026-12-26",
+        "description": "A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages. ",
+        "release_date": "2026-10-20",
+        "tagline": "A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages.",
+        "pricing_notes": [
+          "Input: $0.008 /Min"
+        ]
+      },
+      {
+        "id": "voxtral-mini-transcribe-realtime-3-1",
+        "name": "voxtral-mini-transcribe-realtime-3-1",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "voxtral",
+        "description": "Realtime streaming transcription model built for voice agents, delivering sub-500ms latency, end-of-turn detection, on-demand flush, diarization, speaker references, and multi-language forcing across 46 languages and dialects.",
+        "status": "preview",
+        "release_date": "2026-12-21",
+        "context_window": 64000,
+        "model_type": "transcription",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+        "tagline": "Realtime streaming transcription model built for voice agents, delivering sub-500ms latency, end-of-turn detection, on-demand flush, diarization, speaker references, and multi-language forcing across ",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": false,
+        "pricing_notes": [
+          "Input: $0.008 /Min"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "voxtral-mini-transcribe-realtime",
         "name": "voxtral-mini-transcribe-realtime",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-10-31",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "capabilities": {
           "streaming": true,
@@ -128711,7 +129693,7 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
@@ -128725,10 +129707,18 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
         "open_weight": true,
-        "description": "An efficient audio input model, pre-trained and optimized for live transcription purposes only.",
+        "description": "Streaming transcription with configurable latency.",
         "tagline": "An efficient audio input model, fine-tuned and optimized for live transcription purposes only.",
         "tools": [
           "function_calling"
+        ],
+        "release_date": "2026-02-04",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "parameters": 4,
+        "active_parameters": 4,
+        "pricing_notes": [
+          "Input: $0.006 /Min"
         ]
       },
       {
@@ -128737,10 +129727,10 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "voxtral",
-        "description": "Our state-of-the-art text-to-speech model with zero-shot voice cloning. Supports 9 languages, streaming with ~90ms time-to-first-audio, and no transcript required for voice prompts.",
+        "description": "Speech generation with reference voices. ",
         "status": "deprecated",
         "model_type": "tts",
-        "license": "apache-2.0",
+        "license": "cc-by-nc-4.0",
         "alias": "voxtral-mini-tts",
         "page_url": "https://docs.mistral.ai/models/voxtral-tts-26-03",
         "tagline": "Our state-of-the-art text-to-speech model with zero-shot voice cloning.",
@@ -128752,17 +129742,26 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
-            "text"
+            "audio"
           ]
         },
         "open_weight": true,
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-31"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-03-23",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "parameters": 4,
+        "active_parameters": 4,
+        "pricing_notes": [
+          "Input: $16 /M Chars"
+        ]
       },
       {
         "id": "voxtral-mini-tts-3-0",
@@ -128770,9 +129769,9 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "voxtral",
-        "description": "Our state-of-the-art text-to-speech model with zero-shot voice cloning and professional voice cloning. Supports 35+ languages and 50+ dialects, streaming with ~90 ms time-to-first-audio, 5 output formats, 34 emotion tags, and 2 pace tags.",
-        "status": "active",
-        "license": "apache-2.0",
+        "description": "State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects",
+        "status": "preview",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-0",
         "model_type": "tts",
         "tagline": "Our state-of-the-art text-to-speech model with zero-shot voice cloning and professional voice cloning.",
@@ -128782,14 +129781,47 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
-            "text"
+            "audio"
           ]
         },
         "open_weight": true,
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-10-20",
+        "pricing_notes": [
+          "Input: $13 /M Chars"
+        ]
+      },
+      {
+        "id": "voxtral-mini-tts-3-1",
+        "name": "voxtral-mini-tts-3-1",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "voxtral",
+        "description": "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, phoneme hints, and offline or realtime streaming.",
+        "status": "preview",
+        "release_date": "2026-12-21",
+        "model_type": "tts",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+        "tagline": "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, ",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "open_weight": false,
+        "pricing_notes": [
+          "Input: $13 /M Chars"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "voxtral-mini-tts",
@@ -128797,9 +129829,9 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "voxtral",
-        "description": "Our state-of-the-art text-to-speech model with zero-shot voice cloning. Supports 9 languages, streaming with ~90ms time-to-first-audio, and no transcript required for voice prompts.",
+        "description": "Speech generation with reference voices. ",
         "status": "deprecated",
-        "license": "apache-2.0",
+        "license": "cc-by-nc-4.0",
         "page_url": "https://docs.mistral.ai/models/voxtral-tts-26-03",
         "model_type": "tts",
         "tagline": "Our state-of-the-art text-to-speech model with zero-shot voice cloning.",
@@ -128811,10 +129843,11 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
-            "text"
+            "audio"
           ]
         },
         "open_weight": true,
@@ -128824,14 +129857,22 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "voxtral-mini-tts-2603"
         ],
-        "last_updated": "2026-10-31"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-03-23",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "parameters": 4,
+        "active_parameters": 4,
+        "pricing_notes": [
+          "Input: $16 /M Chars"
+        ]
       },
       {
         "id": "voxtral-mini",
         "name": "voxtral-mini",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 32000,
         "capabilities": {
@@ -128842,7 +129883,7 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
@@ -128852,15 +129893,21 @@ export const providers: ProviderWithModels[] = [
           "voxtral-mini-2507",
           "voxtral-mini-2602"
         ],
-        "model_type": "audio",
+        "model_type": "transcription",
         "family": "voxtral",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/voxtral-mini-25-07",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
         "open_weight": true,
-        "description": "A mini version of our first audio input model.",
+        "description": "State-of-the-art batch audio transcription.",
         "tagline": "An efficient audio input model, fine-tuned and optimized for transcription purposes only.",
         "tools": [
           "function_calling"
+        ],
+        "release_date": "2026-02-04",
+        "deprecation_date": "2026-10-31",
+        "retirement_date": "2027-04-30",
+        "pricing_notes": [
+          "Input: $0.003 /Min"
         ]
       },
       {
@@ -128868,7 +129915,7 @@ export const providers: ProviderWithModels[] = [
         "name": "voxtral-small-2507",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "active",
         "context_window": 32000,
         "alias": "voxtral-small",
@@ -128876,10 +129923,14 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
+            "audio",
             "text"
           ],
           "output": [
@@ -128891,10 +129942,20 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
         "open_weight": true,
-        "description": "Our first model with audio input capabilities for instruct use cases.",
+        "description": "Audio and text understanding; transcribes, translates, and answers questions from speech with text output.",
         "tagline": "Our first model with audio input capabilities for instruct use cases.",
         "tools": [
           "function_calling"
+        ],
+        "release_date": "2025-07-15",
+        "parameters": 24,
+        "active_parameters": 24,
+        "pricing": {
+          "input": 0.1,
+          "output": 0.3
+        },
+        "pricing_notes": [
+          "Input: $0.004 /Min"
         ]
       },
       {
@@ -128903,11 +129964,11 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "voxtral",
-        "status": "active",
+        "status": "preview",
         "context_window": 32000,
-        "license": "apache-2.0",
+        "license": "proprietary",
         "page_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0",
-        "model_type": "audio",
+        "model_type": "transcription",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -128915,7 +129976,7 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
@@ -128925,24 +129986,62 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-21"
+        "last_updated": "2026-12-26",
+        "description": "Highest accuracy speech transcription model. State-of-the-art multilingual transcription and diarization, with support for over 50 languages and context biasing.",
+        "release_date": "2026-10-20",
+        "tagline": "Highest accuracy speech transcription model.",
+        "pricing_notes": [
+          "Input: $0.004 /Min"
+        ]
+      },
+      {
+        "id": "voxtral-small-transcribe-3-1",
+        "name": "voxtral-small-transcribe-3-1",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "voxtral",
+        "description": "Highest-accuracy speech transcription model. Supports multilingual transcription, diarization, speaker references, multi-language forcing, context biasing, and long audio across 54 languages.",
+        "status": "preview",
+        "release_date": "2026-12-21",
+        "context_window": 64000,
+        "model_type": "transcription",
+        "license": "proprietary",
+        "page_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+        "tagline": "Highest-accuracy speech transcription model.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight": false,
+        "pricing_notes": [
+          "Input: $0.004 /Min"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "voxtral-small",
         "name": "voxtral-small",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "status": "active",
         "context_window": 32000,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
+            "audio",
             "text"
           ],
           "output": [
@@ -128957,95 +130056,40 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "page_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
         "open_weight": true,
-        "description": "Our first model with audio input capabilities for instruct use cases.",
+        "description": "Audio and text understanding; transcribes, translates, and answers questions from speech with text output.",
         "tagline": "Our first model with audio input capabilities for instruct use cases.",
         "tools": [
           "function_calling"
+        ],
+        "release_date": "2025-07-15",
+        "parameters": 24,
+        "active_parameters": 24,
+        "pricing": {
+          "input": 0.1,
+          "output": 0.3
+        },
+        "pricing_notes": [
+          "Input: $0.004 /Min"
         ]
-      },
-      {
-        "id": "voxtral-tts-2603",
-        "name": "voxtral-tts-2603",
-        "created_by": "mistral",
-        "source": "official",
-        "family": "voxtral",
-        "description": "Our state-of-the-art text-to-speech model with zero-shot voice cloning. Supports 9 languages, streaming with ~100ms time-to-first-audio, and no transcript required for voice prompts.",
-        "status": "deprecated",
-        "model_type": "tts",
-        "license": "apache-2.0",
-        "alias": "voxtral-tts",
-        "page_url": "https://docs.mistral.ai/models/voxtral-tts-26-03",
-        "tagline": "Our state-of-the-art text-to-speech model with zero-shot voice cloning.",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "tools": [
-          "function_calling"
-        ],
-        "last_updated": "2026-07-31"
-      },
-      {
-        "id": "voxtral-tts",
-        "name": "voxtral-tts",
-        "created_by": "mistral",
-        "source": "official",
-        "family": "voxtral",
-        "description": "Our state-of-the-art text-to-speech model with zero-shot voice cloning. Supports 9 languages, streaming with ~100ms time-to-first-audio, and no transcript required for voice prompts.",
-        "status": "deprecated",
-        "license": "apache-2.0",
-        "page_url": "https://docs.mistral.ai/models/voxtral-tts-26-03",
-        "model_type": "tts",
-        "tagline": "Our state-of-the-art text-to-speech model with zero-shot voice cloning.",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "tools": [
-          "function_calling"
-        ],
-        "snapshots": [
-          "voxtral-tts-2603"
-        ],
-        "last_updated": "2026-07-31"
       },
       {
         "id": "zai-glm-5-2",
         "name": "zai-glm-5-2",
         "created_by": "zai",
         "source": "official",
-        "description": "A third-party open weight text model from Z.ai, hosted by Mistral for long-context coding and agentic workflows. The model is served without Mistral modifications.",
+        "description": "Third-party model specializing in long-context agentic workflows and coding.",
         "status": "deprecated",
         "context_window": 1000000,
         "page_url": "https://docs.mistral.ai/models/zai-glm-5-2",
         "tagline": "A third-party open weight text model from Z.ai, hosted by Mistral for long-context coding and agentic workflows.",
         "capabilities": {
           "streaming": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -129057,12 +130101,22 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 1.4,
-          "output": 4.4
+          "output": 4.4,
+          "cached_input": 0.14
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-01"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-08-06",
+        "deprecation_date": "2026-09-29",
+        "retirement_date": "2026-10-31",
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "parameters": 753,
+        "active_parameters": 40,
+        "open_weight": true,
+        "model_type": "chat"
       },
       {
         "id": "zai-glm-5-3-flash",
@@ -129075,7 +130129,12 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "tool_call": true,
-          "vision": true
+          "vision": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -129089,21 +130148,40 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26",
+        "description": "Z.AI's GLM 5.3 Flash is a multimodal 320B-parameter (18B active) Mixture-of-Experts model. Built for developer agent workflows, visual coding, and complex tool-use tasks. The model is served without Mistral modifications.",
+        "release_date": "2026-10-22",
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "parameters": 320,
+        "active_parameters": 18,
+        "tagline": "Z.AI's GLM 5.3 Flash is a multimodal 320B-parameter (18B active) Mixture-of-Experts model.",
+        "pricing": {
+          "input": 0.15,
+          "output": 0.5,
+          "cached_input": 0.03
+        },
+        "open_weight": true,
+        "model_type": "chat"
       },
       {
         "id": "zai-glm-5-3",
         "name": "zai-glm-5-3",
         "created_by": "zai",
         "source": "official",
-        "description": "A third-party open weight text model from Z.ai, hosted by Mistral for long-context coding and agentic workflows. The model is served without Mistral modifications.",
+        "description": "Third-party model specializing in long-context agentic workflows and coding.",
         "status": "active",
         "context_window": 1000000,
         "page_url": "https://docs.mistral.ai/models/zai-glm-5-3",
         "tagline": "A third-party open weight text model from Z.ai, hosted by Mistral for long-context coding and agentic workflows.",
         "capabilities": {
           "streaming": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -129115,12 +130193,59 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 1.4,
-          "output": 4.4
+          "output": 4.4,
+          "cached_input": 0.14
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-09-15",
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "parameters": 753,
+        "active_parameters": 40,
+        "open_weight": true,
+        "model_type": "chat"
+      },
+      {
+        "id": "zai-glm-5-4",
+        "name": "zai-glm-5-4",
+        "created_by": "zai",
+        "source": "official",
+        "description": "GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.",
+        "status": "active",
+        "release_date": "2026-12-02",
+        "context_window": 1000000,
+        "max_output_tokens": 128000,
+        "page_url": "https://docs.mistral.ai/models/zai-glm-5-4",
+        "tagline": "GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.4,
+          "output": 4.4,
+          "cached_input": 0.18
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "model_type": "chat"
       }
     ]
   },
@@ -129724,6 +130849,134 @@ export const providers: ProviderWithModels[] = [
     "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" fill-rule=\"evenodd\">\n  <path d=\"M20 2.306v16.797s4-.242 4-4.815V2.306h-4zM4 22.001V5.204s-4 .242-4 4.816V22h4z\"></path><path d=\"M16.318 16.51L11.286 4.94c-.824-1.872-2.168-2.926-4.077-2.926-1.908 0-3.211 1.54-3.211 3.19 0 0 2.405-.333 3.68 2.593l5.036 11.57c.821 1.87 2.168 2.926 4.075 2.926 1.905 0 3.211-1.541 3.211-3.19 0 0-2.406.333-3.682-2.594z\"></path>\n</svg>",
     "models": [
       {
+        "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+        "name": "DeepSeek-V4-Pro-0813",
+        "created_by": "deepseek",
+        "source": "official",
+        "description": "DeepSeek V4 Pro 0813 is DeepSeek's official V4 Pro release for advanced reasoning, coding, tool use, and long-horizon agentic workflows.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "parameters": 1700,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "tagline": "DeepSeek V4 Pro 0813 is DeepSeek's official V4 Pro release for advanced reasoning, coding, tool use, and long-horizon agentic workflows.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": false,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.32,
+          "output": 3.96,
+          "cached_input": 0.04
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+        "name": "DeepSeek V4.1 Flash 1017 fast",
+        "created_by": "deepseek",
+        "source": "official",
+        "description": "DeepSeek’s multimodal Flash model for reasoning, coding and tool-driven workflows, with text and image input and text output.",
+        "status": "active",
+        "context_window": 1073152,
+        "model_type": "chat",
+        "parameters": 763,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+        "tagline": "DeepSeek’s multimodal Flash model for reasoning, coding and tool-driven workflows, with text and image input and text output.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.6,
+          "output": 2.4,
+          "cached_input": 0.012
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "created_by": "deepseek",
+        "source": "official",
+        "description": "DeepSeek’s multimodal Flash model for reasoning, coding and tool-driven workflows, with text and image input and text output.",
+        "status": "active",
+        "context_window": 1073152,
+        "model_type": "chat",
+        "parameters": 763,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "tagline": "DeepSeek’s multimodal Flash model for reasoning, coding and tool-driven workflows, with text and image input and text output.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.006
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "deepseek/deepseek-v4-flash-0731",
         "name": "DeepSeek: DeepSeek V4 Flash 0731",
         "created_by": "deepseek",
@@ -129766,94 +131019,6 @@ export const providers: ProviderWithModels[] = [
         "quantization": "fp8",
         "tokenizer": "DeepSeek",
         "last_updated": "2026-12-15"
-      },
-      {
-        "id": "deepseek/deepseek-v4-pro-0813",
-        "name": "DeepSeek: DeepSeek V4 Pro 0813",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek.",
-        "status": "active",
-        "release_date": "2026-08-12",
-        "context_window": 1048576,
-        "max_output_tokens": 943718,
-        "model_type": "chat",
-        "tagline": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek.",
-        "capabilities": {
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
-          "streaming": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 1.32,
-          "output": 3.96,
-          "cached_input": 0.04
-        },
-        "endpoints": [
-          "chat_completions"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "quantization": "fp8",
-        "tokenizer": "DeepSeek",
-        "last_updated": "2026-11-22"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name.",
-        "status": "active",
-        "release_date": "2026-10-17",
-        "context_window": 1048576,
-        "max_output_tokens": 943718,
-        "model_type": "chat",
-        "tagline": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name.",
-        "capabilities": {
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
-          "vision": true,
-          "streaming": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "pricing": {
-          "input": 0.3,
-          "output": 1.2,
-          "cached_input": 0.006
-        },
-        "endpoints": [
-          "chat_completions"
-        ],
-        "tools": [
-          "function_calling"
-        ],
-        "quantization": "fp4",
-        "tokenizer": "DeepSeek",
-        "last_updated": "2026-12-01"
       },
       {
         "id": "deepseek/deepseek-v4.1-flash",
@@ -129907,7 +131072,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "gemma-3",
         "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-03-12",
         "context_window": 110000,
         "max_output_tokens": 99000,
@@ -129940,34 +131105,33 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp8",
         "tokenizer": "Gemini",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26"
       },
       {
-        "id": "meta/muse-spark-open",
-        "name": "Meta: Muse Spark Open",
+        "id": "meta-models/muse-spark-open",
+        "name": "Muse Spark Open",
         "created_by": "meta",
         "source": "official",
-        "description": "Muse Spark Open is a coding-optimized open-weight model.",
+        "description": "Meta’s 816B-parameter mixture-of-experts model for coding and agentic workflows, with about 42B active parameters, image and video input, reasoning and tool use.",
         "status": "active",
-        "release_date": "2026-10-15",
-        "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "context_window": 1073152,
         "model_type": "chat",
-        "tagline": "Muse Spark Open is a coding-optimized open-weight model.",
+        "parameters": 816,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/meta-models/muse-spark-open",
+        "tagline": "Meta’s 816B-parameter mixture-of-experts model for coding and agentic workflows, with about 42B active parameters, image and video input, reasoning and tool use.",
         "capabilities": {
+          "streaming": true,
           "tool_call": true,
-          "structured_output": true,
           "reasoning": true,
           "vision": true,
-          "streaming": true,
+          "structured_output": true,
           "json_mode": true
         },
         "modalities": {
           "input": [
             "text",
             "image",
-            "video",
-            "audio"
+            "video"
           ],
           "output": [
             "text"
@@ -129985,8 +131149,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "quantization": "fp4",
-        "tokenizer": "Other",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "minimax/minimax-m3.1-flash",
@@ -130037,15 +131200,15 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false
       },
       {
-        "id": "moonshotai/kimi-k3.1-pro",
-        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "id": "moonshotai/Kimi-K3.1-Pro",
+        "name": "Kimi-K3.1-Pro",
         "created_by": "moonshot",
         "source": "official",
-        "family": "kimi-k3.1",
-        "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
+        "family": "Kimi-K3.1",
+        "description": "Moonshot AI’s open-weight multimodal mixture-of-experts model for reasoning, coding and agentic tool use.",
         "status": "active",
         "release_date": "2026-10-23",
-        "context_window": 1048576,
+        "context_window": 1073152,
         "max_output_tokens": 943718,
         "model_type": "chat",
         "tagline": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
@@ -130060,8 +131223,7 @@ export const providers: ProviderWithModels[] = [
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -130080,17 +131242,19 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp4",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
+        "parameters": 2800,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/moonshotai/Kimi-K3.1-Pro",
         "license": "proprietary",
         "open_weight": false
       },
       {
-        "id": "moonshotai/kimi-k3",
-        "name": "MoonshotAI: Kimi K3",
+        "id": "moonshotai/Kimi-K3",
+        "name": "Kimi-K3",
         "created_by": "moonshot",
         "source": "official",
-        "family": "kimi-k3",
-        "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI.",
+        "family": "Kimi-K3",
+        "description": "Moonshot AI's Kimi K3 frontier open-weights MoE model (NVFP4, 1M context) with DSpark speculative decoding, strong agentic tool use, reasoning, and coding.",
         "status": "active",
         "release_date": "2026-07-16",
         "context_window": 1048576,
@@ -130108,8 +131272,7 @@ export const providers: ProviderWithModels[] = [
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -130128,7 +131291,9 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp4",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
+        "parameters": 2800,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/moonshotai/Kimi-K3",
         "license": "proprietary",
         "open_weight": false
       },
@@ -130138,7 +131303,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "nousresearch",
         "source": "official",
         "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-08-26",
         "context_window": 131072,
         "max_output_tokens": 117964,
@@ -130169,7 +131334,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp8",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nvidia/nemotron-3-nano-30b-a3b",
@@ -130177,7 +131342,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "nvidia",
         "source": "official",
         "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-12-14",
         "context_window": 262144,
         "max_output_tokens": 235929,
@@ -130213,14 +131378,14 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp8",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26"
       },
       {
-        "id": "nvidia/nemotron-3.5-super-vl",
-        "name": "NVIDIA: Nemotron 3.5 Super VL",
+        "id": "nvidia/Nemotron-3.5-Super-VL",
+        "name": "Nemotron 3.5 Super VL",
         "created_by": "nvidia",
         "source": "official",
-        "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total.",
+        "description": "NVIDIA's multimodal model for visual understanding, coding, reasoning, and tool use.",
         "status": "active",
         "release_date": "2026-10-15",
         "context_window": 1048576,
@@ -130256,20 +131421,64 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "quantization": "fp4",
+        "quantization": "bf16",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "parameters": 121,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/nvidia/Nemotron-3.5-Super-VL"
+      },
+      {
+        "id": "nvidia/Nemotron-3_5-Lightning",
+        "name": "Nemotron-3.5-Lightning",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA's 30B-parameter hybrid MoE model with 3B active parameters per token, designed for efficient agentic reasoning, tool use, coding, and long-context workflows.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "parameters": 30,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/nvidia/Nemotron-3_5-Lightning",
+        "tagline": "NVIDIA's 30B-parameter hybrid MoE model with 3B active parameters per token, designed for efficient agentic reasoning, tool use, coding, and long-context workflows.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": false,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.06,
+          "output": 0.24,
+          "cached_input": 0.03
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "bf16",
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-oss-120b",
-        "name": "OpenAI: gpt-oss-120b",
+        "name": "gpt-oss-120b",
         "created_by": "openai",
         "source": "official",
         "family": "gpt-oss",
-        "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases.",
+        "description": "Open-weight agentic model with configurable reasoning, full CoT visibility, strong tool use, and fine-tuning support.",
         "status": "active",
         "release_date": "2025-08-05",
-        "context_window": 131072,
+        "context_window": 134144,
         "max_output_tokens": 117964,
         "model_type": "chat",
         "parameters": 120,
@@ -130280,8 +131489,8 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true,
           "streaming": true,
           "json_mode": true,
-          "fine_tuning": false,
           "vision": false,
+          "fine_tuning": false,
           "batch": true
         },
         "modalities": {
@@ -130305,32 +131514,36 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp4",
         "tokenizer": "GPT",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/openai/gpt-oss-120b",
         "knowledge_cutoff": "2024-06",
         "license": "apache-2.0",
         "open_weight": true
       },
       {
-        "id": "qwen/qwen3-30b-a3b-instruct-2507",
-        "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-        "created_by": "alibaba",
+        "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+        "name": "Qwen3-30B-A3B-Instruct-2507",
+        "created_by": "qwen",
         "source": "official",
         "family": "qwen3",
-        "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference.",
+        "description": "Versatile 30B instruct model optimized for high-quality chat, reasoning, and coding.",
         "status": "active",
         "release_date": "2025-07-29",
-        "context_window": 262144,
+        "context_window": 268288,
         "max_output_tokens": 235929,
         "model_type": "chat",
-        "parameters": 30,
+        "parameters": 30.5,
         "active_parameters": 3,
         "tagline": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference.",
         "capabilities": {
           "tool_call": true,
           "structured_output": true,
-          "reasoning": true,
+          "reasoning": false,
           "streaming": true,
-          "json_mode": true
+          "json_mode": true,
+          "vision": false,
+          "batch": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -130353,18 +131566,50 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp8",
         "tokenizer": "Qwen3",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/Qwen/Qwen3-30B-A3B-Instruct-2507",
+        "license": "apache-2.0",
+        "open_weight": true
       },
       {
-        "id": "qwen/qwen3.8-27b",
-        "name": "Qwen: Qwen3.8 27B",
-        "created_by": "alibaba",
+        "id": "Qwen/Qwen3-Embedding-8B",
+        "name": "Qwen3-Embedding-8B",
+        "created_by": "qwen",
+        "source": "official",
+        "description": "Qwen embedding model optimized for high-precision dense retrieval with multilingual coverage.",
+        "status": "active",
+        "context_window": 41984,
+        "model_type": "embed",
+        "parameters": 8,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/embedding/Qwen/Qwen3-Embedding-8B",
+        "tagline": "Qwen embedding model optimized for high-precision dense retrieval with multilingual coverage.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.01
+        },
+        "endpoints": [
+          "embeddings"
+        ],
+        "quantization": "bf16",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen3.8-27B",
+        "created_by": "qwen",
         "source": "official",
         "family": "qwen3.8",
-        "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen.",
+        "description": "Qwen3.8-27B is Qwen's dense 27B-parameter reasoning model for coding, professional work, research, and long-horizon agentic tasks.",
         "status": "active",
         "release_date": "2026-08-14",
-        "context_window": 1000000,
+        "context_window": 1024000,
         "max_output_tokens": 900000,
         "model_type": "chat",
         "parameters": 27,
@@ -130375,13 +131620,13 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true,
           "vision": true,
           "streaming": true,
-          "json_mode": true
+          "json_mode": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -130400,27 +131645,29 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp4",
         "tokenizer": "Qwen",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/Qwen/Qwen3.8-27B",
+        "license": "apache-2.0",
+        "open_weight": true
       },
       {
-        "id": "reflection/beam-1.0-501b-a23b",
-        "name": "Reflection: Beam 1.0 501B A23B",
+        "id": "reflection/beam",
+        "name": "Reflection Beam 1.0",
         "created_by": "reflection",
         "source": "official",
-        "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.",
+        "description": "Beam is Reflection’s open-weight, instruction-tuned text model for coding, reasoning and agentic tool use.",
         "status": "active",
-        "release_date": "2026-10-16",
-        "context_window": 1048576,
-        "max_output_tokens": 131072,
+        "context_window": 1073152,
         "model_type": "chat",
-        "parameters": 501,
-        "active_parameters": 23,
-        "tagline": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.",
+        "parameters": 501.3,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/reflection/beam",
+        "tagline": "Beam is Reflection’s open-weight, instruction-tuned text model for coding, reasoning and agentic tool use.",
         "capabilities": {
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
           "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": false,
+          "structured_output": true,
           "json_mode": true
         },
         "modalities": {
@@ -130443,18 +131690,17 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "quantization": "fp4",
-        "tokenizer": "Other",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26"
       },
       {
-        "id": "thinkingmachines/inkling-2-small",
-        "name": "Thinking Machines: Inkling 2 Small",
+        "id": "thinkingmachines/Inkling-2-Small",
+        "name": "Inkling-2-Small",
         "created_by": "thinkingmachines",
         "source": "official",
-        "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
+        "description": "Thinking Machines Lab's multimodal model.",
         "status": "active",
         "release_date": "2026-11-09",
-        "context_window": 1048576,
+        "context_window": 1073152,
         "max_output_tokens": 943718,
         "model_type": "chat",
         "tagline": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
@@ -130488,7 +131734,9 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp4",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "parameters": 594.1,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/thinkingmachines/Inkling-2-Small"
       },
       {
         "id": "z-ai/glm-5.2",
@@ -130497,7 +131745,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm-5.2",
         "description": "GLM 5.2 is a large-scale reasoning model from Z.ai.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-06-16",
         "context_window": 1048576,
         "max_output_tokens": 943718,
@@ -130533,29 +131781,29 @@ export const providers: ProviderWithModels[] = [
         ],
         "quantization": "fp4",
         "tokenizer": "Other",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "open_weight": true
       },
       {
-        "id": "z-ai/glm-5.3-flash",
-        "name": "Z.ai: GLM 5.3 Flash",
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "GLM-5.3-Flash",
         "created_by": "zai",
         "source": "official",
-        "family": "glm-5.3",
-        "description": "GLM-5.3-Flash is a native multimodal model from Z.ai.",
+        "family": "GLM-5.3",
+        "description": "Z.ai's 320B-parameter, 18B-active mixture-of-experts model for coding, agentic workflows, reasoning, tool use, and long-context tasks.",
         "status": "active",
-        "release_date": "2026-08-26",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
         "model_type": "chat",
-        "tagline": "GLM-5.3-Flash is a native multimodal model from Z.ai.",
+        "parameters": 320,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/zai-org/GLM-5.3-Flash",
+        "tagline": "Z.ai's 320B-parameter, 18B-active mixture-of-experts model for coding, agentic workflows, reasoning, tool use, and long-context tasks.",
         "capabilities": {
+          "streaming": true,
           "tool_call": true,
-          "structured_output": true,
           "reasoning": true,
           "vision": true,
-          "streaming": true,
+          "structured_output": true,
           "json_mode": true,
           "prompt_caching": true,
           "fine_tuning": true
@@ -130563,8 +131811,7 @@ export const providers: ProviderWithModels[] = [
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -130582,31 +131829,31 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "quantization": "fp4",
-        "tokenizer": "Other",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
+        "max_output_tokens": 128000,
         "license": "mit",
-        "parameters": 320,
         "active_parameters": 18,
         "open_weight": true
       },
       {
-        "id": "z-ai/glm-5.3",
-        "name": "Z.ai: GLM 5.3",
+        "id": "zai-org/GLM-5.3",
+        "name": "GLM-5.3",
         "created_by": "zai",
         "source": "official",
-        "family": "glm-5.3",
-        "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks.",
+        "family": "GLM-5.3",
+        "description": "Z.ai's GLM-5.3 in NVFP4 with DFlash2 speculative decoding: a 750B-parameter mixture-of-experts model for coding, agentic workflows, reasoning, tool use, and long-context tasks over a 1M-token window.",
         "status": "active",
-        "release_date": "2026-08-18",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
         "model_type": "chat",
-        "tagline": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks.",
+        "parameters": 750,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/text2text/zai-org/GLM-5.3",
+        "tagline": "Z.ai's GLM-5.3 in NVFP4 with DFlash2 speculative decoding: a 750B-parameter mixture-of-experts model for coding, agentic workflows, reasoning, tool use, and long-context tasks over a 1M-token window.",
         "capabilities": {
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
           "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": false,
+          "structured_output": true,
           "json_mode": true,
           "prompt_caching": true,
           "fine_tuning": true
@@ -130631,30 +131878,30 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "quantization": "fp4",
-        "tokenizer": "Other",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
+        "max_output_tokens": 128000,
         "license": "mit",
         "open_weight": true
       },
       {
-        "id": "z-ai/glm-5.4",
-        "name": "Z.ai: GLM 5.4",
+        "id": "zai-org/GLM-5.4",
+        "name": "GLM-5.4",
         "created_by": "zai",
         "source": "official",
-        "family": "glm-5.4",
-        "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+        "family": "GLM-5.4",
+        "description": "GLM-5.4 is Z.ai's reasoning model for multi-step software engineering.",
         "status": "active",
-        "release_date": "2026-12-02",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
         "model_type": "chat",
-        "tagline": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+        "parameters": 754,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/zai-org/GLM-5.4",
+        "tagline": "GLM-5.4 is Z.ai's reasoning model for multi-step software engineering.",
         "capabilities": {
+          "streaming": true,
           "tool_call": true,
-          "structured_output": true,
           "reasoning": true,
           "vision": true,
-          "streaming": true,
+          "structured_output": true,
           "json_mode": true,
           "prompt_caching": true,
           "fine_tuning": true
@@ -130662,8 +131909,7 @@ export const providers: ProviderWithModels[] = [
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -130681,8 +131927,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "quantization": "fp8",
-        "tokenizer": "Other",
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "open_weight": true
       }
@@ -130841,7 +132086,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "baichuan",
         "source": "official",
         "description": "Baichuan-M2 is a medically-enhanced reasoning model specifically designed for real-world medical reasoning tasks.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-08-13",
         "context_window": 131072,
         "max_output_tokens": 131072,
@@ -130867,7 +132112,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "baidu/cobuddy",
@@ -131183,7 +132428,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "deepseek",
         "description": "DeepSeek-OCR 2 is a multimodal document recognition model released by DeepSeek AI, serving as an upgrade to DeepSeek-OCR.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-01-27",
         "context_window": 8192,
         "max_output_tokens": 8192,
@@ -131210,7 +132455,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek/deepseek-ocr",
@@ -131285,7 +132530,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "deepseek-r1",
         "description": "DeepSeek-R1-0528-Qwen3-8B is a high-performance reasoning model based on the Qwen3 8B Base model, enhanced through the integration of DeepSeek-R1-0528's Chain-of-Thought (CoT) optimization.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-05-29",
         "context_window": 128000,
         "max_output_tokens": 32000,
@@ -131311,7 +132556,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek/deepseek-r1-0528",
@@ -131320,7 +132565,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "deepseek-r1",
         "description": "DeepSeek R1 0528 is the latest open-source model released by the DeepSeek team, featuring impressive reasoning capabilities, particularly achieving performance comparable to OpenAI's o1 model in mathe",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-05-28",
         "context_window": 163840,
         "max_output_tokens": 32768,
@@ -131351,7 +132596,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek/deepseek-r1/community",
@@ -131499,7 +132744,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "deepseek-r1",
         "description": "DeepSeek R1 is the latest open-source model released by the DeepSeek team, featuring impressive reasoning capabilities, particularly achieving performance comparable to OpenAI's o1 model in mathematic",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-03-05",
         "context_window": 64000,
         "max_output_tokens": 16000,
@@ -131530,7 +132775,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek/deepseek-r1",
@@ -132019,7 +133264,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-12-03",
         "context_window": 1048576,
         "max_output_tokens": 393216,
@@ -132049,7 +133294,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek/deepseek-v4-pro-0813-p",
@@ -132703,7 +133948,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-11-20",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "license": "proprietary",
         "open_weight": false
@@ -132714,7 +133959,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemma-3",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-09-04",
         "context_window": 131072,
         "max_output_tokens": 8192,
@@ -132738,7 +133983,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemma-3-27b-it",
@@ -132747,7 +133992,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "gemma-3",
         "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-03-25",
         "context_window": 98304,
         "max_output_tokens": 16384,
@@ -132777,7 +134022,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-05-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemma-4-26b-a4b-it",
@@ -132786,7 +134031,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "gemma-4",
         "description": "Gemma 4 26B A4B is built for developers who need scalable performance without sacrificing core capabilities.Crucially, it retains the massive 256K-token context window of the 31B model, making it highly competitive for long-context RAG and processing extensive, image-rich document datasets.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-04-02",
         "context_window": 262144,
         "max_output_tokens": 131072,
@@ -132821,7 +134066,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemma-4-31b-it",
@@ -132830,7 +134075,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "gemma-4",
         "description": "Gemma 4 31B is engineered to tackle the most demanding enterprise workloads and complex reasoning tasks.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-04-02",
         "context_window": 262144,
         "max_output_tokens": 131072,
@@ -132864,7 +134109,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gpt-image-2",
@@ -132903,7 +134148,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "gryphe",
         "source": "official",
         "description": "The idea behind this merge is that each layer is composed of several tensors, which are in turn responsible for specific functions.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2024-04-25",
         "context_window": 4096,
         "max_output_tokens": 3200,
@@ -132928,7 +134173,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gt-4p",
@@ -133078,7 +134323,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "inclusionai",
         "source": "official",
         "description": "Ling-3.0-flash-Fin is a finance-enhanced MoE model built on Ling-3.0-flash, with 124 billion total parameters and approximately 5.1 billion activated parameters.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-08-26",
         "context_window": 262144,
         "max_output_tokens": 32768,
@@ -133103,7 +134348,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-29",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 0.075,
           "output": 0.22
@@ -133115,7 +134360,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "inclusionai",
         "source": "official",
         "description": "Ling-3.0-Flash-Sante is a Mixture-of-Experts (MoE) model with enhanced capabilities across health and medicine.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-09-03",
         "context_window": 262144,
         "max_output_tokens": 32768,
@@ -133142,7 +134387,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-30",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 0.075,
           "output": 0.22
@@ -133154,7 +134399,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "inclusionai",
         "source": "official",
         "description": "Ling-3.0-flash-VL builds on Ling-3.0-flash, further strengthening its language capabilities while adding native visual perception and advanced visual agent capabilities.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-09-03",
         "context_window": 262144,
         "max_output_tokens": 32768,
@@ -133181,7 +134426,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-24",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 0.075,
           "output": 0.22
@@ -133193,7 +134438,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "inclusionai",
         "source": "official",
         "description": "Ling-3.0-flash is a 124B-parameter Mixture-of-Experts (MoE) model, with approximately 5.1B parameters activated per token.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-07-22",
         "context_window": 262144,
         "max_output_tokens": 32768,
@@ -133218,7 +134463,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-13",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 0.06,
           "output": 0.18
@@ -133449,7 +134694,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "llama-3.1",
         "description": "Meta's latest class of models, Llama 3.1, launched with a variety of sizes and configurations.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2024-07-24",
         "context_window": 16384,
         "max_output_tokens": 16384,
@@ -133478,7 +134723,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-05-11",
+        "last_updated": "2026-12-26",
         "knowledge_cutoff": "2023-12",
         "license": "llama3.1",
         "open_weight": true
@@ -133570,7 +134815,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "llama-3.3",
         "description": "The Meta Llama 3.3 multilingual large language model (LLM) is a pretrained and instruction tuned generative model in 70B (text in/text out).",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2024-12-07",
         "context_window": 12288,
         "max_output_tokens": 12288,
@@ -133602,7 +134847,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-13",
+        "last_updated": "2026-12-26",
         "knowledge_cutoff": "2023-12",
         "license": "llama3.3",
         "open_weight": true
@@ -133657,7 +134902,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "llama-4",
         "description": "Llama 4 Scout 17B Instruct (16E) is a mixture-of-experts (MoE) language model developed by Meta, activating 17 billion parameters out of a total of 109B.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-04-06",
         "context_window": 131072,
         "max_output_tokens": 131072,
@@ -133687,7 +134932,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-05-11",
+        "last_updated": "2026-12-26",
         "license": "llama4",
         "open_weight": true
       },
@@ -133697,7 +134942,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "microsoft",
         "source": "official",
         "description": "WizardLM-2 8x22B is Microsoft AI's most advanced Wizard model.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2024-04-24",
         "context_window": 65535,
         "max_output_tokens": 8000,
@@ -133723,7 +134968,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mindai/macaron-v1-tall",
@@ -134290,9 +135535,7 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "structured_output": true,
           "streaming": true,
-          "json_mode": true,
-          "vision": true,
-          "fine_tuning": true
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -134312,9 +135555,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-29",
-        "license": "apache-2.0",
-        "open_weight": true
+        "last_updated": "2026-10-29"
       },
       {
         "id": "moonshotai/kimi-k2-0905",
@@ -134323,7 +135564,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "kimi-k2",
         "description": "Kimi K2 0905 is the September update of Kimi K2 0711.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-09-05",
         "context_window": 262144,
         "max_output_tokens": 98304,
@@ -134354,7 +135595,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-14"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "moonshotai/kimi-k2-instruct",
@@ -134363,7 +135604,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "kimi-k2",
         "description": "Kimi K2 is a state-of-the-art mixture-of-experts (MoE) language model with 32 billion activated parameters and 1 trillion total parameters.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-07-11",
         "context_window": 131072,
         "max_output_tokens": 98304,
@@ -134392,7 +135633,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-14"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "moonshotai/kimi-k2-thinking",
@@ -134401,7 +135642,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "kimi-k2",
         "description": "The kimi-k2-thinking model is a general-purpose agentic reasoning model developed by Moonshot AI.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-11-07",
         "context_window": 262144,
         "max_output_tokens": 98304,
@@ -134433,7 +135674,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-14",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "open_weight": true
       },
@@ -134444,7 +135685,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "kimi-k2.5",
         "description": "Kimi K2.5 is the latest flagship iteration of Moonshot AI's large language model series, representing a significant leap in multimodal and agentic capabilities.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-01-27",
         "context_window": 262144,
         "max_output_tokens": 262144,
@@ -134478,7 +135719,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "open_weight": true
       },
@@ -134533,7 +135774,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "kimi-k2.7",
         "description": "Kimi K2.7 Code is MoonshotAI's strongest coding & agentic model — a 1T-parameter MoE (32B activated) , 256K context and interleaved thinking with multi-step tool calling.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-06-12",
         "context_window": 262144,
         "max_output_tokens": 262144,
@@ -134566,7 +135807,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-06-18",
+        "last_updated": "2026-12-26",
         "license": "proprietary",
         "open_weight": false
       },
@@ -134781,7 +136022,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "nousresearch",
         "source": "official",
         "description": "Hermes 2 Pro is an upgraded, retrained version of Nous Hermes 2, consisting of an updated and cleaned version of the OpenHermes 2.5 Dataset, as well as a newly introduced Function Calling and JSON Mod",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2024-06-27",
         "context_window": 8192,
         "max_output_tokens": 8192,
@@ -134812,7 +136053,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nousresearch/nous-hermes-llama2-13b",
@@ -134853,7 +136094,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "nvidia",
         "source": "official",
         "description": "Nemotron-3-Nano-30B-A3B is NVIDIA's compute-efficient, open-weight reasoning model built for agentic AI.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-06-09",
         "context_window": 262144,
         "max_output_tokens": 32768,
@@ -134886,7 +136127,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nvrouter/auto",
@@ -135256,7 +136497,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "gpt-oss",
         "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-08-06",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -135291,7 +136532,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11",
+        "last_updated": "2026-12-26",
         "knowledge_cutoff": "2024-06",
         "license": "apache-2.0",
         "open_weight": true
@@ -135383,7 +136624,7 @@ export const providers: ProviderWithModels[] = [
         "name": "PaddleOCR VL",
         "created_by": "paddlepaddle",
         "source": "official",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-10-22",
         "context_window": 16384,
         "max_output_tokens": 16384,
@@ -135408,7 +136649,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen-2-7b-instruct",
@@ -136201,7 +137442,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "qwen3",
         "description": "The Qwen-Omni model accepts combined inputs of text and a single additional modality (image, audio, or video) to generate responses in text or speech.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-09-24",
         "context_window": 65536,
         "max_output_tokens": 16384,
@@ -136232,7 +137473,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-06-18",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 0.25,
           "output": 0.97
@@ -136325,7 +137566,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "alibaba",
         "source": "official",
         "family": "qwen3",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-10-11",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -136358,7 +137599,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3-vl-30b-a3b-thinking",
@@ -136491,7 +137732,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "qwen3.5",
         "description": "The Qwen3.5-122B-A10B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-02-26",
         "context_window": 262144,
         "max_output_tokens": 65536,
@@ -136526,7 +137767,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3.5-27b",
@@ -136578,7 +137819,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "qwen3.5",
         "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-02-26",
         "context_window": 262144,
         "max_output_tokens": 65536,
@@ -136613,7 +137854,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3.5-397b-a17b",
@@ -136622,7 +137863,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "qwen3.5",
         "description": "The Qwen3.5 series 397B-A17B native vision-language model is based on a hybrid architecture design that integrates linear attention mechanisms with sparse Mixture-of-Experts (MoE), achieving higher inference efficiency.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-02-16",
         "context_window": 262144,
         "max_output_tokens": 65536,
@@ -136657,7 +137898,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3.5-plus",
@@ -136704,7 +137945,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "qwen3.6",
         "description": "The Qwen3.6 27B native vision-language dense model builds upon the 3.5-27B version, with key improvements in agentic coding capabilities and enhanced STEM reasoning and inference skills.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-04-23",
         "context_window": 262144,
         "max_output_tokens": 65536,
@@ -136738,7 +137979,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3.6-35b-a3b",
@@ -136747,7 +137988,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "qwen3.6",
         "description": "The Qwen3.6 35B-A3B native vision-language model is built on a hybrid architecture that integrates linear attention mechanisms with a sparse mixture-of-experts framework, achieving higher inference efficiency.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-04-21",
         "context_window": 262144,
         "max_output_tokens": 65536,
@@ -136782,7 +138023,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3.6-plus",
@@ -136829,7 +138070,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "qwen3.7",
         "description": "The Qwen3.7 Max model—the largest and most powerful in the series—is currently available for users to try out its text-only features.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-05-21",
         "context_window": 1000000,
         "max_output_tokens": 65536,
@@ -136860,7 +138101,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3.8-2.4t-a95b",
@@ -137113,7 +138354,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "sao10k",
         "source": "official",
         "description": "The uncensored llama3 model is a powerhouse of creativity, excelling in both roleplay and story writing.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2024-06-18",
         "context_window": 8192,
         "max_output_tokens": 8192,
@@ -137142,7 +138383,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sao10k/l3-8b-lunaris",
@@ -137185,7 +138426,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "sao10k",
         "source": "official",
         "description": "Sao10K/L3-8B-Stheno-v3.2 is a highly skilled actor that excels at fully immersing itself in any role assigned.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2024-11-29",
         "context_window": 8192,
         "max_output_tokens": 32000,
@@ -137214,7 +138455,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sao10k/l31-70b-euryale-v2.2",
@@ -137500,7 +138741,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "tencent",
         "source": "official",
         "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-09-17",
         "context_window": 1000000,
         "max_output_tokens": 64000,
@@ -137531,7 +138772,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-19"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "tencent/hy4",
@@ -137884,7 +139125,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "zai",
         "source": "official",
         "description": "Phone Agent is a mobile intelligent assistant framework built on AutoGLM, capable of understanding smartphone screens through multimodal perception and executing automated operations to complete tasks.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-12-10",
         "context_window": 65536,
         "max_output_tokens": 65536,
@@ -137911,7 +139152,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "zai-org/glm-4.5-air",
@@ -138006,7 +139247,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm-4.5",
         "description": "Z.ai's GLM-4.5V sets a new standard in visual reasoning, achieving SOTA performance across 42 benchmarks among open-source models.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-08-11",
         "context_window": 65536,
         "max_output_tokens": 16384,
@@ -138040,7 +139281,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "parameters": 106,
         "active_parameters": 12,
@@ -138097,7 +139338,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm-4.6",
         "description": "GLM-4.6V represents a significant multimodal advancement in the GLM series, featuring a 128k-token training context window and achieving state-of-the-art visual understanding accuracy for models of its parameter scale.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2025-12-08",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -138131,7 +139372,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-05-11",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "open_weight": true
       },
@@ -138142,7 +139383,7 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm-4.7",
         "description": "GLM-4.7-Flash, a state-of-the-art model in the 30B class, delivers a compelling balance of high performance and efficiency.",
-        "status": "active",
+        "status": "deprecated",
         "release_date": "2026-01-19",
         "context_window": 200000,
         "max_output_tokens": 128000,
@@ -138175,7 +139416,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-01",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "open_weight": true
       },
@@ -140990,7 +142231,9 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true,
+          "reasoning": true
         },
         "model_type": "chat",
         "family": "magistral",
@@ -141003,10 +142246,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "Our small reasoning model released July 2025.",
+        "description": "Our first small reasoning model released June 2025. Learn more in our [blog post](https://mistral.ai/news/magistral/)",
         "tagline": "Our small reasoning model released July 2025.",
         "context_window": 40000,
         "license": "apache-2.0",
+        "parameters": 24,
+        "active_parameters": 24,
         "open_weight": true
       },
       {
@@ -141019,7 +142264,9 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true,
+          "reasoning": true
         },
         "snapshots": [
           "mistralai/magistral-small-2506"
@@ -141035,10 +142282,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "Our small reasoning model released July 2025.",
+        "description": "Our small multimodal reasoning model update of September 2025.",
         "tagline": "Our small multimodal reasoning model update of September 2025.",
-        "context_window": 40000,
+        "context_window": 128000,
         "license": "apache-2.0",
+        "parameters": 24,
+        "active_parameters": 24,
         "open_weight": true
       },
       {
@@ -141304,7 +142553,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "model_type": "chat",
         "modalities": {
@@ -141316,10 +142569,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "Our first and larger SOTA model for enterprise use cases with powerfull chat capabilities.",
+        "description": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.",
         "tagline": "Our top-tier large model for high-complexity tasks with the lastest version released November 2024.",
-        "context_window": 32000,
-        "license": "apache-2.0",
+        "context_window": 1000000,
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 1050,
+        "active_parameters": 52,
         "open_weight": true
       },
       {
@@ -143507,7 +144762,11 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "reasoning": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -143518,6 +144777,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-15",
+        "context_window": 1000000,
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -146679,7 +147939,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "reasoning": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "vision": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -146692,7 +147956,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-20"
+        "last_updated": "2026-12-20",
+        "context_window": 1000000,
+        "max_output_tokens": 256000
       },
       {
         "id": "mistral-5-nano",
@@ -146712,7 +147978,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "reasoning": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "vision": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -146725,7 +147995,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-20"
+        "last_updated": "2026-12-20",
+        "context_window": 1000000,
+        "max_output_tokens": 256000
       },
       {
         "id": "mistral-large-3",
@@ -146774,7 +148046,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "fine_tuning": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -146788,7 +148064,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "context_window": 1000000
+        "context_window": 1000000,
+        "parameters": 1050,
+        "active_parameters": 52
       },
       {
         "id": "mistral-medium-3.5",
@@ -165753,7 +167031,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-10",
-        "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
         "tagline": "The Interactions API is now generally available.",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -165816,7 +167094,7 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "last_updated": "2026-12-17",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "context_window": 8192,
         "max_output_tokens": 16384,
@@ -165849,7 +167127,7 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "last_updated": "2026-12-17",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "context_window": 8192,
         "max_output_tokens": 16384,
@@ -165895,7 +167173,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-10",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -165971,7 +167249,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-05",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -166009,7 +167287,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-14",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -166047,7 +167325,7 @@ export const providers: ProviderWithModels[] = [
           "output": 15,
           "cached_input": 0.15
         },
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -166078,7 +167356,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-14",
-        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens: * **Yes/no:** Returns a calibrated probability from 0.01 to 0.99 and a confidence score. * **Single-select:** Evaluates 2 to 255 options and returns the top option, per-option probabilities, and confidence. * **Rubric rating:** Evaluates 2 to 255 ordered rubric levels and returns the probability-weighted expected score, per-level probabilities, and confidence.",
+        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
         "tagline": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API.",
         "context_window": 262144,
         "license": "proprietary",
@@ -166092,7 +167370,8 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true
         },
         "modalities": {
           "input": [
@@ -166102,7 +167381,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-17"
+        "last_updated": "2026-12-17",
+        "description": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API. Compared with Gemini Decision 1, it delivers higher accuracy and lower latency at the same price, extends yes/no (`noul`) probabilities across the full 0 to 1 range, and uses spread-aware confidence for rubric scoring (`score`). It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass with zero output tokens. Use Gemini Decision 2 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
+        "tagline": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API.",
+        "context_window": 262144,
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "gemini-embedding-001",
@@ -166169,7 +167453,13 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "batch": true,
+          "vision": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 1.5,
@@ -166184,7 +167474,13 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-19"
+        "last_updated": "2026-12-19",
+        "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+        "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "gemini-nano-banana-2.1",
@@ -166211,7 +167507,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-18",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`).",
         "tagline": "An update to Nano Banana 2 ( Gemini 3.1 Flash Image ), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering.",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -166240,7 +167536,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-12",
-        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API. * Native alpha transparency for RGBA PNG generation and alpha-preserving edits with the `response_format.background` field (`\"auto\"`, `\"opaque\"`, or `\"transparent\"`) in the Interactions API or the `imageConfig.background` field in the `generateContent` API * Layer decomposition that splits an image into 3 to 6 full-canvas raster layers in one request * Object segmentation for single-object, multi-object, and visual-markup cutouts onto transparent backgrounds * Promptable dense visual perception for pixel-aligned RGB maps, including dense instance segmentation, steerable monocular metric depth, and camera-space 3D surface normals * Direct upsampling to `2K`, `4K`, or `8K` while preserving composition and aspect ratio with `generation_config.image_config.task: \"upscale\"` in the Interactions API or `imageConfig.task: \"UPSCALE\"` in the `generateContent` API * Layered SVG generation returning self-contained editable `image/svg+xml` (with live `<text>` and `<g>` groups) plus a flattened PNG preview with `generation_config.image_config.task: \"svg_layering\"` in the Interactions API or `imageConfig.task: \"SVG_LAYERING\"` in the `generateContent` API * Hard mask-based editing that preserves unmasked pixels using binary PNG masks with `ImageMetadata` (`reference_type: \"base_image\"` and `\"mask\"` in the Interactions API, or `Part.image_metadata.reference_type: \"BASE_IMAGE\"` and `\"MASK\"` in the `generateContent` API) * `1K` (default), `2K`, `4K`, and `8K` output resolutions * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API.",
         "tagline": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation.",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -169621,13 +170917,14 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "last_updated": "2026-11-22",
-        "description": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
+        "description": "State-of-the-art semantic model for extracting representation of text extracts.",
         "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
         "context_window": 8000,
-        "license": "apache-2.0",
+        "license": "proprietary",
         "open_weight": true,
         "modalities": {
           "input": [
@@ -169650,7 +170947,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -169666,8 +170967,12 @@ export const providers: ProviderWithModels[] = [
           "output": 2.09,
           "cached_input": 0.07
         },
+        "description": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.",
+        "tagline": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, f",
         "context_window": 1000000,
-        "license": "apache-2.0",
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 1050,
+        "active_parameters": 52,
         "open_weight": true
       },
       {
@@ -179047,7 +180352,10 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "structured_output": true,
           "reasoning": true,
-          "json_mode": true
+          "json_mode": true,
+          "streaming": true,
+          "batch": true,
+          "vision": true
         },
         "modalities": {
           "input": [
@@ -179068,7 +180376,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-19"
+        "last_updated": "2026-12-19",
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "google/gemini-nano-banana-2.1:batch",
@@ -179968,7 +181278,9 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Full-length songs are priced at $0.10 per song.",
         "capabilities": {
           "structured_output": true,
-          "json_mode": true
+          "json_mode": true,
+          "streaming": true,
+          "vision": true
         },
         "modalities": {
           "input": [
@@ -179980,7 +181292,9 @@ export const providers: ProviderWithModels[] = [
             "audio"
           ]
         },
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-16",
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "gryphe/mythomax-l2-13b",
@@ -183424,7 +184738,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.3,
@@ -183441,7 +184756,7 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 204800,
         "status": "deprecated",
         "deprecation_date": "2026-12-31",
-        "license": "mnpl",
+        "license": "proprietary",
         "open_weight": true
       },
       {
@@ -183462,7 +184777,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -183486,7 +184802,7 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 204800,
         "status": "deprecated",
         "deprecation_date": "2026-12-31",
-        "license": "mnpl",
+        "license": "proprietary",
         "open_weight": true
       },
       {
@@ -183509,7 +184825,10 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "tool_call": true,
           "structured_output": true,
-          "json_mode": true
+          "json_mode": true,
+          "streaming": true,
+          "batch": true,
+          "fine_tuning": true
         },
         "pricing": {
           "input": 0.4,
@@ -183524,7 +184843,11 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "status": "deprecated",
-        "max_output_tokens": 209715
+        "max_output_tokens": 209715,
+        "license": "modified-mit",
+        "parameters": 123,
+        "active_parameters": 123,
+        "open_weight": true
       },
       {
         "id": "mistralai/devstral-medium",
@@ -183548,7 +184871,8 @@ export const providers: ProviderWithModels[] = [
           "structured_output": true,
           "json_mode": true,
           "streaming": true,
-          "vision": true
+          "vision": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.4,
@@ -183588,7 +184912,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.1,
@@ -183603,6 +184928,8 @@ export const providers: ProviderWithModels[] = [
         ],
         "status": "deprecated",
         "license": "apache-2.0",
+        "parameters": 24,
+        "active_parameters": 24,
         "open_weight": true
       },
       {
@@ -183620,7 +184947,10 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "tool_call": true,
           "structured_output": true,
-          "json_mode": true
+          "json_mode": true,
+          "streaming": true,
+          "batch": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -183642,7 +184972,11 @@ export const providers: ProviderWithModels[] = [
           "mistralai/devstral-2512"
         ],
         "status": "deprecated",
-        "max_output_tokens": 209715
+        "max_output_tokens": 209715,
+        "license": "modified-mit",
+        "parameters": 123,
+        "active_parameters": 123,
+        "open_weight": true
       },
       {
         "id": "mistralai/ministral-14b-2512",
@@ -183668,7 +185002,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.2,
@@ -183685,6 +185020,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 209715,
         "license": "apache-2.0",
+        "active_parameters": 14,
         "open_weight": true
       },
       {
@@ -183706,7 +185042,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -183730,6 +185067,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 209715,
         "license": "apache-2.0",
+        "active_parameters": 14,
         "open_weight": true
       },
       {
@@ -183756,7 +185094,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.1,
@@ -183773,6 +185112,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 104857,
         "license": "apache-2.0",
+        "active_parameters": 3,
         "open_weight": true
       },
       {
@@ -183794,7 +185134,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -183818,6 +185159,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 104857,
         "license": "apache-2.0",
+        "active_parameters": 3,
         "open_weight": true
       },
       {
@@ -183882,7 +185224,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.15,
@@ -183899,6 +185242,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 209715,
         "license": "apache-2.0",
+        "active_parameters": 8,
         "open_weight": true
       },
       {
@@ -183920,7 +185264,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -183944,6 +185289,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 209715,
         "license": "apache-2.0",
+        "active_parameters": 8,
         "open_weight": true
       },
       {
@@ -183961,7 +185307,11 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "structured_output": true,
           "reasoning": true,
-          "json_mode": true
+          "json_mode": true,
+          "streaming": true,
+          "batch": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -183980,7 +185330,11 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-18"
+        "last_updated": "2026-12-18",
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 422.1,
+        "active_parameters": 24.1,
+        "open_weight": true
       },
       {
         "id": "mistralai/mistral-5-nano",
@@ -183997,7 +185351,11 @@ export const providers: ProviderWithModels[] = [
           "tool_call": true,
           "structured_output": true,
           "reasoning": true,
-          "json_mode": true
+          "json_mode": true,
+          "streaming": true,
+          "batch": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -184016,7 +185374,11 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-18"
+        "last_updated": "2026-12-18",
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 95.2,
+        "active_parameters": 6.7,
+        "open_weight": true
       },
       {
         "id": "mistralai/mistral-7b-instruct-v0.1",
@@ -184086,7 +185448,9 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 104857,
         "status": "deprecated",
-        "license": "apache-2.0",
+        "license": "mrl",
+        "parameters": 123,
+        "active_parameters": 123,
         "open_weight": true
       },
       {
@@ -184112,7 +185476,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 2,
@@ -184127,7 +185492,9 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "status": "deprecated",
-        "license": "apache-2.0",
+        "license": "mrl",
+        "parameters": 123,
+        "active_parameters": 123,
         "open_weight": true
       },
       {
@@ -184191,7 +185558,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.5,
@@ -184208,6 +185576,8 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 209715,
         "status": "deprecated",
         "license": "apache-2.0",
+        "parameters": 675,
+        "active_parameters": 41,
         "open_weight": true
       },
       {
@@ -184271,7 +185641,9 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true,
+          "reasoning": true
         },
         "pricing": {
           "input": 0.5,
@@ -184290,7 +185662,9 @@ export const providers: ProviderWithModels[] = [
           "mistralai/mistral-large-2407"
         ],
         "max_output_tokens": 209715,
-        "license": "apache-2.0",
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 1050,
+        "active_parameters": 52,
         "open_weight": true
       },
       {
@@ -184348,7 +185722,9 @@ export const providers: ProviderWithModels[] = [
           "reasoning": true,
           "json_mode": true,
           "streaming": true,
-          "vision": true
+          "vision": true,
+          "batch": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -184370,7 +185746,9 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 209715,
         "status": "deprecated",
         "deprecation_date": "2027-01-31",
-        "license": "proprietary",
+        "license": "modified-mit",
+        "parameters": 128,
+        "active_parameters": 128,
         "open_weight": false
       },
       {
@@ -184504,10 +185882,7 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "tool_call": true,
           "structured_output": true,
-          "json_mode": true,
-          "streaming": true,
-          "vision": true,
-          "fine_tuning": true
+          "json_mode": true
         },
         "pricing": {
           "input": 0.029,
@@ -184519,9 +185894,7 @@ export const providers: ProviderWithModels[] = [
         "tagline": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA.",
         "tools": [
           "function_calling"
-        ],
-        "license": "apache-2.0",
-        "open_weight": true
+        ]
       },
       {
         "id": "mistralai/mistral-saba",
@@ -184560,7 +185933,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 26214,
         "status": "deprecated",
-        "license": "apache-2.0",
+        "license": "proprietary",
         "open_weight": true
       },
       {
@@ -184700,7 +186073,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.15,
@@ -184716,6 +186090,8 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 209715,
         "license": "apache-2.0",
+        "parameters": 119,
+        "active_parameters": 6.5,
         "open_weight": true
       },
       {
@@ -184845,10 +186221,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "capabilities": {
-          "tool_call": true,
-          "streaming": true,
-          "vision": true,
-          "fine_tuning": true
+          "tool_call": true
         },
         "pricing": {
           "input": 0.1,
@@ -184860,9 +186233,7 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Mistral Small Creative is an experimental small model designed for creative writing, narrative generation, roleplay and character-driven dialogue, general-purpose instruction following, and conversati",
         "tools": [
           "function_calling"
-        ],
-        "license": "apache-2.0",
-        "open_weight": true
+        ]
       },
       {
         "id": "mistralai/mistral-small",
@@ -184883,7 +186254,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -184907,6 +186279,8 @@ export const providers: ProviderWithModels[] = [
         ],
         "max_output_tokens": 209715,
         "license": "apache-2.0",
+        "parameters": 119,
+        "active_parameters": 6.5,
         "open_weight": true
       },
       {
@@ -185009,12 +186383,16 @@ export const providers: ProviderWithModels[] = [
         "tagline": "The first multi-modal, text+image-to-text model from Mistral AI.",
         "status": "deprecated",
         "license": "apache-2.0",
+        "active_parameters": 12,
         "open_weight": true,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         }
       },
       {
@@ -185041,7 +186419,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 2,
@@ -185056,7 +186435,9 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "status": "deprecated",
-        "license": "mnpl",
+        "license": "mrl",
+        "parameters": 124,
+        "active_parameters": 124,
         "open_weight": true
       },
       {
@@ -185114,7 +186495,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true,
           "streaming": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "modalities": {
           "input": [
@@ -185139,7 +186521,9 @@ export const providers: ProviderWithModels[] = [
         ],
         "status": "deprecated",
         "max_output_tokens": 102400,
-        "license": "mnpl",
+        "license": "mrl",
+        "parameters": 124,
+        "active_parameters": 124,
         "open_weight": true
       },
       {
@@ -204934,7 +206318,7 @@ export const providers: ProviderWithModels[] = [
           "output": 7.5,
           "cached_input": 0.15
         },
-        "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
         "tagline": "The Interactions API is now generally available.",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -205008,7 +206392,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-10-29",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -205082,7 +206466,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-02",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -205119,7 +206503,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-22",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -205156,7 +206540,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-26",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "context_window": 1048576,
         "max_output_tokens": 65536
@@ -205169,7 +206553,13 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "batch": true,
+          "vision": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 1.5,
@@ -205185,7 +206575,11 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-19"
+        "last_updated": "2026-12-19",
+        "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+        "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+        "context_window": 1048576,
+        "max_output_tokens": 65536
       },
       {
         "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -207418,6 +208812,94 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-29"
       },
       {
+        "id": "happyoyster-1.5-adventure",
+        "name": "happyoyster-1.5-adventure",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happyoyster-1-5-adventure",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "happywan-prime-us",
+        "name": "happywan-prime-us",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime-us",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "happywan-prime",
+        "name": "happywan-prime",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "happywan",
+        "name": "happywan",
+        "created_by": "qwen",
+        "source": "official",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/happywan",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "image-erase-completion",
         "name": "image-erase-completion",
         "created_by": "qwen",
@@ -207728,7 +209210,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-0-realtime-flash",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -207738,7 +209220,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.0-realtime-plus",
@@ -207748,7 +209230,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-0-realtime-plus",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -207758,7 +209240,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.0-tts-flash",
@@ -207936,7 +209418,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-realtime-flash",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -207946,7 +209428,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.1-realtime-plus",
@@ -207956,7 +209438,7 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-realtime-plus",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -207966,7 +209448,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-audio-3.1-tts-flash",
@@ -208039,6 +209521,30 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-10-29"
+      },
+      {
+        "id": "qwen-audio-3.1-understanding",
+        "name": "qwen-audio-3.1-understanding",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-understanding",
+        "open_weight": true,
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-coder-plus-1106",
@@ -208894,7 +210400,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "qwen",
         "source": "official",
         "family": "qwen",
-        "context_window": 128000,
+        "context_window": 32000,
         "model_type": "chat",
         "reasoning_tokens": true,
         "license": "proprietary",
@@ -208919,7 +210425,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen-mt-flash",
@@ -211817,7 +213323,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-livetranslate-flash",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "context_window": 53248,
         "max_output_tokens": 4096,
@@ -211840,7 +213346,7 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "description": "Qwen3-LiveTranslate-Flash is an audio and video translation model based on the Qwen3-Omni architecture. It supports translation between 18 languages, including Chinese, English, Russian, and French. The model can use visual context to improve translation accuracy and outputs both text and speech. [Usage](https://www.alibabacloud.com/help/en/document_detail/2999748.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2999751.html) #### **International** If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "tagline": "Qwen3-LiveTranslate-Flash is an audio and video translation model based on the Qwen3-Omni architecture.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/model-qwen3-livetranslate-flash",
         "open_weight": true
       },
       {
@@ -212104,7 +213610,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-omni-flash",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "context_window": 65536,
         "max_output_tokens": 32768,
@@ -212131,7 +213637,7 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0",
         "description": "The Qwen-Omni model accepts multimodal inputs including text, images, audio, and video, and generates text or speech responses. It offers a variety of expressive human-like voices and supports multilingual and dialect speech output, applicable to scenarios such as visual recognition, emotion sensing, and educational training. [Usage](https://www.alibabacloud.com/help/en/document_detail/2867839.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "tagline": "Qwen-Omni accepts multimodal inputs, such as text, images, audio, and video, and generates text or speech responses.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-omni-flash",
         "open_weight": true,
         "reasoning_tokens": true,
         "tools": [
@@ -212948,13 +214454,13 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen3.5",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-6",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
         },
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.5-ocr",
@@ -212992,7 +214498,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "audio",
         "license": "apache-2.0",
         "tagline": "Compared to Qwen-Omni, Qwen-Omni-Realtime supports streaming audio input and includes built-in VAD (Voice Activity Detection) to automatically detect speech start and end points.[Usage](https://www.alibabacloud.com/help/en/document_detail/2880812.html) \\| [Client-side events](https://www.alibabacloud.com/help/en/document_detail/2922854.html) \\| [Server-side events](https://www.alibabacloud.com/help/en/document_detail/2922855.html) #### International When the service deployment scope is [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh), data storage is in the **Singapore access region**.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-flash-realtime",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -213012,7 +214518,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ]
@@ -213028,7 +214534,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "license": "apache-2.0",
         "tagline": "The Qwen-Omni model accepts multimodal inputs---including text, images, audio, and video---and generates responses in text or speech form.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-flash",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -213049,7 +214555,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ]
@@ -213066,7 +214572,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "audio",
         "license": "apache-2.0",
         "tagline": "Compared to Qwen-Omni, Qwen-Omni-Realtime supports streaming audio input and includes built-in VAD (Voice Activity Detection) to automatically detect speech start and end points.[Usage](https://www.alibabacloud.com/help/en/document_detail/2880812.html) \\| [Client-side events](https://www.alibabacloud.com/help/en/document_detail/2922854.html) \\| [Server-side events](https://www.alibabacloud.com/help/en/document_detail/2922855.html) #### International When the service deployment scope is [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh), data storage is in the **Singapore access region**.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-plus-realtime",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -213086,7 +214592,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ]
@@ -213102,7 +214608,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "license": "apache-2.0",
         "tagline": "The Qwen-Omni model accepts multimodal inputs---including text, images, audio, and video---and generates responses in text or speech form.",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-5-omni-plus",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -213128,7 +214634,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.5-plus",
@@ -213230,7 +214736,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -213239,7 +214746,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 64000,
         "tools": [
           "function_calling"
@@ -213270,7 +214777,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -213279,11 +214787,12 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
-        ]
+        ],
+        "max_output_tokens": 64000
       },
       {
         "id": "qwen3.6-max-preview",
@@ -213350,7 +214859,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -213359,7 +214869,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 64000,
         "tools": [
           "function_calling"
@@ -213617,13 +215127,13 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen3.8",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-livetranslate-flash-realtime",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
         },
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.8-max-0902",
@@ -213700,14 +215210,14 @@ export const providers: ProviderWithModels[] = [
         "family": "qwen3.8",
         "model_type": "audio",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash-realtime",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
           "vision": true,
           "fine_tuning": true
         },
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.8-omni-flash",
@@ -213718,7 +215228,7 @@ export const providers: ProviderWithModels[] = [
         "context_window": 1000000,
         "model_type": "chat",
         "license": "apache-2.0",
-        "page_url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+        "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash",
         "open_weight": true,
         "capabilities": {
           "streaming": true,
@@ -213737,7 +215247,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3",
@@ -213781,7 +215291,11 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "reasoning": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
         },
         "modalities": {
           "input": [
@@ -213791,7 +215305,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "context_window": 1000000,
+        "reasoning_tokens": true,
+        "tools": [
+          "function_calling"
+        ]
       },
       {
         "id": "qwen4-max-preview",
@@ -219523,7 +221042,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "audio",
         "page_url": "https://replicate.com/google/gemini-3.8-flash-lite-tts",
         "last_updated": "2026-11-06",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "context_window": 8192,
         "max_output_tokens": 16384,
@@ -219557,7 +221076,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "audio",
         "page_url": "https://replicate.com/google/gemini-3.8-flash-tts",
         "last_updated": "2026-12-09",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "context_window": 8192,
         "max_output_tokens": 16384,
@@ -219611,7 +221130,7 @@ export const providers: ProviderWithModels[] = [
           "chat_completions"
         ],
         "last_updated": "2026-12-01",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -219801,7 +221320,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://replicate.com/google/lyria-3.5",
         "last_updated": "2026-12-16",
-        "description": "Lyria 3.5 is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 44.1 kHz stereo audio from text prompts or image inputs.",
+        "description": "Lyria 3.5 is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo audio from text prompts or image inputs. For 48 kHz audio, instrumental audio references, and multi-turn song and stem editing, see Lyria 4.",
         "tagline": "Lyria 3.5 is Google's flagship music generation model.",
         "context_window": 131072,
         "license": "proprietary",
@@ -219844,7 +221363,28 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/google/lyria-4",
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-16",
+        "description": "Lyria 4 (`lyria-4`) is Google's music generation and editing model. It creates 48 kHz stereo songs (roughly 45 seconds to 5 minutes) alongside a labeled song plan and lyrics. It accepts purely instrumental audio references and supports multi-turn editing on the Interactions API and the `generateContent` API.",
+        "tagline": "Lyria 4 (`lyria-4`) is Google's music generation and editing model.",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        }
       },
       {
         "id": "google/nano-banana-2-lite",
@@ -232389,7 +233929,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Step-1o Turbo Vision",
         "created_by": "stepfun",
         "source": "official",
-        "last_updated": "2026-12-24",
+        "last_updated": "2026-12-26",
         "family": "step-1o",
         "description": "该模型拥有强大的图像理解和视频理解能力，暂时只开放文本、图像和视频输入，且仅支持文本生成。输出速度快，上下文长度为 32K。",
         "status": "active",
@@ -232417,8 +233957,8 @@ export const providers: ProviderWithModels[] = [
         ],
         "pricing": {
           "input": 0.347,
-          "cached_input": 0.347,
-          "output": 0.069
+          "cached_input": 0.069,
+          "output": 1.111
         },
         "tagline": "Recommended vision model with strong image and video understanding.",
         "tools": [
@@ -232719,7 +234259,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Step 3.5 Flash 2603",
         "created_by": "stepfun",
         "source": "official",
-        "last_updated": "2026-12-24",
+        "last_updated": "2026-12-26",
         "family": "step-3.5",
         "description": "Step 3.5 Flash dated snapshot (2603) tuned for high-frequency agents, coding, and tool use.",
         "status": "active",
@@ -232749,8 +234289,8 @@ export const providers: ProviderWithModels[] = [
         ],
         "pricing": {
           "input": 0.097,
-          "cached_input": 0.097,
-          "output": 0.019
+          "cached_input": 0.019,
+          "output": 0.292
         },
         "tagline": "Step 3.5 Flash dated snapshot (2603) tuned for high-frequency agents, coding, and tool use.",
         "tools": [
@@ -232762,7 +234302,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Step 3.5 Flash",
         "created_by": "stepfun",
         "source": "official",
-        "last_updated": "2026-12-24",
+        "last_updated": "2026-12-26",
         "family": "step-3.5",
         "description": "Flagship reasoning model with 256k context, MoE architecture (199B total, ~11B active). Optimized for agentic tasks, tool calling, planning, math, and coding.",
         "tagline": "Frontier reasoning and agentic capabilities at low cost.",
@@ -232793,8 +234333,8 @@ export const providers: ProviderWithModels[] = [
         ],
         "pricing": {
           "input": 0.097,
-          "cached_input": 0.097,
-          "output": 0.019
+          "cached_input": 0.019,
+          "output": 0.292
         },
         "tools": [
           "function_calling"
@@ -232808,11 +234348,11 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "pricing": {
           "input": 0.188,
-          "cached_input": 0.188,
-          "output": 0.038
+          "cached_input": 0.038,
+          "output": 1.125
         },
         "open_weight": false,
-        "last_updated": "2026-12-24",
+        "last_updated": "2026-12-26",
         "description": "阶跃星辰的高速多模态推理模型，**原生支持图片和视频理解**，无需借助视觉 MCP 或额外模型，可直接完成图像 / 视频问答、跨模态分析等任务。支持三档推理强度（low/medium/high），上下文长度为 256K。详见 [Step 3.7 Flash](https://platform.stepfun.com/docs/zh/guides/models/step-3.7-flash.md)。",
         "status": "active",
         "tagline": "阶跃星辰的高速多模态推理模型，**原生支持图片和视频理解**，无需借助视觉 MCP 或额外模型，可直接完成图像 / 视频问答、跨模态分析等任务。支持三档推理强度（low/medium/high），上下文长度为 256K。详见 [Step 3.7 Flash](https://platform.stepfun.com/docs/zh/guides/models/step-3.7-flash.md)。"
@@ -232871,11 +234411,11 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "pricing": {
           "input": 0.972,
-          "cached_input": 0.972,
-          "output": 0.097
+          "cached_input": 0.097,
+          "output": 2.778
         },
         "open_weight": false,
-        "last_updated": "2026-12-24",
+        "last_updated": "2026-12-26",
         "description": "面向真实任务的新一代旗舰基模，原生支持文本、图片和视频输入，提供 1M tokens 上下文，支持三档推理强度（low/medium/high）。适合图表分析、截图问答、视频总结和跨文档多模态任务。详见 [Step 5 Preview](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview.md)。",
         "status": "preview",
         "tagline": "推荐优先使用。面向真实任务的新一代旗舰基模，原生支持文本、图片和视频输入，提供 1M tokens 上下文，支持三档推理强度（low/medium/high）。适合图表分析、截图问答、视频总结和跨文档多模态任务。详见 [Step 5 Preview](https://platform.stepfun.com/docs/zh/guides/models/step-5-preview.md)。"
@@ -232891,11 +234431,11 @@ export const providers: ProviderWithModels[] = [
         "tagline": "推荐优先使用。阶跃星辰面向 Agentic Work 打造的最新旗舰模型，原生支持文本、图片和视频输入，提供 1M tokens 上下文，支持五档推理强度（low/medium/high/xhigh/max）。适合图表分析、截图问答、视频总结和跨文档多模态任务。详见 [Step 5](https://platform.stepfun.com/docs/zh/guides/models/step-5",
         "pricing": {
           "input": 0.972,
-          "cached_input": 0.972,
-          "output": 0.097
+          "cached_input": 0.097,
+          "output": 2.778
         },
         "open_weight": false,
-        "last_updated": "2026-12-24"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "step-asr-1.1-stream",
@@ -233436,6 +234976,794 @@ export const providers: ProviderWithModels[] = [
     "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" fill-rule=\"evenodd\">\n  <path d=\"M17.385 11.23a4.615 4.615 0 100-9.23 4.615 4.615 0 000 9.23zm0 10.77a4.615 4.615 0 100-9.23 4.615 4.615 0 000 9.23zm-10.77 0a4.615 4.615 0 100-9.23 4.615 4.615 0 000 9.23z\" opacity=\".2\"/>\n  <circle cx=\"6.615\" cy=\"6.615\" r=\"4.615\"/>\n</svg>",
     "models": [
       {
+        "id": "cartesia/sonic-2",
+        "name": "Cartesia Sonic 2",
+        "created_by": "cartesia",
+        "source": "official",
+        "status": "active",
+        "model_type": "tts",
+        "page_url": "https://www.together.ai/models",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "pricing_notes": [
+          "$65.00 per 1M chars"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "cartesia/sonic",
+        "name": "Cartesia Sonic",
+        "created_by": "cartesia",
+        "source": "official",
+        "status": "active",
+        "model_type": "tts",
+        "page_url": "https://www.together.ai/models",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "pricing_notes": [
+          "$65.00 per 1M chars"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+        "name": "DeepSeek V4.1 Flash 1017 Fast",
+        "created_by": "deepseek",
+        "source": "official",
+        "status": "active",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.6,
+          "output": 2.4,
+          "cached_input": 0.012
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+        "name": "DeepSeek V4.1 Flash 1017 Spot",
+        "created_by": "deepseek",
+        "source": "official",
+        "status": "active",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.2,
+          "output": 0.8,
+          "cached_input": 0.004
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "created_by": "deepseek",
+        "source": "official",
+        "description": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE activating 8B-16B per token, with 1M context, faster task completion, and shorter outputs than the original V4.1 Flash.",
+        "status": "active",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/deepseek-v4-1-flash-1017",
+        "tagline": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE activating 8B-16B per token, with 1M context, faster task completion, and shorter outputs than the original V4.1 Flash.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.006
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+        "name": "DeepSeek V4.1 Flash 1214 Fast",
+        "created_by": "deepseek",
+        "source": "official",
+        "status": "active",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.48,
+          "output": 1.92,
+          "cached_input": 0.0096
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+        "name": "DeepSeek V4.1 Flash 1214 Spot",
+        "created_by": "deepseek",
+        "source": "official",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.06,
+          "output": 0.24
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "created_by": "deepseek",
+        "source": "official",
+        "description": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE with 1M context that uses parallel tool calls for shorter agent task times, plus stronger long-horizon coding and computer use.",
+        "status": "active",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/deepseek-v4-1-flash-1214",
+        "tagline": "Updated DeepSeek V4.1 Flash release: a 552B multimodal MoE with 1M context that uses parallel tool calls for shorter agent task times, plus stronger long-horizon coding and computer use.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.24,
+          "output": 0.96,
+          "cached_input": 0.0048
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp4",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "name": "DeepSeek V4.1 Flash",
+        "created_by": "deepseek",
+        "source": "official",
+        "description": "Multimodal 552B MoE with an encoder-decoder design activating 8B-16B per token, 1M context, continuously adjustable reasoning effort, and KV cache compressed to 890 bytes per token.",
+        "status": "active",
+        "context_window": 1000000,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/deepseek-v4-1-flash",
+        "tagline": "Multimodal 552B MoE with an encoder-decoder design activating 8B-16B per token, 1M context, continuously adjustable reasoning effort, and KV cache compressed to 890 bytes per token.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.006
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "elorian-labs/glimpse-1.0",
+        "name": "Glimpse 1.0",
+        "created_by": "elorian-labs",
+        "source": "official",
+        "description": "Elorian's visual thinking model, reasoning about the physical world from images and video: tracking objects through motion, shifting viewpoints, and predicting what happens next.",
+        "status": "active",
+        "context_window": 262144,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/elorian-glimpse",
+        "tagline": "Elorian's visual thinking model, reasoning about the physical world from images and video: tracking objects through motion, shifting viewpoints, and predicting what happens next.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.6,
+          "output": 3,
+          "cached_input": 0.06
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "hexgrad/Kokoro-82M",
+        "name": "Kokoro",
+        "created_by": "hexgrad",
+        "source": "official",
+        "status": "active",
+        "model_type": "tts",
+        "page_url": "https://www.together.ai/models",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "pricing_notes": [
+          "$4.00 per 1M chars"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "meta-models/Muse-Glimmer-30B",
+        "name": "Muse Glimmer 30B",
+        "created_by": "meta",
+        "source": "official",
+        "status": "active",
+        "context_window": 131072,
+        "model_type": "chat",
+        "parameters": 30,
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.35,
+          "output": 1.5,
+          "cached_input": 0.04
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26",
+        "license": "apache-2.0",
+        "open_weight": true
+      },
+      {
+        "id": "meta-models/Muse-Spark-Open-816B-A42B",
+        "name": "Muse Spark Open 816B A42B",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Muse Spark Open, the coding-optimized open weights model from Meta, trained for agentic workflows with reliable tool calling, deep codebase understanding, multimodal perception, and a 1M-token context window.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "parameters": 816,
+        "active_parameters": 42,
+        "page_url": "https://www.together.ai/models/muse-spark-open",
+        "tagline": "Muse Spark Open, the coding-optimized open weights model from Meta, trained for agentic workflows with reliable tool calling, deep codebase understanding, multimodal perception, and a 1M-token context",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 4.25,
+          "cached_input": 0.15
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26",
+        "license": "muse-model-license",
+        "open_weight": true
+      },
+      {
+        "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+        "name": "MiniMax M3.1 Flash",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "MiniMax M3.1 Flash is a 428B parameter (23B active) native multimodal MoE model for coding, agentic workflows, computer use, and security research, with text, image, and video input and 1M context.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/minimax-m3-1-flash",
+        "tagline": "MiniMax M3.1 Flash is a 428B parameter (23B active) native multimodal MoE model for coding, agentic workflows, computer use, and security research, with text, image, and video input and 1M context.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.6,
+          "cached_input": 0.015
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "moonshotai/Kimi-K3.1-Pro",
+        "name": "Kimi K3.1 Pro",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "Kimi-K3.1",
+        "description": "Moonshot AI's 3T-class open-weight model, post-trained from Kimi K3 for coding, 3D modeling, and financial research, with a 1M-token context window.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/kimi-k3-1-pro",
+        "tagline": "Moonshot AI's 3T-class open-weight model, post-trained from Kimi K3 for coding, 3D modeling, and financial research, with a 1M-token context window.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cached_input": 0.2
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "moonshotai/Kimi-K3",
+        "name": "Kimi K3",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "Kimi-K3",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.3
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "nvidia/nemotron-3-asr-streaming-0.6b",
+        "name": "NVIDIA Nemotron 3 ASR Streaming 0.6B",
+        "created_by": "nvidia",
+        "source": "official",
+        "status": "active",
+        "model_type": "transcription",
+        "parameters": 0.6,
+        "page_url": "https://www.together.ai/models",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing_notes": [
+          "$0.0045 per audio min (realtime only)"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+        "name": "NVIDIA Nemotron 3.5 ASR Streaming 0.6B",
+        "created_by": "nvidia",
+        "source": "official",
+        "status": "active",
+        "model_type": "transcription",
+        "parameters": 0.6,
+        "page_url": "https://www.together.ai/models",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing_notes": [
+          "$0.0045 per audio min (realtime only)"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+        "name": "NVIDIA Nemotron 3.5 Super VL",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "Open-weight multimodal MoE model with 120B parameters (12B active) for visual reasoning and long-running AI agents, combining document, image, and video understanding with tool use.",
+        "status": "active",
+        "context_window": 262144,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/nemotron-3-5-super-vl",
+        "tagline": "Open-weight multimodal MoE model with 120B parameters (12B active) for visual reasoning and long-running AI agents, combining document, image, and video understanding with tool use.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.5,
+          "cached_input": 0.02
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nvidia/parakeet-tdt-0.6b-v3",
+        "name": "Parakeet TDT 0.6B v3",
+        "created_by": "nvidia",
+        "source": "official",
+        "status": "active",
+        "model_type": "transcription",
+        "parameters": 0.6,
+        "page_url": "https://www.together.ai/models",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing_notes": [
+          "$0.0015 per audio min (standard), $0.0035 per audio min (realtime)"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "openai/whisper-large-v3",
+        "name": "Whisper large-v3",
+        "created_by": "openai",
+        "source": "official",
+        "family": "whisper",
+        "status": "active",
+        "model_type": "transcription",
+        "page_url": "https://www.together.ai/models",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing_notes": [
+          "$0.0015 per audio min (standard), $0.0035 per audio min (realtime)"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "Prism-ML/Ternary-Bonsai-27B",
+        "name": "Ternary Bonsai 27B",
+        "created_by": "prism-ml",
+        "source": "official",
+        "status": "active",
+        "context_window": 262144,
+        "model_type": "chat",
+        "parameters": 27,
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0,
+          "output": 0
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "Qwen/Qwen3-TTS-12Hz-1.7B",
+        "name": "Qwen3 TTS 12Hz 1.7B",
+        "created_by": "qwen",
+        "source": "official",
+        "description": "Qwen's 1.7B text-to-speech model covering 10 languages and dialect voices, with 9 preset voices and natural-language control over tone, speaking rate, and emotion.",
+        "status": "active",
+        "model_type": "tts",
+        "parameters": 1.7,
+        "page_url": "https://www.together.ai/models/qwen3-tts-12hz-1-7b",
+        "tagline": "Qwen's 1.7B text-to-speech model covering 10 languages and dialect voices, with 9 preset voices and natural-language control over tone, speaking rate, and emotion.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "pricing_notes": [
+          "$20.00 per 1M chars"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "Qwen/Qwen3.5-9B",
+        "name": "Qwen3.5 9B",
+        "created_by": "qwen",
+        "source": "official",
+        "status": "active",
+        "context_window": 262144,
+        "model_type": "chat",
+        "parameters": 9,
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.17,
+          "output": 0.25
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp8",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ricursive-ai/Ripple-65B-Preview",
+        "name": "Ripple 65B Preview",
+        "created_by": "ricursive-ai",
+        "source": "official",
+        "description": "Ricursive Intelligence's 65B dense open-weight model, pretrained from scratch on 12T tokens, with a 1M-token context window and post-training focused on agentic coding. Apache 2.0.",
+        "status": "active",
+        "context_window": 131072,
+        "model_type": "chat",
+        "parameters": 65,
+        "page_url": "https://www.together.ai/models/ripple-65b-preview",
+        "tagline": "Ricursive Intelligence's 65B dense open-weight model, pretrained from scratch on 12T tokens, with a 1M-token context window and post-training focused on agentic coding.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.2,
+          "output": 0.6,
+          "cached_input": 0.02
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "s/boreal-h3",
         "name": "Boreal H3",
         "created_by": "unknown",
@@ -233527,82 +235855,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/deepseek-v4-1-flash-1017",
-        "name": "Deepseek V4 1 Flash 1017",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "page_url": "https://www.together.ai/models/deepseek-v4-1-flash-1017",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.006,
-          "output": 1.2
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-19"
-      },
-      {
-        "id": "s/deepseek-v4-1-flash-1214",
-        "name": "Deepseek V4 1 Flash 1214",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "page_url": "https://www.together.ai/models/deepseek-v4-1-flash-1214",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.0048,
-          "output": 0.96
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-16"
-      },
-      {
-        "id": "s/deepseek-v4-1-flash",
-        "name": "Deepseek V4 1 Flash",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "page_url": "https://www.together.ai/models/deepseek-v4-1-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.006,
-          "output": 1.2
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-29",
         "status": "deprecated"
       },
       {
@@ -233729,21 +235981,6 @@ export const providers: ProviderWithModels[] = [
         "max_output_tokens": 384000,
         "license": "mit",
         "open_weight": true
-      },
-      {
-        "id": "s/elorian-glimpse",
-        "name": "Elorian Glimpse",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/elorian-glimpse",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.06,
-          "output": 3
-        },
-        "last_updated": "2026-11-18"
       },
       {
         "id": "s/flux-2-pro",
@@ -233903,56 +236140,6 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated"
-      },
-      {
-        "id": "s/glm-5-3-flash",
-        "name": "Glm 5 3 Flash",
-        "created_by": "zai",
-        "source": "official",
-        "family": "glm-5",
-        "page_url": "https://www.together.ai/models/glm-5-3-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.5
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-08-30"
-      },
-      {
-        "id": "s/glm-5-3",
-        "name": "Glm 5 3",
-        "created_by": "zai",
-        "source": "official",
-        "family": "glm-5",
-        "page_url": "https://www.together.ai/models/glm-5-3",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.234,
-          "output": 3.96
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-10"
       },
       {
         "id": "s/glm-5",
@@ -234240,21 +236427,6 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
-        "id": "s/inkling-2-small",
-        "name": "Inkling 2 Small",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/inkling-2-small",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 1
-        },
-        "last_updated": "2026-11-14"
-      },
-      {
         "id": "s/inkling-small",
         "name": "Inkling Small",
         "created_by": "unknown",
@@ -234396,31 +236568,6 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
-        "id": "s/kimi-k3-1-pro",
-        "name": "Kimi K3 1 Pro",
-        "created_by": "moonshot",
-        "source": "official",
-        "family": "kimi-k3",
-        "page_url": "https://www.together.ai/models/kimi-k3-1-pro",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 10
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-05"
-      },
-      {
         "id": "s/kimi-k3-2-flash",
         "name": "Kimi K3 2 Flash",
         "created_by": "moonshot",
@@ -234443,7 +236590,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-22"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "s/kimi-k3",
@@ -234661,31 +236809,6 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
-        "id": "s/minimax-m3-1-flash",
-        "name": "Minimax M3 1 Flash",
-        "created_by": "minimax",
-        "source": "official",
-        "family": "minimax",
-        "page_url": "https://www.together.ai/models/minimax-m3-1-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.015,
-          "output": 0.6
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-29"
-      },
-      {
         "id": "s/minimax-m3",
         "name": "Minimax M3",
         "created_by": "minimax",
@@ -234855,21 +236978,6 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
-        "id": "s/muse-spark-open",
-        "name": "Muse Spark Open",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/muse-spark-open",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 4.25
-        },
-        "last_updated": "2026-10-16"
-      },
-      {
         "id": "s/nano-banana-pro",
         "name": "Nano Banana Pro",
         "created_by": "unknown",
@@ -234910,31 +237018,6 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-10-15",
         "status": "deprecated"
-      },
-      {
-        "id": "s/nemotron-3-5-super-vl",
-        "name": "Nemotron 3 5 Super Vl",
-        "created_by": "nvidia",
-        "source": "official",
-        "context_window": 256000,
-        "page_url": "https://www.together.ai/models/nemotron-3-5-super-vl",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.02,
-          "output": 0.5
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-12"
       },
       {
         "id": "s/nemotron-3-asr-streaming-0-6b",
@@ -235287,20 +237370,6 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true
       },
       {
-        "id": "s/qwen3-tts-12hz-1-7b",
-        "name": "Qwen3 Tts 12hz 1 7b",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen3",
-        "parameters": 7,
-        "page_url": "https://www.together.ai/models/qwen3-tts-12hz-1-7b",
-        "model_type": "tts",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-11-19"
-      },
-      {
         "id": "s/qwen36-plus",
         "name": "Qwen36 Plus",
         "created_by": "qwen",
@@ -235391,7 +237460,11 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "reasoning": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.2,
@@ -235405,7 +237478,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-19",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -235456,7 +237530,8 @@ export const providers: ProviderWithModels[] = [
           "input": 0.2,
           "output": 0.6
         },
-        "last_updated": "2026-12-19"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "s/rime-arcana-v3",
@@ -235481,23 +237556,6 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-07-31",
         "status": "deprecated"
-      },
-      {
-        "id": "s/ripple-65b-preview",
-        "name": "Ripple 65b Preview",
-        "created_by": "unknown",
-        "source": "official",
-        "context_window": 128000,
-        "parameters": 65,
-        "page_url": "https://www.together.ai/models/ripple-65b-preview",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.02,
-          "output": 0.6
-        },
-        "last_updated": "2026-11-12"
       },
       {
         "id": "s/seedance-2-0",
@@ -235585,36 +237643,6 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
-        "id": "s/step-5",
-        "name": "Step 5",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/step-5",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.1,
-          "output": 2.7
-        },
-        "last_updated": "2026-12-03"
-      },
-      {
-        "id": "s/tencent-hy4",
-        "name": "Tencent Hy4",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/tencent-hy4",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.042,
-          "output": 2.5
-        },
-        "last_updated": "2026-11-20"
-      },
-      {
         "id": "s/ternary-bonsai-2-27b",
         "name": "Ternary Bonsai 2 27b",
         "created_by": "unknown",
@@ -235685,6 +237713,252 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-07-31",
         "status": "deprecated"
+      },
+      {
+        "id": "stepfun-ai/Step-5",
+        "name": "StepFun Step 5",
+        "created_by": "stepfun",
+        "source": "official",
+        "description": "StepFun's upgraded flagship for agentic work, improving on Step 5 Preview in coding, knowledge work, science, and design while using about half the output tokens per task.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/step-5",
+        "tagline": "StepFun's upgraded flagship for agentic work, improving on Step 5 Preview in coding, knowledge work, science, and design while using about half the output tokens per task.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1,
+          "output": 2.7,
+          "cached_input": 0.1
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26",
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "tencent/Hy4",
+        "name": "Hy4",
+        "created_by": "tencent",
+        "source": "official",
+        "description": "Tencent's flagship Hy4 model, adding vision and computer use to the Hy family, built for office work, financial research, game development, and multi-step workflows across professional software.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/tencent-hy4",
+        "tagline": "Tencent's flagship Hy4 model, adding vision and computer use to the Hy family, built for office work, financial research, game development, and multi-step workflows across professional software.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.834,
+          "output": 2.501,
+          "cached_input": 0.042
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "thinkingmachines/Inkling-2-Small",
+        "name": "Inkling 2 Small",
+        "created_by": "thinkingmachines",
+        "source": "official",
+        "description": "Thinking Machines' second-generation Inkling model: a 594B parameter (17B active) MoE with image input, 1M context, and variable effort, built for agentic coding, visual creation, and knowledge work.",
+        "status": "active",
+        "context_window": 1048576,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/inkling-2-small",
+        "tagline": "Thinking Machines' second-generation Inkling model: a 594B parameter (17B active) MoE with image input, 1M context, and variable effort, built for agentic coding, visual creation, and knowledge work.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1,
+          "cached_input": 0.03
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "nvfp4",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "zai-org/GLM-5.2",
+        "name": "GLM-5.2",
+        "created_by": "zai",
+        "source": "official",
+        "family": "GLM-5.2",
+        "status": "active",
+        "context_window": 1048575,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true,
+          "reasoning": true,
+          "prompt_caching": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.4,
+          "output": 4.4,
+          "cached_input": 0.26
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp4",
+        "last_updated": "2026-12-26",
+        "description": "GLM-5.2 is a flagship model built for the era of long-horizon tasks. With truly usable 1M-token context, it has been tested to handle project-scale engineering context, delivering more stable long-task execution, more reliable adherence to engineering standards, and higher success rates in development scenarios. A single task can complete the full development workflow—from requirements to deployable products across multiple platforms.",
+        "tagline": "GLM-5.2 is a flagship model built for the era of long-horizon tasks.",
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "open_weight": true
+      },
+      {
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "GLM-5.3 Flash",
+        "created_by": "zai",
+        "source": "official",
+        "family": "GLM-5.3",
+        "description": "Z.ai's first natively multimodal GLM-5 model: 320B parameters (18B active) with hybrid linear and sparse attention, 1M context, and coding gains far beyond GLM-5.2 at flash cost.",
+        "status": "active",
+        "context_window": 1048575,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/glm-5-3-flash",
+        "tagline": "Z.ai's first natively multimodal GLM-5 model: 320B parameters (18B active) with hybrid linear and sparse attention, 1M context, and coding gains far beyond GLM-5.2 at flash cost.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true,
+          "reasoning": true,
+          "prompt_caching": true,
+          "fine_tuning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.5,
+          "cached_input": 0.03
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp4",
+        "last_updated": "2026-12-26",
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "parameters": 320,
+        "active_parameters": 18,
+        "open_weight": true
+      },
+      {
+        "id": "zai-org/GLM-5.3",
+        "name": "GLM-5.3",
+        "created_by": "zai",
+        "source": "official",
+        "family": "GLM-5.3",
+        "description": "Z.ai's frontier coding model, post-trained from the GLM-5.2 base for long-horizon engineering and security research, with three thinking effort levels and 1M context.",
+        "status": "active",
+        "context_window": 1048575,
+        "model_type": "chat",
+        "page_url": "https://www.together.ai/models/glm-5-3",
+        "tagline": "Z.ai's frontier coding model, post-trained from the GLM-5.2 base for long-horizon engineering and security research, with three thinking effort levels and 1M context.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "json_mode": true,
+          "reasoning": true,
+          "prompt_caching": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.26,
+          "output": 3.96,
+          "cached_input": 0.234
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp4",
+        "last_updated": "2026-12-26",
+        "max_output_tokens": 128000,
+        "license": "mit",
+        "open_weight": true
       }
     ]
   },
@@ -235726,7 +238000,17 @@ export const providers: ProviderWithModels[] = [
           "input": 0,
           "output": 0
         },
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-10",
+        "license": "proprietary",
+        "open_weight": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       {
         "id": "alibaba/happywan",
@@ -235741,7 +238025,17 @@ export const providers: ProviderWithModels[] = [
           "input": 0,
           "output": 0
         },
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-10",
+        "license": "proprietary",
+        "open_weight": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       {
         "id": "alibaba/qwen-3-14b",
@@ -237035,7 +239329,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "tool_call": true,
           "reasoning": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.06,
@@ -241353,7 +243649,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-06-10",
-        "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases. * New output resolution options: * New support for 0.5K, 2K and 4K, default 1K * New Image Search Grounding: * Integration of both text and image search results to inform generation with real-time web data * Supported with Thinking on or off * New 1:4, 4:1, 1:8 and 8:1 aspect ratios * Improved aspect ratio adherence * Improved image quality and consistency * Improved i18n text rendering",
+        "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases.",
         "tagline": "The Interactions API is now generally available.",
         "max_output_tokens": 32768,
         "knowledge_cutoff": "2025-01",
@@ -241390,7 +243686,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-07-08",
-        "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:** * **Sub-2 second end-to-end latency** * **Interleaved generation and editing** with native support for Text -> Text + Image(s) and Image + Text -> Text + Image(s). * **Optimized for lower resolutions** of 1K (1024x1024px). * Supports a discrete set of **14 aspect ratios** including standard formats. * **Fast multi-turn local edits** (swapping colors, sticker creation, background adjustments). * Maintains high character alignment matching original Nano Banana standards. * New `1:1`, `3:2`, `2:3`, `3:4`, `4:3`, `4:5`, `5:4`, `9:16`, `16:9`, `21:9` aspect ratios. * Supported `image_size` values: `1024px` (1K). *(Note: 2K and 4K are unsupported).* * **SynthID watermarking (Always On) + C2PA**.",
+        "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:**",
         "tagline": "The Interactions API is now generally available.",
         "max_output_tokens": 4096,
         "knowledge_cutoff": "2025-01",
@@ -241632,7 +243928,7 @@ export const providers: ProviderWithModels[] = [
           "output": 12
         },
         "last_updated": "2026-08-30",
-        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) and Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) are now available. See the Gemini Transcribe 1 and Gemini Transcribe Live 1 migration guides to upgrade. Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
+        "description": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
         "tagline": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities.",
         "license": "proprietary",
         "open_weight": false,
@@ -241678,7 +243974,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-08-30",
-        "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
         "tagline": "The Interactions API is now generally available.",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -241745,7 +244041,7 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-10-02",
         "context_window": 8200,
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -241781,7 +244077,7 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-10-02",
         "context_window": 8200,
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "max_output_tokens": 16384,
         "license": "proprietary",
@@ -241828,7 +244124,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-09-03",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -241863,7 +244159,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-09-16",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available, unifying fast default mode and configurable thinking levels (`LOW`, `MEDIUM`, `HIGH`) on a single endpoint. See the migration guide. Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
+        "description": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
         "tagline": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions.",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -241899,7 +244195,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-09-16",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking. Use your coding agent to migrate to Gemini 3.8 Live: ```prompt Migrate this project's Live API code to gemini-3.8-live using https://aistudio.google.com/docs/models/gemini-3.8-live.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking.",
         "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays.",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -241978,7 +244274,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-12-02",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-st",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -242017,7 +244313,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-11-14",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window a",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -242087,7 +244383,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-11-19",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "tagline": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified ",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -242117,7 +244413,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-11-12",
-        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens: * **Yes/no:** Returns a calibrated probability from 0.01 to 0.99 and a confidence score. * **Single-select:** Evaluates 2 to 255 options and returns the top option, per-option probabilities, and confidence. * **Rubric rating:** Evaluates 2 to 255 ordered rubric levels and returns the probability-weighted expected score, per-level probabilities, and confidence.",
+        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
         "tagline": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API.",
         "license": "proprietary",
         "open_weight": false
@@ -242145,7 +244441,11 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-16",
+        "description": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API. Compared with Gemini Decision 1, it delivers higher accuracy and lower latency at the same price, extends yes/no (`noul`) probabilities across the full 0 to 1 range, and uses spread-aware confidence for rubric scoring (`score`). It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass with zero output tokens. Use Gemini Decision 2 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
+        "tagline": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API.",
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "google/gemini-embedding-001",
@@ -242221,7 +244521,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "reasoning": true
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 1.5,
@@ -242238,7 +244541,12 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-19"
+        "last_updated": "2026-12-19",
+        "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+        "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "google/gemini-live-1",
@@ -242248,7 +244556,10 @@ export const providers: ProviderWithModels[] = [
         "family": "gemini-1",
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
         },
         "pricing": {
           "input": 0.75,
@@ -242262,7 +244573,13 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-17"
+        "last_updated": "2026-12-17",
+        "description": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model. It runs on both the Live Interactions API (WebRTC and WebSocket) and the existing Live API (`BidiGenerateContent` WebSocket).",
+        "tagline": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model.",
+        "context_window": 131072,
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "google/gemini-live-duplex-1",
@@ -242271,7 +244588,10 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": false
         },
         "pricing": {
           "input": 1.5,
@@ -242285,7 +244605,11 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-17"
+        "last_updated": "2026-12-17",
+        "description": "Gemini Live Duplex 1 (`gemini-live-duplex-1`) is a full-duplex audio-visual model released on `v1beta` via the Live Interactions API. It listens, sees, thinks, and speaks on a single continuous timeline so users can backchannel, barge in smoothly, and collaborate over live 1 FPS camera or screen feeds without turn boundaries.",
+        "tagline": "Gemini Live Duplex 1 (`gemini-live-duplex-1`) is a full-duplex audio-visual model released on `v1beta` via the Live Interactions API.",
+        "license": "proprietary",
+        "open_weight": false
       },
       {
         "id": "google/gemini-nano-banana-2.1",
@@ -242316,7 +244640,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-10-07",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`).",
         "tagline": "An update to Nano Banana 2 ( Gemini 3.1 Flash Image ), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering.",
         "max_output_tokens": 32768,
         "license": "proprietary",
@@ -242348,7 +244672,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-09",
-        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API. * Native alpha transparency for RGBA PNG generation and alpha-preserving edits with the `response_format.background` field (`\"auto\"`, `\"opaque\"`, or `\"transparent\"`) in the Interactions API or the `imageConfig.background` field in the `generateContent` API * Layer decomposition that splits an image into 3 to 6 full-canvas raster layers in one request * Object segmentation for single-object, multi-object, and visual-markup cutouts onto transparent backgrounds * Promptable dense visual perception for pixel-aligned RGB maps, including dense instance segmentation, steerable monocular metric depth, and camera-space 3D surface normals * Direct upsampling to `2K`, `4K`, or `8K` while preserving composition and aspect ratio with `generation_config.image_config.task: \"upscale\"` in the Interactions API or `imageConfig.task: \"UPSCALE\"` in the `generateContent` API * Layered SVG generation returning self-contained editable `image/svg+xml` (with live `<text>` and `<g>` groups) plus a flattened PNG preview with `generation_config.image_config.task: \"svg_layering\"` in the Interactions API or `imageConfig.task: \"SVG_LAYERING\"` in the `generateContent` API * Hard mask-based editing that preserves unmasked pixels using binary PNG masks with `ImageMetadata` (`reference_type: \"base_image\"` and `\"mask\"` in the Interactions API, or `Part.image_metadata.reference_type: \"BASE_IMAGE\"` and `\"MASK\"` in the `generateContent` API) * `1K` (default), `2K`, `4K`, and `8K` output resolutions * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API.",
         "tagline": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation.",
         "max_output_tokens": 65536,
         "license": "proprietary",
@@ -245304,14 +247628,17 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.15,
           "output": 0
         },
+        "description": "State-of-the-art embeddings for code and natural language queries.",
+        "tagline": "State-of-the-art embeddings for code and natural language queries.",
         "context_window": 8000,
-        "license": "mnpl",
+        "license": "proprietary",
         "open_weight": true,
         "modalities": {
           "input": [
@@ -245334,7 +247661,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.3,
@@ -245352,9 +247682,9 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "Our first cutting-edge language model for coding and FIM, released under the MNPL license.",
+        "description": "Low-latency coding model optimized for high-frequency completion, fill-in-the-middle, and code generation tasks.",
         "tagline": "Our cutting-edge language model for code completion released end of July 2025, Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM) and code generation.",
-        "license": "mnpl",
+        "license": "proprietary",
         "open_weight": true
       },
       {
@@ -245430,7 +247760,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.1,
@@ -245449,9 +247782,11 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "A 24B text model, open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
+        "description": "An update to our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents. Learn more in our [blog post](https://mistral.ai/news/devstral-2507)",
         "tagline": "Our open source model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
         "license": "apache-2.0",
+        "parameters": 24,
+        "active_parameters": 24,
         "open_weight": true
       },
       {
@@ -245465,7 +247800,8 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "reasoning": true,
-          "tool_call": true
+          "tool_call": true,
+          "batch": true
         },
         "pricing": {
           "input": 2,
@@ -245485,7 +247821,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "status": "deprecated",
-        "description": "Our first frontier-class reasoning model released June 2025.",
+        "description": "Our frontier-class multimodal reasoning model update of September 2025.",
         "tagline": "Our frontier-class multimodal reasoning model update of September 2025.",
         "license": "proprietary",
         "open_weight": false
@@ -245502,7 +247838,8 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "reasoning": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.5,
@@ -245522,9 +247859,11 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "status": "deprecated",
-        "description": "Our small reasoning model released July 2025.",
+        "description": "Our small multimodal reasoning model update of September 2025.",
         "tagline": "Our small multimodal reasoning model update of September 2025.",
         "license": "apache-2.0",
+        "parameters": 24,
+        "active_parameters": 24,
         "open_weight": true
       },
       {
@@ -245539,7 +247878,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.2,
@@ -245558,7 +247900,10 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
+        "description": "Best-in-class frontier AI to the edge.",
+        "tagline": "Best-in-class frontier AI to the edge.",
         "license": "apache-2.0",
+        "active_parameters": 14,
         "open_weight": true
       },
       {
@@ -245573,7 +247918,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.1,
@@ -245592,7 +247940,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "description": "Best-in-class frontier AI to the edge.",
+        "tagline": "Best-in-class frontier AI to the edge.",
         "license": "apache-2.0",
+        "active_parameters": 3,
         "open_weight": true
       },
       {
@@ -245607,7 +247958,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "tool_call": true,
           "vision": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.15,
@@ -245626,7 +247980,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "description": "Best-in-class frontier AI to the edge.",
+        "tagline": "Best-in-class frontier AI to the edge.",
         "license": "apache-2.0",
+        "active_parameters": 8,
         "open_weight": true
       },
       {
@@ -245640,7 +247997,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "reasoning": true
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.21,
@@ -245657,7 +248018,14 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-18"
+        "last_updated": "2026-12-18",
+        "description": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combines frontier reasoning with high serving efficiency and a 1M-token context window.",
+        "tagline": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral.",
+        "max_output_tokens": 256000,
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 422.1,
+        "active_parameters": 24.1,
+        "open_weight": true
       },
       {
         "id": "mistral/mistral-5-nano",
@@ -245670,7 +248038,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "reasoning": true
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "fine_tuning": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.1,
@@ -245687,7 +248059,14 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-18"
+        "last_updated": "2026-12-18",
+        "description": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for high-volume, latency- and cost-sensitive workloads, it delivers strong reasoning and agentic performance with a 1M-token context window.",
+        "tagline": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral.",
+        "max_output_tokens": 256000,
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 95.2,
+        "active_parameters": 6.7,
+        "open_weight": true
       },
       {
         "id": "mistral/mistral-embed",
@@ -245700,17 +248079,18 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "batch": true
         },
         "pricing": {
           "input": 0.1,
           "output": 0
         },
         "family": "mistral-embed",
-        "description": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
+        "description": "State-of-the-art semantic model for extracting representation of text extracts.",
         "tagline": "A general-purpose text embedding model that turns sentences and paragraphs into vectors for retrieval, classification, and similarity search.",
         "context_window": 8000,
-        "license": "apache-2.0",
+        "license": "proprietary",
         "open_weight": true,
         "modalities": {
           "input": [
@@ -245764,7 +248144,10 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "tool_call": true,
           "reasoning": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.7,
@@ -245782,7 +248165,11 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "last_updated": "2026-10-30",
-        "license": "apache-2.0",
+        "description": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.",
+        "tagline": "Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, f",
+        "license": "mistral-ecosystem-open-weight",
+        "parameters": 1050,
+        "active_parameters": 52,
         "open_weight": true
       },
       {
@@ -245827,7 +248214,10 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "streaming": true,
           "vision": true,
-          "tool_call": true
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.4,
@@ -245846,7 +248236,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "Our first SOTA enterprise grade model.",
+        "description": "Our frontier-class multimodal model released August 2025. Improving tone and performance.",
         "tagline": "Our frontier-class multimodal model released August 2025.",
         "license": "proprietary",
         "open_weight": false
@@ -245860,9 +248250,7 @@ export const providers: ProviderWithModels[] = [
         "context_window": 131100,
         "capabilities": {
           "streaming": true,
-          "tool_call": true,
-          "vision": true,
-          "fine_tuning": true
+          "tool_call": true
         },
         "pricing": {
           "input": 0.03,
@@ -245880,11 +248268,7 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "description": "Our best multilingual open source model released July 2024.",
-        "tagline": "Our best multilingual open source model released July 2024.",
-        "license": "apache-2.0",
-        "open_weight": true
+        }
       },
       {
         "id": "mistral/mistral-small",
@@ -245898,7 +248282,11 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.15,
@@ -245916,9 +248304,11 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "description": "An enterprise grade small model for efficiency.",
+        "description": "Hybrid instruct and reasoning MoE; unifies Instruct, Magistral, and Devstral into one model with multimodal input.",
         "tagline": "Our powerful hybrid model unifying instruct, reasoning, and coding capabilities in a single model.",
         "license": "apache-2.0",
+        "parameters": 119,
+        "active_parameters": 6.5,
         "open_weight": true
       },
       {
@@ -245959,7 +248349,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 0.15,
@@ -245979,9 +248372,10 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "description": "A 12B model with image understanding capabilities in addition to text.",
+        "description": "Vision-capable small model.",
         "tagline": "A 12B model with image understanding capabilities in addition to text.",
         "license": "apache-2.0",
+        "active_parameters": 12,
         "open_weight": true
       },
       {
@@ -245996,7 +248390,10 @@ export const providers: ProviderWithModels[] = [
           "streaming": true,
           "vision": true,
           "tool_call": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
         },
         "pricing": {
           "input": 2,
@@ -246015,7 +248412,11 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
-        "license": "mnpl",
+        "description": "Vision-capable large model with frontier reasoning capabilities.",
+        "tagline": "Vision-capable large model with frontier reasoning capabilities.",
+        "license": "mrl",
+        "parameters": 124,
+        "active_parameters": 124,
         "open_weight": true
       },
       {

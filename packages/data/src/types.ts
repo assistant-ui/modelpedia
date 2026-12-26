@@ -205,6 +205,16 @@ export interface Model extends ModelData {
 /** Provider type classification */
 export type ProviderType = "direct" | "aggregator" | "cloud";
 
+/** An id and name a provider was listed under before it was renamed */
+export interface ProviderFormerIdentity {
+  /** Provider id at the time (e.g. "cursor") */
+  id: string;
+  /** Display name at the time (e.g. "Cursor") */
+  name: string;
+  /** Date the rename was announced (YYYY-MM-DD) */
+  until: string;
+}
+
 /** AI model provider / API service */
 export interface Provider {
   /** Unique provider identifier (directory name, e.g. "openai", "openrouter") */
@@ -217,6 +227,11 @@ export interface Provider {
   type?: ProviderType;
   /** Alternative names / IDs this provider is known by (e.g. ["zhipu"] for "zai") */
   aliases?: string[];
+  /**
+   * Identities this provider had before a rename, oldest first. Lookups by a
+   * former id resolve to this provider, so links and API calls keep working.
+   */
+  formerly?: ProviderFormerIdentity[];
   /** Headquarters country, ISO 3166-1 alpha-2 (e.g. "US", "CN", "FR") */
   region: string;
   /** Headquarters city (e.g. "San Francisco, CA", "Paris", "Beijing") */

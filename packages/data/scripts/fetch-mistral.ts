@@ -1,328 +1,293 @@
-import * as fs from "node:fs";
-import * as path from "node:path";
+import { fetchText } from "./parse.ts";
 import {
   assertParsed,
-  envOrNull,
+  buildPricing,
+  detectSnapshot,
+  filterModalities,
   inferFamily,
+  inferModelType,
   type ModelEntry,
-  PROVIDERS_DIR,
+  readModelJson,
   readSources,
   runGenerate,
-  upsertWithSnapshot,
+  sanitizeModelId,
+  upsertModel,
 } from "./shared.ts";
-import { fetchWithRetry } from "./parse.ts";
 
 /**
- * Fetch Mistral AI models from:
- * 1. Docs models page (model page links from the rendered document)
- * 2. Individual model detail pages (specs + pricing via WebFetch)
- * 3. /v1/models API (optional, needs key — for release dates + capabilities)
+ * Fetch Mistral AI models. No API key needed.
+ *
+ * The docs' models page embeds a structured record of every model it lists,
+ * retired ones included: API ids, prices with their unit, dates, licences and
+ * features. Reading those records replaces scraping a rendered page per model,
+ * whose layout decided which number was read as which price.
  */
 
-const sources = readSources("mistral");
-const MODELS_PAGE = sources.models as string;
-const MODEL_DETAIL_BASE = sources.details as string;
-const API_URL = sources.api as string;
-
-function knownModelIdsBySlug(): Map<string, string[]> {
-  const providerDir = path.join(PROVIDERS_DIR, "mistral");
-  const seenPath = path.join(providerDir, "_seen.json");
-  if (!fs.existsSync(seenPath)) return new Map();
-
-  const seen = new Set(
-    (JSON.parse(fs.readFileSync(seenPath, "utf-8")) as { ids?: string[] })
-      .ids ?? [],
-  );
-  const idsBySlug = new Map<string, string[]>();
-  const modelsDir = path.join(providerDir, "models");
-  for (const file of fs.readdirSync(modelsDir)) {
-    if (!file.endsWith(".json")) continue;
-    const model = JSON.parse(
-      fs.readFileSync(path.join(modelsDir, file), "utf-8"),
-    ) as { id?: string; page_url?: string };
-    if (!model.id || !seen.has(model.id) || !model.page_url) continue;
-    const slug = model.page_url.match(
-      /\/models\/(?:model-cards\/)?([a-z0-9-]+)\/?$/,
-    )?.[1];
-    if (!slug) continue;
-    idsBySlug.set(slug, [...(idsBySlug.get(slug) ?? []), model.id]);
-  }
-  return idsBySlug;
+interface MistralRecord {
+  slug: string;
+  version?: string | null;
+  status: "ga" | "publicPreview" | "deprecated" | "retired";
+  description?: string | null;
+  modelIds?: (string | null)[];
+  aliases?: (string | null)[];
+  releasedAt?: string | null;
+  deprecatedAt?: string | null;
+  retiredAt?: string | null;
+  replacedBy?: { slug?: string } | null;
+  licence?: { name?: string } | null;
+  inputs?: string[];
+  outputs?: string[];
+  features?: string[];
+  contextWindow?: number | null;
+  maxOutputTokens?: number | null;
+  weights?: {
+    license?: string | null;
+    parameters?: number | null;
+    active?: number | null;
+  }[];
+  pricing?: {
+    direction: string;
+    priceUsd: number | null;
+    unit: string | null;
+    label?: string | null;
+  }[];
 }
 
-const knownIdsBySlug = knownModelIdsBySlug();
+export interface MistralModel {
+  entry: ModelEntry;
+  /** Every other id the API accepts for this model. */
+  aliases: string[];
+}
 
-// ── Extract model slugs from docs ──
+/** The JSON value starting at `start`, delimited by balanced brackets. */
+function jsonAt(text: string, start: number): string | undefined {
+  let depth = 0;
+  let quoted = false;
+  for (let i = start; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === "\\") i++;
+      else if (c === '"') quoted = false;
+    } else if (c === '"') quoted = true;
+    else if (c === "{" || c === "[") depth++;
+    else if ((c === "}" || c === "]") && --depth === 0)
+      return text.slice(start, i + 1);
+  }
+  return undefined;
+}
 
-async function fetchModelSlugs(): Promise<{
-  slugs: string[];
-  deprecated: Map<string, { deprecation?: string; retirement?: string }>;
-}> {
-  const res = await fetchWithRetry(MODELS_PAGE);
-  if (!res.ok) throw new Error(`mistral models page: ${res.status}`);
-  const html = await res.text();
+/** Model records in the page's React payload, one per slug. */
+export function parseRecords(html: string): MistralRecord[] {
+  const payload = [
+    ...html.matchAll(/self\.__next_f\.push\(\[1,("(?:[^"\\]|\\[\s\S])*")\]\)/g),
+  ]
+    .map((m) => JSON.parse(m[1]) as string)
+    .join("");
 
-  const slugs = [
-    ...new Set([...html.matchAll(/\/models\/([a-z0-9-]+)/g)].map((m) => m[1])),
-  ];
-
-  // Also parse the legacy/deprecated table
-  const tables = [...html.matchAll(/<table[^>]*>([\s\S]*?)<\/table>/g)];
-  const deprecated = new Map<
-    string,
-    { deprecation?: string; retirement?: string }
-  >();
-  for (const table of tables) {
-    const rows = [...table[1].matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)];
-    for (const row of rows) {
-      const cells = [...row[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)];
-      const texts = cells.map((c) =>
-        c[1]
-          .replace(/<[^>]+>/g, "")
-          .replace(/\s+/g, " ")
-          .trim(),
-      );
-      if (texts.length < 4) continue;
-      const apiId = texts[2]?.toLowerCase();
-      if (!apiId) continue;
-      // Column 3 has "October 31, 2025November 30, 2025" (deprecation + retirement)
-      const dates = texts[3]?.match(/([A-Z][a-z]+ \d+, \d{4})/g);
-      deprecated.set(apiId, {
-        deprecation: dates?.[0],
-        retirement: dates?.[1],
-      });
+  const records = new Map<string, MistralRecord>();
+  for (const m of payload.matchAll(/\{"id":\d+,"slug":"/g)) {
+    const json = jsonAt(payload, m.index);
+    // Records nested as another model's replacement carry no specs.
+    if (!json?.includes('"contextWindow":')) continue;
+    const record = JSON.parse(json) as MistralRecord;
+    if (!("contextWindow" in record)) continue;
+    const known = records.get(record.slug);
+    if (!known || Object.keys(record).length > Object.keys(known).length) {
+      records.set(record.slug, record);
     }
   }
-
-  return { slugs, deprecated };
+  return [...records.values()];
 }
 
-// ── Fetch individual model detail page ──
-
-interface ModelDetail {
-  id: string;
-  slug: string;
-  name?: string;
-  description?: string;
-  context_window?: number;
-  max_output_tokens?: number;
-  pricing_input?: number;
-  pricing_output?: number;
-  capabilities: string[];
-  vision?: boolean;
-  deprecated?: boolean;
+/** A landing page grouping several releases rather than a model. */
+function isFamilyPage(record: MistralRecord): boolean {
+  return (
+    record.status === "ga" &&
+    !record.modelIds?.length &&
+    !record.contextWindow &&
+    !record.version?.includes(".")
+  );
 }
 
-async function fetchModelDetail(slug: string): Promise<ModelDetail | null> {
-  const res = await fetchWithRetry(`${MODEL_DETAIL_BASE}${slug}`);
-  if (res.status === 404) {
-    console.log(`  skipped ${slug} (404)`);
-    return null;
-  }
-  if (!res.ok) throw new Error(`mistral model page ${slug}: ${res.status}`);
-  const html = await res.text();
+function licenseOf(record: MistralRecord): string | undefined {
+  const name =
+    record.weights?.find((w) => w.license)?.license ?? record.licence?.name;
+  if (!name) return undefined;
+  if (/^premier$/i.test(name)) return "proprietary";
+  if (/apache/i.test(name)) return "apache-2.0";
+  // "Open" and "Labs" are release programmes, not licences.
+  if (/^(?:open|labs)$/i.test(name)) return undefined;
+  if (/^MNPL|non-production/i.test(name)) return "mnpl";
+  if (/^(?:MRL|mistral research)/i.test(name)) return "mrl";
+  return name
+    .toLowerCase()
+    .replace(/\s+license$/, "")
+    .replace(/\s+/g, "-");
+}
 
-  if (!/<meta property="og:image" content="[^"]*type=model/.test(html)) {
-    console.log(`  skipped ${slug} (not a model page)`);
-    return null;
-  }
+function modelTypeOf(
+  record: MistralRecord,
+  id: string,
+): ModelEntry["model_type"] {
+  const has = (f: string) => record.features?.includes(f);
+  if (record.outputs?.includes("embeddings")) return "embed";
+  if (record.outputs?.includes("timeseries")) return "other";
+  if (has("moderations")) return "moderation";
+  if (record.outputs?.includes("scores")) return "classification";
+  if (has("tts")) return "tts";
+  // The id tells code, reasoning and audio models apart from plain chat.
+  const inferred = inferModelType(id) as ModelEntry["model_type"];
+  if (has("chat-completions")) return inferred ?? "chat";
+  if (has("transcriptions")) return "transcription";
+  // A current model with no modalities at all is not reached through this API.
+  if (!record.inputs?.length && record.status === "ga") return "other";
+  return inferred;
+}
 
-  // Extract main content text for spec parsing
-  const mainHtml = html.match(/<main[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
-  const mainText = mainHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+const isTokenUnit = (unit: string | null) =>
+  unit == null || /^\/\s*M tokens$/i.test(unit);
 
-  // Extract model API ID from RSC payload
-  const idMatch =
-    html.match(/title="Click to copy: ([a-z0-9-]+)"/i) ??
-    html.match(
-      /(?:API Model|model_?id|"id")[^"]*"((?:mistral|codestral|devstral|ministral|pixtral|magistral|voxtral|zai)[a-z0-9-]+)"/i,
-    ) ??
-    html.match(
-      /((?:mistral|codestral|devstral|ministral|pixtral|magistral|voxtral|zai)-[a-z0-9-]+-(?:latest|\d{4}))/,
-    );
+export function toModel(
+  record: MistralRecord,
+  detailsUrl: string,
+): MistralModel {
+  const ids = [
+    ...new Set(
+      [...(record.modelIds ?? []), ...(record.aliases ?? [])].filter(
+        (id): id is string => !!id,
+      ),
+    ),
+  ];
+  // A dated id names one release for good; `-latest` moves on.
+  const id =
+    ids.find((i) => detectSnapshot(i)) ??
+    ids.find((i) => !i.endsWith("-latest")) ??
+    record.slug;
 
-  // Context window: "Context 256k", "Context i 128k", or "Context 1M"
-  const contextMatch = mainText.match(/Context\s*(?:i)?\s*(\d+)\s*([kKmM])/i);
+  const has = (f: string) => record.features?.includes(f) ?? false;
+  const price = (direction: string) =>
+    record.pricing?.find(
+      (p) => p.direction === direction && isTokenUnit(p.unit),
+    )?.priceUsd;
+  const notes = (record.pricing ?? [])
+    .filter((p) => !isTokenUnit(p.unit) && p.priceUsd != null)
+    .map((p) => `${p.label ?? p.direction}: $${p.priceUsd} ${p.unit}`);
 
-  // Pricing: "Price i $ 0.15 /M Tokens $ 0.6 /M Tokens"
-  const priceMatch = mainText.match(
-    /Price\s*(?:i)?\s*\$\s*([\d.]+)(?:\s*Input)?\s*\/M\s*Tokens(?:\s*\$\s*[\d.]+\s*Cached input\s*\/M\s*Tokens)?\s*\$\s*([\d.]+)(?:\s*Output)?\s*\/M\s*Tokens/i,
+  const modalities = filterModalities(
+    record.inputs ?? [],
+    (record.outputs ?? []).map((o) => (o === "embeddings" ? "text" : o)),
   );
-
-  // Vision: check main content only
-  const hasVision = /Vision|Multimodal|OCR|Image input|image → text/i.test(
-    mainText,
-  );
-
-  // Description: first paragraph-like text after the model name heading
-  const descMatch = mainHtml.match(
-    /<p[^>]*>\s*((?:Our |A |An |The |This )[^<]{20,300}?\.)\s*<\/p>/i,
-  );
-  const description = descMatch
-    ? descMatch[1].replace(/\s+/g, " ").trim()
-    : undefined;
-
-  // Capabilities: detect function calling from feature list
-  const capabilities: string[] = [];
-  if (/Function\s*Calling/i.test(mainText)) {
-    capabilities.push("function_calling");
-  }
-
-  const detailId = idMatch?.[1] ?? slug.replace(/-(\d+)-(\d+)$/, "-$1$2");
-  const knownIds = knownIdsBySlug.get(slug) ?? [];
-  const knownId =
-    knownIds.find((id) => id === detailId) ??
-    (knownIds.length === 1
-      ? knownIds[0]
-      : knownIds.find((id) => /-\d{4}$/.test(id)));
-  const apiId = detailId.startsWith("zai-") ? detailId : (knownId ?? detailId);
+  const retired = record.status === "deprecated" || record.status === "retired";
+  const chat = has("chat-completions");
+  const weights = record.weights?.[0];
 
   return {
-    id: apiId,
-    slug,
-    description,
-    context_window: contextMatch
-      ? Number(contextMatch[1]) *
-        (contextMatch[2].toLowerCase() === "m" ? 1_000_000 : 1000)
-      : undefined,
-    pricing_input: priceMatch ? Number(priceMatch[1]) : undefined,
-    pricing_output: priceMatch ? Number(priceMatch[2]) : undefined,
-    capabilities,
-    vision: hasVision,
-    deprecated: false,
+    aliases: ids.filter((i) => i !== id),
+    entry: {
+      id,
+      name: id,
+      created_by: id.includes("glm")
+        ? "zai"
+        : id.startsWith("deepseek")
+          ? "deepseek"
+          : "mistral",
+      family: inferFamily(id),
+      page_url: `${detailsUrl}${record.slug}`,
+      description: record.description ?? undefined,
+      status: retired
+        ? "deprecated"
+        : record.status === "publicPreview"
+          ? "preview"
+          : "active",
+      release_date: record.releasedAt?.slice(0, 10),
+      deprecation_date: record.deprecatedAt?.slice(0, 10),
+      retirement_date: record.retiredAt?.slice(0, 10),
+      model_type: modelTypeOf(record, id),
+      context_window: record.contextWindow ?? undefined,
+      max_output_tokens: record.maxOutputTokens ?? undefined,
+      license: licenseOf(record),
+      parameters: weights?.parameters ?? undefined,
+      active_parameters: weights?.active ?? undefined,
+      modalities:
+        modalities.input.length > 0 && modalities.output.length > 0
+          ? (modalities as ModelEntry["modalities"])
+          : undefined,
+      capabilities: {
+        ...(chat ? { streaming: true } : {}),
+        ...(has("function-calling") ? { tool_call: true } : {}),
+        ...(has("structured-outputs") ? { structured_output: true } : {}),
+        ...(has("batching") ? { batch: true } : {}),
+        ...(record.inputs?.includes("image") ? { vision: true } : {}),
+        ...(record.outputs?.includes("reasoning") ? { reasoning: true } : {}),
+      },
+      pricing: buildPricing({
+        input: price("input"),
+        output: price("output"),
+        cached_input: price("inputCached"),
+      }),
+      pricing_notes: notes.length > 0 ? notes : undefined,
+    },
   };
 }
-
-// ── API fetch (optional) ──
-
-interface MistralApiModel {
-  id: string;
-  created: number;
-  capabilities: {
-    completion_chat: boolean;
-    function_calling: boolean;
-    fine_tuning: boolean;
-    vision: boolean;
-  };
-  max_context_length: number;
-  description: string;
-  deprecation?: string | null;
-}
-
-async function fetchApiModels(
-  apiKey: string,
-): Promise<Map<string, MistralApiModel>> {
-  const res = await fetchWithRetry(API_URL, {
-    headers: { Authorization: `Bearer ${apiKey}` },
-  });
-  if (!res.ok) return new Map();
-  const json = (await res.json()) as { data: MistralApiModel[] };
-  const map = new Map<string, MistralApiModel>();
-  for (const m of json.data) map.set(m.id, m);
-  return map;
-}
-
-// ── Main ──
 
 async function main() {
-  console.log("Fetching Mistral model slugs from docs...");
-  const { slugs, deprecated } = await fetchModelSlugs();
-  console.log(
-    `Found ${slugs.length} model slugs, ${deprecated.size} deprecated`,
-  );
-  assertParsed(slugs.length, "mistral (model page discovery)");
+  console.log("Fetching Mistral models from docs...");
+  const sources = readSources("mistral");
+  const records = parseRecords(await fetchText(sources.models as string));
+  assertParsed(records.length, "mistral");
 
-  // Fetch detail pages in parallel (batch of 5)
-  const details: ModelDetail[] = [];
-  for (let i = 0; i < slugs.length; i += 5) {
-    const batch = slugs.slice(i, i + 5);
-    const results = await Promise.all(batch.map(fetchModelDetail));
-    for (const r of results) {
-      if (r) details.push(r);
-    }
-  }
-  console.log(`Fetched ${details.length} model details`);
-
-  // Optional API
-  const apiKey = envOrNull("MISTRAL_API_KEY");
-  let apiModels = new Map<string, MistralApiModel>();
-  if (apiKey) {
-    console.log("Fetching from API...");
-    apiModels = await fetchApiModels(apiKey);
-    console.log(`Found ${apiModels.size} models from API`);
-  }
+  // Oldest first, so the last release to claim an alias is its current holder.
+  const models = records
+    .filter((r) => !isFamilyPage(r))
+    .sort((a, b) => (a.releasedAt ?? "").localeCompare(b.releasedAt ?? ""))
+    .map((r) => toModel(r, sources.details as string));
+  console.log(`Parsed ${models.length} of ${records.length} records`);
 
   let written = 0;
-  for (const detail of details) {
-    const apiModel = apiModels.get(detail.id);
-    const depInfo = deprecated.get(detail.id);
-    const isDeprecated =
-      detail.deprecated || !!apiModel?.deprecation || !!depInfo;
+  const canonical = new Set(models.map((m) => m.entry.id));
+  const snapshots = new Map<string, string[]>();
+  const newest = new Map<string, ModelEntry>();
+  const claimed = new Map<string, ModelEntry>();
+  for (const { entry, aliases } of models) {
+    const base = detectSnapshot(entry.id)?.alias;
+    if (base) {
+      snapshots.set(base, [...(snapshots.get(base) ?? []), entry.id]);
+      newest.set(base, entry);
+    }
+    for (const alias of aliases) claimed.set(alias, entry);
+    if (upsertModel("mistral", { ...entry, alias: base })) written++;
+  }
 
+  // An alias is written once, from the release that holds it now: the one whose
+  // ids list it ("mistral-large" is Large 4), else its newest dated release.
+  // Further listed aliases are followed only where already catalogued.
+  const onDisk = [...claimed.keys()].filter((id) =>
+    readModelJson("mistral", sanitizeModelId(id)),
+  );
+  for (const alias of new Set([...snapshots.keys(), ...onDisk])) {
+    if (canonical.has(alias)) continue;
+    const holder = claimed.get(alias) ?? newest.get(alias)!;
+    const previous = readModelJson("mistral", sanitizeModelId(alias));
     const entry: ModelEntry = {
-      id: detail.id,
-      name: detail.id,
-      created_by: detail.id.startsWith("zai-") ? "zai" : "mistral",
-      family: inferFamily(detail.id),
-      page_url: `${MODEL_DETAIL_BASE}${detail.slug}`,
-      description: apiModel?.description ?? detail.description,
-      status: isDeprecated ? "deprecated" : "active",
-      context_window: apiModel?.max_context_length ?? detail.context_window,
-      modalities: {
-        input:
-          detail.vision || apiModel?.capabilities?.vision
-            ? ["text", "image"]
-            : ["text"],
-        output: ["text"],
-      },
-      capabilities: {
-        streaming: true,
-        ...(apiModel?.capabilities?.function_calling ||
-        detail.capabilities.includes("function_calling")
-          ? { tool_call: true }
-          : {}),
-        ...(apiModel?.capabilities?.vision || detail.vision
-          ? { vision: true }
-          : {}),
-        ...(apiModel?.capabilities?.fine_tuning ? { fine_tuning: true } : {}),
-      },
+      ...holder,
+      id: alias,
+      name: alias,
+      snapshots: snapshots.get(alias),
     };
-
-    if (!detail.id.startsWith("zai-")) {
-      entry.license =
-        /^(mistral-medium|devstral-medium|magistral-medium)/i.test(detail.id)
-          ? "proprietary"
-          : /^(codestral(?!-mamba)|pixtral-large)/i.test(detail.id)
-            ? "mnpl"
-            : "apache-2.0";
+    // The previous holder's retirement does not apply to its successor.
+    if (previous?.retirement_date && !holder.retirement_date) {
+      entry.retirement_date = null;
     }
-
-    if (detail.pricing_input != null && detail.pricing_output != null) {
-      entry.pricing = {
-        input: detail.pricing_input,
-        output: detail.pricing_output,
-      };
-    }
-
-    if (apiModel?.created) {
-      entry.release_date = new Date(apiModel.created * 1000)
-        .toISOString()
-        .split("T")[0];
-    }
-    if (apiModel?.deprecation) {
-      entry.deprecation_date = apiModel.deprecation;
-    } else if (depInfo?.deprecation) {
-      entry.deprecation_date = depInfo.deprecation;
-    }
-
-    written += upsertWithSnapshot("mistral", entry);
+    if (upsertModel("mistral", entry)) written++;
   }
 
   console.log(`Wrote ${written} models`);
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

@@ -15,64 +15,84 @@ import {
 
 const sources = readSources("cohere");
 
-// ── Fetch pricing from cohere.com/pricing ──
+// ── Pricing from cohere.com/pricing ──
 
-async function fetchPricing(): Promise<
-  Map<string, { input: number; output: number }>
-> {
-  const map = new Map<string, { input: number; output: number }>();
-  if (!sources.pricing) return map;
+type Price = { input: number; output: number };
 
-  const html = await fetchText(sources.pricing as string);
-  const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+/** "Command R+ 08-2024" → "command-r-plus-08-2024", the form model ids use. */
+function pricingKey(name: string): string {
+  return name
+    .trim()
+    .toLowerCase()
+    .replace(/\+/g, "-plus")
+    .replace(/\s+/g, "-")
+    .replace(/[^a-z0-9-]/g, "");
+}
 
-  // Extract "Model pricing is $X/1M tokens for input and $Y/1M tokens for output"
-  const matches = [
-    ...text.matchAll(
-      /([\w\s+-]+?)(?:pricing is|charged at|costs?) \$([\d.]+)\/1M tokens for input and \$([\d.]+)\/1M tokens for output/gi,
-    ),
-  ];
+/**
+ * Prices live in three places: prose for legacy models ("Command R 03-2024
+ * pricing is $X/1M tokens for input ..."), and two kinds of cards embedded in
+ * the page's JSON. Cards name the current release without its date.
+ */
+export function parsePricing(html: string): Map<string, Price> {
+  const map = new Map<string, Price>();
+  const add = (name: string, input: string, output: string) => {
+    const price = { input: Number(input), output: Number(output) };
+    // Zero is a free trial tier rather than the price of the paid API.
+    if (price.input > 0 && price.output > 0) map.set(pricingKey(name), price);
+  };
 
-  for (const m of matches) {
-    const name = m[1].trim();
-    const input = Number(m[2]);
-    const output = Number(m[3]);
-    if (!name || name === "on the API are") continue;
-
-    // Normalize name to model ID format
-    const id = name
-      .toLowerCase()
-      .replace(/\s+/g, "-")
-      .replace(/[^a-z0-9-]/g, "");
-    map.set(id, { input, output });
+  const data = html.replace(/\\"/g, '"');
+  const cards = data.split(/(?="(?:cardName|modelName)":")/).slice(1);
+  for (const card of cards) {
+    const name = card.match(/^"(?:cardName|modelName)":"([^"]+)"/)?.[1];
+    if (!name?.startsWith("Command")) continue;
+    const row = (label: string) =>
+      card.match(
+        new RegExp(`"label":"${label}","value":"\\$+([\\d.]+) / 1 ?M tokens"`),
+      )?.[1];
+    const flat = (key: string) =>
+      card.match(new RegExp(`"${key}":"?([\\d.]+)`))?.[1];
+    const input = row("Input") ?? flat("inputPrice");
+    const output = row("Output") ?? flat("outputPrice");
+    if (input && output) add(name, input, output);
   }
+
+  const text = stripHtml(html);
+  for (const m of text.matchAll(
+    /(Command[\w\s+-]*?) pricing is \$([\d.]+)\/1M tokens for input and \$([\d.]+)\/1M tokens for output/g,
+  )) {
+    add(m[1], m[2], m[3]);
+  }
+  const aya = text.match(
+    /Aya Expanse models[^$]*\$([\d.]+)\/1M tokens for input and \$([\d.]+)\/1M tokens for output/,
+  );
+  if (aya) add("aya-expanse", aya[1], aya[2]);
 
   return map;
 }
 
-/** Match a model ID to a pricing entry */
-function lookupPricing(
-  pricing: Map<string, { input: number; output: number }>,
+/**
+ * Match a model to its price by exact name, then by the undated name a card
+ * uses. Never by prefix: that priced Command R7B and every Command A variant
+ * as the retired "Command" model.
+ */
+export function lookupPricing(
+  pricing: Map<string, Price>,
   modelId: string,
-): { input: number; output: number } | undefined {
-  // Direct match
-  if (pricing.has(modelId)) return pricing.get(modelId);
-  // Model ID starts with pricing key (e.g. "command-r-plus-08-2024" starts with "command-r+-08-2024")
-  // Sort by key length descending so longer (more specific) keys match first
-  const sorted = [...pricing.entries()].sort(
-    (a, b) => b[0].length - a[0].length,
-  );
-  for (const [key, val] of sorted) {
-    if (modelId.startsWith(key)) return val;
-  }
-  // Aya models share pricing
-  if (modelId.includes("aya-expanse") || modelId.includes("aya-vision")) {
-    for (const [key, val] of pricing) {
-      if (key.includes("aya")) return val;
-    }
-  }
+): Price | undefined {
+  const exact = pricing.get(modelId);
+  if (exact) return exact;
+  // Superseded releases have their own dated entry, handled above.
+  const dated = modelId.match(/^(.+)-(\d{2}-\d{4})$/);
+  if (dated && !SUPERSEDED.has(modelId)) return pricing.get(dated[1]);
+  if (modelId.includes("aya-expanse")) return pricing.get("aya-expanse");
   return undefined;
 }
+
+/** Older dated releases a card for the current release must not price. */
+const SUPERSEDED = new Set(["command-r-03-2024", "command-r-plus-04-2024"]);
+
 const DOCS_URL = sources.docs as string;
 
 function parseTokenCount(s: string): number | undefined {
@@ -245,7 +265,7 @@ async function main() {
   assertParsed(models.length, "cohere");
 
   // Fetch pricing from pricing page
-  const pricing = await fetchPricing();
+  const pricing = parsePricing(await fetchText(sources.pricing as string));
   console.log(`Fetched ${pricing.size} pricing entries`);
 
   let written = 0;
@@ -261,7 +281,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

@@ -1,5 +1,5 @@
 import type { Model } from "@modelpedia/data";
-import { allModels, providers } from "@modelpedia/data";
+import { allModels, providers, resolveProviderId } from "@modelpedia/data";
 
 // ── Filter ──
 
@@ -16,8 +16,10 @@ export interface FilterParams {
 export function filterModels(models: Model[], params: FilterParams): Model[] {
   let result = models;
 
-  if (params.provider)
-    result = result.filter((m) => m.provider === params.provider);
+  if (params.provider) {
+    const provider = resolveProviderId(params.provider);
+    result = result.filter((m) => m.provider === provider);
+  }
   if (params.family) result = result.filter((m) => m.family === params.family);
   if (params.creator)
     result = result.filter((m) => m.created_by === params.creator);
@@ -163,7 +165,8 @@ export function searchAll(q: string, limit = 20) {
     .filter(
       (p) =>
         p.name.toLowerCase().includes(query) ||
-        p.id.toLowerCase().includes(query),
+        p.id.toLowerCase().includes(query) ||
+        p.formerly?.some((f) => f.name.toLowerCase().includes(query)),
     )
     .slice(0, 5)
     .map((p) => ({ type: "provider" as const, id: p.id, name: p.name }));

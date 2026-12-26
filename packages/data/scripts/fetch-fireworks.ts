@@ -1,17 +1,23 @@
-import { fetchText, stripHtml } from "./parse.ts";
+import { extractPrice, fetchText, stripHtml } from "./parse.ts";
 import {
   assertParsed,
+  buildPricing,
+  columnIndex,
   inferFamily,
   inferParameters,
   type ModelEntry,
+  parseMarkdownTable,
   readSources,
   runGenerate,
   upsertWithSnapshot,
 } from "./shared.ts";
 
 /**
- * Fetch Fireworks AI models from their website.
- * No API key needed — scrapes public model pages.
+ * Fetch Fireworks AI models. No API key needed.
+ *
+ * The sitemap and model pages give the catalog; prices come only from the
+ * serverless pricing docs. Model pages render theirs client-side, and the "$1"
+ * element references in their payload once passed for a $1 price on 341 models.
  */
 
 const sources = readSources("fireworks");
@@ -39,9 +45,6 @@ interface FireworksModel {
   slug: string;
   page_url: string;
   context_window?: number;
-  pricing_input?: number;
-  pricing_output?: number;
-  pricing_cached_input?: number;
   created_by: string;
 }
 
@@ -84,36 +87,44 @@ async function fetchDetail(slug: string): Promise<FireworksModel | null> {
       contextWindow = Number(ctxNum[1].replace(/,/g, ""));
     }
 
-    // Pricing - first few dollar values are usually input, cached, output
-    const dollars = [...text.matchAll(/\$\s*([\d.]+)/g)]
-      .map((m) => Number(m[1]))
-      .filter((d) => d > 0 && d < 20);
-
-    let pricingInput: number | undefined;
-    let pricingOutput: number | undefined;
-    let pricingCachedInput: number | undefined;
-    if (dollars.length >= 3) {
-      // Pattern: input, cached, output
-      pricingInput = dollars[0];
-      pricingCachedInput = dollars[1];
-      pricingOutput = dollars[2];
-    } else if (dollars.length >= 2) {
-      pricingInput = dollars[0];
-      pricingOutput = dollars[1];
-    }
-
     return {
       slug,
       page_url: `${MODEL_BASE}${slug}`,
       context_window: contextWindow,
-      pricing_input: pricingInput,
-      pricing_output: pricingOutput,
-      pricing_cached_input: pricingCachedInput,
       created_by: inferCreator(slug),
     };
   } catch {
     return null;
   }
+}
+
+// ── Pricing ──
+
+/**
+ * Serverless prices by model slug. A cell packs "input / cached / output", and
+ * a model's Fast, Flex and regional rows link to the same slug after its base
+ * row, so the first row wins.
+ */
+export function parsePricing(
+  md: string,
+): Map<string, Record<string, unknown> | undefined> {
+  const prices = new Map<string, Record<string, unknown> | undefined>();
+  let standard = -1;
+  for (const [first, ...rest] of parseMarkdownTable(
+    md.replace(/\\\$/g, "$").split("\n"),
+  )) {
+    if (/^model$/i.test(first)) {
+      standard = columnIndex(rest, /^standard$/i);
+      continue;
+    }
+    const slug = first.match(/\/models\/([\w.-]+\/[\w.-]+)\)/)?.[1];
+    if (!slug || standard === -1 || prices.has(slug)) continue;
+    const cells = (rest[standard] ?? "").split(" / ");
+    if (cells.length !== 3) continue;
+    const [input, cached, output] = cells.map(extractPrice);
+    prices.set(slug, buildPricing({ input, output, cached_input: cached }));
+  }
+  return prices;
 }
 
 // ── Main ──
@@ -129,6 +140,10 @@ async function main() {
   });
   console.log(`Found ${slugs.length} model slugs (from ${allSlugs.length})`);
   assertParsed(slugs.length, "fireworks");
+
+  const pricing = parsePricing(await fetchText(sources.pricing as string));
+  console.log(`Parsed ${pricing.size} serverless prices`);
+  assertParsed(pricing.size, "fireworks (pricing)");
 
   // Fetch details in batches of 10
   const details: FireworksModel[] = [];
@@ -156,6 +171,7 @@ async function main() {
       page_url: m.page_url,
       context_window: m.context_window,
       capabilities: { streaming: true },
+      pricing: pricing.get(m.slug),
     };
 
     const params = inferParameters(shortName);
@@ -165,16 +181,6 @@ async function main() {
         entry.active_parameters = params.active_parameters;
     }
 
-    if (m.pricing_input != null && m.pricing_output != null) {
-      entry.pricing = {
-        input: m.pricing_input,
-        output: m.pricing_output,
-        ...(m.pricing_cached_input != null && {
-          cached_input: m.pricing_cached_input,
-        }),
-      };
-    }
-
     written += upsertWithSnapshot("fireworks", entry);
   }
 
@@ -182,7 +188,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

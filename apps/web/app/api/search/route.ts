@@ -21,13 +21,14 @@ export async function GET(req: Request) {
         name: m.name,
         href: `/${m.provider}/${m.id}`,
         sub: p?.name ?? m.provider,
+        formerly: p?.formerly?.map((f) => f.name).join(" ") ?? "",
         icon: p?.icon,
         providerType: p?.type ?? "direct",
       };
     });
 
   const results = multiSearch(items, q, {
-    target: (m) => `${m.name} ${m.sub ?? ""} ${m.id}`,
+    target: (m) => `${m.name} ${m.sub ?? ""} ${m.id} ${m.formerly}`,
     bonus: (m) => {
       let b = 0;
       if (m.name.toLowerCase() === q.toLowerCase()) b += 30;
@@ -38,6 +39,6 @@ export async function GET(req: Request) {
   });
 
   return NextResponse.json({
-    models: results.map(({ providerType, ...rest }) => rest),
+    models: results.map(({ providerType, formerly, ...rest }) => rest),
   });
 }

@@ -95,6 +95,9 @@ function renderProvider(id: string): string | null {
   const lines = [
     `# ${provider.name}`,
     "",
+    ...(provider.formerly ?? []).map(
+      (f) => `- Formerly: ${f.name} (until ${f.until})`,
+    ),
     `- Region: ${provider.region}`,
     `- URL: ${provider.url}`,
     `- API: ${provider.api_url}`,
@@ -279,7 +282,7 @@ function renderModelChanges(
   if (!model) return null;
   const provider = getProvider(providerId);
   const changes = getChanges().filter(
-    (e) => e.provider === providerId && e.model === modelId,
+    (e) => e.provider === model.provider && e.model === modelId,
   );
 
   const lines = [
