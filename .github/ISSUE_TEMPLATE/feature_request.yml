@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Suggesting a new provider? We list companies that serve their own models and a few widely recognized platforms, not third-party API gateways or resellers. See [what we list](https://github.com/assistant-ui/modelpedia/blob/main/CONTRIBUTING.md#what-we-list).
+        Suggesting a new provider? We list companies that train and serve their own models and a few widely recognized platforms. We exclude other third-party API gateways, resellers and relay services. See [what we list](https://github.com/assistant-ui/modelpedia/blob/main/CONTRIBUTING.md#what-we-list).
   - type: textarea
     id: description
     attributes:
