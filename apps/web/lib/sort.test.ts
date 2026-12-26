@@ -20,6 +20,7 @@ describe("dateInId", () => {
     expect(dateInId("gpt-image-2-2026-04-21")).toBe("2026-04-21");
     expect(dateInId("deepseek41-flash-20261214")).toBe("2026-12-14");
     expect(dateInId("command-a-plus-05-2026")).toBe("2026-05");
+    expect(dateInId("jamba-mini-2-2026-01")).toBe("2026-01");
     expect(dateInId("mistral-small-2603")).toBe("2026-03");
   });
 
@@ -69,5 +70,25 @@ describe("sortModels", () => {
     expect(lookup(model("org/GLM-5.4", { provider: "shop" }))).toBe(
       "2026-11-24",
     );
+  });
+
+  test("a same-named model by someone else lends no date", () => {
+    const lookup = createReleaseDateLookup([
+      model("video/v1/tts", {
+        provider: "mall",
+        created_by: "other",
+        release_date: "2025-09-13",
+      }),
+    ]);
+    expect(lookup(model("tts", { provider: "shop" }))).toBeUndefined();
+  });
+
+  test("an alias uses the date its snapshot publishes", () => {
+    const mini = model("jamba-mini", { snapshots: ["jamba-mini-2"] });
+    const lookup = createReleaseDateLookup([
+      mini,
+      model("jamba-mini-2", { release_date: "2026-01" }),
+    ]);
+    expect(lookup(mini)).toBe("2026-01");
   });
 });
