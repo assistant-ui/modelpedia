@@ -3,7 +3,7 @@
   "name": "qwen3-vl",
   "created_by": "qwen",
   "source": "official",
-  "last_updated": "2026-07-31",
+  "last_updated": "2026-12-26",
   "family": "qwen3",
   "capabilities": {
     "streaming": true,
@@ -19,7 +19,7 @@
     "model_type": "d669f408",
     "description": "fdbfa2f2",
     "release_date": "3cb5c95a",
-    "parameters": "577ef115",
+    "parameters": "c9f0f895",
     "page_url": "d7d5b204",
     "tagline": "fdbfa2f2",
     "context_window": "4a1d32eb",
@@ -27,13 +27,12 @@
     "open_weight": "b326b506",
     "tools": "f0c1dc7e",
     "reasoning_tokens": "b326b506",
-    "modalities": "68e53d93",
-    "status": "2e2f74dc"
+    "modalities": "6399757e"
   },
   "model_type": "chat",
   "description": "The most powerful vision-language model in the Qwen model family to date.",
   "release_date": "2025-09-22",
-  "parameters": 235,
+  "parameters": 8,
   "page_url": "https://ollama.com/library/qwen3-vl",
   "tagline": "The most powerful vision-language model in the Qwen model family to date.",
   "context_window": 262144,
@@ -42,8 +41,7 @@
   "tools": ["function_calling"],
   "reasoning_tokens": true,
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
-  },
-  "status": "deprecated"
+  }
 }

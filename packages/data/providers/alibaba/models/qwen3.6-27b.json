@@ -35,12 +35,10 @@
     "modalities": "68e53d93",
     "open_weight": "b326b506",
     "endpoints": "75df3f1c",
-    "status": "2e2f74dc",
     "reasoning_tokens": "b326b506",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-11-03",
-  "status": "deprecated",
+  "last_updated": "2026-12-26",
   "reasoning_tokens": true,
   "tools": ["function_calling"]
 }

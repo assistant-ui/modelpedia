@@ -1,0 +1,39 @@
+{
+  "id": "cogito",
+  "name": "cogito",
+  "created_by": "deepcogito",
+  "source": "official",
+  "description": "Cogito v1 Preview is a family of hybrid reasoning models by Deep Cogito that outperform the best available open models of the same size, including counterparts from LLaMA, DeepSeek, and Qwen across most standard benchmarks.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/cogito",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Cogito v1 Preview is a family of hybrid reasoning models by Deep Cogito that outperform the best available open models of the same size, including counterparts from LLaMA, DeepSeek, and Qwen across mo",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "511a2d7f",
+    "description": "59e43221",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "57927ef6",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "f66c4571",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

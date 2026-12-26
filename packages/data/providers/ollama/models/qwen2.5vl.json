@@ -1,0 +1,39 @@
+{
+  "id": "qwen2.5vl",
+  "name": "qwen2.5vl",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen2.5",
+  "description": "Flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL.",
+  "context_window": 128000,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/qwen2.5vl",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "be7b0dab",
+    "family": "45d84b68",
+    "description": "adb6d519",
+    "context_window": "34434798",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "39baffb3",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "adb6d519",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

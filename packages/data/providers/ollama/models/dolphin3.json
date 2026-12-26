@@ -1,0 +1,34 @@
+{
+  "id": "dolphin3",
+  "name": "dolphin3",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Dolphin 3.0 Llama 3.1 8B 🐬 is the next generation of the Dolphin series of instruct-tuned models designed to be the ultimate general purpose local model, enabling coding, math, agentic, function calling, and general use cases.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/dolphin3",
+  "open_weight": true,
+  "tagline": "Dolphin 3.0 Llama 3.1 8B 🐬 is the next generation of the Dolphin series of instruct-tuned models designed to be the ultimate general purpose local model, enabling coding, math, agentic, function call",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "113f2691",
+    "description": "044f087f",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "0ecb278e",
+    "open_weight": "b326b506",
+    "tagline": "1fdef063",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-3.1",
-  "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:** * **Sub-2 second end-to-end latency** * **Interleaved generation and editing** with native support for Text -> Text + Image(s) and Image + Text -> Text + Image(s). * **Optimized for lower resolutions** of 1K (1024x1024px). * Supports a discrete set of **14 aspect ratios** including standard formats. * **Fast multi-turn local edits** (swapping colors, sticker creation, background adjustments). * Maintains high character alignment matching original Nano Banana standards. * New `1:1`, `3:2`, `2:3`, `3:4`, `4:3`, `4:5`, `5:4`, `9:16`, `16:9`, `21:9` aspect ratios. * Supported `image_size` values: `1024px` (1K). *(Note: 2K and 4K are unsupported).* * **SynthID watermarking (Always On) + C2PA**.",
+  "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:**",
   "status": "active",
   "knowledge_cutoff": "2025-01",
   "context_window": 65536,
@@ -59,7 +59,7 @@
   "_generated": {
     "name": "2e4e3dce",
     "family": "ea4a1a23",
-    "description": "7fa634aa",
+    "description": "f3e85f3b",
     "status": "379ac110",
     "knowledge_cutoff": "3f358a56",
     "context_window": "297ce0b3",
@@ -72,7 +72,9 @@
     "modalities": "78793ec0",
     "pricing": "364d7dcc",
     "tools": "f0c1dc7e",
-    "endpoints": "20e16908"
+    "endpoints": "20e16908",
+    "release_date": "ebf8cb32"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-06-30"
 }

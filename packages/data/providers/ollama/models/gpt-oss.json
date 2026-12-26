@@ -3,16 +3,18 @@
   "name": "gpt-oss",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-03-24",
+  "last_updated": "2026-12-26",
   "family": "gpt-oss",
   "capabilities": {
     "streaming": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "tool_call": true,
+    "reasoning": true
   },
   "_generated": {
     "name": "82d0cb0b",
     "family": "82d0cb0b",
-    "capabilities": "9c665f5d",
+    "capabilities": "dcffc891",
     "model_type": "d669f408",
     "description": "216ed4f2",
     "release_date": "67086b15",
@@ -22,7 +24,9 @@
     "license": "60245731",
     "parameters": "98f13708",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "reasoning_tokens": "b326b506",
+    "tools": "f0c1dc7e"
   },
   "model_type": "chat",
   "description": "OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
@@ -36,5 +40,7 @@
   "modalities": {
     "input": ["text"],
     "output": ["text"]
-  }
+  },
+  "reasoning_tokens": true,
+  "tools": ["function_calling"]
 }

@@ -3,7 +3,7 @@
   "name": "gemini-embedding-001",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "status": "active",
   "context_window": 2048,
   "model_type": "embed",
@@ -27,11 +27,13 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "description": "53094b48",
-    "tagline": "96f9c38c"
+    "tagline": "96f9c38c",
+    "release_date": "65c93d90"
   },
   "family": "gemini-embedding",
   "license": "proprietary",
   "open_weight": false,
   "description": "A specialized engine for high-dimensional vector representation, providing efficient numerical mapping of text and images. The Gemini Embedding model is best for semantic search, document retrieval, and recommendation systems that require fast, scalable similarity calculations across large datasets.",
-  "tagline": "A specialized engine for high-dimensional vector representation, providing efficient numerical mapping of text and images."
+  "tagline": "A specialized engine for high-dimensional vector representation, providing efficient numerical mapping of text and images.",
+  "release_date": "2025-07-14"
 }

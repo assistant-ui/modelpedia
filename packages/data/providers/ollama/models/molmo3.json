@@ -3,13 +3,13 @@
   "name": "molmo3",
   "created_by": "unknown",
   "source": "official",
-  "description": "Ai2&#39;s fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+  "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
   "context_window": 16384,
   "license": "apache-2.0",
   "parameters": 4,
   "page_url": "https://ollama.com/library/molmo3",
   "open_weight": true,
-  "tagline": "Ai2&#39;s fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+  "tagline": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
   "capabilities": {
     "streaming": true,
     "vision": true,
@@ -21,15 +21,15 @@
   },
   "_generated": {
     "name": "d649653c",
-    "description": "7f6ed617",
+    "description": "1594f2ea",
     "context_window": "c76fe1d8",
     "license": "60245731",
     "parameters": "a87ff679",
     "page_url": "5e9f672a",
     "open_weight": "b326b506",
-    "tagline": "7f6ed617",
+    "tagline": "1594f2ea",
     "capabilities": "91e36286",
     "modalities": "6399757e"
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-26"
 }

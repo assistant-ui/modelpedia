@@ -1,0 +1,40 @@
+{
+  "id": "olmo-3.1",
+  "name": "olmo-3.1",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.",
+  "context_window": 65536,
+  "reasoning_tokens": true,
+  "license": "open-weight",
+  "parameters": 32,
+  "page_url": "https://ollama.com/library/olmo-3.1",
+  "open_weight": true,
+  "tagline": "Olmo is a series of Open language models designed to enable the science of language models.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "5a089907",
+    "description": "2954d937",
+    "context_window": "297ce0b3",
+    "reasoning_tokens": "b326b506",
+    "license": "6327aaea",
+    "parameters": "6364d3f0",
+    "page_url": "e11647e4",
+    "open_weight": "b326b506",
+    "tagline": "d52d45d3",
+    "capabilities": "4043afaa",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

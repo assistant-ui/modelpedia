@@ -1,0 +1,34 @@
+{
+  "id": "megadolphin",
+  "name": "megadolphin",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 120,
+  "page_url": "https://ollama.com/library/megadolphin",
+  "open_weight": true,
+  "tagline": "MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "fe831dd9",
+    "description": "37fee291",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "da4fb5c6",
+    "page_url": "a5da7464",
+    "open_weight": "b326b506",
+    "tagline": "37fee291",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "granite-code",
+  "name": "granite-code",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "A family of open foundation models by IBM for Code Intelligence",
+  "context_window": 128000,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/granite-code",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A family of open foundation models by IBM for Code Intelligence",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "2c9dc0a4",
+    "description": "a03f12fc",
+    "context_window": "34434798",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "2063a617",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "a03f12fc",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -61,6 +61,27 @@ let upsertAttempts = 0;
  */
 const seenByProvider = new Map<string, Set<string>>();
 
+/** Models whose status this run's scraper stated itself. */
+const statusStated = new Set<string>();
+
+/**
+ * Whether a stored retirement no longer holds because the model is listed again.
+ *
+ * The sweep retires a model without a date, and most scrapers never state a
+ * status, so a model that dropped out of one run stayed retired for good. A
+ * dated retirement comes from the provider and a hand-set status from a person;
+ * both stay.
+ */
+export function isRelisted(
+  existing: Record<string, unknown> | null,
+  statedStatus: boolean,
+): boolean {
+  if (statedStatus || existing?.status !== "deprecated") return false;
+  if (existing.deprecation_date || existing.retirement_date) return false;
+  const generated = existing._generated as Record<string, string> | undefined;
+  return generated?.status === hashValue("deprecated");
+}
+
 /** Called by upsertModel for every parsed model (changed or not). */
 export function recordUpsertAttempt(provider?: string, modelId?: string): void {
   upsertAttempts++;
@@ -988,6 +1009,10 @@ export function upsertModel(provider: string, entry: ModelEntry): boolean {
           : val;
     }
   }
+
+  const statusKey = `${provider}/${modelId}`;
+  if (entry.status) statusStated.add(statusKey);
+  if (isRelisted(data, statusStated.has(statusKey))) delete data.status;
 
   // Auto-infer model_type if not explicitly set
   if (!data.model_type) {

@@ -1,0 +1,34 @@
+{
+  "id": "vicuna",
+  "name": "vicuna",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/vicuna",
+  "open_weight": true,
+  "tagline": "General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9808263d",
+    "description": "f26424dc",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "1510d58a",
+    "open_weight": "b326b506",
+    "tagline": "f26424dc",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

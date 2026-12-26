@@ -1,0 +1,34 @@
+{
+  "id": "codeup",
+  "name": "codeup",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Great code generation model based on Llama2.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 13,
+  "page_url": "https://ollama.com/library/codeup",
+  "open_weight": true,
+  "tagline": "Great code generation model based on Llama2.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "21440c32",
+    "description": "787e59f4",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "c51ce410",
+    "page_url": "2a31dffa",
+    "open_weight": "b326b506",
+    "tagline": "787e59f4",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

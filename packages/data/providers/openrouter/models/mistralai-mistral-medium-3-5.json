@@ -37,11 +37,9 @@
     "pricing": "c99e0f75",
     "tools": "f0c1dc7e",
     "max_output_tokens": "fbae4e32",
-    "status": "2e2f74dc",
-    "deprecation_date": "3d0c3f66"
+    "status": "379ac110"
   },
-  "last_updated": "2026-11-18",
+  "last_updated": "2026-12-26",
   "max_output_tokens": 209715,
-  "status": "deprecated",
-  "deprecation_date": "2027-01-31"
+  "status": "active"
 }

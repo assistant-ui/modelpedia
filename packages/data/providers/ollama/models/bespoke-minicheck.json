@@ -1,0 +1,34 @@
+{
+  "id": "bespoke-minicheck",
+  "name": "bespoke-minicheck",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A state-of-the-art fact-checking model developed by Bespoke Labs.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/bespoke-minicheck",
+  "open_weight": true,
+  "tagline": "A state-of-the-art fact-checking model developed by Bespoke Labs.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "851bdde2",
+    "description": "02d79ac4",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "4548b958",
+    "open_weight": "b326b506",
+    "tagline": "02d79ac4",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -3,7 +3,7 @@
   "name": "Ray2",
   "created_by": "luma",
   "source": "official",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-26",
   "model_type": "video",
   "modalities": {
     "input": ["text"],
@@ -13,12 +13,10 @@
     "name": "06efcb7f",
     "model_type": "4d1b75ca",
     "modalities": "68e53d93",
-    "status": "2e2f74dc",
     "release_date": "95a78e49",
     "page_url": "d06bc22f",
     "capabilities": "d3117eb0"
   },
-  "status": "deprecated",
   "release_date": "2025-01-23",
   "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-luma-ai-ray2",
   "capabilities": {

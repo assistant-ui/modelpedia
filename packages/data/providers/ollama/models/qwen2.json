@@ -1,0 +1,41 @@
+{
+  "id": "qwen2",
+  "name": "qwen2",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen2",
+  "description": "Qwen2 is a new series of large language models from Alibaba group",
+  "context_window": 32768,
+  "license": "apache-2.0",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/qwen2",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Qwen2 is a new series of large language models from Alibaba group",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "66ff794a",
+    "family": "66ff794a",
+    "description": "79209bae",
+    "context_window": "f4376436",
+    "license": "60245731",
+    "parameters": "8f14e45f",
+    "page_url": "6f243351",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "79209bae",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

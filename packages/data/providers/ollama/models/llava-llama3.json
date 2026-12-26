@@ -1,0 +1,35 @@
+{
+  "id": "llava-llama3",
+  "name": "llava-llama3",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A LLaVA model fine-tuned from Llama 3 Instruct with better scores in several benchmarks.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/llava-llama3",
+  "open_weight": true,
+  "tagline": "A LLaVA model fine-tuned from Llama 3 Instruct with better scores in several benchmarks.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "76d6a308",
+    "description": "c26bd377",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "b5da7649",
+    "open_weight": "b326b506",
+    "tagline": "c26bd377",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

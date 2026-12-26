@@ -1,0 +1,34 @@
+{
+  "id": "stablelm-zephyr",
+  "name": "stablelm-zephyr",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/stablelm-zephyr",
+  "open_weight": true,
+  "tagline": "A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "ada787fa",
+    "description": "9e8dc56e",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "04f1bdda",
+    "open_weight": "b326b506",
+    "tagline": "9e8dc56e",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

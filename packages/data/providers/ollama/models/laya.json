@@ -26,9 +26,9 @@
     "capabilities": "9c665f5d",
     "modalities": "68e53d93",
     "context_window": "77441296",
-    "status": "2e2f74dc"
+    "model_type": "764cb3de"
   },
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-26",
   "context_window": 8192,
-  "status": "deprecated"
+  "model_type": "embed"
 }

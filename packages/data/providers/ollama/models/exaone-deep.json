@@ -1,0 +1,34 @@
+{
+  "id": "exaone-deep",
+  "name": "exaone-deep",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7.8,
+  "page_url": "https://ollama.com/library/exaone-deep",
+  "open_weight": true,
+  "tagline": "EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "a49393e8",
+    "description": "4524337c",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "90cc3a10",
+    "page_url": "955e65d8",
+    "open_weight": "b326b506",
+    "tagline": "4524337c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

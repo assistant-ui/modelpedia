@@ -3,7 +3,7 @@
   "name": "GLM-4.5",
   "created_by": "zai",
   "source": "official",
-  "last_updated": "2026-08-31",
+  "last_updated": "2026-12-26",
   "context_window": 128000,
   "max_output_tokens": 96000,
   "capabilities": {
@@ -36,8 +36,7 @@
     "page_url": "81215840",
     "architecture": "31b2172c",
     "tagline": "7b77d05d",
-    "pricing": "7c62fb45",
-    "status": "2e2f74dc"
+    "pricing": "7c62fb45"
   },
   "family": "glm-4.5",
   "model_type": "chat",
@@ -54,6 +53,5 @@
     "input": 0.6,
     "output": 2.2,
     "cached_input": 0.11
-  },
-  "status": "deprecated"
+  }
 }

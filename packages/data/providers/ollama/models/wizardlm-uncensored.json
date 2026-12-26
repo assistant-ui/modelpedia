@@ -1,0 +1,34 @@
+{
+  "id": "wizardlm-uncensored",
+  "name": "wizardlm-uncensored",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Uncensored version of Wizard LM model",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 13,
+  "page_url": "https://ollama.com/library/wizardlm-uncensored",
+  "open_weight": true,
+  "tagline": "Uncensored version of Wizard LM model",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "892b31f6",
+    "description": "52528ee1",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "c51ce410",
+    "page_url": "4bc06fbc",
+    "open_weight": "b326b506",
+    "tagline": "52528ee1",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

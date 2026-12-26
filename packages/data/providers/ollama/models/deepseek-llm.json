@@ -1,0 +1,36 @@
+{
+  "id": "deepseek-llm",
+  "name": "deepseek-llm",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "An advanced language model crafted with 2 trillion bilingual tokens.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/deepseek-llm",
+  "open_weight": true,
+  "tagline": "An advanced language model crafted with 2 trillion bilingual tokens.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "44d80592",
+    "family": "4b81b92d",
+    "description": "46f1fc5d",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "78e5e3a7",
+    "open_weight": "b326b506",
+    "tagline": "46f1fc5d",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

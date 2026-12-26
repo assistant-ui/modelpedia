@@ -3,14 +3,14 @@
   "name": "Cyberrealistic Pony V18",
   "created_by": "0xdino",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "other",
   "page_url": "https://replicate.com/0xdino/cyberrealistic-pony-v18",
   "_generated": {
     "name": "9576417e",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "ddb0b7bc",
     "page_url": "87d1ffe3"
   },
-  "last_updated": "2026-07-31"
+  "last_updated": "2026-12-26"
 }

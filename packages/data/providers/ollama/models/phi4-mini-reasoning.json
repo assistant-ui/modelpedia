@@ -1,0 +1,36 @@
+{
+  "id": "phi4-mini-reasoning",
+  "name": "phi4-mini-reasoning",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 3.8,
+  "page_url": "https://ollama.com/library/phi4-mini-reasoning",
+  "open_weight": true,
+  "model_type": "reasoning",
+  "tagline": "Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "e322fb80",
+    "description": "f4259800",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "80a938c3",
+    "page_url": "9a6bf306",
+    "open_weight": "b326b506",
+    "model_type": "17475f7f",
+    "tagline": "f4259800",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

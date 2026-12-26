@@ -4,37 +4,40 @@
   "created_by": "mistral",
   "source": "official",
   "family": "mistral-large",
-  "description": "Mistral Large 4 is Mistral&#39;s open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.",
+  "description": "Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.",
   "release_date": "2026-10-06",
   "license": "open-weight",
   "page_url": "https://ollama.com/library/mistral-large-4",
   "open_weight": true,
   "model_type": "chat",
-  "tagline": "Mistral Large 4 is Mistral&#39;s open-weight, general-purpose multimodal model.",
+  "tagline": "Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model.",
   "capabilities": {
     "streaming": true,
     "fine_tuning": true,
     "vision": true,
-    "tool_call": true
+    "tool_call": true,
+    "reasoning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
     "name": "6709d633",
     "family": "70f9d51d",
-    "description": "680f6ad7",
+    "description": "0ce54613",
     "release_date": "684e6a7f",
     "license": "6327aaea",
     "page_url": "2c268c40",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "tagline": "e1c03f0b",
-    "capabilities": "7f7dff2a",
-    "modalities": "68e53d93",
-    "tools": "f0c1dc7e"
+    "tagline": "abe0f2ea",
+    "capabilities": "eb23afc7",
+    "modalities": "6399757e",
+    "tools": "f0c1dc7e",
+    "reasoning_tokens": "b326b506"
   },
-  "last_updated": "2026-10-29",
-  "tools": ["function_calling"]
+  "last_updated": "2026-12-26",
+  "tools": ["function_calling"],
+  "reasoning_tokens": true
 }

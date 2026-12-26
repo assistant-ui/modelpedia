@@ -22,9 +22,7 @@
     "model_type": "d669f408",
     "capabilities": "3181ba37",
     "modalities": "68e53d93",
-    "tools": "f0c1dc7e",
-    "status": "2e2f74dc"
+    "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-11-26",
-  "status": "deprecated"
+  "last_updated": "2026-12-26"
 }

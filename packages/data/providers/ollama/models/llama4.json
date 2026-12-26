@@ -1,0 +1,38 @@
+{
+  "id": "llama4",
+  "name": "llama4",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Meta's latest collection of multimodal models.",
+  "license": "llama-community",
+  "parameters": 109,
+  "page_url": "https://ollama.com/library/llama4",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Meta's latest collection of multimodal models.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "ee5e92e7",
+    "description": "6a1b41f9",
+    "license": "09394ed2",
+    "parameters": "2723d092",
+    "page_url": "38b79dca",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "6a1b41f9",
+    "capabilities": "62b3fd83",
+    "modalities": "6399757e",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

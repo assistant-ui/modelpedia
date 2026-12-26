@@ -1,0 +1,36 @@
+{
+  "id": "mistral-openorca",
+  "name": "mistral-openorca",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Mistral OpenOrca is a 7 billion parameter model, fine-tuned on top of the Mistral 7B model using the OpenOrca dataset.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/mistral-openorca",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Mistral OpenOrca is a 7 billion parameter model, fine-tuned on top of the Mistral 7B model using the OpenOrca dataset.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "15dc4506",
+    "description": "8c2efba5",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "02e9a97b",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "8c2efba5",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

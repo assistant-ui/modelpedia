@@ -1,0 +1,34 @@
+{
+  "id": "deepcoder",
+  "name": "deepcoder",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "DeepCoder is a fully open-Source 14B coder model at O3-mini level, with a 1.5B version also available.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 14,
+  "page_url": "https://ollama.com/library/deepcoder",
+  "open_weight": true,
+  "tagline": "DeepCoder is a fully open-Source 14B coder model at O3-mini level, with a 1.5B version also available.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "01323d9e",
+    "description": "d3492967",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "aab32389",
+    "page_url": "8473abdb",
+    "open_weight": "b326b506",
+    "tagline": "d3492967",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -3,14 +3,14 @@
   "name": "Prompt Music Search",
   "created_by": "myart-arch",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "audio",
   "page_url": "https://replicate.com/myart-arch/prompt-music-search",
   "_generated": {
     "name": "82cd095b",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "9f84c007",
     "page_url": "df3053a8"
   },
-  "last_updated": "2026-11-01"
+  "last_updated": "2026-12-26"
 }

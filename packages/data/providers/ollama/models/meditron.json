@@ -1,0 +1,34 @@
+{
+  "id": "meditron",
+  "name": "meditron",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Open-source medical large language model adapted from Llama 2 to the medical domain.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/meditron",
+  "open_weight": true,
+  "tagline": "Open-source medical large language model adapted from Llama 2 to the medical domain.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b713fafc",
+    "description": "371768c0",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "22ba52d7",
+    "open_weight": "b326b506",
+    "tagline": "371768c0",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -19,9 +19,12 @@ import {
 import { parsePricing as parseGrokBuild } from "./fetch-grok-build.ts";
 import { parseRecords, toModel } from "./fetch-mistral.ts";
 import { parseCatalog as parseNebius, toEntry } from "./fetch-nebius.ts";
+import { extractCreator, parseLibrary } from "./fetch-ollama.ts";
+import { parseSunsets } from "./fetch-perplexity.ts";
 import { parseTokenTable } from "./fetch-stepfun.ts";
 import { parseCatalog as parseTogether } from "./fetch-together.ts";
 import { buildPriceHistory } from "./price-history.ts";
+import { isRelisted } from "./shared.ts";
 
 /**
  * Fixtures are excerpts of the upstream pages as served in December 2026, cut
@@ -418,6 +421,67 @@ describe("grok-build", () => {
       { id: "muse-ember-1.1", input: 0, cacheWrite: undefined, output: 0 },
       { id: "claude-opus-4.7-fast", vendor: "Anthropic", older: true },
     ]);
+  });
+});
+
+describe("ollama", () => {
+  test("reads each model's own tags from the library page", () => {
+    const models = parseLibrary(`
+<li class="a"><a href="/library/clef"><span class="group-hover">clef</span>
+  <span class="x">vision</span><span class="x">8b</span></a></li>
+<li class="a"><a href="/library/bge-m3"><span class="x">embedding</span>
+  <span class="x">567m</span></a></li>`);
+    expect(models.get("clef")).toEqual({
+      capabilities: ["vision"],
+      paramSizes: [8],
+    });
+    expect(models.get("bge-m3")).toEqual({
+      capabilities: ["embedding"],
+      paramSizes: [],
+    });
+  });
+
+  test("credits the lab that made a model, not the one it builds on", () => {
+    expect(extractCreator("phi4-mini")).toBe("microsoft");
+    expect(extractCreator("llama3.3")).toBe("meta");
+    expect(extractCreator("dolphin3")).toBe("unknown");
+    expect(extractCreator("medllama2")).toBe("unknown");
+  });
+});
+
+describe("perplexity", () => {
+  test("reads announced sunsets", () => {
+    expect([
+      ...parseSunsets(
+        "> `anthropic/claude-opus-4-5` and `anthropic/claude-sonnet-4-5` are deprecated. They sunset on January 22, 2027, and are not available from that date.",
+      ),
+    ]).toEqual([
+      ["anthropic/claude-opus-4-5", "2027-01-22"],
+      ["anthropic/claude-sonnet-4-5", "2027-01-22"],
+    ]);
+  });
+});
+
+describe("relisted models", () => {
+  // The hash upsertModel records when a script writes "deprecated".
+  const swept = {
+    status: "deprecated",
+    _generated: { status: "2e2f74dc" },
+  };
+
+  test("come back when only the sweep had retired them", () => {
+    expect(isRelisted(swept, false)).toBe(true);
+  });
+
+  test("stay retired when the provider or a person said so", () => {
+    expect(isRelisted(swept, true)).toBe(false);
+    expect(
+      isRelisted({ ...swept, deprecation_date: "2027-01-22" }, false),
+    ).toBe(false);
+    expect(
+      isRelisted({ ...swept, _generated: { status: "other" } }, false),
+    ).toBe(false);
+    expect(isRelisted({ status: "active" }, false)).toBe(false);
   });
 });
 

@@ -1,0 +1,34 @@
+{
+  "id": "sailor2",
+  "name": "sailor2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes.",
+  "context_window": 32768,
+  "license": "apache-2.0",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/sailor2",
+  "open_weight": true,
+  "tagline": "Sailor2 are multilingual language models made for South-East Asia.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "4523b8ad",
+    "description": "a790f0d6",
+    "context_window": "f4376436",
+    "license": "60245731",
+    "parameters": "c9f0f895",
+    "page_url": "6857f24c",
+    "open_weight": "b326b506",
+    "tagline": "55378905",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

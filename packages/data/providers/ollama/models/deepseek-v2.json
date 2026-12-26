@@ -1,0 +1,38 @@
+{
+  "id": "deepseek-v2",
+  "name": "deepseek-v2",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "A strong, economical, and efficient Mixture-of-Experts language model.",
+  "context_window": 163840,
+  "license": "open-weight",
+  "parameters": 16,
+  "page_url": "https://ollama.com/library/deepseek-v2",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A strong, economical, and efficient Mixture-of-Experts language model.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "ae9fbc78",
+    "family": "4b81b92d",
+    "description": "6fef2c3c",
+    "context_window": "7edab444",
+    "license": "6327aaea",
+    "parameters": "c74d97b0",
+    "page_url": "8673b64e",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "6fef2c3c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

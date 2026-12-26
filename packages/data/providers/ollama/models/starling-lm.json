@@ -1,0 +1,34 @@
+{
+  "id": "starling-lm",
+  "name": "starling-lm",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Starling is a large language model trained by reinforcement learning from AI feedback focused on improving chatbot helpfulness.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/starling-lm",
+  "open_weight": true,
+  "tagline": "Starling is a large language model trained by reinforcement learning from AI feedback focused on improving chatbot helpfulness.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "8cd1e668",
+    "description": "f1d0c90d",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "8cd91cb9",
+    "open_weight": "b326b506",
+    "tagline": "f1d0c90d",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "llama3-chatqa",
+  "name": "llama3-chatqa",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "A model from NVIDIA based on Llama 3 that excels at conversational question answering (QA) and retrieval-augmented generation (RAG).",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/llama3-chatqa",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A model from NVIDIA based on Llama 3 that excels at conversational question answering (QA) and retrieval-augmented generation (RAG).",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "e2d0d63a",
+    "description": "96231ff4",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "e70a245b",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "96231ff4",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

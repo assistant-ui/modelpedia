@@ -1473,7 +1473,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-deep-research",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "context_window": 1000000,
         "max_output_tokens": 32768,
@@ -1501,15 +1501,14 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "description": "The Qwen deep research model breaks down complex problems, performs inference and analysis using web search, and generates research reports. [Usage](https://www.alibabacloud.com/help/en/document_detail/2975991.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/model-qwen-deep-research",
-        "tagline": "The Qwen deep research model can break down complex problems, perform reasoning and analysis using web searches, and generate research reports.[Usage](https://www.alibabacloud.com/help/en/document_detail/2975991.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) **Note** Only the [Chinese Mainland deployment mode](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) is supported.",
-        "status": "deprecated"
+        "tagline": "The Qwen deep research model can break down complex problems, perform reasoning and analysis using web searches, and generate research reports.[Usage](https://www.alibabacloud.com/help/en/document_detail/2975991.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) **Note** Only the [Chinese Mainland deployment mode](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) is supported."
       },
       {
         "id": "qwen-doc-turbo",
         "name": "qwen-doc-turbo",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "context_window": 262144,
         "max_output_tokens": 32768,
@@ -1537,8 +1536,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "description": "You can use the Qwen data mining model to extract structured information from documents for data annotation, content moderation, and other tasks. [Usage](https://www.alibabacloud.com/help/en/document_detail/2948885.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-doc-turbo",
-        "tagline": "The Qwen data mining model extracts structured information from documents for use in data annotation, content moderation, and other applications.",
-        "status": "deprecated"
+        "tagline": "The Qwen data mining model extracts structured information from documents for use in data annotation, content moderation, and other applications."
       },
       {
         "id": "qwen-flash-character",
@@ -2144,7 +2142,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-mt-image",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "model_type": "chat",
         "capabilities": {
@@ -2168,8 +2166,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "description": "The Qwen image translation models supports translating text in images from 11 languages into Chinese or English. It accurately preserves original layout and content information and offers customizable features such as glossary definition, sensitive words filter, and image entity detection. [API reference](https://www.alibabacloud.com/help/en/document_detail/2977163.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-mt-image",
-        "tagline": "Qwen image translation models support translating text in images from 11 languages into Chinese or English.",
-        "status": "deprecated"
+        "tagline": "Qwen image translation models support translating text in images from 11 languages into Chinese or English."
       },
       {
         "id": "qwen-mt-lite",
@@ -2573,7 +2570,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-vl-ocr",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "context_window": 38192,
         "max_output_tokens": 8192,
@@ -2603,8 +2600,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "description": "Qwen-OCR is a model specifically designed for text extraction. Compared to Qwen-VL models, it focuses more on extracting text from documents, tables, test questions, and handwritten images. It can recognize multiple languages, including English, French, Japanese, Korean, German, Russian, and Italian.[Usage](https://www.alibabacloud.com/help/en/document_detail/2860683.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2996283.html) \\| [Try online](https://modelstudio.console.alibabacloud.com/?tab=playground#/efm/prompt) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwenvl-ocr",
-        "tagline": "Qwen-OCR is a model that specializes in text extraction.",
-        "status": "deprecated"
+        "tagline": "Qwen-OCR is a model that specializes in text extraction."
       },
       {
         "id": "qwen-voice-design",
@@ -2641,7 +2637,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-voice-enrollment",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "model_type": "chat",
         "capabilities": {
@@ -2663,8 +2659,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "description": "Voice cloning uses a large model for feature extraction, allowing you to clone voices without training. Provide 10 to 20 seconds of audio to generate a highly similar and natural-sounding custom voice. [Usage](https://www.alibabacloud.com/help/en/document_detail/2938790.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2975034.html) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-voice-enrollment",
-        "tagline": "Voice cloning uses a large model for feature extraction, allowing you to clone voices without training.",
-        "status": "deprecated"
+        "tagline": "Voice cloning uses a large model for feature extraction, allowing you to clone voices without training."
       },
       {
         "id": "qwen1.5-110b-chat",
@@ -5086,7 +5081,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-vl-plus",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "context_window": 262144,
         "max_output_tokens": 81920,
@@ -5113,8 +5108,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "description": "Qwen-VL is a text generation model with visual (image) understanding capabilities. It performs OCR (Optical Character Recognition) and further summarizes and infers. For example, it extracts properties from product photos and solves problems based on exercise diagrams. [Usage](https://www.alibabacloud.com/help/en/document_detail/2845871.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) \\| [Try online](https://modelstudio.console.alibabacloud.com/?tab=playground#/efm/prompt) > Qwen-VL models are billed based on the total number of input and output tokens. For rules on calculating image tokens, see [Image and Video Understanding](https://www.alibabacloud.com/help/en/document_detail/2845871.html#7487c7f6eakzl). #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-vl-plus",
-        "tagline": "Qwen-VL is a text generation model with visual (image) understanding capabilities.",
-        "status": "deprecated"
+        "tagline": "Qwen-VL is a text generation model with visual (image) understanding capabilities."
       },
       {
         "id": "qwen3-vl-rerank",
@@ -5612,8 +5606,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-03",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
@@ -6255,8 +6248,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwq-32b-preview",
@@ -6662,7 +6654,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.1-kf2v-plus",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -6683,8 +6675,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "The Wan first-and-last-frame image-to-video model generates smooth, fluid videos using just two images---the first and last frames---plus your prompt. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2880649.html) \\| [Try it now](https://wan.video/wanxiang/videoCreation) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-1-kf2v-plus",
-        "tagline": "Wan first-and-last-frame video generation models generate smooth, fluid videos from just two input frames, the first and last, plus a prompt.",
-        "status": "deprecated"
+        "tagline": "Wan first-and-last-frame video generation models generate smooth, fluid videos from just two input frames, the first and last, plus a prompt."
       },
       {
         "id": "wan2.1-t2i-plus",
@@ -6783,7 +6774,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.1-vace-plus",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -6804,15 +6795,14 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "The Wan video editing model supports multimodal inputs, including text, images, and video, enabling video generation and general editing tasks. [API reference (Video Editing 2.7)](https://www.alibabacloud.com/help/en/document_detail/3021842.html) \\| [API reference (Video Editing 2.1)](https://www.alibabacloud.com/help/en/document_detail/2922183.html) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-1-vace-plus",
-        "tagline": "Wan general video editing models support multimodal inputs, including text, images, and video, and perform both video generation and general editing tasks.",
-        "status": "deprecated"
+        "tagline": "Wan general video editing models support multimodal inputs, including text, images, and video, and perform both video generation and general editing tasks."
       },
       {
         "id": "wan2.2-animate-mix",
         "name": "wan2.2-animate-mix",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -6833,15 +6823,14 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "Offers standard and professional service modes. Uses a portrait image and reference video to replace the main subject in the video with the portrait image, while preserving the original video's scene, lighting, and hue. [API reference](https://www.alibabacloud.com/help/en/document_detail/2982219.html) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-animate-mix",
-        "tagline": "This service offers Standard and Professional modes.",
-        "status": "deprecated"
+        "tagline": "This service offers Standard and Professional modes."
       },
       {
         "id": "wan2.2-animate-move",
         "name": "wan2.2-animate-move",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -6862,8 +6851,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "Offers standard and professional service modes. Uses a portrait image and reference video to transfer the video subject's actions and expressions to the portrait image, generating a dynamic action video. [API reference](https://www.alibabacloud.com/help/en/document_detail/2981852.html) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-animate-move",
-        "tagline": "This service offers Standard and Professional modes.",
-        "status": "deprecated"
+        "tagline": "This service offers Standard and Professional modes."
       },
       {
         "id": "wan2.2-i2v-flash",
@@ -6916,7 +6904,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.2-kf2v-flash",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -6937,15 +6925,14 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "The Wan first-and-last-frame image-to-video model generates smooth, fluid videos using just two images---the first and last frames---plus your prompt. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2880649.html) \\| [Try it now](https://wan.video/wanxiang/videoCreation) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-kf2v-flash",
-        "tagline": "Wan first-and-last-frame video generation models generate smooth, fluid videos from just two input frames, the first and last, plus a prompt.",
-        "status": "deprecated"
+        "tagline": "Wan first-and-last-frame video generation models generate smooth, fluid videos from just two input frames, the first and last, plus a prompt."
       },
       {
         "id": "wan2.2-s2v-detect",
         "name": "wan2.2-s2v-detect",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true,
@@ -6967,15 +6954,14 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "Generate natural talking, singing, or performing videos from a single portrait image and audio. Call the following models in order. [wan2.2-s2v image detection](https://www.alibabacloud.com/help/en/document_detail/2978214.html) \\| [wan2.2-s2v video generation](https://www.alibabacloud.com/help/en/document_detail/2978215.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-s2v-detect",
-        "tagline": "You can generate natural-speaking, singing, or performing videos from a single portrait image and audio file.",
-        "status": "deprecated"
+        "tagline": "You can generate natural-speaking, singing, or performing videos from a single portrait image and audio file."
       },
       {
         "id": "wan2.2-s2v",
         "name": "wan2.2-s2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true,
@@ -6997,8 +6983,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "Generate natural talking, singing, or performing videos from a single portrait image and audio. Call the following models in order. [wan2.2-s2v image detection](https://www.alibabacloud.com/help/en/document_detail/2978214.html) \\| [wan2.2-s2v video generation](https://www.alibabacloud.com/help/en/document_detail/2978215.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-s2v",
-        "tagline": "You can generate natural-speaking, singing, or performing videos from a single portrait image and audio file.",
-        "status": "deprecated"
+        "tagline": "You can generate natural-speaking, singing, or performing videos from a single portrait image and audio file."
       },
       {
         "id": "wan2.2-t2i-flash",
@@ -7195,7 +7180,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.6-i2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -7216,8 +7201,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "The Wan image-to-video model uses your input image as the first frame, then generates a video based on your prompt. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2867393.html) \\| [Try it now](https://modelstudio.console.alibabacloud.com/?tab=dashboard#/efm/model_experience_center/vision?currentTab=videoGenerate) ## Global If you select the [Global](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide. Static data is stored in your selected region. Supported regions: US (Virginia) and Germany (Frankfurt).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-i2v",
-        "tagline": "Wan image-to-video models use your input image as the first frame, then generate a video based on your prompt, delivering rich artistic styles and cinematic quality.",
-        "status": "deprecated"
+        "tagline": "Wan image-to-video models use your input image as the first frame, then generate a video based on your prompt, delivering rich artistic styles and cinematic quality."
       },
       {
         "id": "wan2.6-image",
@@ -7276,7 +7260,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.6-r2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -7297,8 +7281,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "The Wan reference-to-video model lets you generate performance videos using characters and voices from reference videos or images. [API reference](https://www.alibabacloud.com/help/en/document_detail/3001146.html) Billing rule: Both input and output videos are billed by **video duration in seconds**. Failed requests are not billed and do not consume your free quota. * Input video duration is capped at **5 seconds** . See [Wan reference-to-video](https://www.alibabacloud.com/help/en/document_detail/3001146.html#f79461ca408qn) for details. * Output video duration equals the **duration of successfully generated video**. ## Global If you select the [Global](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide. Static data is stored in your selected region. Supported regions: US (Virginia) and Germany (Frankfurt).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-r2v",
-        "tagline": "The Wan reference-to-video model generates performance videos by referencing a character's appearance from an input video or image, the voice from the input video, and text prompts.",
-        "status": "deprecated"
+        "tagline": "The Wan reference-to-video model generates performance videos by referencing a character's appearance from an input video or image, the voice from the input video, and text prompts."
       },
       {
         "id": "wan2.6-t2i",
@@ -7334,7 +7317,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.6-t2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -7355,8 +7338,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "description": "The Wan text-to-video model generates videos from a single sentence. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2865250.html) \\| [Try it now](https://modelstudio.console.alibabacloud.com/?tab=dashboard#/efm/model_experience_center/vision?currentTab=videoGenerate) ## Global If you select the [Global](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide. Static data is stored in your selected region. Supported regions: US (Virginia) and Germany (Frankfurt).",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-t2v",
-        "tagline": "Wan text-to-video models generate videos from a single sentence, delivering rich artistic styles and cinematic quality.",
-        "status": "deprecated"
+        "tagline": "Wan text-to-video models generate videos from a single sentence, delivering rich artistic styles and cinematic quality."
       },
       {
         "id": "wan2.7-i2v",
@@ -7384,8 +7366,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-10-29",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wan2.7-image-pro",
@@ -7505,8 +7486,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-10-29",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wan3.0-video-prime",
@@ -9359,7 +9339,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Ray2",
         "created_by": "luma",
         "source": "official",
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "modalities": {
           "input": [
@@ -9369,7 +9349,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "release_date": "2025-01-23",
         "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-luma-ai-ray2",
         "capabilities": {
@@ -11097,7 +11076,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Stable Diffusion 3.5 Large",
         "created_by": "stability",
         "source": "official",
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-26",
         "model_type": "image",
         "capabilities": {
           "vision": true
@@ -11110,7 +11089,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-diffusion-3-5-large"
       },
       {
@@ -11223,7 +11201,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Stable Image Core 1.0",
         "created_by": "stability",
         "source": "official",
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-26",
         "model_type": "image",
         "modalities": {
           "input": [
@@ -11233,7 +11211,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-core-1-0"
       },
       {
@@ -11367,7 +11344,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Stable Image Ultra 1.0",
         "created_by": "stability",
         "source": "official",
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-26",
         "model_type": "image",
         "modalities": {
           "input": [
@@ -11377,7 +11354,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-ultra-1-0"
       },
       {
@@ -14068,8 +14044,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-08",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "cohere-embed-v5-pro",
@@ -14090,8 +14065,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-08",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "cohere-parse-v5",
@@ -14187,8 +14161,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-08",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "cohere-rerank-v5-pro",
@@ -14212,8 +14185,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-08",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "computer-use-preview",
@@ -14572,8 +14544,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-26",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "embed-v-4-0",
@@ -16785,8 +16756,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-07-31",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "description": "Status: Deprecated",
         "tagline": "State-of-the-art image generation model",
         "license": "proprietary",
@@ -17730,8 +17700,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-18",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "context_window": 1048576,
         "license": "proprietary",
         "open_weight": false
@@ -17812,8 +17781,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-10",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mai-ds-r1",
@@ -18746,7 +18714,7 @@ export const providers: ProviderWithModels[] = [
         "name": "sora-2",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
@@ -18760,7 +18728,6 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "video",
         "family": "sora-2",
-        "status": "deprecated",
         "description": "Sora 2 is our new powerful media generation model, generating videos with synced audio. It can create richly detailed, dynamic clips from natural language or images.",
         "tagline": "Flagship video generation with synced audio",
         "license": "proprietary",
@@ -145416,6 +145383,87 @@ export const providers: ProviderWithModels[] = [
     "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" fill-rule=\"evenodd\">\n  <path d=\"M7.905 1.09c.216.085.411.225.588.41.295.306.544.744.734 1.263.191.522.315 1.1.362 1.68a5.054 5.054 0 012.049-.636l.051-.004c.87-.07 1.73.087 2.48.474.101.053.2.11.297.17.05-.569.172-1.134.36-1.644.19-.52.439-.957.733-1.264a1.67 1.67 0 01.589-.41c.257-.1.53-.118.796-.042.401.114.745.368 1.016.737.248.337.434.769.561 1.287.23.934.27 2.163.115 3.645l.053.04.026.019c.757.576 1.284 1.397 1.563 2.35.435 1.487.216 3.155-.534 4.088l-.018.021.002.003c.417.762.67 1.567.724 2.4l.002.03c.064 1.065-.2 2.137-.814 3.19l-.007.01.01.024c.472 1.157.62 2.322.438 3.486l-.006.039a.651.651 0 01-.747.536.648.648 0 01-.54-.742c.167-1.033.01-2.069-.48-3.123a.643.643 0 01.04-.617l.004-.006c.604-.924.854-1.83.8-2.72-.046-.779-.325-1.544-.8-2.273a.644.644 0 01.18-.886l.009-.006c.243-.159.467-.565.58-1.12a4.229 4.229 0 00-.095-1.974c-.205-.7-.58-1.284-1.105-1.683-.595-.454-1.383-.673-2.38-.61a.653.653 0 01-.632-.371c-.314-.665-.772-1.141-1.343-1.436a3.288 3.288 0 00-1.772-.332c-1.245.099-2.343.801-2.67 1.686a.652.652 0 01-.61.425c-1.067.002-1.893.252-2.497.703-.522.39-.878.935-1.066 1.588a4.07 4.07 0 00-.068 1.886c.112.558.331 1.02.582 1.269l.008.007c.212.207.257.53.109.785-.36.622-.629 1.549-.673 2.44-.05 1.018.186 1.902.719 2.536l.016.019a.643.643 0 01.095.69c-.576 1.236-.753 2.252-.562 3.052a.652.652 0 01-1.269.298c-.243-1.018-.078-2.184.473-3.498l.014-.035-.008-.012a4.339 4.339 0 01-.598-1.309l-.005-.019a5.764 5.764 0 01-.177-1.785c.044-.91.278-1.842.622-2.59l.012-.026-.002-.002c-.293-.418-.51-.953-.63-1.545l-.005-.024a5.352 5.352 0 01.093-2.49c.262-.915.777-1.701 1.536-2.269.06-.045.123-.09.186-.132-.159-1.493-.119-2.73.112-3.67.127-.518.314-.95.562-1.287.27-.368.614-.622 1.015-.737.266-.076.54-.059.797.042zm4.116 9.09c.936 0 1.8.313 2.446.855.63.527 1.005 1.235 1.005 1.94 0 .888-.406 1.58-1.133 2.022-.62.375-1.451.557-2.403.557-1.009 0-1.871-.259-2.493-.734-.617-.47-.963-1.13-.963-1.845 0-.707.398-1.417 1.056-1.946.668-.537 1.55-.849 2.485-.849zm0 .896a3.07 3.07 0 00-1.916.65c-.461.37-.722.835-.722 1.25 0 .428.21.829.61 1.134.455.347 1.124.548 1.943.548.799 0 1.473-.147 1.932-.426.463-.28.7-.686.7-1.257 0-.423-.246-.89-.683-1.256-.484-.405-1.14-.643-1.864-.643zm.662 1.21l.004.004c.12.151.095.37-.056.49l-.292.23v.446a.375.375 0 01-.376.373.375.375 0 01-.376-.373v-.46l-.271-.218a.347.347 0 01-.052-.49.353.353 0 01.494-.051l.215.172.22-.174a.353.353 0 01.49.051zm-5.04-1.919c.478 0 .867.39.867.871a.87.87 0 01-.868.871.87.87 0 01-.867-.87.87.87 0 01.867-.872zm8.706 0c.48 0 .868.39.868.871a.87.87 0 01-.868.871.87.87 0 01-.867-.87.87.87 0 01.867-.872zM7.44 2.3l-.003.002a.659.659 0 00-.285.238l-.005.006c-.138.189-.258.467-.348.832-.17.692-.216 1.631-.124 2.782.43-.128.899-.208 1.404-.237l.01-.001.019-.034c.046-.082.095-.161.148-.239.123-.771.022-1.692-.253-2.444-.134-.364-.297-.65-.453-.813a.628.628 0 00-.107-.09L7.44 2.3zm9.174.04l-.002.001a.628.628 0 00-.107.09c-.156.163-.32.45-.453.814-.29.794-.387 1.776-.23 2.572l.058.097.008.014h.03a5.184 5.184 0 011.466.212c.086-1.124.038-2.043-.128-2.722-.09-.365-.21-.643-.349-.832l-.004-.006a.659.659 0 00-.285-.239h-.004z\"/>\n</svg>",
     "models": [
       {
+        "id": "alfred",
+        "name": "alfred",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A robust conversational model designed to be used for both chat and instruct use cases.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 40,
+        "page_url": "https://ollama.com/library/alfred",
+        "open_weight": true,
+        "tagline": "A robust conversational model designed to be used for both chat and instruct use cases.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "all-minilm",
+        "name": "all-minilm",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Embedding models on very large sentence level datasets.",
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/all-minilm",
+        "open_weight": true,
+        "tagline": "Embedding models on very large sentence level datasets.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "athene-v2",
+        "name": "athene-v2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 72,
+        "page_url": "https://ollama.com/library/athene-v2",
+        "open_weight": true,
+        "tagline": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "autotrust-jev",
         "name": "autotrust-jev",
         "created_by": "unknown",
@@ -145441,8 +145489,91 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-05",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "aya-expanse",
+        "name": "aya-expanse",
+        "created_by": "cohere",
+        "source": "official",
+        "description": "Cohere For AI's language models trained to perform well across 23 different languages.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/aya-expanse",
+        "open_weight": true,
+        "tagline": "Cohere For AI's language models trained to perform well across 23 different languages.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "aya",
+        "name": "aya",
+        "created_by": "cohere",
+        "source": "official",
+        "description": "Aya 23, released by Cohere, is a new family of state-of-the-art, multilingual models that support 23 languages.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/aya",
+        "open_weight": true,
+        "tagline": "Aya 23, released by Cohere, is a new family of state-of-the-art, multilingual models that support 23 languages.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bakllava",
+        "name": "bakllava",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "BakLLaVA is a multimodal model consisting of the Mistral 7B base model augmented with the LLaVA  architecture.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/bakllava",
+        "open_weight": true,
+        "tagline": "BakLLaVA is a multimodal model consisting of the Mistral 7B base model augmented with the LLaVA  architecture.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "beam",
@@ -145478,6 +145609,83 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-11-17"
       },
       {
+        "id": "bespoke-minicheck",
+        "name": "bespoke-minicheck",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A state-of-the-art fact-checking model developed by Bespoke Labs.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/bespoke-minicheck",
+        "open_weight": true,
+        "tagline": "A state-of-the-art fact-checking model developed by Bespoke Labs.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bge-large",
+        "name": "bge-large",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Embedding model from BAAI mapping texts to vectors.",
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/bge-large",
+        "open_weight": true,
+        "tagline": "Embedding model from BAAI mapping texts to vectors.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bge-m3",
+        "name": "bge-m3",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.",
+        "context_window": 8192,
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/bge-m3",
+        "open_weight": true,
+        "tagline": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "bonsai-2",
         "name": "bonsai-2",
         "created_by": "unknown",
@@ -145509,20 +145717,19 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-16",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "clef-2",
         "name": "clef-2",
         "created_by": "unknown",
         "source": "official",
-        "description": "Cloudflare&#39;s multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
+        "description": "Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
         "context_window": 65536,
         "license": "apache-2.0",
         "page_url": "https://ollama.com/library/clef-2",
         "open_weight": true,
-        "tagline": "Cloudflare&#39;s multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
+        "tagline": "Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -145537,7 +145744,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-26",
         "release_date": "2026-12-11",
         "parameters": 35
       },
@@ -145567,8 +145774,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-01",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "clef",
@@ -145589,21 +145795,213 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "release_date": "2026-10-04"
+      },
+      {
+        "id": "codebooga",
+        "name": "codebooga",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A high-performing code instruct model created by merging two existing code models.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 34,
+        "page_url": "https://ollama.com/library/codebooga",
+        "open_weight": true,
+        "tagline": "A high-performing code instruct model created by merging two existing code models.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
             "text"
           ],
           "output": [
             "text"
           ]
         },
-        "last_updated": "2026-11-01",
-        "release_date": "2026-10-04"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "codegeex4",
+        "name": "codegeex4",
+        "created_by": "zai",
+        "source": "official",
+        "description": "A versatile model for AI software development scenarios, including code completion.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 9,
+        "page_url": "https://ollama.com/library/codegeex4",
+        "open_weight": true,
+        "tagline": "A versatile model for AI software development scenarios, including code completion.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "codegemma",
+        "name": "codegemma",
+        "created_by": "google",
+        "source": "official",
+        "description": "CodeGemma is a collection of powerful, lightweight models that can perform a variety of coding tasks like fill-in-the-middle code completion, code generation, natural language understanding, mathematical reasoning, and instruction following.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/codegemma",
+        "open_weight": true,
+        "tagline": "CodeGemma is a collection of powerful, lightweight models that can perform a variety of coding tasks like fill-in-the-middle code completion, code generation, natural language understanding, mathemati",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "codellama",
+        "name": "codellama",
+        "created_by": "meta",
+        "source": "official",
+        "family": "codellama",
+        "description": "A large language model that can use text prompts to generate and discuss code.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/codellama",
+        "open_weight": true,
+        "model_type": "code",
+        "tagline": "A large language model that can use text prompts to generate and discuss code.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "codeqwen",
+        "name": "codeqwen",
+        "created_by": "qwen",
+        "source": "official",
+        "description": "CodeQwen1.5 is a large language model pretrained on a large amount of code data.",
+        "context_window": 65536,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/codeqwen",
+        "open_weight": true,
+        "tagline": "CodeQwen1.5 is a large language model pretrained on a large amount of code data.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "codestral",
+        "name": "codestral",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "codestral",
+        "description": "Codestral is Mistral AI’s first-ever code model designed for code generation tasks.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 22,
+        "page_url": "https://ollama.com/library/codestral",
+        "open_weight": true,
+        "model_type": "code",
+        "tagline": "Codestral is Mistral AI’s first-ever code model designed for code generation tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true,
+          "vision": true,
+          "tool_call": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "codeup",
+        "name": "codeup",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Great code generation model based on Llama2.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 13,
+        "page_url": "https://ollama.com/library/codeup",
+        "open_weight": true,
+        "tagline": "Great code generation model based on Llama2.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "cogito-2.1",
         "name": "cogito-2.1",
         "created_by": "deepcogito",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
@@ -145624,8 +146022,198 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
+        }
+      },
+      {
+        "id": "cogito",
+        "name": "cogito",
+        "created_by": "deepcogito",
+        "source": "official",
+        "description": "Cogito v1 Preview is a family of hybrid reasoning models by Deep Cogito that outperform the best available open models of the same size, including counterparts from LLaMA, DeepSeek, and Qwen across most standard benchmarks.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/cogito",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Cogito v1 Preview is a family of hybrid reasoning models by Deep Cogito that outperform the best available open models of the same size, including counterparts from LLaMA, DeepSeek, and Qwen across mo",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
         },
-        "status": "deprecated"
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "command-a",
+        "name": "command-a",
+        "created_by": "cohere",
+        "source": "official",
+        "family": "command-a",
+        "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 111,
+        "page_url": "https://ollama.com/library/command-a",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "command-r-plus",
+        "name": "command-r-plus",
+        "created_by": "cohere",
+        "source": "official",
+        "family": "command-r-plus",
+        "description": "Command R+ is a powerful, scalable large language model purpose-built to excel at real-world enterprise use cases.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 104,
+        "page_url": "https://ollama.com/library/command-r-plus",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Command R+ is a powerful, scalable large language model purpose-built to excel at real-world enterprise use cases.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "command-r",
+        "name": "command-r",
+        "created_by": "cohere",
+        "source": "official",
+        "family": "command-r",
+        "description": "Command R is a Large Language Model optimized for conversational interaction and long context tasks.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 35,
+        "page_url": "https://ollama.com/library/command-r",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Command R is a Large Language Model optimized for conversational interaction and long context tasks.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "command-r7b-arabic",
+        "name": "command-r7b-arabic",
+        "created_by": "cohere",
+        "source": "official",
+        "family": "command-r",
+        "description": "A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/command-r7b-arabic",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "command-r7b",
+        "name": "command-r7b",
+        "created_by": "cohere",
+        "source": "official",
+        "family": "command-r",
+        "description": "The smallest model in Cohere's R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/command-r7b",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "The smallest model in Cohere's R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "d1-omni",
@@ -145652,8 +146240,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-17",
-        "status": "deprecated"
+        "last_updated": "2026-12-26",
+        "parameters": 2
       },
       {
         "id": "d1",
@@ -145681,8 +146269,35 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-14",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "d3.1-nano",
+        "name": "d3.1-nano",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.",
+        "context_window": 262144,
+        "license": "apache-2.0",
+        "parameters": 2,
+        "page_url": "https://ollama.com/library/d3.1-nano",
+        "open_weight": true,
+        "tagline": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "d3",
@@ -145710,19 +146325,298 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-22",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "dbrx",
+        "name": "dbrx",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "DBRX is an open, general-purpose LLM created by Databricks.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 132,
+        "page_url": "https://ollama.com/library/dbrx",
+        "open_weight": true,
+        "tagline": "DBRX is an open, general-purpose LLM created by Databricks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepcoder",
+        "name": "deepcoder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "DeepCoder is a fully open-Source 14B coder model at O3-mini level, with a 1.5B version also available.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 14,
+        "page_url": "https://ollama.com/library/deepcoder",
+        "open_weight": true,
+        "tagline": "DeepCoder is a fully open-Source 14B coder model at O3-mini level, with a 1.5B version also available.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepscaler",
+        "name": "deepscaler",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A fine-tuned version of Deepseek-R1-Distilled-Qwen-1.5B that surpasses the performance of OpenAI’s o1-preview with just 1.5B parameters on popular math evaluations.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 1.5,
+        "page_url": "https://ollama.com/library/deepscaler",
+        "open_weight": true,
+        "tagline": "A fine-tuned version of Deepseek-R1-Distilled-Qwen-1.5B that surpasses the performance of OpenAI’s o1-preview with just 1.5B parameters on popular math evaluations.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-coder-v2",
+        "name": "deepseek-coder-v2",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "description": "An open-source Mixture-of-Experts code language model that achieves performance comparable to GPT4-Turbo in code-specific tasks.",
+        "context_window": 163840,
+        "license": "open-weight",
+        "parameters": 16,
+        "page_url": "https://ollama.com/library/deepseek-coder-v2",
+        "open_weight": true,
+        "tagline": "An open-source Mixture-of-Experts code language model that achieves performance comparable to GPT4-Turbo in code-specific tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-coder",
+        "name": "deepseek-coder",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "description": "DeepSeek Coder is a capable coding model trained on two trillion code and natural language tokens.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 1.3,
+        "page_url": "https://ollama.com/library/deepseek-coder",
+        "open_weight": true,
+        "tagline": "DeepSeek Coder is a capable coding model trained on two trillion code and natural language tokens.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-llm",
+        "name": "deepseek-llm",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "description": "An advanced language model crafted with 2 trillion bilingual tokens.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/deepseek-llm",
+        "open_weight": true,
+        "tagline": "An advanced language model crafted with 2 trillion bilingual tokens.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-ocr",
+        "name": "deepseek-ocr",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "description": "DeepSeek-OCR is a vision-language model that can perform token-efficient OCR.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/deepseek-ocr",
+        "open_weight": true,
+        "tagline": "DeepSeek-OCR is a vision-language model that can perform token-efficient OCR.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-r1",
+        "name": "deepseek-r1",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek-r1",
+        "description": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
+        "context_window": 131072,
+        "reasoning_tokens": true,
+        "license": "apache-2.0",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/deepseek-r1",
+        "open_weight": true,
+        "model_type": "reasoning",
+        "tagline": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-v2.5",
+        "name": "deepseek-v2.5",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "description": "An upgraded version of DeekSeek-V2  that integrates the general and coding abilities of both DeepSeek-V2-Chat and DeepSeek-Coder-V2-Instruct.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 236,
+        "page_url": "https://ollama.com/library/deepseek-v2.5",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "An upgraded version of DeekSeek-V2  that integrates the general and coding abilities of both DeepSeek-V2-Chat and DeepSeek-Coder-V2-Instruct.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-v2",
+        "name": "deepseek-v2",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "description": "A strong, economical, and efficient Mixture-of-Experts language model.",
+        "context_window": 163840,
+        "license": "open-weight",
+        "parameters": 16,
+        "page_url": "https://ollama.com/library/deepseek-v2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A strong, economical, and efficient Mixture-of-Experts language model.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek-v3.1",
         "name": "deepseek-v3.1",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "deepseek",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "tool_call": true,
+          "reasoning": true
         },
         "description": "DeepSeek-V3.1-Terminus is a hybrid model that supports both thinking mode and non-thinking mode.",
         "release_date": "2025-11-20",
@@ -145741,7 +146635,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated"
+        "reasoning_tokens": true,
+        "tools": [
+          "function_calling"
+        ]
       },
       {
         "id": "deepseek-v3.2",
@@ -145777,6 +146674,34 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "status": "deprecated"
+      },
+      {
+        "id": "deepseek-v3",
+        "name": "deepseek-v3",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "description": "A strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token.",
+        "context_window": 163840,
+        "license": "open-weight",
+        "parameters": 671,
+        "page_url": "https://ollama.com/library/deepseek-v3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek-v4-flash",
@@ -145893,11 +146818,12 @@ export const providers: ProviderWithModels[] = [
         "name": "devstral-2",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "devstral",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "tool_call": true
         },
         "model_type": "code",
         "description": "123B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
@@ -145916,14 +146842,16 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated"
+        "tools": [
+          "function_calling"
+        ]
       },
       {
         "id": "devstral-small-2",
         "name": "devstral-small-2",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "devstral",
         "capabilities": {
           "streaming": true,
@@ -145945,13 +146873,230 @@ export const providers: ProviderWithModels[] = [
         ],
         "modalities": {
           "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      {
+        "id": "devstral",
+        "name": "devstral",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "devstral",
+        "description": "Devstral: the best open source model for coding agents",
+        "context_window": 131072,
+        "license": "apache-2.0",
+        "parameters": 24,
+        "page_url": "https://ollama.com/library/devstral",
+        "open_weight": true,
+        "model_type": "code",
+        "tagline": "Devstral: the best open source model for coding agents",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
             "text"
           ],
           "output": [
             "text"
           ]
         },
-        "status": "deprecated"
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "active_parameters": 123
+      },
+      {
+        "id": "dolphin-llama3",
+        "name": "dolphin-llama3",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Dolphin 2.9 is a new model with 8B and 70B sizes by Eric Hartford based on Llama 3 that has a variety of instruction, conversational, and coding skills.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/dolphin-llama3",
+        "open_weight": true,
+        "tagline": "Dolphin 2.9 is a new model with 8B and 70B sizes by Eric Hartford based on Llama 3 that has a variety of instruction, conversational, and coding skills.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "dolphin-mistral",
+        "name": "dolphin-mistral",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "The uncensored Dolphin model based on Mistral that excels at coding tasks. Updated to version 2.8.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/dolphin-mistral",
+        "open_weight": true,
+        "tagline": "The uncensored Dolphin model based on Mistral that excels at coding tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "dolphin-mixtral",
+        "name": "dolphin-mixtral",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks. Created by Eric Hartford.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/dolphin-mixtral",
+        "open_weight": true,
+        "tagline": "Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "dolphin-phi",
+        "name": "dolphin-phi",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "2.7B uncensored Dolphin model by Eric Hartford, based on the Phi language model by Microsoft Research.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 2.7,
+        "page_url": "https://ollama.com/library/dolphin-phi",
+        "open_weight": true,
+        "tagline": "2.7B uncensored Dolphin model by Eric Hartford, based on the Phi language model by Microsoft Research.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "dolphin3",
+        "name": "dolphin3",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Dolphin 3.0 Llama 3.1 8B 🐬 is the next generation of the Dolphin series of instruct-tuned models designed to be the ultimate general purpose local model, enabling coding, math, agentic, function calling, and general use cases.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/dolphin3",
+        "open_weight": true,
+        "tagline": "Dolphin 3.0 Llama 3.1 8B 🐬 is the next generation of the Dolphin series of instruct-tuned models designed to be the ultimate general purpose local model, enabling coding, math, agentic, function call",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "dolphincoder",
+        "name": "dolphincoder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A 7B and 15B uncensored variant of the Dolphin model family that excels at coding, based on StarCoder2.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/dolphincoder",
+        "open_weight": true,
+        "tagline": "A 7B and 15B uncensored variant of the Dolphin model family that excels at coding, based on StarCoder2.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "duckdb-nsql",
+        "name": "duckdb-nsql",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/duckdb-nsql",
+        "open_weight": true,
+        "tagline": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "embeddinggemma-2",
@@ -145980,8 +147125,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "embeddinggemma-biomed",
@@ -146013,17 +147157,44 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-18"
       },
       {
+        "id": "embeddinggemma",
+        "name": "embeddinggemma",
+        "created_by": "google",
+        "source": "official",
+        "family": "embed",
+        "description": "EmbeddingGemma is a 300M parameter embedding model from Google.",
+        "context_window": 2048,
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/embeddinggemma",
+        "open_weight": true,
+        "tagline": "EmbeddingGemma is a 300M parameter embedding model from Google.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "ergo",
         "name": "ergo",
         "created_by": "unknown",
         "source": "official",
-        "description": "Amazon&#39;s frontier open-weights model for software engineering and agentic workflows.",
+        "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
         "release_date": "2026-12-01",
         "reasoning_tokens": true,
         "license": "open-weight",
         "page_url": "https://ollama.com/library/ergo",
         "open_weight": true,
-        "tagline": "Amazon&#39;s frontier open-weights model for software engineering and agentic workflows.",
+        "tagline": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -146041,14 +147212,203 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "everythinglm",
+        "name": "everythinglm",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Uncensored Llama2 based model with support for a 16K context window.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 13,
+        "page_url": "https://ollama.com/library/everythinglm",
+        "open_weight": true,
+        "tagline": "Uncensored Llama2 based model with support for a 16K context window.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "exaone-deep",
+        "name": "exaone-deep",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7.8,
+        "page_url": "https://ollama.com/library/exaone-deep",
+        "open_weight": true,
+        "tagline": "EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "exaone3.5",
+        "name": "exaone3.5",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7.8,
+        "page_url": "https://ollama.com/library/exaone3.5",
+        "open_weight": true,
+        "tagline": "EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "falcon",
+        "name": "falcon",
+        "created_by": "tii",
+        "source": "official",
+        "description": "A large language model built by the Technology Innovation Institute (TII) for use in summarization, text generation, and chat bots.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/falcon",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A large language model built by the Technology Innovation Institute (TII) for use in summarization, text generation, and chat bots.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "falcon2",
+        "name": "falcon2",
+        "created_by": "tii",
+        "source": "official",
+        "description": "Falcon2 is an 11B parameters causal decoder-only model built by TII and trained over 5T tokens.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 11,
+        "page_url": "https://ollama.com/library/falcon2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Falcon2 is an 11B parameters causal decoder-only model built by TII and trained over 5T tokens.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "falcon3",
+        "name": "falcon3",
+        "created_by": "tii",
+        "source": "official",
+        "description": "A family of efficient AI models under 10B parameters performant in science, math, and coding through innovative training techniques.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/falcon3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A family of efficient AI models under 10B parameters performant in science, math, and coding through innovative training techniques.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "firefunction-v2",
+        "name": "firefunction-v2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 70,
+        "page_url": "https://ollama.com/library/firefunction-v2",
+        "open_weight": true,
+        "tagline": "An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "flint-1.1",
         "name": "flint-1.1",
         "created_by": "unknown",
         "source": "official",
-        "description": "Recursive&#39;s mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+        "description": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
         "context_window": 262144,
         "reasoning_tokens": true,
         "license": "apache-2.0",
@@ -146056,7 +147416,7 @@ export const providers: ProviderWithModels[] = [
         "active_parameters": 2.5,
         "page_url": "https://ollama.com/library/flint-1.1",
         "open_weight": true,
-        "tagline": "Recursive&#39;s mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+        "tagline": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -146074,7 +147434,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "flint",
@@ -146106,8 +147466,36 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-18",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "functiongemma",
+        "name": "functiongemma",
+        "created_by": "google",
+        "source": "official",
+        "description": "FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/functiongemma",
+        "open_weight": true,
+        "tagline": "FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gemini-3-flash-preview",
@@ -146151,14 +147539,69 @@ export const providers: ProviderWithModels[] = [
         "knowledge_cutoff": "2025-01"
       },
       {
+        "id": "gemma",
+        "name": "gemma",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/gemma",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "gemma2",
+        "name": "gemma2",
+        "created_by": "google",
+        "source": "official",
+        "description": "Google Gemma 2 is a high-performing and efficient model available in three sizes: 2B, 9B, and 27B.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 9,
+        "page_url": "https://ollama.com/library/gemma2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Google Gemma 2 is a high-performing and efficient model available in three sizes: 2B, 9B, and 27B.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "gemma3",
         "name": "gemma3",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "vision": true
         },
         "model_type": "chat",
         "description": "The current, most capable model that runs on a single GPU.",
@@ -146171,13 +147614,42 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "modalities": {
           "input": [
+            "text",
+            "image"
+          ],
+          "output": [
             "text"
+          ]
+        }
+      },
+      {
+        "id": "gemma3n",
+        "name": "gemma3n",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 4,
+        "page_url": "https://ollama.com/library/gemma3n",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gemma4",
@@ -146200,7 +147672,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -146209,7 +147682,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-10",
+        "last_updated": "2026-12-26",
         "parameters": 31,
         "release_date": "2026-04-02",
         "reasoning_tokens": true
@@ -146246,14 +147719,17 @@ export const providers: ProviderWithModels[] = [
       {
         "id": "glm-4.7-flash",
         "name": "glm-4.7-flash",
-        "created_by": "zhipu",
+        "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
           "reasoning": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "structured_output": true,
+          "prompt_caching": true,
+          "json_mode": true
         },
         "family": "glm-4.7",
         "model_type": "chat",
@@ -146275,7 +147751,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated"
+        "max_output_tokens": 128000
       },
       {
         "id": "glm-4.7",
@@ -146395,7 +147871,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "zai",
         "source": "official",
         "family": "glm-5.3",
-        "description": "Z.ai&#39;s first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
+        "description": "Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
         "release_date": "2026-08-26",
         "reasoning_tokens": true,
         "license": "mit",
@@ -146404,7 +147880,7 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ollama.com/library/glm-5.3-flash",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Z.ai&#39;s first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
+        "tagline": "Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -146427,7 +147903,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-08",
+        "last_updated": "2026-12-26",
         "context_window": 1000000,
         "max_output_tokens": 128000
       },
@@ -146437,14 +147913,14 @@ export const providers: ProviderWithModels[] = [
         "created_by": "zai",
         "source": "official",
         "family": "glm-5.3",
-        "description": "Z.ai&#39;s flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks.",
+        "description": "Z.ai's flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks.",
         "release_date": "2026-08-28",
         "reasoning_tokens": true,
         "license": "open-weight",
         "page_url": "https://ollama.com/library/glm-5.3",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Z.ai&#39;s flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks.",
+        "tagline": "Z.ai's flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -146465,7 +147941,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
+        "last_updated": "2026-12-26",
         "context_window": 1000000,
         "max_output_tokens": 128000
       },
@@ -146550,7 +148026,7 @@ export const providers: ProviderWithModels[] = [
         "name": "glm-ocr",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-08-02",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -146577,19 +148053,107 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
+        }
+      },
+      {
+        "id": "glm4",
+        "name": "glm4",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm",
+        "description": "A strong multi-lingual general language model with competitive performance to Llama 3.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 9,
+        "page_url": "https://ollama.com/library/glm4",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A strong multi-lingual general language model with competitive performance to Llama 3.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
         },
-        "status": "deprecated"
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "goliath",
+        "name": "goliath",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/goliath",
+        "open_weight": true,
+        "tagline": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "gpt-oss-safeguard",
+        "name": "gpt-oss-safeguard",
+        "created_by": "openai",
+        "source": "official",
+        "family": "gpt-oss",
+        "description": "gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss",
+        "context_window": 131072,
+        "reasoning_tokens": true,
+        "license": "apache-2.0",
+        "parameters": 20,
+        "page_url": "https://ollama.com/library/gpt-oss-safeguard",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gpt-oss",
         "name": "gpt-oss",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-24",
+        "last_updated": "2026-12-26",
         "family": "gpt-oss",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "tool_call": true,
+          "reasoning": true
         },
         "model_type": "chat",
         "description": "OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
@@ -146607,7 +148171,342 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "reasoning_tokens": true,
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "granite-code",
+        "name": "granite-code",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "A family of open foundation models by IBM for Code Intelligence",
+        "context_window": 128000,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/granite-code",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A family of open foundation models by IBM for Code Intelligence",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite-embedding",
+        "name": "granite-embedding",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases.",
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "page_url": "https://ollama.com/library/granite-embedding",
+        "open_weight": true,
+        "tagline": "The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3-dense",
+        "name": "granite3-dense",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
+        "context_window": 4096,
+        "license": "apache-2.0",
+        "parameters": 2,
+        "page_url": "https://ollama.com/library/granite3-dense",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3-guardian",
+        "name": "granite3-guardian",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.",
+        "context_window": 8192,
+        "license": "apache-2.0",
+        "parameters": 2,
+        "page_url": "https://ollama.com/library/granite3-guardian",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3-moe",
+        "name": "granite3-moe",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "The IBM Granite 1B and 3B models are the first mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
+        "context_window": 4096,
+        "license": "apache-2.0",
+        "parameters": 1,
+        "page_url": "https://ollama.com/library/granite3-moe",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "The IBM Granite 1B and 3B models are the first mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3.1-dense",
+        "name": "granite3.1-dense",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "The IBM Granite 2B and 8B models are text-only dense LLMs trained on over 12 trillion tokens of data, demonstrated significant improvements over their predecessors in performance and speed in IBM’s initial testing.",
+        "context_window": 131072,
+        "license": "apache-2.0",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/granite3.1-dense",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "The IBM Granite 2B and 8B models are text-only dense LLMs trained on over 12 trillion tokens of data, demonstrated significant improvements over their predecessors in performance and speed in IBM’s in",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3.1-moe",
+        "name": "granite3.1-moe",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
+        "context_window": 131072,
+        "license": "apache-2.0",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/granite3.1-moe",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3.2-vision",
+        "name": "granite3.2-vision",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "A compact and efficient vision-language model, specifically designed for visual document understanding, enabling automated content extraction from tables, charts, infographics, plots, diagrams, and more.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 2,
+        "page_url": "https://ollama.com/library/granite3.2-vision",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A compact and efficient vision-language model, specifically designed for visual document understanding, enabling automated content extraction from tables, charts, infographics, plots, diagrams, and mo",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3.2",
+        "name": "granite3.2",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.",
+        "context_window": 131072,
+        "license": "apache-2.0",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/granite3.2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite3.3",
+        "name": "granite3.3",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "IBM Granite 2B and 8B models are 128K context length language models that have been fine-tuned for improved reasoning and instruction-following capabilities.",
+        "context_window": 131072,
+        "license": "apache-2.0",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/granite3.3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "IBM Granite 2B and 8B models are 128K context length language models that have been fine-tuned for improved reasoning and instruction-following capabilities.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "granite4.1-guardian",
+        "name": "granite4.1-guardian",
+        "created_by": "ibm",
+        "source": "official",
+        "description": "Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.",
+        "context_window": 131072,
+        "reasoning_tokens": true,
+        "license": "apache-2.0",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/granite4.1-guardian",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "granite4.1",
@@ -146635,10 +148534,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-07",
+        "last_updated": "2026-12-26",
         "description": "IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output. Released under Apache 2.0 license.",
-        "tagline": "IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output.",
-        "status": "deprecated"
+        "tagline": "IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output."
       },
       {
         "id": "granite4.2",
@@ -146665,15 +148563,14 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-07",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "granite4",
         "name": "granite4",
         "created_by": "ibm",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -146696,27 +148593,23 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "status": "deprecated"
+        }
       },
       {
-        "id": "hy4",
-        "name": "hy4",
+        "id": "hermes3",
+        "name": "hermes3",
         "created_by": "unknown",
         "source": "official",
-        "description": "Tencent&#39;s flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
-        "release_date": "2026-11-19",
-        "reasoning_tokens": true,
+        "description": "Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research",
+        "context_window": 131072,
         "license": "open-weight",
-        "parameters": 770,
-        "page_url": "https://ollama.com/library/hy4",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/hermes3",
         "open_weight": true,
-        "tagline": "Tencent&#39;s flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
+        "tagline": "Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research",
         "capabilities": {
           "streaming": true,
-          "vision": true,
           "tool_call": true,
-          "reasoning": true,
           "fine_tuning": true
         },
         "modalities": {
@@ -146730,20 +148623,21 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-20"
+        "last_updated": "2026-12-26"
       },
       {
-        "id": "inkling-2-mini",
-        "name": "inkling-2-mini",
+        "id": "hy4",
+        "name": "hy4",
         "created_by": "unknown",
         "source": "official",
-        "description": "Thinking Machines&#39; small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+        "description": "Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
+        "release_date": "2026-11-19",
         "reasoning_tokens": true,
-        "license": "apache-2.0",
-        "parameters": 26,
-        "page_url": "https://ollama.com/library/inkling-2-mini",
+        "license": "open-weight",
+        "parameters": 770,
+        "page_url": "https://ollama.com/library/hy4",
         "open_weight": true,
-        "tagline": "Thinking Machines&#39; small open-weights model that can run on a Mac: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+        "tagline": "Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -146763,7 +148657,40 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "inkling-2-mini",
+        "name": "inkling-2-mini",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+        "reasoning_tokens": true,
+        "license": "apache-2.0",
+        "parameters": 26,
+        "page_url": "https://ollama.com/library/inkling-2-mini",
+        "open_weight": true,
+        "tagline": "Thinking Machines' small open-weights model that can run on a Mac: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "inkling-2-small",
@@ -146787,7 +148714,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -146796,7 +148724,33 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-13"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "internlm2",
+        "name": "internlm2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "InternLM2.5 is a 7B parameter model tailored for practical scenarios with outstanding reasoning capability.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/internlm2",
+        "open_weight": true,
+        "tagline": "InternLM2.5 is a 7B parameter model tailored for practical scenarios with outstanding reasoning capability.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kev",
@@ -146821,8 +148775,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kimi-k2-thinking",
@@ -146838,10 +148791,10 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "family": "kimi-k2",
-        "description": "Kimi K2 Thinking, Moonshot AI&#39;s best open-source thinking model.",
+        "description": "Kimi K2 Thinking, Moonshot AI's best open-source thinking model.",
         "release_date": "2025-11-06",
         "page_url": "https://ollama.com/library/kimi-k2-thinking",
-        "tagline": "Kimi K2 Thinking, Moonshot AI&#39;s best open-source thinking model.",
+        "tagline": "Kimi K2 Thinking, Moonshot AI's best open-source thinking model.",
         "context_window": 262144,
         "license": "open-weight",
         "open_weight": true,
@@ -146917,7 +148870,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -146926,7 +148880,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kimi-k2.7-code",
@@ -146934,7 +148888,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "moonshot",
         "source": "official",
         "family": "kimi-k2.7",
-        "description": "Kimi K2.7 Code is Moonshot AI&#39;s coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
+        "description": "Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
         "release_date": "2026-06-12",
         "context_window": 262144,
         "reasoning_tokens": true,
@@ -146942,7 +148896,7 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ollama.com/library/kimi-k2.7-code",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Kimi K2.7 Code is Moonshot AI&#39;s coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
+        "tagline": "Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -146952,7 +148906,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -146961,7 +148916,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kimi-k2",
@@ -147016,7 +148971,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -147025,7 +148981,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-05",
+        "last_updated": "2026-12-26",
         "context_window": 1048576
       },
       {
@@ -147051,7 +149007,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -147060,7 +149017,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
+        "last_updated": "2026-12-26",
         "context_window": 1048576
       },
       {
@@ -147088,12 +149045,11 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-08-13",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
-        ],
-        "status": "deprecated"
+        ]
       },
       {
         "id": "laguna-xs-2.1",
@@ -147125,8 +149081,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-13",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "laguna-xs.2",
@@ -147158,8 +149113,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "laya",
@@ -147183,16 +149137,16 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "context_window": 8192,
-        "status": "deprecated"
+        "model_type": "embed"
       },
       {
         "id": "lfm2.5-thinking",
         "name": "lfm2.5-thinking",
         "created_by": "liquid",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -147218,8 +149172,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "reasoning_tokens": true,
-        "status": "deprecated"
+        "reasoning_tokens": true
       },
       {
         "id": "lfm2.5",
@@ -147252,15 +149205,14 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lfm2",
         "name": "lfm2",
         "created_by": "liquid",
         "source": "official",
-        "last_updated": "2026-08-30",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -147284,8 +149236,7 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "lfm3-audio",
@@ -147318,8 +149269,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lfm3-omni",
@@ -147352,8 +149302,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lfm3-vl",
@@ -147388,8 +149337,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lfm3",
@@ -147422,8 +149370,604 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-04",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama-guard3",
+        "name": "llama-guard3",
+        "created_by": "meta",
+        "source": "official",
+        "family": "llama-guard",
+        "description": "Llama Guard 3 is a series of models fine-tuned for content safety classification of LLM inputs and responses.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/llama-guard3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Llama Guard 3 is a series of models fine-tuned for content safety classification of LLM inputs and responses.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama-pro",
+        "name": "llama-pro",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/llama-pro",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama2-chinese",
+        "name": "llama2-chinese",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Llama 2 based model fine tuned to improve Chinese dialogue ability.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/llama2-chinese",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Llama 2 based model fine tuned to improve Chinese dialogue ability.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama2-uncensored",
+        "name": "llama2-uncensored",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Uncensored Llama 2 model by George Sung and Jarrad Hope.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/llama2-uncensored",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Uncensored Llama 2 model by George Sung and Jarrad Hope.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama2",
+        "name": "llama2",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Llama 2 is a collection of foundation language models ranging from 7B to 70B parameters.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/llama2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Llama 2 is a collection of foundation language models ranging from 7B to 70B parameters.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3-chatqa",
+        "name": "llama3-chatqa",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "A model from NVIDIA based on Llama 3 that excels at conversational question answering (QA) and retrieval-augmented generation (RAG).",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/llama3-chatqa",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A model from NVIDIA based on Llama 3 that excels at conversational question answering (QA) and retrieval-augmented generation (RAG).",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3-gradient",
+        "name": "llama3-gradient",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "This model extends LLama-3 8B's context length from 8k to over 1m tokens.",
+        "context_window": 262144,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/llama3-gradient",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "This model extends LLama-3 8B's context length from 8k to over 1m tokens.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3-groq-tool-use",
+        "name": "llama3-groq-tool-use",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A series of models from Groq that represent a significant advancement in open-source AI capabilities for tool use/function calling.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/llama3-groq-tool-use",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A series of models from Groq that represent a significant advancement in open-source AI capabilities for tool use/function calling.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3.1",
+        "name": "llama3.1",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/llama3.1",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3.2-vision",
+        "name": "llama3.2-vision",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Llama 3.2 Vision is a collection of instruction-tuned image reasoning generative models in 11B and 90B sizes.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 11,
+        "page_url": "https://ollama.com/library/llama3.2-vision",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Llama 3.2 Vision is a collection of instruction-tuned image reasoning generative models in 11B and 90B sizes.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3.2",
+        "name": "llama3.2",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Meta's Llama 3.2 goes small with 1B and 3B models.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/llama3.2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Meta's Llama 3.2 goes small with 1B and 3B models.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3.3",
+        "name": "llama3.3",
+        "created_by": "meta",
+        "source": "official",
+        "description": "New state of the art 70B model. Llama 3.3 70B offers similar performance compared to the Llama 3.1 405B model.",
+        "context_window": 131072,
+        "license": "llama-community",
+        "parameters": 70,
+        "page_url": "https://ollama.com/library/llama3.3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "New state of the art 70B model.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama3",
+        "name": "llama3",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Meta Llama 3: The most capable openly available LLM to date",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/llama3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Meta Llama 3: The most capable openly available LLM to date",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llama4",
+        "name": "llama4",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Meta's latest collection of multimodal models.",
+        "license": "llama-community",
+        "parameters": 109,
+        "page_url": "https://ollama.com/library/llama4",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Meta's latest collection of multimodal models.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llava-llama3",
+        "name": "llava-llama3",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A LLaVA model fine-tuned from Llama 3 Instruct with better scores in several benchmarks.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/llava-llama3",
+        "open_weight": true,
+        "tagline": "A LLaVA model fine-tuned from Llama 3 Instruct with better scores in several benchmarks.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llava-phi3",
+        "name": "llava-phi3",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A new small LLaVA model fine-tuned from Phi 3 Mini.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 3.8,
+        "page_url": "https://ollama.com/library/llava-phi3",
+        "open_weight": true,
+        "tagline": "A new small LLaVA model fine-tuned from Phi 3 Mini.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "llava",
+        "name": "llava",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "🌋 LLaVA is a novel end-to-end trained large multimodal model that combines a vision encoder and Vicuna for general-purpose visual and language understanding. Updated to version 1.6.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/llava",
+        "open_weight": true,
+        "tagline": "🌋 LLaVA is a novel end-to-end trained large multimodal model that combines a vision encoder and Vicuna for general-purpose visual and language understanding.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "magicoder",
+        "name": "magicoder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "🎩 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/magicoder",
+        "open_weight": true,
+        "tagline": "🎩 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "magistral",
+        "name": "magistral",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "magistral",
+        "description": "Magistral is a small, efficient reasoning model with 24B parameters.",
+        "context_window": 39936,
+        "reasoning_tokens": true,
+        "license": "apache-2.0",
+        "parameters": 24,
+        "page_url": "https://ollama.com/library/magistral",
+        "open_weight": true,
+        "model_type": "reasoning",
+        "tagline": "Magistral is a small, efficient reasoning model with 24B parameters.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "marco-o1",
+        "name": "marco-o1",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "An open large reasoning model for real-world solutions by the Alibaba International Digital Commerce Group (AIDC-AI).",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/marco-o1",
+        "open_weight": true,
+        "tagline": "An open large reasoning model for real-world solutions by the Alibaba International Digital Commerce Group (AIDC-AI).",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mathstral",
+        "name": "mathstral",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "MathΣtral: a 7B model designed for math reasoning and scientific discovery by Mistral AI.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/mathstral",
+        "open_weight": true,
+        "tagline": "MathΣtral: a 7B model designed for math reasoning and scientific discovery by Mistral AI.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "medgemma",
@@ -147451,8 +149995,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "medgemma1.5",
@@ -147480,21 +150023,20 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "medgemma2",
         "name": "medgemma2",
         "created_by": "google",
         "source": "official",
-        "description": "Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.",
+        "description": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
         "context_window": 131072,
         "reasoning_tokens": true,
         "license": "open-weight",
         "page_url": "https://ollama.com/library/medgemma2",
         "open_weight": true,
-        "tagline": "Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.",
+        "tagline": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -147514,32 +150056,24 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "parameters": 26
       },
       {
-        "id": "mimo-v2.6-flash",
-        "name": "mimo-v2.6-flash",
-        "created_by": "xiaomi",
+        "id": "meditron",
+        "name": "meditron",
+        "created_by": "unknown",
         "source": "official",
-        "family": "mimo",
-        "description": "Xiaomi&#39;s efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.",
-        "release_date": "2026-09-22",
+        "description": "Open-source medical large language model adapted from Llama 2 to the medical domain.",
+        "context_window": 2048,
         "license": "open-weight",
-        "parameters": 309,
-        "active_parameters": 15,
-        "page_url": "https://ollama.com/library/mimo-v2.6-flash",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/meditron",
         "open_weight": true,
-        "model_type": "chat",
-        "tagline": "Xiaomi&#39;s efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.",
+        "tagline": "Open-source medical large language model adapted from Llama 2 to the medical domain.",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true,
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
-          "prompt_caching": true,
-          "vision": true,
-          "json_mode": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -147549,7 +150083,99 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-31",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "medllama2",
+        "name": "medllama2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Fine-tuned Llama 2 model to answer medical questions based on an open source medical dataset.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/medllama2",
+        "open_weight": true,
+        "tagline": "Fine-tuned Llama 2 model to answer medical questions based on an open source medical dataset.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "megadolphin",
+        "name": "megadolphin",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 120,
+        "page_url": "https://ollama.com/library/megadolphin",
+        "open_weight": true,
+        "tagline": "MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mimo-v2.6-flash",
+        "name": "mimo-v2.6-flash",
+        "created_by": "xiaomi",
+        "source": "official",
+        "family": "mimo",
+        "description": "Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.",
+        "release_date": "2026-09-22",
+        "license": "open-weight",
+        "parameters": 309,
+        "active_parameters": 15,
+        "page_url": "https://ollama.com/library/mimo-v2.6-flash",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true,
+          "vision": true,
+          "tool_call": true,
+          "reasoning": true,
+          "structured_output": true,
+          "prompt_caching": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "reasoning_tokens": true,
+        "tools": [
+          "function_calling"
+        ],
         "context_window": 1048576,
         "max_output_tokens": 131072
       },
@@ -147559,32 +150185,37 @@ export const providers: ProviderWithModels[] = [
         "created_by": "xiaomi",
         "source": "official",
         "family": "mimo",
-        "description": "Xiaomi&#39;s flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
+        "description": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
         "release_date": "2026-09-22",
         "license": "open-weight",
         "page_url": "https://ollama.com/library/mimo-v2.6-pro",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Xiaomi&#39;s flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
+        "tagline": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true,
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
-          "prompt_caching": true,
           "vision": true,
+          "tool_call": true,
+          "reasoning": true,
+          "structured_output": true,
+          "prompt_caching": true,
           "json_mode": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "last_updated": "2026-10-31",
+        "last_updated": "2026-12-26",
+        "reasoning_tokens": true,
+        "tools": [
+          "function_calling"
+        ],
         "context_window": 1048576,
         "max_output_tokens": 131072
       },
@@ -147622,8 +150253,35 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-20",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "minicpm-v",
+        "name": "minicpm-v",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A series of multimodal LLMs (MLLMs) designed for vision-language understanding.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/minicpm-v",
+        "open_weight": true,
+        "tagline": "A series of multimodal LLMs (MLLMs) designed for vision-language understanding.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "minicpm-v4.5",
@@ -147651,8 +150309,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "minicpm-v4.6",
@@ -147678,10 +150335,9 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "description": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone",
-        "tagline": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone",
-        "status": "deprecated"
+        "tagline": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone"
       },
       {
         "id": "minimax-m2.1",
@@ -147765,10 +150421,10 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "minimax",
         "model_type": "chat",
-        "description": "MiniMax&#39;s M2-series model for coding, agentic workflows, and professional productivity.",
+        "description": "MiniMax's M2-series model for coding, agentic workflows, and professional productivity.",
         "release_date": "2026-03-18",
         "page_url": "https://ollama.com/library/minimax-m2.7",
-        "tagline": "MiniMax&#39;s M2-series model for coding, agentic workflows, and professional productivity.",
+        "tagline": "MiniMax's M2-series model for coding, agentic workflows, and professional productivity.",
         "context_window": 204800,
         "license": "open-weight",
         "open_weight": true,
@@ -147839,7 +150495,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -147848,7 +150505,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-19",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true
       },
       {
@@ -147857,7 +150514,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "minimax",
         "source": "official",
         "family": "minimax",
-        "description": "MiniMax M3: Coding &amp; Agentic Frontier. 1M context window. Native Multimodality.",
+        "description": "MiniMax M3: Coding & Agentic Frontier. 1M context window. Native Multimodality.",
         "release_date": "2026-06-01",
         "context_window": 524288,
         "reasoning_tokens": true,
@@ -147865,7 +150522,7 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ollama.com/library/minimax-m3",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "MiniMax M3: Coding &amp; Agentic Frontier.",
+        "tagline": "MiniMax M3: Coding & Agentic Frontier.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -147875,7 +150532,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -147884,14 +150542,14 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-15"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ministral-3",
         "name": "ministral-3",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "ministral",
         "capabilities": {
           "streaming": true,
@@ -147913,20 +150571,20 @@ export const providers: ProviderWithModels[] = [
         ],
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "mistral-5-flash",
         "name": "mistral-5-flash",
         "created_by": "mistral",
         "source": "official",
-        "description": "Mistral&#39;s 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
+        "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
         "reasoning_tokens": true,
         "license": "mit",
         "parameters": 422.1,
@@ -147934,7 +150592,7 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ollama.com/library/mistral-5-flash",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Mistral&#39;s 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
+        "tagline": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -147956,7 +150614,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-20",
+        "last_updated": "2026-12-26",
         "context_window": 1000000,
         "max_output_tokens": 256000
       },
@@ -147965,7 +150623,7 @@ export const providers: ProviderWithModels[] = [
         "name": "mistral-5-nano",
         "created_by": "mistral",
         "source": "official",
-        "description": "Mistral&#39;s 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+        "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
         "reasoning_tokens": true,
         "license": "mit",
         "parameters": 95.2,
@@ -147973,7 +150631,7 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ollama.com/library/mistral-5-nano",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Mistral&#39;s 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+        "tagline": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -147995,7 +150653,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-20",
+        "last_updated": "2026-12-26",
         "context_window": 1000000,
         "max_output_tokens": 256000
       },
@@ -148035,18 +150693,60 @@ export const providers: ProviderWithModels[] = [
         "created_by": "mistral",
         "source": "official",
         "family": "mistral-large",
-        "description": "Mistral Large 4 is Mistral&#39;s open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.",
+        "description": "Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.",
         "release_date": "2026-10-06",
         "license": "open-weight",
         "page_url": "https://ollama.com/library/mistral-large-4",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Mistral Large 4 is Mistral&#39;s open-weight, general-purpose multimodal model.",
+        "tagline": "Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model.",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true,
           "vision": true,
           "tool_call": true,
+          "reasoning": true,
+          "structured_output": true,
+          "batch": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "tools": [
+          "function_calling"
+        ],
+        "reasoning_tokens": true,
+        "context_window": 1000000,
+        "parameters": 1050,
+        "active_parameters": 52
+      },
+      {
+        "id": "mistral-large",
+        "name": "mistral-large",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mistral-large",
+        "description": "Mistral Large 2 is Mistral's new flagship model that is significantly more capable in code generation, mathematics, and reasoning with 128k context window and support for dozens of languages.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 123,
+        "page_url": "https://ollama.com/library/mistral-large",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Mistral Large 2 is Mistral's new flagship model that is significantly more capable in code generation, mathematics, and reasoning with 128k context window and support for dozens of languages.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true,
+          "vision": true,
           "structured_output": true,
           "batch": true,
           "reasoning": true,
@@ -148060,12 +150760,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29",
         "tools": [
           "function_calling"
         ],
-        "context_window": 1000000,
-        "parameters": 1050,
+        "last_updated": "2026-12-26",
         "active_parameters": 52
       },
       {
@@ -148102,21 +150800,275 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-nemo",
+        "name": "mistral-nemo",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mistral-nemo",
+        "description": "A state-of-the-art 12B model with 128k context length, built by Mistral AI in collaboration with NVIDIA.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 12,
+        "page_url": "https://ollama.com/library/mistral-nemo",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A state-of-the-art 12B model with 128k context length, built by Mistral AI in collaboration with NVIDIA.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-openorca",
+        "name": "mistral-openorca",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Mistral OpenOrca is a 7 billion parameter model, fine-tuned on top of the Mistral 7B model using the OpenOrca dataset.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/mistral-openorca",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Mistral OpenOrca is a 7 billion parameter model, fine-tuned on top of the Mistral 7B model using the OpenOrca dataset.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-small",
+        "name": "mistral-small",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mistral-small",
+        "description": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B.",
+        "context_window": 32768,
+        "license": "apache-2.0",
+        "parameters": 24,
+        "page_url": "https://ollama.com/library/mistral-small",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true,
+          "vision": true,
+          "structured_output": true,
+          "batch": true,
+          "reasoning": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26",
+        "active_parameters": 6.5
+      },
+      {
+        "id": "mistral-small3.1",
+        "name": "mistral-small3.1",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mistral-small",
+        "description": "Building upon Mistral Small 3, Mistral Small 3.1 (2503) adds state-of-the-art vision understanding and enhances long context capabilities up to 128k tokens without compromising text performance.",
+        "context_window": 131072,
+        "license": "apache-2.0",
+        "parameters": 24,
+        "page_url": "https://ollama.com/library/mistral-small3.1",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Building upon Mistral Small 3, Mistral Small 3.1 (2503) adds state-of-the-art vision understanding and enhances long context capabilities up to 128k tokens without compromising text performance.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral-small3.2",
+        "name": "mistral-small3.2",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mistral-small",
+        "description": "An update to Mistral Small that improves on function calling, instruction following, and less repetition errors.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 24,
+        "page_url": "https://ollama.com/library/mistral-small3.2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "An update to Mistral Small that improves on function calling, instruction following, and less repetition errors.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistral",
+        "name": "mistral",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "The 7B model released by Mistral AI, updated to version 0.3.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/mistral",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "The 7B model released by Mistral AI, updated to version 0.3.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mistrallite",
+        "name": "mistrallite",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "MistralLite is a fine-tuned model based on Mistral with enhanced capabilities of processing long contexts.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/mistrallite",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "MistralLite is a fine-tuned model based on Mistral with enhanced capabilities of processing long contexts.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mixtral",
+        "name": "mixtral",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mixtral",
+        "description": "A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 22,
+        "page_url": "https://ollama.com/library/mixtral",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "molmo3",
         "name": "molmo3",
         "created_by": "unknown",
         "source": "official",
-        "description": "Ai2&#39;s fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+        "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
         "context_window": 16384,
         "license": "apache-2.0",
         "parameters": 4,
         "page_url": "https://ollama.com/library/molmo3",
         "open_weight": true,
-        "tagline": "Ai2&#39;s fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+        "tagline": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -148131,20 +151083,20 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "molmoweb2",
         "name": "molmoweb2",
         "created_by": "unknown",
         "source": "official",
-        "description": "Ai2&#39;s open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.",
+        "description": "Ai2's open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.",
         "context_window": 262144,
         "license": "apache-2.0",
         "parameters": 4,
         "page_url": "https://ollama.com/library/molmoweb2",
         "open_weight": true,
-        "tagline": "Ai2&#39;s open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.",
+        "tagline": "Ai2's open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -148159,20 +151111,48 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-18"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "moondream",
+        "name": "moondream",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "moondream2 is a small vision language model designed to run efficiently on edge devices.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 1.8,
+        "page_url": "https://ollama.com/library/moondream",
+        "open_weight": true,
+        "tagline": "moondream2 is a small vision language model designed to run efficiently on edge devices.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "muse-glimmer-1.5",
         "name": "muse-glimmer-1.5",
-        "created_by": "unknown",
+        "created_by": "meta",
         "source": "official",
-        "description": "Meta&#39;s open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+        "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
         "reasoning_tokens": true,
         "license": "apache-2.0",
         "parameters": 30,
         "page_url": "https://ollama.com/library/muse-glimmer-1.5",
         "open_weight": true,
-        "tagline": "Meta&#39;s open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+        "tagline": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -148192,21 +151172,21 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-20"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "muse-glimmer",
         "name": "muse-glimmer",
-        "created_by": "unknown",
+        "created_by": "meta",
         "source": "official",
-        "description": "Meta&#39;s latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
+        "description": "Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
         "context_window": 131072,
         "reasoning_tokens": true,
         "license": "apache-2.0",
         "parameters": 30,
         "page_url": "https://ollama.com/library/muse-glimmer",
         "open_weight": true,
-        "tagline": "Meta&#39;s latest open model built for always-on local agents.",
+        "tagline": "Meta's latest open model built for always-on local agents.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -148226,13 +151206,12 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-16",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "muse-spark-open",
         "name": "muse-spark-open",
-        "created_by": "unknown",
+        "created_by": "meta",
         "source": "official",
         "description": "Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.",
         "release_date": "2026-10-15",
@@ -148251,7 +151230,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -148260,15 +151240,40 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-04",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true
+      },
+      {
+        "id": "mxbai-embed-large",
+        "name": "mxbai-embed-large",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "State-of-the-art large embedding model from mixedbread.ai",
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/mxbai-embed-large",
+        "open_weight": true,
+        "tagline": "State-of-the-art large embedding model from mixedbread.ai",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nemotron-3-nano",
         "name": "nemotron-3-nano",
         "created_by": "nvidia",
         "source": "official",
-        "last_updated": "2026-11-10",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -148295,8 +151300,7 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "nemotron-3-super",
@@ -148376,7 +151380,7 @@ export const providers: ProviderWithModels[] = [
         "context_window": 262144,
         "reasoning_tokens": true,
         "license": "open-weight",
-        "parameters": 74,
+        "parameters": 5,
         "page_url": "https://ollama.com/library/nemotron-3.5-bolt",
         "open_weight": true,
         "model_type": "chat",
@@ -148400,22 +151404,21 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-22",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nemotron-3.5-decision",
         "name": "nemotron-3.5-decision",
         "created_by": "nvidia",
         "source": "official",
-        "description": "NVIDIA&#39;s open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
+        "description": "NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
         "context_window": 131072,
         "license": "open-weight",
         "parameters": 8,
         "page_url": "https://ollama.com/library/nemotron-3.5-decision",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "NVIDIA&#39;s open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
+        "tagline": "NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
         "capabilities": {
           "streaming": true,
           "fine_tuning": true
@@ -148428,7 +151431,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-17"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nemotron-3.5-lightning",
@@ -148461,8 +151464,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-15",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nemotron-3.5-super",
@@ -148486,7 +151488,8 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -148495,8 +151498,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-24",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "release_date": "2026-12-21",
         "context_window": 262144
       },
@@ -148505,7 +151507,7 @@ export const providers: ProviderWithModels[] = [
         "name": "nemotron-cascade-2",
         "created_by": "nvidia",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -148531,15 +151533,76 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
+        }
+      },
+      {
+        "id": "nemotron-mini",
+        "name": "nemotron-mini",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "A commercial-friendly small language model by NVIDIA optimized for roleplay, RAG QA, and function calling.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 4,
+        "page_url": "https://ollama.com/library/nemotron-mini",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A commercial-friendly small language model by NVIDIA optimized for roleplay, RAG QA, and function calling.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
         },
-        "status": "deprecated"
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nemotron",
+        "name": "nemotron",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "Llama-3.1-Nemotron-70B-Instruct is a large language model customized by NVIDIA to improve the helpfulness of LLM generated responses to user queries.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 70,
+        "page_url": "https://ollama.com/library/nemotron",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Llama-3.1-Nemotron-70B-Instruct is a large language model customized by NVIDIA to improve the helpfulness of LLM generated responses to user queries.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nemotron3",
         "name": "nemotron3",
         "created_by": "nvidia",
         "source": "official",
-        "description": "NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&amp;A, summarization, transcription, and document intelligence workflows.",
+        "description": "NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&A, summarization, transcription, and document intelligence workflows.",
         "context_window": 131072,
         "reasoning_tokens": true,
         "license": "open-weight",
@@ -148547,7 +151610,7 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://ollama.com/library/nemotron3",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&amp;A, summarization, transcription, and documen",
+        "tagline": "NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&A, summarization, transcription, and documen",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -148567,8 +151630,59 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-14",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "neural-chat",
+        "name": "neural-chat",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A fine-tuned model based on Mistral with good coverage of domain and language.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/neural-chat",
+        "open_weight": true,
+        "tagline": "A fine-tuned model based on Mistral with good coverage of domain and language.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nexusraven",
+        "name": "nexusraven",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Nexus Raven is a 13B instruction tuned model for function calling tasks.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 13,
+        "page_url": "https://ollama.com/library/nexusraven",
+        "open_weight": true,
+        "tagline": "Nexus Raven is a 13B instruction tuned model for function calling tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nimble-v3",
@@ -148600,8 +151714,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-05",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nimble",
@@ -148629,25 +151742,75 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
-        ],
-        "status": "deprecated"
+        ]
+      },
+      {
+        "id": "nomic-embed-text-v2-moe",
+        "name": "nomic-embed-text-v2-moe",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "nomic-embed-text-v2-moe is a multilingual MoE text embedding model that excels at multilingual retrieval.",
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/nomic-embed-text-v2-moe",
+        "open_weight": true,
+        "tagline": "nomic-embed-text-v2-moe is a multilingual MoE text embedding model that excels at multilingual retrieval.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nomic-embed-text",
+        "name": "nomic-embed-text",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A high-performing open embedding model with a large token context window.",
+        "context_window": 2048,
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/nomic-embed-text",
+        "open_weight": true,
+        "tagline": "A high-performing open embedding model with a large token context window.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "north-mini-code-1.0",
         "name": "north-mini-code-1.0",
         "created_by": "unknown",
         "source": "official",
-        "description": "North Mini Code is Cohere&#39;s first model for developers — a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering.",
+        "description": "North Mini Code is Cohere's first model for developers — a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering.",
         "context_window": 499712,
         "reasoning_tokens": true,
         "license": "apache-2.0",
         "page_url": "https://ollama.com/library/north-mini-code-1.0",
         "open_weight": true,
-        "tagline": "North Mini Code is Cohere&#39;s first model for developers — a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering.",
+        "tagline": "North Mini Code is Cohere's first model for developers — a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering.",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -148665,8 +151828,193 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "notus",
+        "name": "notus",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A 7B chat model fine-tuned with high-quality data and based on Zephyr.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/notus",
+        "open_weight": true,
+        "tagline": "A 7B chat model fine-tuned with high-quality data and based on Zephyr.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "notux",
+        "name": "notux",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A top-performing mixture of experts model, fine-tuned with high-quality data.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/notux",
+        "open_weight": true,
+        "tagline": "A top-performing mixture of experts model, fine-tuned with high-quality data.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nous-hermes",
+        "name": "nous-hermes",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "General use models based on Llama and Llama 2 from Nous Research.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/nous-hermes",
+        "open_weight": true,
+        "tagline": "General use models based on Llama and Llama 2 from Nous Research.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nous-hermes2-mixtral",
+        "name": "nous-hermes2-mixtral",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "The Nous Hermes 2 model from Nous Research, now trained over Mixtral.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/nous-hermes2-mixtral",
+        "open_weight": true,
+        "tagline": "The Nous Hermes 2 model from Nous Research, now trained over Mixtral.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nous-hermes2",
+        "name": "nous-hermes2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "The powerful family of models by Nous Research that excels at scientific discussion and coding tasks.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 10.7,
+        "page_url": "https://ollama.com/library/nous-hermes2",
+        "open_weight": true,
+        "tagline": "The powerful family of models by Nous Research that excels at scientific discussion and coding tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nuextract",
+        "name": "nuextract",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A 3.8B model fine-tuned on a private high-quality synthetic dataset for information extraction, based on Phi-3.",
+        "context_window": 4096,
+        "license": "apache-2.0",
+        "parameters": 3.8,
+        "page_url": "https://ollama.com/library/nuextract",
+        "open_weight": true,
+        "tagline": "A 3.8B model fine-tuned on a private high-quality synthetic dataset for information extraction, based on Phi-3.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "olmo-3.1",
+        "name": "olmo-3.1",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.",
+        "context_window": 65536,
+        "reasoning_tokens": true,
+        "license": "open-weight",
+        "parameters": 32,
+        "page_url": "https://ollama.com/library/olmo-3.1",
+        "open_weight": true,
+        "tagline": "Olmo is a series of Open language models designed to enable the science of language models.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "olmo-3",
@@ -148682,6 +152030,38 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Olmo is a series of Open language models designed to enable the science of language models.",
         "capabilities": {
           "streaming": true,
+          "fine_tuning": true,
+          "tool_call": true,
+          "reasoning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "reasoning_tokens": true,
+        "tools": [
+          "function_calling"
+        ]
+      },
+      {
+        "id": "olmo2",
+        "name": "olmo2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "OLMo 2 is a new family of 7B and 13B models trained on up to 5T tokens. These models are on par with or better than equivalently sized fully open models, and competitive with open-weight models such as Llama 3.1 on English academic benchmarks.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/olmo2",
+        "open_weight": true,
+        "tagline": "OLMo 2 is a new family of 7B and 13B models trained on up to 5T tokens.",
+        "capabilities": {
+          "streaming": true,
           "fine_tuning": true
         },
         "modalities": {
@@ -148692,8 +152072,188 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "open-orca-platypus2",
+        "name": "open-orca-platypus2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Merge of the Open Orca OpenChat model and the Garage-bAInd Platypus 2 model. Designed for chat and code generation.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 13,
+        "page_url": "https://ollama.com/library/open-orca-platypus2",
+        "open_weight": true,
+        "tagline": "Merge of the Open Orca OpenChat model and the Garage-bAInd Platypus 2 model.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "openchat",
+        "name": "openchat",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A family of open-source models trained on a wide variety of data, surpassing ChatGPT on various benchmarks. Updated to version 3.5-0106.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/openchat",
+        "open_weight": true,
+        "tagline": "A family of open-source models trained on a wide variety of data, surpassing ChatGPT on various benchmarks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "opencoder",
+        "name": "opencoder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "OpenCoder is an open and reproducible code LLM family which includes 1.5B and 8B models, supporting chat in English and Chinese languages.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/opencoder",
+        "open_weight": true,
+        "tagline": "OpenCoder is an open and reproducible code LLM family which includes 1.5B and 8B models, supporting chat in English and Chinese languages.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "openhermes",
+        "name": "openhermes",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "OpenHermes 2.5 is a 7B model fine-tuned by Teknium on Mistral with fully open datasets.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/openhermes",
+        "open_weight": true,
+        "tagline": "OpenHermes 2.5 is a 7B model fine-tuned by Teknium on Mistral with fully open datasets.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "openthinker",
+        "name": "openthinker",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A fully open-source family of reasoning models built using a dataset derived by distilling DeepSeek-R1.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/openthinker",
+        "open_weight": true,
+        "tagline": "A fully open-source family of reasoning models built using a dataset derived by distilling DeepSeek-R1.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "orca-mini",
+        "name": "orca-mini",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A general-purpose model ranging from 3 billion parameters to 70 billion, suitable for entry-level hardware.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/orca-mini",
+        "open_weight": true,
+        "tagline": "A general-purpose model ranging from 3 billion parameters to 70 billion, suitable for entry-level hardware.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "orca2",
+        "name": "orca2",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "Orca 2 is built by Microsoft research, and are a fine-tuned version of Meta's Llama 2 models.  The model is designed to excel particularly in reasoning.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/orca2",
+        "open_weight": true,
+        "tagline": "Orca 2 is built by Microsoft research, and are a fine-tuned version of Meta's Llama 2 models.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ornith-1.5",
@@ -148722,8 +152282,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-18",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
@@ -148755,19 +152314,263 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-16",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ],
-        "reasoning_tokens": true,
-        "status": "deprecated"
+        "reasoning_tokens": true
+      },
+      {
+        "id": "paraphrase-multilingual",
+        "name": "paraphrase-multilingual",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Sentence-transformers model that can be used for tasks like clustering or semantic search.",
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/paraphrase-multilingual",
+        "open_weight": true,
+        "tagline": "Sentence-transformers model that can be used for tasks like clustering or semantic search.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phi",
+        "name": "phi",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "Phi-2: a 2.7B language model by Microsoft Research that demonstrates outstanding reasoning and language understanding capabilities.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 2.7,
+        "page_url": "https://ollama.com/library/phi",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Phi-2: a 2.7B language model by Microsoft Research that demonstrates outstanding reasoning and language understanding capabilities.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phi3.5",
+        "name": "phi3.5",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "A lightweight AI model with 3.8 billion parameters with performance overtaking similarly and larger sized models.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 3.8,
+        "page_url": "https://ollama.com/library/phi3.5",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A lightweight AI model with 3.8 billion parameters with performance overtaking similarly and larger sized models.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phi3",
+        "name": "phi3",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.",
+        "context_window": 131072,
+        "license": "mit",
+        "parameters": 3.8,
+        "page_url": "https://ollama.com/library/phi3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phi4-mini-reasoning",
+        "name": "phi4-mini-reasoning",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 3.8,
+        "page_url": "https://ollama.com/library/phi4-mini-reasoning",
+        "open_weight": true,
+        "model_type": "reasoning",
+        "tagline": "Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phi4-mini",
+        "name": "phi4-mini",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 3.8,
+        "page_url": "https://ollama.com/library/phi4-mini",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phi4-reasoning",
+        "name": "phi4-reasoning",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "Phi 4 reasoning and reasoning plus are 14-billion parameter open-weight reasoning models that rival much larger models on complex reasoning tasks.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 14,
+        "page_url": "https://ollama.com/library/phi4-reasoning",
+        "open_weight": true,
+        "model_type": "reasoning",
+        "tagline": "Phi 4 reasoning and reasoning plus are 14-billion parameter open-weight reasoning models that rival much larger models on complex reasoning tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phi4",
+        "name": "phi4",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "Phi-4 is a 14B parameter, state-of-the-art open model from Microsoft.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 14,
+        "page_url": "https://ollama.com/library/phi4",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Phi-4 is a 14B parameter, state-of-the-art open model from Microsoft.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phind-codellama",
+        "name": "phind-codellama",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Code generation model based on Code Llama.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 34,
+        "page_url": "https://ollama.com/library/phind-codellama",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Code generation model based on Code Llama.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "phonon",
         "name": "phonon",
         "created_by": "unknown",
         "source": "official",
-        "description": "Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
+        "description": "Phonon is Gradium's text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
         "context_window": 8192,
         "license": "apache-2.0",
         "page_url": "https://ollama.com/library/phonon",
@@ -148785,8 +152588,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-12",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "pplx-decider-flash",
@@ -148814,8 +152616,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-04",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "pplx-decider",
@@ -148843,15 +152644,196 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen",
+        "name": "qwen",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen",
+        "description": "Qwen 1.5 is a series of large language models by Alibaba Cloud spanning from 0.5B to 110B parameters",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 4,
+        "page_url": "https://ollama.com/library/qwen",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Qwen 1.5 is a series of large language models by Alibaba Cloud spanning from 0.5B to 110B parameters",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen2-math",
+        "name": "qwen2-math",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen2",
+        "description": "Qwen2 Math is a series of specialized math language models built upon the Qwen2 LLMs, which significantly outperforms the mathematical capabilities of open-source models and even closed-source models (e.g., GPT4o).",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/qwen2-math",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Qwen2 Math is a series of specialized math language models built upon the Qwen2 LLMs, which significantly outperforms the mathematical capabilities of open-source models and even closed-source models ",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen2.5-coder",
+        "name": "qwen2.5-coder",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen2.5",
+        "description": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/qwen2.5-coder",
+        "open_weight": true,
+        "model_type": "code",
+        "tagline": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen2.5",
+        "name": "qwen2.5",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen2.5",
+        "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
+        "context_window": 32768,
+        "license": "apache-2.0",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/qwen2.5",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen2.5vl",
+        "name": "qwen2.5vl",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen2.5",
+        "description": "Flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL.",
+        "context_window": 128000,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/qwen2.5vl",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen2",
+        "name": "qwen2",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen2",
+        "description": "Qwen2 is a new series of large language models from Alibaba group",
+        "context_window": 32768,
+        "license": "apache-2.0",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/qwen2",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Qwen2 is a new series of large language models from Alibaba group",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3-coder-next",
         "name": "qwen3-coder-next",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true,
@@ -148863,10 +152845,10 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "model_type": "code",
-        "description": "Qwen3-Coder-Next is a coding-focused language model from Alibaba&#39;s Qwen team, optimized for agentic coding workflows and local development.",
+        "description": "Qwen3-Coder-Next is a coding-focused language model from Alibaba's Qwen team, optimized for agentic coding workflows and local development.",
         "release_date": "2025-02-04",
         "page_url": "https://ollama.com/library/qwen3-coder-next",
-        "tagline": "Qwen3-Coder-Next is a coding-focused language model from Alibaba&#39;s Qwen team, optimized for agentic coding workflows and local development.",
+        "tagline": "Qwen3-Coder-Next is a coding-focused language model from Alibaba's Qwen team, optimized for agentic coding workflows and local development.",
         "context_window": 262144,
         "license": "open-weight",
         "parameters": 80,
@@ -148883,7 +152865,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "max_output_tokens": 65536
       },
       {
@@ -148891,18 +152872,19 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-coder",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true,
-          "fine_tuning": true
+          "fine_tuning": true,
+          "tool_call": true
         },
         "model_type": "code",
-        "description": "Alibaba&#39;s performant long context models for agentic and coding tasks.",
+        "description": "Alibaba's performant long context models for agentic and coding tasks.",
         "release_date": "2025-07-22",
-        "parameters": 480,
+        "parameters": 30,
         "page_url": "https://ollama.com/library/qwen3-coder",
-        "tagline": "Alibaba&#39;s performant long context models for agentic and coding tasks.",
+        "tagline": "Alibaba's performant long context models for agentic and coding tasks.",
         "context_window": 262144,
         "license": "open-weight",
         "open_weight": true,
@@ -148914,27 +152896,44 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated"
+        "tools": [
+          "function_calling"
+        ]
       },
       {
         "id": "qwen3-embedding",
         "name": "qwen3-embedding",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "model_type": "embed",
-        "status": "deprecated"
+        "description": "Building upon the foundational models of the Qwen3 series, Qwen3 Embedding provides a comprehensive range of text embeddings models in various sizes",
+        "context_window": 40960,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/qwen3-embedding",
+        "open_weight": true,
+        "tagline": "Building upon the foundational models of the Qwen3 series, Qwen3 Embedding provides a comprehensive range of text embeddings models in various sizes",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       {
         "id": "qwen3-next",
         "name": "qwen3-next",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true,
@@ -148962,15 +152961,14 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "qwen3-vl",
         "name": "qwen3-vl",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true,
@@ -148982,7 +152980,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "description": "The most powerful vision-language model in the Qwen model family to date.",
         "release_date": "2025-09-22",
-        "parameters": 235,
+        "parameters": 8,
         "page_url": "https://ollama.com/library/qwen3-vl",
         "tagline": "The most powerful vision-language model in the Qwen model family to date.",
         "context_window": 262144,
@@ -148994,20 +152992,20 @@ export const providers: ProviderWithModels[] = [
         "reasoning_tokens": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "qwen3.5",
         "name": "qwen3.5",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-09-26",
+        "last_updated": "2026-12-26",
         "family": "qwen3.5",
         "capabilities": {
           "streaming": true,
@@ -149019,7 +153017,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
         "release_date": "2026-02-16",
-        "parameters": 397,
+        "parameters": 9,
         "page_url": "https://ollama.com/library/qwen3.5",
         "tagline": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
         "context_window": 262144,
@@ -149031,13 +153029,13 @@ export const providers: ProviderWithModels[] = [
         "reasoning_tokens": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "qwen3.6",
@@ -149072,9 +153070,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-13",
-        "parameters": 35,
-        "status": "deprecated"
+        "last_updated": "2026-12-26",
+        "parameters": 35
       },
       {
         "id": "qwen3.8-flash-next",
@@ -149111,8 +153108,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-16",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3.8",
@@ -149148,8 +153144,41 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-17",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen3",
+        "name": "qwen3",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
+        "context_window": 40960,
+        "reasoning_tokens": true,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/qwen3",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen4",
@@ -149157,13 +153186,13 @@ export const providers: ProviderWithModels[] = [
         "created_by": "qwen",
         "source": "official",
         "family": "qwen4",
-        "description": "Qwen 4 is Alibaba&#39;s newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+        "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
         "reasoning_tokens": true,
         "license": "apache-2.0",
         "page_url": "https://ollama.com/library/qwen4",
         "open_weight": true,
         "model_type": "chat",
-        "tagline": "Qwen 4 is Alibaba&#39;s newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+        "tagline": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -149183,7 +153212,118 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-05"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwq",
+        "name": "qwq",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwq",
+        "description": "QwQ is the reasoning model of the Qwen series.",
+        "context_window": 40960,
+        "license": "open-weight",
+        "parameters": 32,
+        "page_url": "https://ollama.com/library/qwq",
+        "open_weight": true,
+        "model_type": "reasoning",
+        "tagline": "QwQ is the reasoning model of the Qwen series.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "r1-1776",
+        "name": "r1-1776",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 70,
+        "page_url": "https://ollama.com/library/r1-1776",
+        "open_weight": true,
+        "model_type": "chat",
+        "tagline": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "reader-lm",
+        "name": "reader-lm",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A series of models that convert HTML content to Markdown content, which is useful for content conversion tasks.",
+        "context_window": 256000,
+        "license": "open-weight",
+        "parameters": 1.5,
+        "page_url": "https://ollama.com/library/reader-lm",
+        "open_weight": true,
+        "tagline": "A series of models that convert HTML content to Markdown content, which is useful for content conversion tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "reflection",
+        "name": "reflection",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A high-performing model trained with a new technique called Reflection-tuning that teaches a LLM to detect mistakes in its reasoning and correct course.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 70,
+        "page_url": "https://ollama.com/library/reflection",
+        "open_weight": true,
+        "tagline": "A high-performing model trained with a new technique called Reflection-tuning that teaches a LLM to detect mistakes in its reasoning and correct course.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ripple-preview",
@@ -149214,15 +153354,14 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-25",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "rnj-1",
         "name": "rnj-1",
         "created_by": "essentialai",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -149247,8 +153386,480 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
+        }
+      },
+      {
+        "id": "sailor2",
+        "name": "sailor2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes.",
+        "context_window": 32768,
+        "license": "apache-2.0",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/sailor2",
+        "open_weight": true,
+        "tagline": "Sailor2 are multilingual language models made for South-East Asia.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
         },
-        "status": "deprecated"
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "samantha-mistral",
+        "name": "samantha-mistral",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A companion assistant trained in philosophy, psychology, and personal relationships. Based on Mistral.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/samantha-mistral",
+        "open_weight": true,
+        "tagline": "A companion assistant trained in philosophy, psychology, and personal relationships.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "shieldgemma",
+        "name": "shieldgemma",
+        "created_by": "google",
+        "source": "official",
+        "description": "ShieldGemma is set of instruction tuned models for evaluating the safety of text prompt input and text output responses against a set of defined safety policies.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 9,
+        "page_url": "https://ollama.com/library/shieldgemma",
+        "open_weight": true,
+        "tagline": "ShieldGemma is set of instruction tuned models for evaluating the safety of text prompt input and text output responses against a set of defined safety policies.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "smallthinker",
+        "name": "smallthinker",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/smallthinker",
+        "open_weight": true,
+        "tagline": "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "smollm",
+        "name": "smollm",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "🪐 A family of small models with 135M, 360M, and 1.7B parameters, trained on a new high-quality dataset.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 1.7,
+        "page_url": "https://ollama.com/library/smollm",
+        "open_weight": true,
+        "tagline": "🪐 A family of small models with 135M, 360M, and 1.7B parameters, trained on a new high-quality dataset.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "smollm2",
+        "name": "smollm2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 1.7,
+        "page_url": "https://ollama.com/library/smollm2",
+        "open_weight": true,
+        "tagline": "SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "snowflake-arctic-embed",
+        "name": "snowflake-arctic-embed",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A suite of text embedding models by Snowflake, optimized for performance.",
+        "context_window": 2048,
+        "model_type": "embed",
+        "license": "open-weight",
+        "page_url": "https://ollama.com/library/snowflake-arctic-embed",
+        "open_weight": true,
+        "tagline": "A suite of text embedding models by Snowflake, optimized for performance.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "snowflake-arctic-embed2",
+        "name": "snowflake-arctic-embed2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Snowflake's frontier embedding model. Arctic Embed 2.0 adds multilingual support without sacrificing English performance or scalability.",
+        "context_window": 8192,
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "parameters": 1,
+        "page_url": "https://ollama.com/library/snowflake-arctic-embed2",
+        "open_weight": true,
+        "tagline": "Snowflake's frontier embedding model.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "solar-pro",
+        "name": "solar-pro",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 22,
+        "page_url": "https://ollama.com/library/solar-pro",
+        "open_weight": true,
+        "tagline": "Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "solar",
+        "name": "solar",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A compact, yet powerful 10.7B large language model designed for single-turn conversation.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 10.7,
+        "page_url": "https://ollama.com/library/solar",
+        "open_weight": true,
+        "tagline": "A compact, yet powerful 10.7B large language model designed for single-turn conversation.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "sqlcoder",
+        "name": "sqlcoder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "SQLCoder is a code completion model fined-tuned on StarCoder for SQL generation tasks",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/sqlcoder",
+        "open_weight": true,
+        "tagline": "SQLCoder is a code completion model fined-tuned on StarCoder for SQL generation tasks",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "stable-beluga",
+        "name": "stable-beluga",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Llama 2 based model fine tuned on an Orca-style dataset. Originally called Free Willy.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/stable-beluga",
+        "open_weight": true,
+        "tagline": "Llama 2 based model fine tuned on an Orca-style dataset.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "stable-code",
+        "name": "stable-code",
+        "created_by": "stability",
+        "source": "official",
+        "description": "Stable Code 3B is a coding model with instruct and code completion variants on par with models such as Code Llama 7B that are 2.5x larger.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/stable-code",
+        "open_weight": true,
+        "tagline": "Stable Code 3B is a coding model with instruct and code completion variants on par with models such as Code Llama 7B that are 2.5x larger.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "stablelm-zephyr",
+        "name": "stablelm-zephyr",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/stablelm-zephyr",
+        "open_weight": true,
+        "tagline": "A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "stablelm2",
+        "name": "stablelm2",
+        "created_by": "stability",
+        "source": "official",
+        "description": "Stable LM 2 is a state-of-the-art 1.6B and 12B parameter language model trained on multilingual data in English, Spanish, German, Italian, French, Portuguese, and Dutch.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 1.6,
+        "page_url": "https://ollama.com/library/stablelm2",
+        "open_weight": true,
+        "tagline": "Stable LM 2 is a state-of-the-art 1.6B and 12B parameter language model trained on multilingual data in English, Spanish, German, Italian, French, Portuguese, and Dutch.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "starcoder",
+        "name": "starcoder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "StarCoder is a code generation model trained on 80+ programming languages.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/starcoder",
+        "open_weight": true,
+        "tagline": "StarCoder is a code generation model trained on 80+ programming languages.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "starcoder2",
+        "name": "starcoder2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "StarCoder2 is the next generation of transparently trained open code LLMs that comes in three sizes: 3B, 7B and 15B parameters.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 3,
+        "page_url": "https://ollama.com/library/starcoder2",
+        "open_weight": true,
+        "tagline": "StarCoder2 is the next generation of transparently trained open code LLMs that comes in three sizes: 3B, 7B and 15B parameters.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "starling-lm",
+        "name": "starling-lm",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Starling is a large language model trained by reinforcement learning from AI feedback focused on improving chatbot helpfulness.",
+        "context_window": 8192,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/starling-lm",
+        "open_weight": true,
+        "tagline": "Starling is a large language model trained by reinforcement learning from AI feedback focused on improving chatbot helpfulness.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "strands-decider",
@@ -149274,8 +153885,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-18",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "tev1",
@@ -149303,19 +153913,70 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
-        ],
-        "status": "deprecated"
+        ]
+      },
+      {
+        "id": "tinydolphin",
+        "name": "tinydolphin",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "An experimental 1.1B parameter model trained on the new Dolphin 2.8 dataset by Eric Hartford and based on TinyLlama.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 1.1,
+        "page_url": "https://ollama.com/library/tinydolphin",
+        "open_weight": true,
+        "tagline": "An experimental 1.1B parameter model trained on the new Dolphin 2.8 dataset by Eric Hartford and based on TinyLlama.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "tinyllama",
+        "name": "tinyllama",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "The TinyLlama project is an open endeavor to train a compact 1.1B Llama model on 3 trillion tokens.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 1.1,
+        "page_url": "https://ollama.com/library/tinyllama",
+        "open_weight": true,
+        "tagline": "The TinyLlama project is an open endeavor to train a compact 1.1B Llama model on 3 trillion tokens.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "translategemma",
         "name": "translategemma",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true,
           "vision": true,
@@ -149337,8 +153998,397 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
+        }
+      },
+      {
+        "id": "tulu3",
+        "name": "tulu3",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 8,
+        "page_url": "https://ollama.com/library/tulu3",
+        "open_weight": true,
+        "tagline": "Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
         },
-        "status": "deprecated"
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "vicuna",
+        "name": "vicuna",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/vicuna",
+        "open_weight": true,
+        "tagline": "General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wizard-math",
+        "name": "wizard-math",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Model focused on math and logic problems",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/wizard-math",
+        "open_weight": true,
+        "tagline": "Model focused on math and logic problems",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wizard-vicuna-uncensored",
+        "name": "wizard-vicuna-uncensored",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/wizard-vicuna-uncensored",
+        "open_weight": true,
+        "tagline": "Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wizard-vicuna",
+        "name": "wizard-vicuna",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 13,
+        "page_url": "https://ollama.com/library/wizard-vicuna",
+        "open_weight": true,
+        "tagline": "Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wizardcoder",
+        "name": "wizardcoder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "State-of-the-art code generation model",
+        "context_window": 16384,
+        "license": "open-weight",
+        "parameters": 33,
+        "page_url": "https://ollama.com/library/wizardcoder",
+        "open_weight": true,
+        "tagline": "State-of-the-art code generation model",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wizardlm-uncensored",
+        "name": "wizardlm-uncensored",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Uncensored version of Wizard LM model",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 13,
+        "page_url": "https://ollama.com/library/wizardlm-uncensored",
+        "open_weight": true,
+        "tagline": "Uncensored version of Wizard LM model",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wizardlm",
+        "name": "wizardlm",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "General use model based on Llama 2.",
+        "context_window": 2048,
+        "license": "open-weight",
+        "parameters": 70,
+        "page_url": "https://ollama.com/library/wizardlm",
+        "open_weight": true,
+        "tagline": "General use model based on Llama 2.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wizardlm2",
+        "name": "wizardlm2",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "State of the art large language model from Microsoft AI with improved performance on complex chat, multilingual, reasoning and agent use cases.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/wizardlm2",
+        "open_weight": true,
+        "tagline": "State of the art large language model from Microsoft AI with improved performance on complex chat, multilingual, reasoning and agent use cases.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "xwinlm",
+        "name": "xwinlm",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Conversational model based on Llama 2 that performs competitively on various benchmarks.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/xwinlm",
+        "open_weight": true,
+        "tagline": "Conversational model based on Llama 2 that performs competitively on various benchmarks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "yarn-llama2",
+        "name": "yarn-llama2",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "An extension of Llama 2 that supports a context of up to 128k tokens.",
+        "context_window": 65536,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/yarn-llama2",
+        "open_weight": true,
+        "tagline": "An extension of Llama 2 that supports a context of up to 128k tokens.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "yarn-mistral",
+        "name": "yarn-mistral",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "An extension of Mistral to support context windows of 64K or 128K.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/yarn-mistral",
+        "open_weight": true,
+        "tagline": "An extension of Mistral to support context windows of 64K or 128K.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "yi-coder",
+        "name": "yi-coder",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Yi-Coder is a series of open-source code language models that delivers state-of-the-art coding performance with fewer than 10 billion parameters.",
+        "context_window": 131072,
+        "license": "open-weight",
+        "parameters": 9,
+        "page_url": "https://ollama.com/library/yi-coder",
+        "open_weight": true,
+        "tagline": "Yi-Coder is a series of open-source code language models that delivers state-of-the-art coding performance with fewer than 10 billion parameters.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "yi",
+        "name": "yi",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Yi 1.5 is a high-performing, bilingual language model.",
+        "context_window": 4096,
+        "license": "open-weight",
+        "parameters": 6,
+        "page_url": "https://ollama.com/library/yi",
+        "open_weight": true,
+        "tagline": "Yi 1.5 is a high-performing, bilingual language model.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "zephyr",
+        "name": "zephyr",
+        "created_by": "unknown",
+        "source": "official",
+        "description": "Zephyr is a series of fine-tuned versions of the Mistral and Mixtral models that are trained to act as helpful assistants.",
+        "context_window": 32768,
+        "license": "open-weight",
+        "parameters": 7,
+        "page_url": "https://ollama.com/library/zephyr",
+        "open_weight": true,
+        "tagline": "Zephyr is a series of fine-tuned versions of the Mistral and Mixtral models that are trained to act as helpful assistants.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       }
     ]
   },
@@ -173031,9 +178081,8 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm",
         "description": "This model always redirects to the latest model in the GLM Flash family.",
-        "status": "deprecated",
+        "status": "active",
         "release_date": "2026-08-27",
-        "deprecation_date": "2098-12-31",
         "context_window": 1048576,
         "max_output_tokens": 943718,
         "model_type": "chat",
@@ -173062,7 +178111,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-23"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "~z-ai/glm-latest:free",
@@ -173093,9 +178142,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-23",
-        "status": "deprecated",
-        "deprecation_date": "2027-01-07"
+        "last_updated": "2026-12-26",
+        "status": "active"
       },
       {
         "id": "~z-ai/glm-latest:tee",
@@ -174276,8 +179324,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-fable-5.1:batch",
@@ -174506,8 +179553,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-haiku-4.5",
@@ -174851,8 +179897,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-opus-4.5",
@@ -174926,8 +179971,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-opus-4.6-fast",
@@ -175040,8 +180084,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-opus-4.7-fast",
@@ -175153,8 +180196,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-opus-4.8-fast",
@@ -175755,8 +180797,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-sonnet-5.5:batch",
@@ -176527,8 +181568,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-12",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "baidu/ernie-light-dt-1.0-intl",
@@ -177420,7 +182460,7 @@ export const providers: ProviderWithModels[] = [
         "name": "DeepSeek: DeepSeek V3.1 Terminus",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-10-03",
+        "last_updated": "2026-12-26",
         "family": "deepseek",
         "description": "DeepSeek-V3.1 Terminus is an update to [DeepSeek V3.1](/deepseek/deepseek-chat-v3.1) that maintains the model's original capabilities while addressing issues reported by users, including language cons",
         "context_window": 163840,
@@ -177450,15 +182490,14 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "model_type": "chat",
-        "status": "deprecated",
-        "deprecation_date": "2026-09-28"
+        "status": "active"
       },
       {
         "id": "deepseek/deepseek-v3.2-exp",
         "name": "DeepSeek: DeepSeek V3.2 Exp",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-09-29",
+        "last_updated": "2026-12-26",
         "family": "deepseek",
         "description": "DeepSeek-V3.2-Exp is an experimental large language model released by DeepSeek as an intermediate step between V3.1 and future architectures.",
         "context_window": 163840,
@@ -177487,8 +182526,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "model_type": "chat",
-        "status": "deprecated",
-        "deprecation_date": "2026-09-28"
+        "status": "active"
       },
       {
         "id": "deepseek/deepseek-v3.2-speciale",
@@ -177528,7 +182566,7 @@ export const providers: ProviderWithModels[] = [
         "name": "DeepSeek: DeepSeek V3.2",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-26",
         "family": "deepseek",
         "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance.",
         "context_window": 163840,
@@ -177558,8 +182596,7 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "chat",
         "max_output_tokens": 147456,
-        "status": "deprecated",
-        "deprecation_date": "2026-09-28"
+        "status": "active"
       },
       {
         "id": "deepseek/deepseek-v4-flash-0731:batch",
@@ -177595,8 +182632,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-07",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek/deepseek-v4-flash-0731:free",
@@ -178651,7 +183687,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Google: Gemini 2.5 Flash Lite",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-09-19",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "description": "Gemini 2.5 Flash-Lite is a lightweight reasoning model in the Gemini 2.5 family, optimized for ultra-low latency and cost efficiency.",
         "context_window": 1048576,
@@ -178687,8 +183723,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-10-20",
+        "status": "active",
         "knowledge_cutoff": "2025-01",
         "license": "proprietary",
         "open_weight": false
@@ -178948,8 +183983,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-13",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -179249,8 +184283,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemini-3.1-flash-lite-image:batch",
@@ -179454,8 +184487,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemini-3.1-pro-preview-customtools",
@@ -179578,8 +184610,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemini-3.5-flash-lite:batch",
@@ -179618,8 +184649,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemini-3.5-flash-lite",
@@ -182234,8 +187264,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-12",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "inclusionai/lingsante-3.1-air-vl",
@@ -183154,7 +188183,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Meta: Llama 3.1 70B Instruct",
         "created_by": "meta-llama",
         "source": "official",
-        "last_updated": "2026-11-04",
+        "last_updated": "2026-12-26",
         "family": "llama-3.1",
         "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors.",
         "context_window": 131072,
@@ -183183,8 +188212,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "max_output_tokens": 8192,
-        "status": "deprecated",
-        "deprecation_date": "2026-11-03"
+        "status": "active"
       },
       {
         "id": "meta-llama/llama-3.1-8b-instruct",
@@ -183314,7 +188342,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Meta: Llama 3.2 3B Instruct",
         "created_by": "meta-llama",
         "source": "official",
-        "last_updated": "2026-11-20",
+        "last_updated": "2026-12-26",
         "family": "llama-3.2",
         "description": "Llama 3.2 3B is a 3-billion-parameter multilingual large language model, optimized for advanced natural language processing tasks like dialogue generation, reasoning, and summarization.",
         "context_window": 131072,
@@ -183339,8 +188367,7 @@ export const providers: ProviderWithModels[] = [
           "structured_output": true,
           "json_mode": true
         },
-        "status": "deprecated",
-        "deprecation_date": "2026-11-20"
+        "status": "active"
       },
       {
         "id": "meta-llama/llama-3.3-70b-instruct:free",
@@ -183741,8 +188768,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-07",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "meta/muse-glimmer-30b",
@@ -184373,7 +189399,7 @@ export const providers: ProviderWithModels[] = [
         "name": "MiniMax: MiniMax M2.7",
         "created_by": "minimax",
         "source": "official",
-        "last_updated": "2026-11-21",
+        "last_updated": "2026-12-26",
         "description": "MiniMax-M2.7 is a next-generation large language model designed for autonomous, real-world productivity and continuous improvement.",
         "context_window": 196608,
         "max_output_tokens": 131072,
@@ -184404,8 +189430,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-11-05",
+        "status": "active",
         "license": "proprietary",
         "open_weight": false
       },
@@ -184485,8 +189510,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-07",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 512000
       },
       {
@@ -185197,8 +190221,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-10",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mistralai/ministral-8b-2512",
@@ -185531,15 +190554,14 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-10",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mistralai/mistral-large-2512",
         "name": "Mistral: Mistral Large 3 2512",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-09-18",
+        "last_updated": "2026-12-26",
         "family": "mistral-large",
         "description": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
         "context_window": 262144,
@@ -185574,7 +190596,6 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "max_output_tokens": 209715,
-        "status": "deprecated",
         "license": "apache-2.0",
         "parameters": 675,
         "active_parameters": 41,
@@ -185701,9 +190722,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-04",
-        "status": "deprecated",
-        "deprecation_date": "2027-01-31"
+        "last_updated": "2026-12-26",
+        "status": "active"
       },
       {
         "id": "mistralai/mistral-medium-3-5",
@@ -185742,10 +190762,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-18",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 209715,
-        "status": "deprecated",
-        "deprecation_date": "2027-01-31",
+        "status": "active",
         "license": "modified-mit",
         "parameters": 128,
         "active_parameters": 128,
@@ -186045,8 +191064,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-10",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mistralai/mistral-small-2603",
@@ -186482,7 +191500,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Mistral: Pixtral Large 2502",
         "created_by": "mistral",
         "source": "official",
-        "last_updated": "2026-11-20",
+        "last_updated": "2026-12-26",
         "family": "pixtral",
         "description": "Pixtral Large 2502 is the February 2025 version of Mistral AI's large multimodal model, following [Pixtral Large 2411](https://openrouter.ai/mistralai/pixtral-large-2411).",
         "release_date": "2026-11-20",
@@ -186519,7 +191537,6 @@ export const providers: ProviderWithModels[] = [
           "mistralai/pixtral-large-2411",
           "mistralai/pixtral-large-2502"
         ],
-        "status": "deprecated",
         "max_output_tokens": 102400,
         "license": "mrl",
         "parameters": 124,
@@ -186989,8 +192006,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-10",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "moonshotai/kimi-k3:tee",
@@ -189047,8 +194063,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-4.1-mini:batch",
@@ -189517,8 +194532,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-4o:extended",
@@ -189635,8 +194649,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-4o-mini-search-preview",
@@ -190093,7 +195106,7 @@ export const providers: ProviderWithModels[] = [
         "name": "OpenAI: GPT-5 Mini",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-12",
+        "last_updated": "2026-12-26",
         "family": "gpt-5",
         "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks.",
         "context_window": 400000,
@@ -190128,8 +195141,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-12-11",
+        "status": "active",
         "max_input_tokens": 272000,
         "knowledge_cutoff": "2024-05",
         "license": "proprietary",
@@ -190339,8 +195351,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.1-chat",
@@ -190587,15 +195598,14 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.2-chat",
         "name": "OpenAI: GPT-5.2 Chat",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-08-13",
+        "last_updated": "2026-12-26",
         "family": "gpt-5.2",
         "description": "GPT-5.2 Chat (AKA Instant) is the fast, lightweight member of the 5.2 family, optimized for low-latency chat while retaining strong general intelligence.",
         "context_window": 128000,
@@ -190625,8 +195635,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-08-10"
+        "status": "active"
       },
       {
         "id": "openai/gpt-5.2-codex",
@@ -190706,8 +195715,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.2-pro",
@@ -190912,8 +195920,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.4-image-2",
@@ -190984,8 +195991,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.4-mini",
@@ -191067,8 +196073,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.4-nano",
@@ -191149,8 +196154,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.4-pro",
@@ -191273,8 +196277,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.5-pro:batch",
@@ -191310,8 +196313,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.5-pro",
@@ -191480,8 +196482,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.6-luna-pro:batch",
@@ -191518,8 +196519,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.6-luna-pro",
@@ -191638,8 +196638,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.6-sol-pro:batch",
@@ -191676,8 +196675,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.6-sol-pro",
@@ -191796,8 +196794,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.6-terra-pro:batch",
@@ -191834,8 +196831,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-5.6-terra-pro",
@@ -192469,8 +197465,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-01",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-6.1-sol-pro:batch",
@@ -192507,8 +197502,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-01",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-6.1-sol-pro",
@@ -193340,8 +198334,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-09-24",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-oss-120b:free",
@@ -193447,8 +198440,7 @@ export const providers: ProviderWithModels[] = [
           "input": 0.024,
           "output": 0.112
         },
-        "last_updated": "2026-09-23",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "tools": [
           "function_calling"
         ]
@@ -194570,8 +199562,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-02",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "particle-ai/particle-1",
@@ -195519,7 +200510,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Qwen: Qwen-Plus",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-09-26",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "description": "Qwen-Plus, based on the Qwen2.5 foundation model, is a 131K context model with a balanced performance, speed, and cost combination.",
         "context_window": 1000000,
@@ -195554,8 +200545,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "qwen/qwen-plus-2025-07-28"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-10-09",
+        "status": "active",
         "license": "proprietary",
         "open_weight": false
       },
@@ -196192,7 +201182,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Qwen: Qwen3 30B A3B",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-10",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "description": "Qwen3, the latest generation in the Qwen large language model series, features both dense and mixture-of-experts (MoE) architectures to excel in reasoning, multilingual support, and advanced agent tasks.",
         "context_window": 40960,
@@ -196226,8 +201216,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-10-09",
+        "status": "active",
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -196703,7 +201692,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Qwen: Qwen3 Next 80B A3B Instruct",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces.",
         "context_window": 262144,
@@ -196738,8 +201727,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "max_output_tokens": 16384,
-        "status": "deprecated",
-        "deprecation_date": "2026-10-08",
+        "status": "active",
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -197013,7 +202001,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Qwen: Qwen3 VL 8B Instruct",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-10",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "description": "Qwen3-VL-8B-Instruct is a multimodal vision-language model from the Qwen3-VL series, built for high-fidelity understanding and reasoning across text, images, and video.",
         "context_window": 262144,
@@ -197048,8 +202036,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-10-09",
+        "status": "active",
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -197356,7 +202343,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Qwen: Qwen3.5-9B",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-12-19",
+        "last_updated": "2026-12-26",
         "family": "qwen3.5",
         "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture.",
         "context_window": 262144,
@@ -197389,8 +202376,7 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "max_output_tokens": 40960,
-        "status": "deprecated",
-        "deprecation_date": "2026-10-21"
+        "status": "active"
       },
       {
         "id": "qwen/qwen3.5-flash-02-23",
@@ -199256,7 +204242,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Sao10K: Llama 3 8B Lunaris",
         "created_by": "sao10k",
         "source": "official",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-26",
         "description": "Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3.",
         "context_window": 8192,
         "modalities": {
@@ -199279,8 +204265,7 @@ export const providers: ProviderWithModels[] = [
         "release_date": "2024-08-13",
         "tagline": "Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3.",
         "max_output_tokens": 7372,
-        "status": "deprecated",
-        "deprecation_date": "2026-12-01"
+        "status": "active"
       },
       {
         "id": "sao10k/l3.1-70b-hanami-x1",
@@ -200698,8 +205683,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-07",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "thinkingmachines/inkling-small:free",
@@ -200811,7 +205795,7 @@ export const providers: ProviderWithModels[] = [
         "name": "TNG: DeepSeek R1T2 Chimera",
         "created_by": "tngtech",
         "source": "official",
-        "last_updated": "2026-11-26",
+        "last_updated": "2026-12-26",
         "family": "deepseek-r1",
         "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech.",
         "context_window": 131072,
@@ -200840,8 +205824,7 @@ export const providers: ProviderWithModels[] = [
         "tagline": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech.",
         "tools": [
           "function_calling"
-        ],
-        "status": "deprecated"
+        ]
       },
       {
         "id": "typesafe/jev-router",
@@ -202630,7 +207613,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Z.ai: GLM 4.6",
         "created_by": "z-ai",
         "source": "official",
-        "last_updated": "2026-11-27",
+        "last_updated": "2026-12-26",
         "description": "Compared with GLM-4.5, this generation brings several key improvements: Longer context window: The context window has been expanded from 128K to 200K tokens, enabling the model to handle more complex.",
         "context_window": 202752,
         "max_output_tokens": 131072,
@@ -202660,8 +207643,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-05-14"
+        "status": "active"
       },
       {
         "id": "z-ai/glm-4.6v",
@@ -202706,7 +207688,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Z.ai: GLM 4.7 Flash",
         "created_by": "z-ai",
         "source": "official",
-        "last_updated": "2026-11-26",
+        "last_updated": "2026-12-26",
         "description": "As a 30B-class SOTA model, GLM-4.7-Flash offers a new option that balances performance and efficiency.",
         "context_window": 131072,
         "modalities": {
@@ -202736,15 +207718,14 @@ export const providers: ProviderWithModels[] = [
           "function_calling"
         ],
         "max_output_tokens": 117964,
-        "status": "deprecated",
-        "deprecation_date": "2026-09-10"
+        "status": "active"
       },
       {
         "id": "z-ai/glm-4.7",
         "name": "Z.ai: GLM 4.7",
         "created_by": "z-ai",
         "source": "official",
-        "last_updated": "2026-12-19",
+        "last_updated": "2026-12-26",
         "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution.",
         "context_window": 202752,
         "max_output_tokens": 131072,
@@ -202774,8 +207755,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "status": "deprecated",
-        "deprecation_date": "2026-12-31"
+        "status": "active"
       },
       {
         "id": "z-ai/glm-5-turbo",
@@ -202884,10 +207864,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-21",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 128000,
-        "status": "deprecated",
-        "deprecation_date": "2026-11-20"
+        "status": "active"
       },
       {
         "id": "z-ai/glm-5.2:batch",
@@ -203150,9 +208129,8 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm-5.3",
         "description": "GLM-5.3-Flash is a native multimodal model from Z.ai.",
-        "status": "deprecated",
+        "status": "active",
         "release_date": "2026-08-26",
-        "deprecation_date": "2098-12-31",
         "context_window": 1048576,
         "max_output_tokens": 943718,
         "model_type": "chat",
@@ -203181,7 +208159,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-23"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "z-ai/glm-5.3-flashx-legal",
@@ -203257,9 +208235,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-03",
-        "status": "deprecated",
-        "deprecation_date": "2098-12-31"
+        "last_updated": "2026-12-26",
+        "status": "active"
       },
       {
         "id": "z-ai/glm-5.3:free",
@@ -203290,9 +208267,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-23",
-        "status": "deprecated",
-        "deprecation_date": "2027-01-07"
+        "last_updated": "2026-12-26",
+        "status": "active"
       },
       {
         "id": "z-ai/glm-5.3-prime",
@@ -203373,9 +208349,8 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "glm-5.3",
         "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks.",
-        "status": "deprecated",
+        "status": "active",
         "release_date": "2026-08-18",
-        "deprecation_date": "2098-12-31",
         "context_window": 1048576,
         "max_output_tokens": 943718,
         "model_type": "chat",
@@ -203402,7 +208377,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-25"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "z-ai/glm-5.4",
@@ -203514,9 +208489,8 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-06-29",
-        "status": "deprecated",
-        "deprecation_date": "2098-12-31"
+        "last_updated": "2026-12-26",
+        "status": "active"
       }
     ]
   },
@@ -205400,7 +210374,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Claude Haiku 4 5",
         "created_by": "anthropic",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "claude-haiku",
         "capabilities": {
           "streaming": true,
@@ -205427,7 +210401,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "description": "The fastest model with near-frontier intelligence",
         "tagline": "The fastest model with near-frontier intelligence",
         "context_window": 200000,
@@ -205482,7 +210455,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Claude Opus 4 5",
         "created_by": "anthropic",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "claude-opus",
         "capabilities": {
           "streaming": true,
@@ -205510,6 +210483,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
+        "deprecation_date": "2027-01-22",
         "context_window": 200000,
         "max_output_tokens": 64000,
         "knowledge_cutoff": "2025-05",
@@ -205520,7 +210494,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Claude Opus 4 6",
         "created_by": "anthropic",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "claude-opus",
         "capabilities": {
           "streaming": true,
@@ -205547,7 +210521,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "description": "The most intelligent broadly available model for agents and coding",
         "tagline": "The most intelligent model for building agents and coding",
         "context_window": 1000000,
@@ -205586,8 +210559,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "description": "Our most capable generally available model for complex reasoning and agentic coding",
         "tagline": "Our most capable generally available model for complex reasoning and agentic coding",
         "context_window": 1000000,
@@ -205621,13 +210593,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 5,
           "output": 25,
           "cached_input": 0.5
         },
-        "status": "deprecated",
         "description": "Anthropic's most capable Opus-tier model for complex reasoning and agentic coding",
         "tagline": "Anthropic's most capable model for complex reasoning and agentic coding",
         "context_window": 1000000,
@@ -205739,13 +210710,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 5,
           "output": 25,
           "cached_input": 0.5
         },
-        "status": "deprecated",
         "context_window": 1000000,
         "max_output_tokens": 128000,
         "knowledge_cutoff": "2026-05",
@@ -205756,7 +210726,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Claude Sonnet 4 5",
         "created_by": "anthropic",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "claude-sonnet",
         "capabilities": {
           "streaming": true,
@@ -205784,6 +210754,7 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "status": "deprecated",
+        "deprecation_date": "2027-01-22",
         "context_window": 200000,
         "max_output_tokens": 64000,
         "knowledge_cutoff": "2025-01",
@@ -205794,7 +210765,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Claude Sonnet 4 6",
         "created_by": "anthropic",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "claude-sonnet",
         "capabilities": {
           "streaming": true,
@@ -205821,7 +210792,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "description": "The best combination of speed and intelligence",
         "tagline": "The best combination of speed and intelligence",
         "context_window": 1000000,
@@ -205933,13 +210903,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 2,
           "output": 10,
           "cached_input": 0.2
         },
-        "status": "deprecated",
         "description": "The best combination of speed and intelligence",
         "tagline": "The best combination of speed and intelligence",
         "context_window": 1000000,
@@ -206024,7 +210993,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Gemini 3 Flash Preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "gemini-3",
         "capabilities": {
           "streaming": true,
@@ -206051,7 +211020,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "description": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of state-of-the-art reasoning.",
         "tagline": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of stat",
         "context_window": 1048576,
@@ -206159,8 +211127,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "description": "Gemini 3.1 Flash-Lite is a low-latency, cost-effective multimodal model optimized for high-frequency, lightweight tasks. The model supports text, image, video, audio, and PDF inputs, and is designed for high-volume agentic workflows, simple data extraction, and applications where latency and API cost are the primary constraints.",
         "tagline": "The model supports text, image, video, audio, and PDF inputs, and is designed for high-volume agentic workflows, simple data extraction, and applications where latency and API cost are the primary con",
         "context_window": 1048576,
@@ -206172,7 +211139,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Gemini 3.1 Pro Preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "gemini-3.1",
         "capabilities": {
           "streaming": true,
@@ -206202,7 +211169,6 @@ export const providers: ProviderWithModels[] = [
         "pricing_notes": [
           "Input: 2.00 (≤200k) 4.00 (>200k); Output: 12.00 (≤200k) 18.00 (>200k) per 1M tokens."
         ],
-        "status": "deprecated",
         "description": "Built to refine the performance and reliability of the Gemini 3 Pro series, Gemini 3.1 Pro Preview provides better thinking, improved token efficiency, and a more grounded, factually consistent experience. It's optimized for software engineering behavior and usability, as well as agentic workflows requiring precise tool usage and reliable multi-step execution across real-world domains.",
         "tagline": "The Interactions API is now generally available.",
         "context_window": 1048576,
@@ -206235,13 +211201,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 0.3,
           "output": 2.5,
           "cached_input": 0.03
         },
-        "status": "deprecated",
         "description": "Gemini 3.5 Flash-Lite is a low-latency, cost-effective multimodal model optimized for high-throughput, low-cost execution for subagent tasks and document parsing. The model supports text, image, video, audio, and PDF inputs, and is designed for high-volume agentic workflows, simple data extraction, and applications where latency and API cost are the primary constraints.",
         "tagline": "The Interactions API is now generally available.",
         "context_window": 1048576,
@@ -206273,13 +211238,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 1.5,
           "output": 9,
           "cached_input": 0.15
         },
-        "status": "deprecated",
         "description": "The Interactions API is now generally available. We recommend using this API for access to all the latest features and models. Home Gemini API Docs Send feedback Gemini 3.5 Flash Gemini 3.5 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at sub-agent deployment, multi-step workflows, and long-horizon tasks at scale. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
         "tagline": "The Interactions API is now generally available.",
         "context_window": 1048576,
@@ -206655,7 +211619,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Gpt 5.1",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "gpt-5.1",
         "capabilities": {
           "streaming": true,
@@ -206683,7 +211647,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "description": "Status: Deprecated",
         "tagline": "The best model for coding and agentic tasks with configurable reasoning effort",
         "context_window": 400000,
@@ -206695,7 +211658,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Gpt 5.2",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "gpt-5.2",
         "capabilities": {
           "streaming": true,
@@ -206723,7 +211686,6 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "status": "deprecated",
         "description": "GPT-5.2 is our previous flagship model for complex professional work. We recommend GPT-6.3 Astra for new projects. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Previous flagship model for professional work with configurable reasoning effort",
         "context_window": 400000,
@@ -206801,8 +211763,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "description": "GPT-5.4 mini brings the strengths of GPT-5.4 to a faster, more efficient model designed for high-volume workloads. Reasoning.effort supports: none (default), low, medium, high and xhigh. For migration and prompting advice, see Using GPT-6.3.",
         "tagline": "Our strongest mini model yet for coding, computer use, and subagents",
         "context_window": 400000,
@@ -206842,8 +211803,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "description": "Status: Deprecated",
         "tagline": "Our cheapest GPT-5.4-class model for simple high-volume tasks",
         "context_window": 400000,
@@ -206856,7 +211816,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Gpt 5.4",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "family": "gpt-5.4",
         "capabilities": {
           "streaming": true,
@@ -206887,7 +211847,6 @@ export const providers: ProviderWithModels[] = [
         "pricing_notes": [
           "Input: 2.50 (≤272k) 5.00 (>272k); Output: 15.00 (≤272k) 22.50 (>272k) per 1M tokens."
         ],
-        "status": "deprecated",
         "description": "GPT-5.4 is a flagship model for complex professional work. Learn more in our GPT-5.4 model guidance. Reasoning.effort supports: none (default), low, medium, high and xhigh.",
         "tagline": "A more affordable model for coding and professional work.",
         "context_window": 1050000,
@@ -208143,11 +213102,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "pricing_notes": [
           "Input: 1.25 (\\<200k) 2.50 (≥200k); Output: 2.50 (\\<200k) 5.00 (≥200k) per 1M tokens."
-        ],
-        "status": "deprecated"
+        ]
       },
       {
         "id": "xai/grok-4.20-reasoning",
@@ -208174,11 +213132,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "pricing_notes": [
           "Input: 1.25 (\\<200k) 2.50 (≥200k); Output: 2.50 (\\<200k) 5.00 (≥200k) per 1M tokens."
-        ],
-        "status": "deprecated"
+        ]
       },
       {
         "id": "xai/grok-4.3",
@@ -208211,11 +213168,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-23",
+        "last_updated": "2026-12-26",
         "pricing_notes": [
           "Input: 1.25 (\\<200k) 2.50 (≥200k); Output: 2.50 (\\<200k) 5.00 (≥200k) per 1M tokens."
         ],
-        "status": "deprecated",
         "context_window": 1000000,
         "knowledge_cutoff": "2024-11"
       },
@@ -209663,7 +214619,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-deep-research",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "context_window": 1000000,
         "max_output_tokens": 32768,
@@ -209691,15 +214647,14 @@ export const providers: ProviderWithModels[] = [
         "description": "The Qwen deep research model breaks down complex problems, performs inference and analysis using web search, and generates research reports. [Usage](https://www.alibabacloud.com/help/en/document_detail/2975991.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "tagline": "The Qwen deep research model can break down complex problems, perform reasoning and analysis using web searches, and generate research reports.[Usage](https://www.alibabacloud.com/help/en/document_detail/2975991.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) **Note** Only the [Chinese Mainland deployment mode](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) is supported.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/model-qwen-deep-research",
-        "open_weight": true,
-        "status": "deprecated"
+        "open_weight": true
       },
       {
         "id": "qwen-doc-turbo",
         "name": "qwen-doc-turbo",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "context_window": 262144,
         "max_output_tokens": 32768,
@@ -209727,8 +214682,7 @@ export const providers: ProviderWithModels[] = [
         "description": "You can use the Qwen data mining model to extract structured information from documents for data annotation, content moderation, and other tasks. [Usage](https://www.alibabacloud.com/help/en/document_detail/2948885.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "tagline": "The Qwen data mining model extracts structured information from documents for use in data annotation, content moderation, and other applications.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-doc-turbo",
-        "open_weight": true,
-        "status": "deprecated"
+        "open_weight": true
       },
       {
         "id": "qwen-flash-character",
@@ -210500,7 +215454,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-mt-image",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "model_type": "chat",
         "capabilities": {
@@ -210524,8 +215478,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The Qwen image translation models supports translating text in images from 11 languages into Chinese or English. It accurately preserves original layout and content information and offers customizable features such as glossary definition, sensitive words filter, and image entity detection. [API reference](https://www.alibabacloud.com/help/en/document_detail/2977163.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "tagline": "Qwen image translation models support translating text in images from 11 languages into Chinese or English.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-mt-image",
-        "open_weight": true,
-        "status": "deprecated"
+        "open_weight": true
       },
       {
         "id": "qwen-mt-lite",
@@ -211476,7 +216429,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-vl-ocr",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "context_window": 38192,
         "max_output_tokens": 8192,
@@ -211506,8 +216459,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Qwen-OCR is a model specifically designed for text extraction. Compared to Qwen-VL models, it focuses more on extracting text from documents, tables, test questions, and handwritten images. It can recognize multiple languages, including English, French, Japanese, Korean, German, Russian, and Italian.[Usage](https://www.alibabacloud.com/help/en/document_detail/2860683.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2996283.html) \\| [Try online](https://modelstudio.console.alibabacloud.com/?tab=playground#/efm/prompt) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "tagline": "Qwen-OCR is a model that specializes in text extraction.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwenvl-ocr",
-        "open_weight": true,
-        "status": "deprecated"
+        "open_weight": true
       },
       {
         "id": "qwen-vl-plus-0102",
@@ -211679,7 +216631,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen-voice-enrollment",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "model_type": "chat",
         "capabilities": {
@@ -211701,8 +216653,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Voice cloning uses a large model for feature extraction, allowing you to clone voices without training. Provide 10 to 20 seconds of audio to generate a highly similar and natural-sounding custom voice. [Usage](https://www.alibabacloud.com/help/en/document_detail/2938790.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2975034.html) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "tagline": "Voice cloning uses a large model for feature extraction, allowing you to clone voices without training.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-voice-enrollment",
-        "open_weight": true,
-        "status": "deprecated"
+        "open_weight": true
       },
       {
         "id": "qwen1.5-110b-chat",
@@ -214180,7 +219131,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-vl-plus",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "context_window": 262144,
         "max_output_tokens": 81920,
@@ -214207,8 +219158,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Qwen-VL is a text generation model with visual (image) understanding capabilities. It performs OCR (Optical Character Recognition) and further summarizes and infers. For example, it extracts properties from product photos and solves problems based on exercise diagrams. [Usage](https://www.alibabacloud.com/help/en/document_detail/2845871.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) \\| [Try online](https://modelstudio.console.alibabacloud.com/?tab=playground#/efm/prompt) > Qwen-VL models are billed based on the total number of input and output tokens. For rules on calculating image tokens, see [Image and Video Understanding](https://www.alibabacloud.com/help/en/document_detail/2845871.html#7487c7f6eakzl). #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
         "tagline": "Qwen-VL is a text generation model with visual (image) understanding capabilities.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-vl-plus",
-        "open_weight": true,
-        "status": "deprecated"
+        "open_weight": true
       },
       {
         "id": "qwen3-vl-rerank",
@@ -214706,8 +219656,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-11-03",
-        "status": "deprecated",
+        "last_updated": "2026-12-26",
         "reasoning_tokens": true,
         "tools": [
           "function_calling"
@@ -215377,8 +220326,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-11-27",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwq-32b-preview",
@@ -215784,7 +220732,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.1-kf2v-plus",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -215805,8 +220753,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The Wan first-and-last-frame image-to-video model generates smooth, fluid videos using just two images---the first and last frames---plus your prompt. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2880649.html) \\| [Try it now](https://wan.video/wanxiang/videoCreation) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "tagline": "Wan first-and-last-frame video generation models generate smooth, fluid videos from just two input frames, the first and last, plus a prompt.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-1-kf2v-plus",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.1-t2i-plus",
@@ -215905,7 +220852,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.1-vace-plus",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -215926,15 +220873,14 @@ export const providers: ProviderWithModels[] = [
         "description": "The Wan video editing model supports multimodal inputs, including text, images, and video, enabling video generation and general editing tasks. [API reference (Video Editing 2.7)](https://www.alibabacloud.com/help/en/document_detail/3021842.html) \\| [API reference (Video Editing 2.1)](https://www.alibabacloud.com/help/en/document_detail/2922183.html) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "tagline": "Wan general video editing models support multimodal inputs, including text, images, and video, and perform both video generation and general editing tasks.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-1-vace-plus",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.2-animate-mix",
         "name": "wan2.2-animate-mix",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -215955,15 +220901,14 @@ export const providers: ProviderWithModels[] = [
         "description": "Offers standard and professional service modes. Uses a portrait image and reference video to replace the main subject in the video with the portrait image, while preserving the original video's scene, lighting, and hue. [API reference](https://www.alibabacloud.com/help/en/document_detail/2982219.html) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "tagline": "This service offers Standard and Professional modes.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-animate-mix",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.2-animate-move",
         "name": "wan2.2-animate-move",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -215984,8 +220929,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Offers standard and professional service modes. Uses a portrait image and reference video to transfer the video subject's actions and expressions to the portrait image, generating a dynamic action video. [API reference](https://www.alibabacloud.com/help/en/document_detail/2981852.html) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "tagline": "This service offers Standard and Professional modes.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-animate-move",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.2-i2v-flash",
@@ -216038,7 +220982,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.2-kf2v-flash",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -216059,15 +221003,14 @@ export const providers: ProviderWithModels[] = [
         "description": "The Wan first-and-last-frame image-to-video model generates smooth, fluid videos using just two images---the first and last frames---plus your prompt. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2880649.html) \\| [Try it now](https://wan.video/wanxiang/videoCreation) ## International If you select the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are restricted to the Chinese mainland. Static data is stored in your selected region. Supported region: China (Beijing).",
         "tagline": "Wan first-and-last-frame video generation models generate smooth, fluid videos from just two input frames, the first and last, plus a prompt.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-kf2v-flash",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.2-s2v-detect",
         "name": "wan2.2-s2v-detect",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true,
@@ -216089,15 +221032,14 @@ export const providers: ProviderWithModels[] = [
         "description": "Generate natural talking, singing, or performing videos from a single portrait image and audio. Call the following models in order. [wan2.2-s2v image detection](https://www.alibabacloud.com/help/en/document_detail/2978214.html) \\| [wan2.2-s2v video generation](https://www.alibabacloud.com/help/en/document_detail/2978215.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "tagline": "You can generate natural-speaking, singing, or performing videos from a single portrait image and audio file.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-s2v-detect",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.2-s2v",
         "name": "wan2.2-s2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true,
@@ -216119,8 +221061,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Generate natural talking, singing, or performing videos from a single portrait image and audio. Call the following models in order. [wan2.2-s2v image detection](https://www.alibabacloud.com/help/en/document_detail/2978214.html) \\| [wan2.2-s2v video generation](https://www.alibabacloud.com/help/en/document_detail/2978215.html) **Note** Only the [Chinese mainland](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) service deployment scope is supported. Data storage is in the **Beijing access region**. Model inference compute resources are limited to the Chinese mainland.",
         "tagline": "You can generate natural-speaking, singing, or performing videos from a single portrait image and audio file.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-2-s2v",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.2-t2i-flash",
@@ -216317,7 +221258,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.6-i2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -216338,8 +221279,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The Wan image-to-video model uses your input image as the first frame, then generates a video based on your prompt. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2867393.html) \\| [Try it now](https://modelstudio.console.alibabacloud.com/?tab=dashboard#/efm/model_experience_center/vision?currentTab=videoGenerate) ## Global If you select the [Global](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide. Static data is stored in your selected region. Supported regions: US (Virginia) and Germany (Frankfurt).",
         "tagline": "Wan image-to-video models use your input image as the first frame, then generate a video based on your prompt, delivering rich artistic styles and cinematic quality.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-i2v",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.6-image",
@@ -216398,7 +221338,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.6-r2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -216419,8 +221359,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The Wan reference-to-video model lets you generate performance videos using characters and voices from reference videos or images. [API reference](https://www.alibabacloud.com/help/en/document_detail/3001146.html) Billing rule: Both input and output videos are billed by **video duration in seconds**. Failed requests are not billed and do not consume your free quota. * Input video duration is capped at **5 seconds** . See [Wan reference-to-video](https://www.alibabacloud.com/help/en/document_detail/3001146.html#f79461ca408qn) for details. * Output video duration equals the **duration of successfully generated video**. ## Global If you select the [Global](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide. Static data is stored in your selected region. Supported regions: US (Virginia) and Germany (Frankfurt).",
         "tagline": "The Wan reference-to-video model generates performance videos by referencing a character's appearance from an input video or image, the voice from the input video, and text prompts.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-r2v",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.6-t2i",
@@ -216456,7 +221395,7 @@ export const providers: ProviderWithModels[] = [
         "name": "wan2.6-t2v",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "model_type": "video",
         "capabilities": {
           "streaming": true
@@ -216477,8 +221416,7 @@ export const providers: ProviderWithModels[] = [
         "description": "The Wan text-to-video model generates videos from a single sentence. Videos feature rich artistic styles and cinematic-quality visuals. [API reference](https://www.alibabacloud.com/help/en/document_detail/2865250.html) \\| [Try it now](https://modelstudio.console.alibabacloud.com/?tab=dashboard#/efm/model_experience_center/vision?currentTab=videoGenerate) ## Global If you select the [Global](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide. Static data is stored in your selected region. Supported regions: US (Virginia) and Germany (Frankfurt).",
         "tagline": "Wan text-to-video models generate videos from a single sentence, delivering rich artistic styles and cinematic quality.",
         "page_url": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-t2v",
-        "open_weight": false,
-        "status": "deprecated"
+        "open_weight": false
       },
       {
         "id": "wan2.7-i2v",
@@ -216506,8 +221444,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-10-29",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wan2.7-image-pro",
@@ -216627,8 +221564,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat"
         ],
-        "last_updated": "2026-10-29",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wan3.0-video-prime",
@@ -218787,30 +223723,30 @@ export const providers: ProviderWithModels[] = [
         "name": "Cyberrealistic Pony Semireal V6",
         "created_by": "0xdino",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/0xdino/cyberrealistic-pony-semireal-v6",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "0xdino/cyberrealistic-pony-v18",
         "name": "Cyberrealistic Pony V18",
         "created_by": "0xdino",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/0xdino/cyberrealistic-pony-v18",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "55zn56bk8t-art/vishnu",
         "name": "Vishnu",
         "created_by": "55zn56bk8t-art",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/55zn56bk8t-art/vishnu",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "851-labs/background-remover",
@@ -218827,20 +223763,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Gener8 Sam3",
         "created_by": "8digit",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/8digit/gener8-sam3",
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "abiruyt/text-extract-ocr",
         "name": "Text Extract Ocr",
         "created_by": "abiruyt",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/abiruyt/text-extract-ocr",
-        "last_updated": "2026-10-06"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "adirik/flux-cinestill",
@@ -218868,70 +223804,70 @@ export const providers: ProviderWithModels[] = [
         "name": "Avdsec",
         "created_by": "ahmad-tijjani-garba",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ahmad-tijjani-garba/avdsec",
-        "last_updated": "2026-12-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ahmad-tijjani-garba/dscribe",
         "name": "Dscribe",
         "created_by": "ahmad-tijjani-garba",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ahmad-tijjani-garba/dscribe",
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "aisha-ai-official/animagine-xl-v4-opt",
         "name": "Animagine Xl V4 Opt",
         "created_by": "aisha-ai-official",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/aisha-ai-official/animagine-xl-v4-opt",
-        "last_updated": "2026-09-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "aj718/perkins-alexis",
         "name": "Perkins Alexis",
         "created_by": "aj718",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/aj718/perkins-alexis",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alepfa/glas",
         "name": "Glas",
         "created_by": "alepfa",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/alepfa/glas",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alepfa/kollektion",
         "name": "Kollektion",
         "created_by": "alepfa",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/alepfa/kollektion",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alepfa/sign",
         "name": "Sign",
         "created_by": "alepfa",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/alepfa/sign",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alibaba/happyhorse-1.0",
@@ -218948,17 +223884,17 @@ export const providers: ProviderWithModels[] = [
         "name": "Happyhorse 1.1",
         "created_by": "alibaba",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/alibaba/happyhorse-1.1",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alibaba/happywan-prime",
         "name": "Happywan Prime",
         "created_by": "alibaba",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/alibaba/happywan-prime",
         "modalities": {
@@ -218972,7 +223908,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-19"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alibaba/happywan",
@@ -218990,7 +223926,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "alibaba",
         "source": "official",
         "family": "qwen",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/alibaba/qwen-image-3-pro",
         "capabilities": {
@@ -219007,7 +223943,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alibaba/qwen-image-3",
@@ -219015,7 +223951,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "alibaba",
         "source": "official",
         "family": "qwen",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/alibaba/qwen-image-3",
         "capabilities": {
@@ -219032,7 +223968,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alibaba/wan-3-prime",
@@ -219040,7 +223976,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "alibaba",
         "source": "official",
         "family": "wan",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/alibaba/wan-3-prime",
         "modalities": {
@@ -219054,7 +223990,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-09-18"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "alibaba/wan-3",
@@ -219083,10 +224019,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Lama",
         "created_by": "allenhooo",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/allenhooo/lama",
-        "last_updated": "2026-11-20"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "andreasjansson/clip-features",
@@ -219103,10 +224039,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Hornet",
         "created_by": "andrewstaab",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/andrewstaab/hornet",
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "anthropic/claude-4.5-sonnet",
@@ -219341,20 +224277,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Pixelship 2.0",
         "created_by": "appmeloncreator",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/appmeloncreator/pixelship-2.0",
-        "last_updated": "2026-11-19"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "appmeloncreator/pixelship",
         "name": "Pixelship",
         "created_by": "appmeloncreator",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/appmeloncreator/pixelship",
-        "last_updated": "2026-08-05"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "appmeloncreator/platmoji-beta",
@@ -219392,7 +224328,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Anime Sdxl V17",
         "created_by": "arsocekaj",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/arsocekaj/anime-sdxl-v17",
         "modalities": {
@@ -219406,27 +224342,27 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "asyasyarif/yolo-world-m",
         "name": "Yolo World M",
         "created_by": "asyasyarif",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/asyasyarif/yolo-world-m",
-        "last_updated": "2026-11-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "barakplasma/jev-omni",
         "name": "Jev Omni",
         "created_by": "barakplasma",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/barakplasma/jev-omni",
-        "last_updated": "2026-10-08"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "beautyyuyanli/multilingual-e5-large",
@@ -219443,7 +224379,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Beenga Image 1",
         "created_by": "beenga",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/beenga/beenga-image-1",
         "capabilities": {
@@ -219460,27 +224396,27 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-06"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bencevans/megadetector-v1000-redwood",
         "name": "Megadetector V1000 Redwood",
         "created_by": "bencevans",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/bencevans/megadetector-v1000-redwood",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "birgit-ploeger/birgit-portrait",
         "name": "Birgit Portrait",
         "created_by": "birgit-ploeger",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/birgit-ploeger/birgit-portrait",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "black-forest-labs/flux-2-dev",
@@ -219537,7 +224473,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux 2 Klein 4b",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "parameters": 4,
         "page_url": "https://replicate.com/black-forest-labs/flux-2-klein-4b",
@@ -219552,7 +224488,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-11",
+        "last_updated": "2026-12-26",
         "description": "Lightweight 4B-parameter FLUX.2 flow model for sub-second inference; ~13 GB VRAM. Open base weights under Apache 2.0.",
         "tagline": "Fastest, most lightweight FLUX.2.",
         "license": "apache-2.0",
@@ -219563,7 +224499,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux 2 Max",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/black-forest-labs/flux-2-max",
         "modalities": {
@@ -219577,7 +224513,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-26",
         "description": "Highest-quality FLUX.2 model with web grounding search, up to 8 references via API and 10 in playground.",
         "tagline": "Highest quality FLUX.2.",
         "license": "proprietary",
@@ -219588,7 +224524,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux 2 Pro",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/black-forest-labs/flux-2-pro",
         "modalities": {
@@ -219602,7 +224538,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-08-16",
+        "last_updated": "2026-12-26",
         "description": "Production-grade default model for FLUX.2 text-to-image generation and image editing. Supports up to 10 reference images and 4MP output.",
         "tagline": "Recommended default for image generation and editing.",
         "license": "proprietary",
@@ -219613,7 +224549,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux 3 Image",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/black-forest-labs/flux-3-image",
         "capabilities": {
@@ -219630,7 +224566,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "black-forest-labs/flux-3.1-image",
@@ -219724,7 +224660,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux Dev",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/black-forest-labs/flux-dev",
         "modalities": {
@@ -219738,7 +224674,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-26",
         "description": "12B-parameter FLUX.1 [dev] model for text-to-image generation. Open weights for non-commercial use; also exposed via BFL API for hosted inference.",
         "tagline": "FLUX.1 12B open-weight dev model.",
         "license": "flux-1-dev-non-commercial",
@@ -219820,7 +224756,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Flux Video Upscale",
         "created_by": "black-forest-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/black-forest-labs/flux-video-upscale",
         "modalities": {
@@ -219834,14 +224770,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-06"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bria/expand-image",
         "name": "Expand Image",
         "created_by": "bria",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/bria/expand-image",
         "capabilities": {
@@ -219858,14 +224794,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-26"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bria/video-erase-object",
         "name": "Video Erase Object",
         "created_by": "bria",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/bria/video-erase-object",
         "modalities": {
@@ -219879,14 +224815,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-08"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bria/video-increase-resolution",
         "name": "Video Increase Resolution",
         "created_by": "bria",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/bria/video-increase-resolution",
         "modalities": {
@@ -219900,14 +224836,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-08"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bria/video-remove-background",
         "name": "Video Remove Background",
         "created_by": "bria",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/bria/video-remove-background",
         "modalities": {
@@ -219921,17 +224857,17 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-08"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bytedance/dolphin",
         "name": "Dolphin",
         "created_by": "bytedance",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/bytedance/dolphin",
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bytedance/hyper-flux-8step",
@@ -219969,7 +224905,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Sdxl Lightning 4step",
         "created_by": "bytedance",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/bytedance/sdxl-lightning-4step",
         "modalities": {
@@ -219983,14 +224919,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bytedance/seedance-2.0-mini",
         "name": "Seedance 2.0 Mini",
         "created_by": "bytedance",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/bytedance/seedance-2.0-mini",
         "modalities": {
@@ -220004,14 +224940,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "bytedance/seedance-2.0",
         "name": "Seedance 2.0",
         "created_by": "bytedance",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/bytedance/seedance-2.0",
         "modalities": {
@@ -220025,7 +224961,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-08",
+        "last_updated": "2026-12-26",
         "description": "Unified multimodal audio-video generation with SOTA performance in complex motion.",
         "tagline": "Adopts a unified multimodal audio-video joint generation architecture that supports text, image, audio, and video inputs, leading to the most comprehensive multimodal content reference and editing cap",
         "capabilities": {
@@ -220037,7 +224973,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Seedance 2.5",
         "created_by": "bytedance",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/bytedance/seedance-2.5",
         "modalities": {
@@ -220051,7 +224987,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-22",
+        "last_updated": "2026-12-26",
         "description": "A new-generation video creation model built for 30-second storytelling with precise reference control and powerful editing capabilities.",
         "tagline": "A new-generation video creation model built for 30-second storytelling with precise reference control and powerful editing capabilities."
       },
@@ -220102,10 +225038,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Seedream 4.5",
         "created_by": "bytedance",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/bytedance/seedream-4.5",
-        "last_updated": "2026-11-18",
+        "last_updated": "2026-12-26",
         "description": "Seedream 4.5 has an all-round improvement to support professional visual creatives with high consistency and fidelity.",
         "tagline": "Seedream 4.5 has an all-round improvement to support professional visual creatives with high consistency and fidelity.",
         "modalities": {
@@ -220142,30 +225078,30 @@ export const providers: ProviderWithModels[] = [
         "name": "Seedream 5 Pro",
         "created_by": "bytedance",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/bytedance/seedream-5-pro",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "cabbagehao/livefaceswap-reference-prep",
         "name": "Livefaceswap Reference Prep",
         "created_by": "cabbagehao",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/cabbagehao/livefaceswap-reference-prep",
-        "last_updated": "2026-09-15"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "candysunplus/grounding-dino-swinb",
         "name": "Grounding Dino Swinb",
         "created_by": "candysunplus",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/candysunplus/grounding-dino-swinb",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ccchot-osk103/buacat",
@@ -220202,10 +225138,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Lipsync",
         "created_by": "chamelaion",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/chamelaion/lipsync",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "charlesmccarthy/addwatermark",
@@ -220222,20 +225158,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Depth Anything V2",
         "created_by": "chenxwh",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/chenxwh/depth-anything-v2",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "chickenortheeggapp/grandma-aiavatar",
         "name": "Grandma Aiavatar",
         "created_by": "chickenortheeggapp",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/chickenortheeggapp/grandma-aiavatar",
-        "last_updated": "2026-08-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "cjwbw/anything-v4.0",
@@ -220283,81 +225219,81 @@ export const providers: ProviderWithModels[] = [
         "name": "Ai Anime Villain",
         "created_by": "colinhughes2121",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/colinhughes2121/ai-anime-villain",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "colinhughes2121/ai-charcoal-portrait",
         "name": "Ai Charcoal Portrait",
         "created_by": "colinhughes2121",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/colinhughes2121/ai-charcoal-portrait",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "colinhughes2121/ai-pop-art-stylizer",
         "name": "Ai Pop Art Stylizer",
         "created_by": "colinhughes2121",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/colinhughes2121/ai-pop-art-stylizer",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "colinhughes2121/ai-tarot-card-stylizer",
         "name": "Ai Tarot Card Stylizer",
         "created_by": "colinhughes2121",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/colinhughes2121/ai-tarot-card-stylizer",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "colinhughes2121/ai-vintage-film-photo",
         "name": "Ai Vintage Film Photo",
         "created_by": "colinhughes2121",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/colinhughes2121/ai-vintage-film-photo",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "craterviewai/denoise",
         "name": "Denoise",
         "created_by": "craterviewai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/craterviewai/denoise",
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "craterviewai/enhance",
         "name": "Enhance",
         "created_by": "craterviewai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/craterviewai/enhance",
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "csviverdeia/locateanything-3b-h100",
         "name": "Locateanything 3b H100",
         "created_by": "csviverdeia",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "parameters": 3,
         "page_url": "https://replicate.com/csviverdeia/locateanything-3b-h100",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "daanelson/imagebind",
@@ -220388,50 +225324,50 @@ export const providers: ProviderWithModels[] = [
         "name": "Portraits Dialogues",
         "created_by": "damdam775",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/damdam775/portraits_dialogues",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "danbidad/supertonic-api",
         "name": "Supertonic Api",
         "created_by": "danbidad",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/danbidad/supertonic-api",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "dannyboy2323/character-daddanny23",
         "name": "Character Daddanny23",
         "created_by": "dannyboy2323",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/dannyboy2323/character-daddanny23",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "dannyboy2323/character-danielbull23",
         "name": "Character Danielbull23",
         "created_by": "dannyboy2323",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/dannyboy2323/character-danielbull23",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "dannyboy2323/character-hater",
         "name": "Character Hater",
         "created_by": "dannyboy2323",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/dannyboy2323/character-hater",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "datacte/proteus-v0.2",
@@ -220478,10 +225414,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Music Voice Clone Pro",
         "created_by": "deepsbhat1984",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/deepsbhat1984/music_voice_clone_pro",
-        "last_updated": "2026-09-15"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek-ai/deepseek-v3.1",
@@ -220538,7 +225474,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Detailx Video Upscaler",
         "created_by": "detailx-video-upscale",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/detailx-video-upscale/detailx-video-upscaler",
         "modalities": {
@@ -220552,77 +225488,77 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "devgmstudios/nsfw-filter-adjustable",
         "name": "Nsfw Filter Adjustable",
         "created_by": "devgmstudios",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/devgmstudios/nsfw-filter-adjustable",
-        "last_updated": "2026-10-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "digital-prairie-labs/cinnabar-agora",
         "name": "Cinnabar Agora",
         "created_by": "digital-prairie-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/digital-prairie-labs/cinnabar-agora",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "digital-prairie-labs/dithering-ascii",
         "name": "Dithering Ascii",
         "created_by": "digital-prairie-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/digital-prairie-labs/dithering-ascii",
-        "last_updated": "2026-08-02"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "digital-prairie-labs/vhs-paint",
         "name": "Vhs Paint",
         "created_by": "digital-prairie-labs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/digital-prairie-labs/vhs-paint",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "edgardozavala/phonon-tts-31m",
         "name": "Phonon Tts 31m",
         "created_by": "edgardozavala",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/edgardozavala/phonon-tts-31m",
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "edtwatchme-oss/mentoredt",
         "name": "Mentoredt",
         "created_by": "edtwatchme-oss",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/edtwatchme-oss/mentoredt",
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "elevenlabs/dubbing",
         "name": "Dubbing",
         "created_by": "elevenlabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/elevenlabs/dubbing",
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "elevenlabs/music",
@@ -220639,20 +225575,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Scribe V2",
         "created_by": "elevenlabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/elevenlabs/scribe-v2",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "elevenlabs/v3",
         "name": "V3",
         "created_by": "elevenlabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/elevenlabs/v3",
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "falcons-ai/nsfw_image_detection",
@@ -220683,10 +225619,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Kiki",
         "created_by": "ferogabor1999-oss",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ferogabor1999-oss/kiki",
-        "last_updated": "2026-11-20"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "fictions-ai/autocaption",
@@ -220703,10 +225639,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Trellis2",
         "created_by": "fishwowater",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/fishwowater/trellis2",
-        "last_updated": "2026-11-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "flux-kontext-apps/kontext-emoji-maker",
@@ -220758,7 +225694,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Text Removal",
         "created_by": "flux-kontext-apps",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/flux-kontext-apps/text-removal",
         "modalities": {
@@ -220772,17 +225708,17 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "fofr/expression-editor",
         "name": "Expression Editor",
         "created_by": "fofr",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/fofr/expression-editor",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "fofr/face-swap-with-ideogram",
@@ -220831,10 +225767,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Latent Consistency Model",
         "created_by": "fofr",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/fofr/latent-consistency-model",
-        "last_updated": "2026-12-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "fofr/prompt-classifier",
@@ -220872,7 +225808,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Remove Bg 2",
         "created_by": "fottoai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/fottoai/remove-bg-2",
         "modalities": {
@@ -220886,17 +225822,17 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "furkkurt/vector-blog-thumbnails",
         "name": "Vector Blog Thumbnails",
         "created_by": "furkkurt",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/furkkurt/vector-blog-thumbnails",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "georgedavila/bart-large-mnli-classifier",
@@ -221038,10 +225974,10 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-3.8",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/google/gemini-3.8-flash-lite-tts",
-        "last_updated": "2026-11-06",
+        "last_updated": "2026-12-26",
         "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "context_window": 8192,
@@ -221142,7 +226078,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Gemini Omni 1.1",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "page_url": "https://replicate.com/google/gemini-omni-1.1",
         "capabilities": {
@@ -221159,14 +226095,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemini-omni-1.2-flash",
         "name": "Gemini Omni 1.2 Flash",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "page_url": "https://replicate.com/google/gemini-omni-1.2-flash",
         "capabilities": {
@@ -221183,7 +226119,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/gemini-transcribe-1",
@@ -221296,30 +226232,30 @@ export const providers: ProviderWithModels[] = [
         "name": "Lyria 2",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/google/lyria-2",
-        "last_updated": "2026-11-20"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/lyria-3-pro",
         "name": "Lyria 3 Pro",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/google/lyria-3-pro",
-        "last_updated": "2026-11-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/lyria-3.5",
         "name": "Lyria 3.5",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/google/lyria-3.5",
-        "last_updated": "2026-12-16",
+        "last_updated": "2026-12-26",
         "description": "Lyria 3.5 is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo audio from text prompts or image inputs. For 48 kHz audio, instrumental audio references, and multi-turn song and stem editing, see Lyria 4.",
         "tagline": "Lyria 3.5 is Google's flagship music generation model.",
         "context_window": 131072,
@@ -221350,10 +226286,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Lyria 3",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/google/lyria-3",
-        "last_updated": "2026-11-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/lyria-4",
@@ -221391,7 +226327,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Nano Banana 2 Lite",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/google/nano-banana-2-lite",
         "modalities": {
@@ -221405,14 +226341,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/nano-banana-2.1",
         "name": "Nano Banana 2.1",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/google/nano-banana-2.1",
         "modalities": {
@@ -221426,14 +226362,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/nano-banana-2",
         "name": "Nano Banana 2",
         "created_by": "google",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/google/nano-banana-2",
         "modalities": {
@@ -221447,7 +226383,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/nano-banana-3",
@@ -221539,7 +226475,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "veo-3.1",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/google/veo-3.1-fast",
         "modalities": {
@@ -221553,7 +226489,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "google/veo-3.1-lite",
@@ -221583,7 +226519,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "veo-3.1",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/google/veo-3.1",
         "modalities": {
@@ -221597,37 +226533,37 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-20"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gregpriday/crisp-vector",
         "name": "Crisp Vector",
         "created_by": "gregpriday",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/gregpriday/crisp-vector",
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "hardtunesk/clon-tinder",
         "name": "Clon Tinder",
         "created_by": "hardtunesk",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/hardtunesk/clon-tinder",
-        "last_updated": "2026-10-21"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "hautechai/grounding-dino",
         "name": "Grounding Dino",
         "created_by": "hautechai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/hautechai/grounding-dino",
-        "last_updated": "2026-10-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "heygen/avatar-6-turbo",
@@ -221654,20 +226590,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Lipsync Speed",
         "created_by": "heygen",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/heygen/lipsync-speed",
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "humbleworth/price-predict-v1",
         "name": "Price Predict V1",
         "created_by": "humbleworth",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/humbleworth/price-predict-v1",
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "hyper3d/rodin",
@@ -221684,17 +226620,17 @@ export const providers: ProviderWithModels[] = [
         "name": "Ram Grounded Sam",
         "created_by": "idea-research",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/idea-research/ram-grounded-sam",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ideogram-ai/ideogram-4-5-precise-edit",
         "name": "Ideogram 4 5 Precise Edit",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-4-5-precise-edit",
         "modalities": {
@@ -221708,14 +226644,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ideogram-ai/ideogram-4-5",
         "name": "Ideogram 4 5",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-4-5",
         "modalities": {
@@ -221729,14 +226665,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ideogram-ai/ideogram-4-6-precise-edit",
         "name": "Ideogram 4 6 Precise Edit",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-4-6-precise-edit",
         "modalities": {
@@ -221750,14 +226686,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ideogram-ai/ideogram-4-6",
         "name": "Ideogram 4 6",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-4-6",
         "modalities": {
@@ -221771,7 +226707,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ideogram-ai/ideogram-character",
@@ -221799,7 +226735,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Ideogram V4 Balanced",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-v4-balanced",
         "modalities": {
@@ -221813,14 +226749,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ideogram-ai/ideogram-v4-quality",
         "name": "Ideogram V4 Quality",
         "created_by": "ideogram-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/ideogram-ai/ideogram-v4-quality",
         "modalities": {
@@ -221834,7 +226770,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "inworld/realtime-tts-1.5-max",
@@ -221871,27 +226807,27 @@ export const providers: ProviderWithModels[] = [
         "name": "Stable Audio Open",
         "created_by": "irulkenzei",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/irulkenzei/stable-audio-open",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "irulkenzei/voice-over-app-cloud",
         "name": "Voice Over App Cloud",
         "created_by": "irulkenzei",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/irulkenzei/voice-over-app-cloud",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "itsukifujii/kalm-embedding-multilingual-mini-instruct-v2-5",
         "name": "Kalm Embedding Multilingual Mini Instruct V2 5",
         "created_by": "itsukifujii",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "embed",
         "page_url": "https://replicate.com/itsukifujii/kalm-embedding-multilingual-mini-instruct-v2-5",
         "modalities": {
@@ -221905,14 +226841,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "embeddings"
         ],
-        "last_updated": "2026-11-17"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "itsukifujii/kalm-reranker-v1-large-r2",
         "name": "Kalm Reranker V1 Large R2",
         "created_by": "itsukifujii",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "rerank",
         "page_url": "https://replicate.com/itsukifujii/kalm-reranker-v1-large-r2",
         "modalities": {
@@ -221926,14 +226862,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "rerank"
         ],
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "itsukifujii/kalm-reranker-v1-nano-r2",
         "name": "Kalm Reranker V1 Nano R2",
         "created_by": "itsukifujii",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "rerank",
         "page_url": "https://replicate.com/itsukifujii/kalm-reranker-v1-nano-r2",
         "modalities": {
@@ -221947,14 +226883,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "rerank"
         ],
-        "last_updated": "2026-11-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "itsukifujii/kalm-reranker-v1-small-r2",
         "name": "Kalm Reranker V1 Small R2",
         "created_by": "itsukifujii",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "rerank",
         "page_url": "https://replicate.com/itsukifujii/kalm-reranker-v1-small-r2",
         "modalities": {
@@ -221968,64 +226904,64 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "rerank"
         ],
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "jaaari/kokoro-82m",
         "name": "Kokoro 82m",
         "created_by": "jaaari",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/jaaari/kokoro-82m",
-        "last_updated": "2026-12-21"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "jaweii/hisam",
         "name": "Hisam",
         "created_by": "jaweii",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/jaweii/hisam",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "jilin-dbgr/icetea",
         "name": "Icetea",
         "created_by": "jilin-dbgr",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/jilin-dbgr/icetea",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kamaravichow/maya-2-indic-audio",
         "name": "Maya 2 Indic Audio",
         "created_by": "kamaravichow",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/kamaravichow/maya-2-indic-audio",
-        "last_updated": "2026-11-07"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "karthiksync/blitz",
         "name": "Blitz",
         "created_by": "karthiksync",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/karthiksync/blitz",
-        "last_updated": "2026-10-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kiendt04/haan24-flux-lora",
         "name": "Haan24 Flux Lora",
         "created_by": "kiendt04",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/kiendt04/haan24-flux-lora",
         "modalities": {
@@ -222039,44 +226975,44 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "krea/krea-2-large",
         "name": "Krea 2 Large",
         "created_by": "krea",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/krea/krea-2-large",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "krea/krea-2-medium",
         "name": "Krea 2 Medium",
         "created_by": "krea",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/krea/krea-2-medium",
-        "last_updated": "2026-11-05"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "krea/krea-3",
         "name": "Krea 3",
         "created_by": "krea",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/krea/krea-3",
-        "last_updated": "2026-11-05"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "krthr/clip-embeddings",
         "name": "Clip Embeddings",
         "created_by": "krthr",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "embed",
         "page_url": "https://replicate.com/krthr/clip-embeddings",
         "modalities": {
@@ -222090,14 +227026,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "embeddings"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kwaivgi/kling-lip-sync",
         "name": "Kling Lip Sync",
         "created_by": "kwaivgi",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/kwaivgi/kling-lip-sync",
         "modalities": {
@@ -222111,14 +227047,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kwaivgi/kling-v3-motion-control",
         "name": "Kling V3 Motion Control",
         "created_by": "kwaivgi",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/kwaivgi/kling-v3-motion-control",
         "modalities": {
@@ -222132,7 +227068,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kwaivgi/kling-v3-omni-video",
@@ -222160,7 +227096,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Kling V3 Video",
         "created_by": "kwaivgi",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/kwaivgi/kling-v3-video",
         "modalities": {
@@ -222174,14 +227110,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-26"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kwaivgi/kling-v4-flash",
         "name": "Kling V4 Flash",
         "created_by": "kwaivgi",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/kwaivgi/kling-v4-flash",
         "modalities": {
@@ -222195,7 +227131,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-22"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kwaivgi/kling-v4-image",
@@ -222226,7 +227162,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Kling V4.0",
         "created_by": "kwaivgi",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/kwaivgi/kling-v4.0",
         "modalities": {
@@ -222240,7 +227176,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-05"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "kwaivgi/kling-v4.5-preview",
@@ -222268,37 +227204,37 @@ export const providers: ProviderWithModels[] = [
         "name": "Kamiexepublic",
         "created_by": "legeritygobo",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/legeritygobo/kamiexepublic",
-        "last_updated": "2026-12-19"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lex2029/vlogme-avatar-bridge",
         "name": "Vlogme Avatar Bridge",
         "created_by": "lex2029",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/lex2029/vlogme-avatar-bridge",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lightricks/ltx-2.5-fast",
         "name": "Ltx 2.5 Fast",
         "created_by": "lightricks",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/lightricks/ltx-2.5-fast",
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "littletry/compress-image",
         "name": "Compress Image",
         "created_by": "littletry",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/littletry/compress-image",
         "capabilities": {
@@ -222315,14 +227251,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "littletry/image-watermark",
         "name": "Image Watermark",
         "created_by": "littletry",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/littletry/image-watermark",
         "capabilities": {
@@ -222339,34 +227275,34 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "littletry/media-metadata",
         "name": "Media Metadata",
         "created_by": "littletry",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/littletry/media-metadata",
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "littletry/nsfw-filter-custom",
         "name": "Nsfw Filter Custom",
         "created_by": "littletry",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/littletry/nsfw-filter-custom",
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "littletry/video-frame-custom",
         "name": "Video Frame Custom",
         "created_by": "littletry",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/littletry/video-frame-custom",
         "modalities": {
@@ -222380,14 +227316,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "littletry/video-nsfw-filter",
         "name": "Video Nsfw Filter",
         "created_by": "littletry",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/littletry/video-nsfw-filter",
         "modalities": {
@@ -222401,14 +227337,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-10-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lucataco/codeformer",
         "name": "Codeformer",
         "created_by": "lucataco",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "code",
         "page_url": "https://replicate.com/lucataco/codeformer",
         "capabilities": {
@@ -222425,7 +227361,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-12-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lucataco/deepseek-ocr",
@@ -222513,7 +227449,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Motif Video",
         "created_by": "lucataco",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/lucataco/motif-video",
         "modalities": {
@@ -222527,7 +227463,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lucataco/parakeet-tdt-0.6b-v2",
@@ -222546,14 +227482,14 @@ export const providers: ProviderWithModels[] = [
         "created_by": "lucataco",
         "source": "official",
         "family": "qwen3",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "parameters": 8,
         "page_url": "https://replicate.com/lucataco/qwen3-vl-8b-instruct",
         "capabilities": {
           "vision": true
         },
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lucataco/remove-bg",
@@ -222602,30 +227538,30 @@ export const providers: ProviderWithModels[] = [
         "name": "Seed X Ppo",
         "created_by": "lucataco",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/lucataco/seed-x-ppo",
-        "last_updated": "2026-10-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "luke100000/mage-flow-edit",
         "name": "Mage Flow Edit",
         "created_by": "luke100000",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/luke100000/mage-flow-edit",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "luke100000/mage-flow",
         "name": "Mage Flow",
         "created_by": "luke100000",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/luke100000/mage-flow",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "luma/modify-video",
@@ -222695,10 +227631,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Stargirlz",
         "created_by": "lxcxsito",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/lxcxsito/stargirlz",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "m1guelpf/nsfw-filter",
@@ -222739,17 +227675,17 @@ export const providers: ProviderWithModels[] = [
         "name": "U Must Contin U",
         "created_by": "malerlab",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/malerlab/u-must-contin-u",
-        "last_updated": "2026-09-22"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "malerlab/u-must-image-to-audio",
         "name": "U Must Image To Audio",
         "created_by": "malerlab",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/malerlab/u-must-image-to-audio",
         "capabilities": {
@@ -222766,44 +227702,44 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-18"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "malerlab/u-must-midi-to-audio",
         "name": "U Must Midi To Audio",
         "created_by": "malerlab",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/malerlab/u-must-midi-to-audio",
-        "last_updated": "2026-09-17"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "malerlab/u-must-omr",
         "name": "U Must Omr",
         "created_by": "malerlab",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/malerlab/u-must-omr",
-        "last_updated": "2026-09-17"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mandarobotics/robot-episode-labeler",
         "name": "Robot Episode Labeler",
         "created_by": "mandarobotics",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/mandarobotics/robot-episode-labeler",
-        "last_updated": "2026-09-15"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "marcodemutiis/max-anim",
         "name": "Max Anim",
         "created_by": "marcodemutiis",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "code",
         "page_url": "https://replicate.com/marcodemutiis/max-anim",
         "capabilities": {
@@ -222820,24 +227756,24 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mast3r-ai/ai_cybersec",
         "name": "Ai Cybersec",
         "created_by": "mast3r-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/mast3r-ai/ai_cybersec",
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mattsays/sam3-image",
         "name": "Sam3 Image",
         "created_by": "mattsays",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/mattsays/sam3-image",
         "capabilities": {
@@ -222854,17 +227790,17 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-15"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "maxzhao/corridorkey-matte",
         "name": "Corridorkey Matte",
         "created_by": "maxzhao",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/maxzhao/corridorkey-matte",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "megvii-research/nafnet",
@@ -222881,10 +227817,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Birefnet",
         "created_by": "men1scus",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/men1scus/birefnet",
-        "last_updated": "2026-12-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "meta/llama-guard-3-8b",
@@ -222972,17 +227908,17 @@ export const providers: ProviderWithModels[] = [
         "name": "Anillustrious Multi Controlnet Lora",
         "created_by": "mewforest",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/mewforest/anillustrious-multi-controlnet-lora",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "miike-ai/flux-ico",
         "name": "Flux Ico",
         "created_by": "miike-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/miike-ai/flux-ico",
         "modalities": {
@@ -222996,7 +227932,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mindsai/minds-audience-preference",
@@ -223033,20 +227969,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Hailuo 02",
         "created_by": "minimax",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/minimax/hailuo-02",
-        "last_updated": "2026-12-07"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "minimax/hailuo-2.3-fast",
         "name": "Hailuo 2.3 Fast",
         "created_by": "minimax",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/minimax/hailuo-2.3-fast",
-        "last_updated": "2026-12-07"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "minimax/music-1.5",
@@ -223073,30 +228009,30 @@ export const providers: ProviderWithModels[] = [
         "name": "Music 2.6",
         "created_by": "minimax",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/minimax/music-2.6",
-        "last_updated": "2026-11-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "minimax/music-cover",
         "name": "Music Cover",
         "created_by": "minimax",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/minimax/music-cover",
-        "last_updated": "2026-12-05"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "minimax/speech-2.8-hd",
         "name": "Speech 2.8 Hd",
         "created_by": "minimax",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/minimax/speech-2.8-hd",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "description": "Ultra-realistic quality featuring sound tags",
         "tagline": "Ultra-realistic quality featuring sound tags",
         "modalities": {
@@ -223117,10 +228053,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Speech 2.8 Turbo",
         "created_by": "minimax",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/minimax/speech-2.8-turbo",
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-26",
         "description": "Seamless speed meets natural flow",
         "tagline": "Seamless speed meets natural flow",
         "modalities": {
@@ -223193,67 +228129,67 @@ export const providers: ProviderWithModels[] = [
         "name": "Download Media",
         "created_by": "mptamilselvan",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/mptamilselvan/download-media",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mptamilselvan/text-to-voice",
         "name": "Text To Voice",
         "created_by": "mptamilselvan",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/mptamilselvan/text-to-voice",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "myaiteam2/website-scrapper",
         "name": "Website Scrapper",
         "created_by": "myaiteam2",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/myaiteam2/website-scrapper",
-        "last_updated": "2026-11-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "myaiteam2/websitescraper2",
         "name": "Websitescraper2",
         "created_by": "myaiteam2",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/myaiteam2/websitescraper2",
-        "last_updated": "2026-09-06"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "myart-arch/prompt-music-search",
         "name": "Prompt Music Search",
         "created_by": "myart-arch",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/myart-arch/prompt-music-search",
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "myart-arch/visual-music-search",
         "name": "Visual Music Search",
         "created_by": "myart-arch",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/myart-arch/visual-music-search",
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "naimish-gami/face-swapper",
         "name": "Face Swapper",
         "created_by": "naimish-gami",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/naimish-gami/face-swapper",
         "modalities": {
@@ -223267,74 +228203,74 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "newwork062026-lab/stocksurgemodel",
         "name": "Stocksurgemodel",
         "created_by": "newwork062026-lab",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/newwork062026-lab/stocksurgemodel",
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nghimestudio/vieneu-tts",
         "name": "Vieneu Tts",
         "created_by": "nghimestudio",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/nghimestudio/vieneu-tts",
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nicegen-ai/nsfw-filter-for-portrait",
         "name": "Nsfw Filter For Portrait",
         "created_by": "nicegen-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/nicegen-ai/nsfw-filter-for-portrait",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nightmareai/real-esrgan",
         "name": "Real Esrgan",
         "created_by": "nightmareai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/nightmareai/real-esrgan",
-        "last_updated": "2026-12-17"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "oitoito/depth-pro",
         "name": "Depth Pro",
         "created_by": "oitoito",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/oitoito/depth-pro",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "oitoito/mask2former",
         "name": "Mask2former",
         "created_by": "oitoito",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/oitoito/mask2former",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "okgodoit-repos/mindprint-flux2-klein",
         "name": "Mindprint Flux2 Klein",
         "created_by": "okgodoit-repos",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/okgodoit-repos/mindprint-flux2-klein",
         "modalities": {
@@ -223348,14 +228284,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "okgodoit-repos/mindprint-zimage-turbo",
         "name": "Mindprint Zimage Turbo",
         "created_by": "okgodoit-repos",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/okgodoit-repos/mindprint-zimage-turbo",
         "capabilities": {
@@ -223372,17 +228308,17 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "onesoltech/cadence-fast",
         "name": "Cadence Fast",
         "created_by": "onesoltech",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/onesoltech/cadence-fast",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "onesoltech/whisper-video",
@@ -223390,7 +228326,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "onesoltech",
         "source": "official",
         "family": "whisper",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/onesoltech/whisper-video",
         "modalities": {
@@ -223404,7 +228340,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-10-07"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "openai/gpt-4o-mini",
@@ -223637,7 +228573,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-5.6",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "page_url": "https://replicate.com/openai/gpt-5.6-luna",
         "capabilities": {
@@ -223661,7 +228597,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "description": "A rate-limit entry for your usage tier does not confirm model access. If GPT-5.6 Luna is missing from Playground or the API model list, check model availability.",
         "tagline": "GPT-5.6 model optimized for cost-sensitive workloads",
         "context_window": 1050000,
@@ -223677,7 +228613,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-5.6",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "page_url": "https://replicate.com/openai/gpt-5.6-sol",
         "capabilities": {
@@ -223701,7 +228637,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "description": "GPT-5.6 Sol is a flagship model in the GPT-5.6 family. It roughly corresponds to the unsuffixed model tier used in earlier GPT-5 families. The `gpt-5.6` alias routes requests to GPT-5.6 Sol. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
         "tagline": "GPT-5.6 flagship model for complex professional work",
         "context_window": 1050000,
@@ -223717,7 +228653,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-5.6",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "page_url": "https://replicate.com/openai/gpt-5.6-terra",
         "capabilities": {
@@ -223741,7 +228677,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-07-31",
+        "last_updated": "2026-12-26",
         "description": "GPT-5.6 Terra is designed for workloads that balance intelligence and cost. It roughly corresponds to the mini model tier used in earlier GPT-5 families. Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
         "tagline": "GPT-5.6 model that balances intelligence and cost",
         "context_window": 1050000,
@@ -223833,7 +228769,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-image-2.5",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/openai/gpt-image-2.5-flare",
         "capabilities": {
@@ -223857,7 +228793,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-30",
+        "last_updated": "2026-12-26",
         "description": "GPT-Image-2.5 Flare is our fastest model for high-quality, everyday image generation. It accepts text and image inputs and produces image outputs. It supports `low`, `medium`, `high`, `xhigh`, `max`, and `auto` quality settings. Select it directly in the Image API or as the model of the Responses API image generation tool. Learn more in the image generation guide.",
         "tagline": "Fast, high-quality everyday image generation",
         "license": "proprietary",
@@ -223869,7 +228805,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-image-2.5",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/openai/gpt-image-2.5-sunburst",
         "capabilities": {
@@ -223893,7 +228829,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-18",
+        "last_updated": "2026-12-26",
         "description": "GPT-Image-2.5 Sunburst generates and edits images from text and image inputs. Use it for workflows where editing precision matters most. It supports `low`, `medium`, `high`, `xhigh`, `max`, and `auto` quality settings. Select it directly in the Image API or as the model of the Responses API image generation tool. Learn more in the image generation guide.",
         "tagline": "Our most capable model for image generation and editing",
         "license": "proprietary",
@@ -223905,7 +228841,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-image-2.6",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/openai/gpt-image-2.6-flare",
         "capabilities": {
@@ -223922,7 +228858,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-22",
+        "last_updated": "2026-12-26",
         "description": "GPT-Image-2.6 Flare generates and edits images from text and image inputs. Use it for interactive image generation and editing workflows. Learn about the complexity setting, markup-guided edits, SVG output, and animated GIF output in the image generation guide.",
         "tagline": "Image generation and editing for fast iteration",
         "license": "proprietary",
@@ -224039,7 +228975,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "openai",
         "source": "official",
         "family": "gpt-oss",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "parameters": 20,
         "page_url": "https://replicate.com/openai/gpt-oss-20b",
@@ -224064,7 +229000,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-09-23",
+        "last_updated": "2026-12-26",
         "description": "`gpt-oss-20b` is our medium-sized open-weight model for low latency, local, or  specialized use-cases (21B parameters with 3.6B active parameters).",
         "tagline": "Medium-sized open-weight model for low latency",
         "context_window": 131072,
@@ -224078,7 +229014,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Clarity Pro Upscaler",
         "created_by": "philz1337x",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/philz1337x/clarity-pro-upscaler",
         "modalities": {
@@ -224092,14 +229028,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "philz1337x/crystal-upscaler",
         "name": "Crystal Upscaler",
         "created_by": "philz1337x",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/philz1337x/crystal-upscaler",
         "modalities": {
@@ -224113,7 +229049,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "philz1337x/crystal-video-upscaler",
@@ -224151,10 +229087,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Pixverse V6 Max",
         "created_by": "pixverse",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/pixverse/pixverse-v6-max",
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "pixverse/pixverse-v7",
@@ -224171,67 +229107,67 @@ export const providers: ProviderWithModels[] = [
         "name": "Furniture Removal",
         "created_by": "proplabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/proplabs/furniture-removal",
-        "last_updated": "2026-09-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "proplabs/lawn-enhancement",
         "name": "Lawn Enhancement",
         "created_by": "proplabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/proplabs/lawn-enhancement",
-        "last_updated": "2026-09-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "proplabs/object-removal",
         "name": "Object Removal",
         "created_by": "proplabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/proplabs/object-removal",
-        "last_updated": "2026-10-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "proplabs/photo-enhancement",
         "name": "Photo Enhancement",
         "created_by": "proplabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/proplabs/photo-enhancement",
-        "last_updated": "2026-10-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "proplabs/sky-replacement",
         "name": "Sky Replacement",
         "created_by": "proplabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/proplabs/sky-replacement",
-        "last_updated": "2026-10-02"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "proplabs/virtual-renovation",
         "name": "Virtual Renovation",
         "created_by": "proplabs",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/proplabs/virtual-renovation",
-        "last_updated": "2026-10-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/flux-fast",
         "name": "Flux Fast",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/flux-fast",
         "modalities": {
@@ -224245,14 +229181,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/flux-kontext-fast",
         "name": "Flux Kontext Fast",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/flux-kontext-fast",
         "modalities": {
@@ -224266,7 +229202,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-17"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/hunyuan3d-2",
@@ -224307,7 +229243,7 @@ export const providers: ProviderWithModels[] = [
         "name": "P Image Edit Lora",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/p-image-edit-lora",
         "capabilities": {
@@ -224324,7 +229260,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-image-edit",
@@ -224355,7 +229291,7 @@ export const providers: ProviderWithModels[] = [
         "name": "P Image Ideogram",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/p-image-ideogram",
         "capabilities": {
@@ -224372,14 +229308,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-image-lora",
         "name": "P Image Lora",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/p-image-lora",
         "capabilities": {
@@ -224396,14 +229332,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-image-try-on",
         "name": "P Image Try On",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/p-image-try-on",
         "capabilities": {
@@ -224420,7 +229356,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-image-upscale",
@@ -224451,7 +229387,7 @@ export const providers: ProviderWithModels[] = [
         "name": "P Image",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/p-image",
         "capabilities": {
@@ -224496,7 +229432,7 @@ export const providers: ProviderWithModels[] = [
         "name": "P Video 2 Pro Lipsync",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-2-pro-lipsync",
         "modalities": {
@@ -224510,14 +229446,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-2-pro-reference",
         "name": "P Video 2 Pro Reference",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-2-pro-reference",
         "modalities": {
@@ -224531,14 +229467,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-22"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-2-pro-replace",
         "name": "P Video 2 Pro Replace",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-2-pro-replace",
         "modalities": {
@@ -224552,14 +229488,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-2-pro",
         "name": "P Video 2 Pro",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-2-pro",
         "modalities": {
@@ -224573,14 +229509,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-2",
         "name": "P Video 2",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-2",
         "modalities": {
@@ -224594,14 +229530,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-10-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-animate",
         "name": "P Video Animate",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-animate",
         "modalities": {
@@ -224615,7 +229551,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-avatar",
@@ -224643,7 +229579,7 @@ export const providers: ProviderWithModels[] = [
         "name": "P Video Edit",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-edit",
         "modalities": {
@@ -224657,14 +229593,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-replace",
         "name": "P Video Replace",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video-replace",
         "modalities": {
@@ -224678,14 +229614,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-06"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video-upscale",
         "name": "P Video Upscale",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/p-video-upscale",
         "modalities": {
@@ -224699,14 +229635,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/p-video",
         "name": "P Video",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/prunaai/p-video",
         "modalities": {
@@ -224720,14 +229656,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "prunaai/z-image-turbo",
         "name": "Z Image Turbo",
         "created_by": "prunaai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/prunaai/z-image-turbo",
         "capabilities": {
@@ -224744,7 +229680,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-22"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen/qwen3-235b-a22b-instruct-2507",
@@ -224776,10 +229712,10 @@ export const providers: ProviderWithModels[] = [
         "created_by": "alibaba",
         "source": "official",
         "family": "qwen3",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "audio",
         "page_url": "https://replicate.com/qwen/qwen3-tts",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "rafaelgalle/whisper-diarization-advanced",
@@ -224850,27 +229786,27 @@ export const providers: ProviderWithModels[] = [
         "name": "Recraft V4 Pro",
         "created_by": "recraft-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/recraft-ai/recraft-v4-pro",
-        "last_updated": "2026-11-18"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "recraft-ai/recraft-v4-styles-pro-svg",
         "name": "Recraft V4 Styles Pro Svg",
         "created_by": "recraft-ai",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/recraft-ai/recraft-v4-styles-pro-svg",
-        "last_updated": "2026-11-18"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "replicate/flux-3-klein-image-lora",
         "name": "Flux 3 Klein Image Lora",
         "created_by": "replicate",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/replicate/flux-3-klein-image-lora",
         "capabilities": {
@@ -224887,14 +229823,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-10-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "replicate/ideogram-v4.6-community-lora",
         "name": "Ideogram V4.6 Community Lora",
         "created_by": "replicate",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/replicate/ideogram-v4.6-community-lora",
         "modalities": {
@@ -224908,14 +229844,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-12-23"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "replicate/ltxvideo-2.3-lora",
         "name": "Ltxvideo 2.3 Lora",
         "created_by": "replicate",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/replicate/ltxvideo-2.3-lora",
         "modalities": {
@@ -224929,7 +229865,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-08-05"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "replicate/train-rvc-model",
@@ -224986,7 +229922,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Aleph 2",
         "created_by": "runwayml",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/runwayml/aleph-2",
         "modalities": {
@@ -225000,14 +229936,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "runwayml/gen-4.5",
         "name": "Gen 4.5",
         "created_by": "runwayml",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/runwayml/gen-4.5",
         "modalities": {
@@ -225021,7 +229957,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "runwayml/gen4-image",
@@ -225052,10 +229988,10 @@ export const providers: ProviderWithModels[] = [
         "name": "Multilingual E5 Large Instruct",
         "created_by": "saattrupdan",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/saattrupdan/multilingual-e5-large-instruct",
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "samting2o99-ai/samting-flux-model",
@@ -225103,47 +230039,47 @@ export const providers: ProviderWithModels[] = [
         "name": "Transition Generator",
         "created_by": "smokeyang",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/smokeyang/transition_generator",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sourceful/riverflow-v2.5-pro",
         "name": "Riverflow V2.5 Pro",
         "created_by": "sourceful",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sourceful/riverflow-v2.5-pro",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sprited/anisora",
         "name": "Anisora",
         "created_by": "sprited",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sprited/anisora",
-        "last_updated": "2026-10-12"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sprited/birefnet-toonout",
         "name": "Birefnet Toonout",
         "created_by": "sprited",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sprited/birefnet-toonout",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sprited/birefnet-video",
         "name": "Birefnet Video",
         "created_by": "sprited",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/sprited/birefnet-video",
         "modalities": {
@@ -225157,47 +230093,47 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sprited/birefnet",
         "name": "Birefnet",
         "created_by": "sprited",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sprited/birefnet",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sprited/kimodo",
         "name": "Kimodo",
         "created_by": "sprited",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sprited/kimodo",
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sprited/scail-2",
         "name": "Scail 2",
         "created_by": "sprited",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sprited/scail-2",
-        "last_updated": "2026-10-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "spuuntries/dfk3-queeree",
         "name": "Dfk3 Queeree",
         "created_by": "spuuntries",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/spuuntries/dfk3-queeree",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "stimqq/minimax-h3-lite",
@@ -225205,47 +230141,47 @@ export const providers: ProviderWithModels[] = [
         "created_by": "stimqq",
         "source": "official",
         "family": "minimax",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/stimqq/minimax-h3-lite",
-        "last_updated": "2026-12-01"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "storyfed/storyfed-1",
         "name": "Storyfed 1",
         "created_by": "storyfed",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/storyfed/storyfed-1",
-        "last_updated": "2026-11-10"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sync/lipsync-2-pro",
         "name": "Lipsync 2 Pro",
         "created_by": "sync",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sync/lipsync-2-pro",
-        "last_updated": "2026-09-27"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "sync/lipsync-2",
         "name": "Lipsync 2",
         "created_by": "sync",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/sync/lipsync-2",
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "syncodeofficial/noah-biblical-craft",
         "name": "Noah Biblical Craft",
         "created_by": "syncodeofficial",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "code",
         "page_url": "https://replicate.com/syncodeofficial/noah-biblical-craft",
         "capabilities": {
@@ -225262,14 +230198,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "tattzy25/geminiz3000",
         "name": "Geminiz3000",
         "created_by": "tattzy25",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "page_url": "https://replicate.com/tattzy25/geminiz3000",
         "capabilities": {
@@ -225286,17 +230222,17 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "tattzy25/heavy_hand_dark",
         "name": "Heavy Hand Dark",
         "created_by": "tattzy25",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/tattzy25/heavy_hand_dark",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "tencent/hunyuan-3d-3.1",
@@ -225345,20 +230281,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Test Glm Ocr",
         "created_by": "tjhinsox",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/tjhinsox/test-glm-ocr",
-        "last_updated": "2026-08-16"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "tmappdev/lipsync",
         "name": "Lipsync",
         "created_by": "tmappdev",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/tmappdev/lipsync",
-        "last_updated": "2026-11-11"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "topazlabs/video-upscale",
@@ -225386,17 +230322,17 @@ export const providers: ProviderWithModels[] = [
         "name": "Topogoogles Flow",
         "created_by": "topogoogles",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/topogoogles/topogoogles-flow",
-        "last_updated": "2026-10-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "topogoogles/topogoogles-upscaled",
         "name": "Topogoogles Upscaled",
         "created_by": "topogoogles",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/topogoogles/topogoogles-upscaled",
         "modalities": {
@@ -225410,91 +230346,91 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-09-06"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "topogoogles/topogoogles_nanobanana",
         "name": "Topogoogles Nanobanana",
         "created_by": "topogoogles",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/topogoogles/topogoogles_nanobanana",
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ultralytics/yolo26-cls",
         "name": "Yolo26 Cls",
         "created_by": "ultralytics",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ultralytics/yolo26-cls",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ultralytics/yolo26-obb",
         "name": "Yolo26 Obb",
         "created_by": "ultralytics",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ultralytics/yolo26-obb",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ultralytics/yolo26-pose",
         "name": "Yolo26 Pose",
         "created_by": "ultralytics",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ultralytics/yolo26-pose",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ultralytics/yolo26-seg",
         "name": "Yolo26 Seg",
         "created_by": "ultralytics",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ultralytics/yolo26-seg",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ultralytics/yolo26-sem",
         "name": "Yolo26 Sem",
         "created_by": "ultralytics",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ultralytics/yolo26-sem",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ultralytics/yolo26",
         "name": "Yolo26",
         "created_by": "ultralytics",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/ultralytics/yolo26",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "untapped/glance-qwen3-vl-4b",
         "name": "Glance Qwen3 Vl 4b",
         "created_by": "untapped",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "parameters": 4,
         "page_url": "https://replicate.com/untapped/glance-qwen3-vl-4b",
         "capabilities": {
           "vision": true
         },
-        "last_updated": "2026-10-04"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "vaibhavs10/incredibly-fast-whisper",
@@ -225532,40 +230468,40 @@ export const providers: ProviderWithModels[] = [
         "name": "Siglip 2 Large",
         "created_by": "varad-13",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/varad-13/siglip-2-large",
-        "last_updated": "2026-08-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "veed/fabric-1.0",
         "name": "Fabric 1.0",
         "created_by": "veed",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/veed/fabric-1.0",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "venislathiya814092/faceswap_29",
         "name": "Faceswap 29",
         "created_by": "venislathiya814092",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/venislathiya814092/faceswap_29",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "venislathiya814092/faceswap_bare_29",
         "name": "Faceswap Bare 29",
         "created_by": "venislathiya814092",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/venislathiya814092/faceswap_bare_29",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "victor-upmeet/whisperx",
@@ -225595,7 +230531,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "vm6eji6m4",
         "source": "official",
         "family": "whisper",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "transcription",
         "page_url": "https://replicate.com/vm6eji6m4/whisper-chinese-pro",
         "modalities": {
@@ -225609,17 +230545,17 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "audio_transcriptions"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "vufinder/sam3",
         "name": "Sam3",
         "created_by": "vufinder",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/vufinder/sam3",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wan-video/wan-2.2-t2v-fast",
@@ -225693,7 +230629,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "wan-video",
         "source": "official",
         "family": "wan",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/wan-video/wan-2.5-t2v",
         "modalities": {
@@ -225707,7 +230643,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-11-14"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wan-video/wan-2.7-videoedit",
@@ -225737,7 +230673,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "wan-video",
         "source": "official",
         "family": "wan2.6",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/wan-video/wan2.6-i2v-flash",
         "modalities": {
@@ -225751,27 +230687,27 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wanjon/ardy2vrm",
         "name": "Ardy2vrm",
         "created_by": "wanjon",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/wanjon/ardy2vrm",
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "wsmhj/green-screen-remover",
         "name": "Green Screen Remover",
         "created_by": "wsmhj",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/wsmhj/green-screen-remover",
-        "last_updated": "2026-12-13"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "xai/grok-4",
@@ -225804,7 +230740,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "xai",
         "source": "official",
         "family": "grok-imagine",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/xai/grok-imagine-image-2",
         "capabilities": {
@@ -225821,7 +230757,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "xai/grok-imagine-image-quality",
@@ -225829,7 +230765,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "xai",
         "source": "official",
         "family": "grok-imagine",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "image",
         "page_url": "https://replicate.com/xai/grok-imagine-image-quality",
         "capabilities": {
@@ -225848,7 +230784,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
         "license": "proprietary",
         "open_weight": false
       },
@@ -225888,7 +230824,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "xai",
         "source": "official",
         "family": "grok-imagine",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "video",
         "page_url": "https://replicate.com/xai/grok-imagine-video-1.5",
         "modalities": {
@@ -225902,7 +230838,7 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "last_updated": "2026-12-04",
+        "last_updated": "2026-12-26",
         "license": "proprietary",
         "open_weight": false,
         "capabilities": {
@@ -225969,7 +230905,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "yanexr",
         "source": "official",
         "family": "embed",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "embed",
         "page_url": "https://replicate.com/yanexr/embedding-gemma-2",
         "modalities": {
@@ -225983,14 +230919,14 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "embeddings"
         ],
-        "last_updated": "2026-10-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "yangzhou0011/layoutgrok-qwen3-vl-cp500",
         "name": "Layoutgrok Qwen3 Vl Cp500",
         "created_by": "yangzhou0011",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "chat",
         "page_url": "https://replicate.com/yangzhou0011/layoutgrok-qwen3-vl-cp500",
         "capabilities": {
@@ -226009,18 +230945,18 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "yorickvp/llava-13b",
         "name": "Llava 13b",
         "created_by": "yorickvp",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "parameters": 13,
         "page_url": "https://replicate.com/yorickvp/llava-13b",
-        "last_updated": "2026-10-21"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "zsxkib/create-rvc-dataset",
@@ -226037,20 +230973,20 @@ export const providers: ProviderWithModels[] = [
         "name": "Jina Clip V2",
         "created_by": "zsxkib",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/zsxkib/jina-clip-v2",
-        "last_updated": "2026-11-21"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "zsxkib/multitalk",
         "name": "Multitalk",
         "created_by": "zsxkib",
         "source": "official",
-        "status": "deprecated",
+        "status": "active",
         "model_type": "other",
         "page_url": "https://replicate.com/zsxkib/multitalk",
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "zsxkib/realistic-voice-cloning",
@@ -242711,8 +247647,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-13",
-        "status": "deprecated"
+        "last_updated": "2026-12-26"
       },
       {
         "id": "deepseek/deepseek-v4.1-flash",
@@ -258689,7 +263624,7 @@ export const providers: ProviderWithModels[] = [
         "name": "embedding-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-06-02",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-10-30",
         "model_type": "embed",
@@ -258704,7 +263639,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "embed",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2024-04-09"
       },
       {
         "id": "embedding-2-preview",
@@ -258755,7 +263691,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-2.0-flash-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "capabilities": {
@@ -258800,14 +263736,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.6-flash"
+        "successor": "gemini-3.6-flash",
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.0-flash-lite-001",
         "name": "gemini-2.0-flash-lite-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "capabilities": {
@@ -258852,14 +263789,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2025-02-25"
       },
       {
         "id": "gemini-2.0-flash-lite-preview-02-05",
         "name": "gemini-2.0-flash-lite-preview-02-05",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
@@ -258904,14 +263842,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.0-flash-lite-preview",
         "name": "gemini-2.0-flash-lite-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
@@ -258956,14 +263895,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.0-flash-lite",
         "name": "gemini-2.0-flash-lite",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "knowledge_cutoff": "2024-08",
@@ -259025,14 +263965,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2025-02-25"
       },
       {
         "id": "gemini-2.0-flash-live-001",
         "name": "gemini-2.0-flash-live-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-03",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
@@ -259077,14 +264018,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-04-09"
       },
       {
         "id": "gemini-2.0-flash-preview-image-generation",
         "name": "gemini-2.0-flash-preview-image-generation",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "deprecation_date": "2025-11-14",
@@ -259129,14 +264071,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-07"
       },
       {
         "id": "gemini-2.0-flash",
         "name": "gemini-2.0-flash",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.0",
         "status": "deprecated",
         "knowledge_cutoff": "2024-08",
@@ -259198,14 +264141,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-01",
-        "successor": "gemini-3.6-flash"
+        "successor": "gemini-3.6-flash",
+        "release_date": "2025-02-05"
       },
       {
         "id": "gemini-2.5-computer-use-preview-10-2025",
         "name": "gemini-2.5-computer-use-preview-10-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "context_window": 128000,
@@ -259240,15 +264184,16 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false,
         "deprecation_date": "2026-07-28",
         "successor": "gemini-3.8-flash",
-        "description": "This model was shut down on **July 28, 2026**; migrate to Gemini 3.8 Flash or other Gemini 3 models with built-in computer use support to avoid service interruptions. An agentic capability model designed for direct interface interaction, allowing Gemini to perceive and navigate digital environments. Gemini 2.5 Computer Use is best for browser automation, multi-step software tasks, and UI testing that requires visual reasoning and precise cursor control.",
-        "tagline": "This model was shut down on **July 28, 2026**; migrate to Gemini 3.8 Flash or other Gemini 3 models with built-in computer use support to avoid service interruptions."
+        "description": "An agentic capability model designed for direct interface interaction, allowing Gemini to perceive and navigate digital environments. Gemini 2.5 Computer Use is best for browser automation, multi-step software tasks, and UI testing that requires visual reasoning and precise cursor control.",
+        "tagline": "This model was shut down on **July 28, 2026**; migrate to Gemini 3.8 Flash or other Gemini 3 models with built-in computer use support to avoid service interruptions.",
+        "release_date": "2025-10-07"
       },
       {
         "id": "gemini-2.5-flash-image-preview",
         "name": "gemini-2.5-flash-image-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2026-01-15",
@@ -259303,14 +264248,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-07"
       },
       {
         "id": "gemini-2.5-flash-image",
         "name": "gemini-2.5-flash-image",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "knowledge_cutoff": "2025-06",
@@ -259381,14 +264327,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "Our best engine for high-velocity visual creation, offering state-of-the-art speed and efficiency. Gemini 2.5 Flash Image, also known as Nano Banana, is best for high-volume generation, conversational image editing, and low-latency creative workflows that require native multimodal understanding.",
-        "tagline": "Our best engine for high-velocity visual creation, offering state-of-the-art speed and efficiency."
+        "tagline": "Our best engine for high-velocity visual creation, offering state-of-the-art speed and efficiency.",
+        "release_date": "2025-10-02"
       },
       {
         "id": "gemini-2.5-flash-lite-preview-09-2025",
         "name": "gemini-2.5-flash-lite-preview-09-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -259467,14 +264414,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-03-31",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2025-09-25"
       },
       {
         "id": "gemini-2.5-flash-lite",
         "name": "gemini-2.5-flash-lite",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -259555,14 +264503,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks. Gemini 2.5 Flash-Lite is best for high-volume classification, simple data extraction, and extremely low-latency applications where budget and speed are the primary constraints.",
-        "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks."
+        "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks.",
+        "release_date": "2025-07-22"
       },
       {
         "id": "gemini-2.5-flash-native-audio-preview-12-2025",
         "name": "gemini-2.5-flash-native-audio-preview-12-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -259643,14 +264592,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "The Live API enables low-latency, real-time voice and video interactions with Gemini 2.5 Flash. It processes continuous streams of audio, video, or text to deliver immediate, human-like spoken responses, creating a natural conversational experience for your users.",
-        "tagline": "The Live API enables low-latency, real-time voice and video interactions with Gemini 2.5 Flash."
+        "tagline": "The Live API enables low-latency, real-time voice and video interactions with Gemini 2.5 Flash.",
+        "release_date": "2025-12-12"
       },
       {
         "id": "gemini-2.5-flash-preview-05-20",
         "name": "gemini-2.5-flash-preview-05-20",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-11-18",
@@ -259714,14 +264664,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-20"
       },
       {
         "id": "gemini-2.5-flash-preview-09-2025",
         "name": "gemini-2.5-flash-preview-09-2025",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -259800,7 +264751,8 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-02-17",
-        "successor": "gemini-3.5-flash-lite"
+        "successor": "gemini-3.5-flash-lite",
+        "release_date": "2025-09-25"
       },
       {
         "id": "gemini-2.5-flash-preview-09-25",
@@ -259878,7 +264830,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-2.5-flash-preview-tts",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "context_window": 8192,
@@ -259955,14 +264907,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation. Gemini 2.5 Flash TTS is best for real-time assistants, high-volume narration, and conversational use cases that require fine-grained control over voice style and pacing.",
-        "tagline": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation."
+        "tagline": "Our fastest engine for high-fidelity speech synthesis, offering low-latency and cost-efficient audio generation.",
+        "release_date": "2025-05-20"
       },
       {
         "id": "gemini-2.5-flash",
         "name": "gemini-2.5-flash",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -260043,14 +264996,15 @@ export const providers: ProviderWithModels[] = [
         "description": "Our best model in terms of price-performance, offering well-rounded capabilities. 2.5 Flash is best for large scale processing, low-latency, high volume tasks that require thinking, and agentic use cases.",
         "tagline": "Our best model in terms of price-performance, offering well-rounded capabilities.",
         "deprecation_date": "2026-12-01",
-        "successor": "gemini-3.5-flash-lite"
+        "successor": "gemini-3.5-flash-lite",
+        "release_date": "2025-06-17"
       },
       {
         "id": "gemini-2.5-pro-preview-03-25",
         "name": "gemini-2.5-pro-preview-03-25",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -260114,14 +265068,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-03-03"
       },
       {
         "id": "gemini-2.5-pro-preview-05-06",
         "name": "gemini-2.5-pro-preview-05-06",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -260185,14 +265140,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-05-06"
       },
       {
         "id": "gemini-2.5-pro-preview-06-05",
         "name": "gemini-2.5-pro-preview-06-05",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "deprecation_date": "2025-12-02",
@@ -260256,14 +265212,15 @@ export const providers: ProviderWithModels[] = [
         },
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-05"
       },
       {
         "id": "gemini-2.5-pro-preview-tts",
         "name": "gemini-2.5-pro-preview-tts",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "active",
         "context_window": 8192,
@@ -260340,14 +265297,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation. Gemini 2.5 Pro TTS is best for long-form content, professional narrations, and complex creative workflows that require the highest level of vocal clarity and natural prosody.",
-        "tagline": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation."
+        "tagline": "Our premium engine for studio-quality speech synthesis, offering high-fidelity and sophisticated audio generation.",
+        "release_date": "2025-05-20"
       },
       {
         "id": "gemini-2.5-pro",
         "name": "gemini-2.5-pro",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-02",
+        "last_updated": "2026-12-26",
         "family": "gemini-2.5",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -260428,14 +265386,15 @@ export const providers: ProviderWithModels[] = [
         "description": "Our state-of-the-art thinking model, capable of reasoning over complex problems in code, math, and STEM, as well as analyzing large datasets, codebases, and documents using long context.",
         "tagline": "Our state-of-the-art thinking model, capable of reasoning over complex problems in code, math, and STEM, as well as analyzing large datasets, codebases, and documents using long context.",
         "deprecation_date": "2026-12-01",
-        "successor": "gemini-3.8-flash"
+        "successor": "gemini-3.8-flash",
+        "release_date": "2025-06-17"
       },
       {
         "id": "gemini-3-flash-preview",
         "name": "gemini-3-flash-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -260516,14 +265475,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of state-of-the-art reasoning.",
-        "tagline": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of stat"
+        "tagline": "The best model in the world for multimodal understanding, and our most powerful agentic and vibe-coding model yet, delivering richer visuals and deeper interactivity, all built on a foundation of stat",
+        "release_date": "2025-12-17"
       },
       {
         "id": "gemini-3-pro-image-preview",
         "name": "gemini-3-pro-image-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -260602,7 +265562,8 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-25",
-        "successor": "gemini-3-pro-image"
+        "successor": "gemini-3-pro-image",
+        "release_date": "2025-11-20"
       },
       {
         "id": "gemini-3-pro-image",
@@ -260687,16 +265648,17 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "**Nano Banana Pro** is a sophisticated reasoning-driven engine for professional-grade image editing and generation, offering studio-quality precision and advanced creative control. Nano Banana Pro is best for complex graphic design, high-fidelity product mockups, and factual data visualizations that require accurate text rendering and real-world grounding via Google Search.",
-        "tagline": "The Interactions API is now generally available."
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-05-28"
       },
       {
         "id": "gemini-3-pro-preview",
         "name": "gemini-3-pro-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3",
         "status": "deprecated",
         "deprecation_date": "2026-03-09",
@@ -260776,14 +265738,15 @@ export const providers: ProviderWithModels[] = [
         ],
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-11-18"
       },
       {
         "id": "gemini-3.1-flash-image-preview",
         "name": "gemini-3.1-flash-image-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "family": "gemini-3.1",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -260862,7 +265825,8 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-06-25",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2026-02-26"
       },
       {
         "id": "gemini-3.1-flash-image",
@@ -260948,9 +265912,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases. * New output resolution options: * New support for 0.5K, 2K and 4K, default 1K * New Image Search Grounding: * Integration of both text and image search results to inform generation with real-time web data * Supported with Thinking on or off * New 1:4, 4:1, 1:8 and 8:1 aspect ratios * Improved aspect ratio adherence * Improved image quality and consistency * Improved i18n text rendering",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "**Nano Banana 2** provides high-quality image generation and conversational editing at a mainstream price point and low latency. It serves as the high-efficiency counterpart to Gemini 3 Pro Image, optimized for speed and high-volume developer use cases.",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-05-28"
       },
       {
         "id": "gemini-3.1-flash-lite-image",
@@ -260958,7 +265923,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-3.1",
-        "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:** * **Sub-2 second end-to-end latency** * **Interleaved generation and editing** with native support for Text -> Text + Image(s) and Image + Text -> Text + Image(s). * **Optimized for lower resolutions** of 1K (1024x1024px). * Supports a discrete set of **14 aspect ratios** including standard formats. * **Fast multi-turn local edits** (swapping colors, sticker creation, background adjustments). * Maintains high character alignment matching original Nano Banana standards. * New `1:1`, `3:2`, `2:3`, `3:4`, `4:3`, `4:5`, `5:4`, `9:16`, `16:9`, `21:9` aspect ratios. * Supported `image_size` values: `1024px` (1K). *(Note: 2K and 4K are unsupported).* * **SynthID watermarking (Always On) + C2PA**.",
+        "description": "**Nano Banana 2 Lite** is designed as the efficiency specialist of the image generation family, offering ultra-low latency and cost-effective image generation and editing. By targeting a sub-2 second latency and significantly reduced TPU compute costs, this model enables high-volume interactive developer use cases and real-time consumer applications. **Key capabilities:**",
         "status": "active",
         "knowledge_cutoff": "2025-01",
         "context_window": 65536,
@@ -261038,14 +266003,15 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-06-30"
       },
       {
         "id": "gemini-3.1-flash-lite-preview",
         "name": "gemini-3.1-flash-lite-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3.1",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
@@ -261128,7 +266094,8 @@ export const providers: ProviderWithModels[] = [
         "description": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks. Gemini 3.1 Flash-Lite is best for high-volume agentic tasks, simple data extraction, and extremely low-latency applications where budget and speed are the primary constraints.",
         "tagline": "Our most cost-efficient multimodal model, offering the fastest performance for high-frequency, lightweight tasks.",
         "deprecation_date": "2026-05-25",
-        "successor": "gemini-3.1-flash-lite"
+        "successor": "gemini-3.1-flash-lite",
+        "release_date": "2026-03-03"
       },
       {
         "id": "gemini-3.1-flash-lite",
@@ -261216,7 +266183,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-05-07"
       },
       {
         "id": "gemini-3.1-flash-live-preview",
@@ -261258,9 +266226,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Gemini 3.1 Flash Live Preview is our legacy preview audio-to-audio model for real-time dialogue and voice-first AI applications. For new applications and production workloads, we recommend migrating to Gemini 3.8 Live (`gemini-3.8-live`) or Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`).",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.1 Flash Live Preview is our legacy preview audio-to-audio model for real-time dialogue and voice-first AI applications.",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-03-11"
       },
       {
         "id": "gemini-3.1-flash-tts-preview",
@@ -261268,7 +266237,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-3.1",
-        "description": "`gemini-3.1-flash-tts-preview` is a legacy preview model. For new and production workloads, migrate to Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) or Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`). See the migration guide. The Gemini 3.1 Flash TTS Preview model provides powerful, low-latency speech generation with natural outputs, steerable prompts, and expressive audio tags for precise narration control.",
+        "description": "The Gemini 3.1 Flash TTS Preview model provides powerful, low-latency speech generation with natural outputs, steerable prompts, and expressive audio tags for precise narration control.",
         "status": "active",
         "knowledge_cutoff": "2025-01",
         "context_window": 8192,
@@ -261301,14 +266270,15 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-02-26"
       },
       {
         "id": "gemini-3.1-pro-preview",
         "name": "gemini-3.1-pro-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "family": "gemini-3.1",
         "status": "active",
         "knowledge_cutoff": "2025-01",
@@ -261389,7 +266359,8 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "Built to refine the performance and reliability of the Gemini 3 Pro series, Gemini 3.1 Pro Preview provides better thinking, improved token efficiency, and a more grounded, factually consistent experience. It's optimized for software engineering behavior and usability, as well as agentic workflows requiring precise tool usage and reliable multi-step execution across real-world domains.",
-        "tagline": "The Interactions API is now generally available."
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-02-19"
       },
       {
         "id": "gemini-3.5-flash-lite",
@@ -261476,7 +266447,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-07-21"
       },
       {
         "id": "gemini-3.5-flash",
@@ -261606,8 +266578,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03",
-        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is now available with roughly half the initial wait time, over 2,000 selectable preset voices, and improved echo handling. See the migration guide. Gemini 3.5 Live Translate is our low-latency, audio-to-audio model optimized for real-time translation of spoken conversations. It enables seamless, bidirectional translation with high accuracy and natural voice output.",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.5 Live Translate is our low-latency, audio-to-audio model optimized for real-time translation of spoken conversations. It enables seamless, bidirectional translation with high accuracy and natural voice output.",
         "tagline": "The Interactions API is now generally available."
       },
       {
@@ -261642,8 +266614,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11",
-        "description": "Gemini Transcribe 1 (`gemini-transcribe-1`) and Gemini Transcribe Live 1 (`gemini-transcribe-live-1`) are now available. See the Gemini Transcribe 1 and Gemini Transcribe Live 1 migration guides to upgrade. Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
         "tagline": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities."
       },
       {
@@ -261652,7 +266624,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-3.6",
-        "description": "Gemini 3.6 Flash (`gemini-3.6-flash`) is a previous-generation Flash model that remains available for production use. For our newest Flash model, see Gemini 3.8 Flash. Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
+        "description": "Gemini 3.6 Flash provides sustained frontier-level intelligence optimized for real-world tasks at a higher speed and lower cost. Designed for the agentic era, it excels at code generation, agentic execution, and spatial reasoning. This model is particularly effective for rapid agentic loops involving complex coding cycles and iterations.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -261731,7 +266703,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-07-21"
       },
       {
         "id": "gemini-3.7-flash",
@@ -261858,8 +266831,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads. Use your coding agent to migrate to Gemini 3.8 Flash-Lite TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-lite-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
         "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
         "pricing": {
           "input": 0.75,
@@ -261904,7 +266877,8 @@ export const providers: ProviderWithModels[] = [
               ]
             }
           ]
-        }
+        },
+        "release_date": "2026-09-22"
       },
       {
         "id": "gemini-3.8-flash-tts",
@@ -261942,8 +266916,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability. Use your coding agent to migrate to Gemini 3.8 Flash TTS: ```prompt Migrate this project's speech generation code to gemini-3.8-flash-tts using https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
         "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
         "pricing": {
           "input": 0.75,
@@ -261988,7 +266962,8 @@ export const providers: ProviderWithModels[] = [
               ]
             }
           ]
-        }
+        },
+        "release_date": "2026-09-22"
       },
       {
         "id": "gemini-3.8-flash",
@@ -262029,8 +267004,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash. Use your coding agent to migrate to Gemini 3.8 Flash: ```prompt Migrate this project to gemini-3.8-flash using https://aistudio.google.com/docs/models/gemini-3.8-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
         "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
         "pricing": {
           "input": 0.75,
@@ -262075,7 +267050,8 @@ export const providers: ProviderWithModels[] = [
               ]
             }
           ]
-        }
+        },
+        "release_date": "2026-09-02"
       },
       {
         "id": "gemini-3.8-live-extended-thinking",
@@ -262116,9 +267092,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available, unifying fast default mode and configurable thinking levels (`LOW`, `MEDIUM`, `HIGH`) on a single endpoint. See the migration guide. Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
-        "tagline": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions."
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (`low`, `medium`, `high`), thought summaries, and asynchronous tool calls while streaming continuous audio responses. For low-latency conversational voice experiences without background reasoning delays, see Gemini 3.8 Live.",
+        "tagline": "Gemini 3.8 Live Extended Thinking (`gemini-3.8-live-extended-thinking`) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions.",
+        "release_date": "2026-09-15"
       },
       {
         "id": "gemini-3.8-live",
@@ -262159,9 +267136,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
-        "description": "Gemini 4 Live (`gemini-4-live`) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide. Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking. Use your coding agent to migrate to Gemini 3.8 Live: ```prompt Migrate this project's Live API code to gemini-3.8-live using https://aistudio.google.com/docs/models/gemini-3.8-live.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
-        "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays."
+        "last_updated": "2026-12-26",
+        "description": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio. For complex agentic tasks requiring multi-step reasoning and configurable thinking budgets, see Gemini 3.8 Live Extended Thinking.",
+        "tagline": "Gemini 3.8 Live (`gemini-3.8-live`) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays.",
+        "release_date": "2026-09-15"
       },
       {
         "id": "gemini-4-argon",
@@ -262200,7 +267178,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-15",
+        "last_updated": "2026-12-26",
         "description": "Both models share the same API schema, rate limits, and Standard, Batch, Flex, and Priority rates. `gemini-4-carbon` can spend more thinking tokens. Review the Gemini 4 Carbon migration guide or the Gemini 4 Neon migration guide before December 15, 2026. Update your model string to `gemini-4-carbon`, or use Gemini 4 Neon (`gemini-4-neon`) for faster responses.",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -262250,7 +267228,8 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "deprecation_date": "2026-12-15",
-        "successor": "gemini-4-carbon"
+        "successor": "gemini-4-carbon",
+        "release_date": "2026-10-13"
       },
       {
         "id": "gemini-4-carbon",
@@ -262258,7 +267237,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Carbon: ```prompt Migrate this project to gemini-4-carbon using https://aistudio.google.com/docs/models/gemini-4-carbon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Carbon (`gemini-4-carbon`) is our most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long decode up to 1M tokens.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -262337,7 +267316,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-11-10"
       },
       {
         "id": "gemini-4-hydrogen",
@@ -262345,7 +267325,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Hydrogen: ```prompt Migrate this project to gemini-4-hydrogen using https://aistudio.google.com/docs/models/gemini-4-hydrogen.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Hydrogen (`gemini-4-hydrogen`) brings cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -262424,7 +267404,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-11-12"
       },
       {
         "id": "gemini-4-live-translate",
@@ -262432,7 +267413,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables. **Live API (WebSocket) and audio-only input:** `gemini-4-live-translate` is only available through the Live API (`BidiGenerateContent` / `BidiGenerateContentConstrained` over WebSockets) and accepts **audio input only**. Unary `generateContent`, `streamGenerateContent`, and the Interactions API are **not supported** and return `400`.",
+        "description": "Gemini 4 Live Translate (`gemini-4-live-translate`) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. By default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig` for a fixed output voice across long sessions. Voices created via the Voices API (`POST /v1beta/voices`) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables.",
         "status": "active",
         "context_window": 16384,
         "max_output_tokens": 32768,
@@ -262457,7 +267438,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-02"
       },
       {
         "id": "gemini-4-live",
@@ -262465,7 +267447,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Live (`gemini-4-live`) is a unified real-time audio model on the Gemini Live API. It runs fast voice conversations by default and adds deeper reasoning on the same endpoint when you set `thinking_level`. * **Fast default mode** (omit `thinking_level` or set `MINIMAL`): Cuts Time to First Audio by over 3x compared to Gemini 3.8 Live. Supports both asynchronous (`NON_BLOCKING`) and synchronous (`BLOCKING`) function calls, as well as function response scheduling. * **Deeper thinking mode** (`thinking_level` set to `LOW`, `MEDIUM`, or `HIGH`): Runs background reasoning for multi-step tasks while speaking updates. Requires `NON_BLOCKING` function declarations and `server_content.interaction_status` tracking. Does not support `BLOCKING` calls or function response scheduling. Gemini 4 Live also adds the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects, Proactive Video, mid-session instruction and tool updates (`send_context_update`), and upgraded telephony Voice Activity Detection (VAD). Designed voices are not supported.",
+        "description": "Gemini 4 Live (`gemini-4-live`) is a unified real-time audio model on the Gemini Live API. It runs fast voice conversations by default and adds deeper reasoning on the same endpoint when you set `thinking_level`. Gemini 4 Live also adds the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects, Proactive Video, mid-session instruction and tool updates (`send_context_update`), and upgraded telephony Voice Activity Detection (VAD). Designed voices are not supported.",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -262498,7 +267480,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-03"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-02"
       },
       {
         "id": "gemini-4-neon",
@@ -262506,7 +267489,7 @@ export const providers: ProviderWithModels[] = [
         "created_by": "google",
         "source": "official",
         "family": "gemini-4",
-        "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
         "status": "active",
         "context_window": 1048576,
         "max_output_tokens": 65536,
@@ -262585,14 +267568,15 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-11-18"
       },
       {
         "id": "gemini-decision-1",
         "name": "gemini-decision-1",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens: * **Yes/no:** Returns a calibrated probability from 0.01 to 0.99 and a confidence score. * **Single-select:** Evaluates 2 to 255 options and returns the top option, per-option probabilities, and confidence. * **Rubric rating:** Evaluates 2 to 255 ordered rubric levels and returns the probability-weighted expected score, per-level probabilities, and confidence.",
+        "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens. Use Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
         "status": "active",
         "context_window": 262144,
         "model_type": "chat",
@@ -262618,14 +267602,79 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "gemini-decision-2",
+        "name": "gemini-decision-2",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API. Compared with Gemini Decision 1, it delivers higher accuracy and lower latency at the same price, extends yes/no (`noul`) probabilities across the full 0 to 1 range, and uses spread-aware confidence for rubric scoring (`score`). It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass with zero output tokens. Use Gemini Decision 2 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:",
+        "status": "active",
+        "context_window": 262144,
+        "model_type": "chat",
+        "license": "proprietary",
+        "tagline": "Gemini Decision 2 is a specialized multimodal model built for the Decisions API.",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    0.1,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "label": "Priority",
+                  "values": [
+                    0.18,
+                    null,
+                    null
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gemini-embedding-001",
         "name": "gemini-embedding-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "active",
         "context_window": 2048,
         "model_type": "embed",
@@ -262648,14 +267697,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "description": "A specialized engine for high-dimensional vector representation, providing efficient numerical mapping of text and images. The Gemini Embedding model is best for semantic search, document retrieval, and recommendation systems that require fast, scalable similarity calculations across large datasets.",
-        "tagline": "A specialized engine for high-dimensional vector representation, providing efficient numerical mapping of text and images."
+        "tagline": "A specialized engine for high-dimensional vector representation, providing efficient numerical mapping of text and images.",
+        "release_date": "2025-07-14"
       },
       {
         "id": "gemini-embedding-2-preview",
         "name": "gemini-embedding-2-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 8192,
         "model_type": "embed",
@@ -262678,7 +267728,8 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-11-06",
-        "successor": "gemini-embedding-2"
+        "successor": "gemini-embedding-2",
+        "release_date": "2026-03-10"
       },
       {
         "id": "gemini-embedding-2",
@@ -262709,9 +267760,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space. The Gemini Embedding 2 model is best for cross-modal semantic search, document retrieval, and recommendation systems that require fast, scalable similarity calculations across large multimodal datasets.",
-        "tagline": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space."
+        "tagline": "Our first multimodal embedding model, providing efficient numerical mapping of text, images, video, audio, and PDFs into a single unified embedding space.",
+        "release_date": "2026-04-22"
       },
       {
         "id": "gemini-embedding-exp-03-07",
@@ -262758,11 +267810,140 @@ export const providers: ProviderWithModels[] = [
         "open_weight": false
       },
       {
+        "id": "gemini-helium",
+        "name": "gemini-helium",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token context window, five configurable thinking levels, and automatic video processing by default.",
+        "status": "active",
+        "release_date": "2026-12-18",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "model_type": "chat",
+        "license": "proprietary",
+        "tagline": "Gemini Helium (`gemini-helium`) delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, featuring a unified 1M-token co",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "structured_output": true,
+          "reasoning": true,
+          "batch": true,
+          "vision": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.5,
+          "output": 7.5,
+          "cached_input": 0.075,
+          "batch_input": 0.75,
+          "batch_output": 3.75,
+          "tiers": [
+            {
+              "label": "Text tokens",
+              "unit": "Per 1M tokens",
+              "columns": [
+                "Input",
+                "Cached input",
+                "Output"
+              ],
+              "rows": [
+                {
+                  "label": "Standard",
+                  "values": [
+                    1.5,
+                    0.075,
+                    7.5
+                  ]
+                },
+                {
+                  "label": "Priority",
+                  "values": [
+                    2.7,
+                    0.135,
+                    13.5
+                  ]
+                },
+                {
+                  "label": "Flex",
+                  "values": [
+                    0.75,
+                    0.0375,
+                    3.75
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "gemini-live-1",
+        "name": "gemini-live-1",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-1",
+        "description": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model. It runs on both the Live Interactions API (WebRTC and WebSocket) and the existing Live API (`BidiGenerateContent` WebSocket).",
+        "status": "active",
+        "release_date": "2026-12-16",
+        "context_window": 131072,
+        "max_output_tokens": 65536,
+        "model_type": "chat",
+        "license": "proprietary",
+        "tagline": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model.",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "gemini-live-2.5-flash-preview",
         "name": "gemini-live-2.5-flash-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-03",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-12-09",
         "successor": "gemini-4-live",
@@ -262782,14 +267963,51 @@ export const providers: ProviderWithModels[] = [
         "family": "gemini-2.5",
         "model_type": "chat",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-17"
+      },
+      {
+        "id": "gemini-live-duplex-1",
+        "name": "gemini-live-duplex-1",
+        "created_by": "google",
+        "source": "official",
+        "description": "Gemini Live Duplex 1 (`gemini-live-duplex-1`) is a full-duplex audio-visual model released on `v1beta` via the Live Interactions API. It listens, sees, thinks, and speaks on a single continuous timeline so users can backchannel, barge in smoothly, and collaborate over live 1 FPS camera or screen feeds without turn boundaries.",
+        "status": "active",
+        "model_type": "chat",
+        "license": "proprietary",
+        "tagline": "Gemini Live Duplex 1 (`gemini-live-duplex-1`) is a full-duplex audio-visual model released on `v1beta` via the Live Interactions API.",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "tools": [
+          "function_calling"
+        ],
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gemini-nano-banana-2.1",
         "name": "gemini-nano-banana-2.1",
         "created_by": "google",
         "source": "official",
-        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`). * Improved visual quality and realism across `1K`, `2K`, and `4K` output resolutions (default `1K`) * Fixed tiling artifacts on wide and panoramic aspect ratios (`1:4`, `4:1`, `1:8`, `8:1`) at `2K` and `4K` resolutions * Enhanced text rendering and infographic layout accuracy * Multi-image fusion supporting up to 14 reference images (character consistency for up to 4 characters and object fidelity for up to 10 objects) * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`) Use your coding agent to migrate to Gemini Nano Banana 2.1: ```prompt Migrate this project's image generation code to gemini-nano-banana-2.1 using https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "**Gemini Nano Banana 2.1** (`gemini-nano-banana-2.1`) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (`gemini-nano-banana-3`).",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 32768,
@@ -262824,7 +268042,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "pricing": {
           "input": 1.5,
           "output": 7.5,
@@ -262868,14 +268086,15 @@ export const providers: ProviderWithModels[] = [
               ]
             }
           ]
-        }
+        },
+        "release_date": "2026-10-06"
       },
       {
         "id": "gemini-nano-banana-3",
         "name": "gemini-nano-banana-3",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API. * Native alpha transparency for RGBA PNG generation and alpha-preserving edits with the `response_format.background` field (`\"auto\"`, `\"opaque\"`, or `\"transparent\"`) in the Interactions API or the `imageConfig.background` field in the `generateContent` API * Layer decomposition that splits an image into 3 to 6 full-canvas raster layers in one request * Object segmentation for single-object, multi-object, and visual-markup cutouts onto transparent backgrounds * Promptable dense visual perception for pixel-aligned RGB maps, including dense instance segmentation, steerable monocular metric depth, and camera-space 3D surface normals * Direct upsampling to `2K`, `4K`, or `8K` while preserving composition and aspect ratio with `generation_config.image_config.task: \"upscale\"` in the Interactions API or `imageConfig.task: \"UPSCALE\"` in the `generateContent` API * Layered SVG generation returning self-contained editable `image/svg+xml` (with live `<text>` and `<g>` groups) plus a flattened PNG preview with `generation_config.image_config.task: \"svg_layering\"` in the Interactions API or `imageConfig.task: \"SVG_LAYERING\"` in the `generateContent` API * Hard mask-based editing that preserves unmasked pixels using binary PNG masks with `ImageMetadata` (`reference_type: \"base_image\"` and `\"mask\"` in the Interactions API, or `Part.image_metadata.reference_type: \"BASE_IMAGE\"` and `\"MASK\"` in the `generateContent` API) * `1K` (default), `2K`, `4K`, and `8K` output resolutions * Grounding with Google Web and Image Search * Configurable Thinking levels (`minimal`, `medium` default, and `high`)",
+        "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports `1K`, `2K`, `4K`, and `8K` output on the Interactions API and the `generateContent` API.",
         "status": "active",
         "context_window": 131072,
         "max_output_tokens": 65536,
@@ -262948,7 +268167,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-08"
       },
       {
         "id": "gemini-omni-1.1-flash",
@@ -262972,9 +268192,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-12-10",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2026-08-27"
       },
       {
         "id": "gemini-omni-flash-preview",
@@ -262998,16 +268219,17 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2026-06-30"
       },
       {
         "id": "gemini-omni-flash",
         "name": "gemini-omni-flash",
         "created_by": "google",
         "source": "official",
-        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation. Use your coding agent to migrate to Gemini Omni 1.2 Flash: ```prompt Migrate this project's video generation code to gemini-omni-1.2-flash using https://aistudio.google.com/docs/models/gemini-omni-flash.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+        "description": "Gemini Omni Flash is a high-performance model for fast, conversational video generation and editing. It excels at turning text and images into video, lets you refine and edit generated videos through natural language conversations using the Interactions API, and supports video extension, up to 4K output resolution, and advanced interpolation.",
         "status": "active",
         "context_window": 131072,
         "model_type": "chat",
@@ -263059,7 +268281,7 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-04",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 65536
       },
       {
@@ -263067,7 +268289,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gemini-robotics-er-1.5-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "knowledge_cutoff": "2025-01",
         "context_window": 1048576,
@@ -263104,7 +268326,8 @@ export const providers: ProviderWithModels[] = [
         "deprecation_date": "2026-04-30",
         "successor": "gemini-robotics-er-2-preview",
         "description": "The Interactions API is now generally available. We recommend using this API for access to all the latest features and models. Home Gemini API Docs Send feedback Gemini Robotics ER 1.5 Note: This version is planned for deprecation soon . See the models page for the latest model version. Gemini Robotics ER 1.5 is a vision-language model (VLM) that brings Gemini&#39;s agentic capabilities to robotics. It&#39;s designed for advanced reasoning in the physical world, allowing robots to interpret complex visual data, perform spatial reasoning, and plan actions from natural language commands.",
-        "tagline": "The Interactions API is now generally available."
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2025-09-25"
       },
       {
         "id": "gemini-robotics-er-1.6-preview",
@@ -263146,11 +268369,12 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "Gemini Robotics ER 1.6 is a vision-language model (VLM) that brings Gemini's agentic capabilities to robotics. It's designed for advanced reasoning in the physical world, allowing robots to interpret complex visual data, perform spatial reasoning, and plan actions from natural language commands.",
         "tagline": "The Interactions API is now generally available.",
         "deprecation_date": "2026-08-31",
-        "successor": "gemini-robotics-er-2-preview"
+        "successor": "gemini-robotics-er-2-preview",
+        "release_date": "2026-04-14"
       },
       {
         "id": "gemini-robotics-er-2-preview",
@@ -263273,7 +268497,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-10"
       },
       {
         "id": "gemini-transcribe-live-1",
@@ -263304,7 +268529,8 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-12-11"
+        "last_updated": "2026-12-26",
+        "release_date": "2026-12-10"
       },
       {
         "id": "genie-4",
@@ -263341,7 +268567,7 @@ export const providers: ProviderWithModels[] = [
         "name": "imagen-3.0-generate-002",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-11-10",
         "model_type": "image",
@@ -263356,14 +268582,15 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "imagen-3.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-02-06"
       },
       {
         "id": "imagen-4.0-fast-generate-001",
         "name": "imagen-4.0-fast-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "image",
         "modalities": {
@@ -263378,14 +268605,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-08-17",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-generate-001",
         "name": "imagen-4.0-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "image",
         "modalities": {
@@ -263400,14 +268628,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-08-17",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-generate-preview-06-06",
         "name": "imagen-4.0-generate-preview-06-06",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2026-02-17",
         "model_type": "image",
@@ -263422,14 +268651,15 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "imagen-4.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-ultra-generate-001",
         "name": "imagen-4.0-ultra-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "image",
         "modalities": {
@@ -263444,14 +268674,15 @@ export const providers: ProviderWithModels[] = [
         "license": "proprietary",
         "open_weight": false,
         "deprecation_date": "2026-08-17",
-        "successor": "gemini-nano-banana-3"
+        "successor": "gemini-nano-banana-3",
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen-4.0-ultra-generate-preview-06-06",
         "name": "imagen-4.0-ultra-generate-preview-06-06",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2026-02-17",
         "model_type": "image",
@@ -263466,7 +268697,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "imagen-4.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-06-24"
       },
       {
         "id": "imagen",
@@ -263581,9 +268813,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Lyria 3 Clip Preview is Google's model optimized for generating short musical clips, loops, and previews. It generates 30-second high-quality, 48kHz stereo audio from text prompts or image inputs.",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "Lyria 3 Clip Preview is Google's model optimized for generating short musical clips, loops, and previews. It generates 30-second, 44.1 kHz stereo MP3 audio from text prompts or image inputs.",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-03-25"
       },
       {
         "id": "lyria-3-pro-preview",
@@ -263621,9 +268854,10 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Lyria 3 Pro Preview is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 48kHz stereo audio from text prompts or image inputs.",
-        "tagline": "The Interactions API is now generally available."
+        "last_updated": "2026-12-26",
+        "description": "Lyria 3 Pro Preview is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo MP3 audio from text prompts or image inputs. For new full-length song generation and editing, use Lyria 4 (or Lyria 3.5 for image-to-music).",
+        "tagline": "The Interactions API is now generally available.",
+        "release_date": "2026-03-25"
       },
       {
         "id": "lyria-3.5-clip-preview",
@@ -263733,17 +268967,52 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
-        "description": "Lyria 3.5 is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 44.1 kHz stereo audio from text prompts or image inputs.",
-        "tagline": "Lyria 3.5 is Google's flagship music generation model."
+        "last_updated": "2026-12-26",
+        "description": "Lyria 3.5 is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo audio from text prompts or image inputs. For 48 kHz audio, instrumental audio references, and multi-turn song and stem editing, see Lyria 4.",
+        "tagline": "Lyria 3.5 is Google's flagship music generation model.",
+        "release_date": "2026-09-03"
+      },
+      {
+        "id": "lyria-4",
+        "name": "lyria-4",
+        "created_by": "google",
+        "source": "official",
+        "description": "Lyria 4 (`lyria-4`) is Google's music generation and editing model. It creates 48 kHz stereo songs (roughly 45 seconds to 5 minutes) alongside a labeled song plan and lyrics. It accepts purely instrumental audio references and supports multi-turn editing on the Interactions API and the `generateContent` API.",
+        "status": "active",
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "model_type": "tts",
+        "license": "proprietary",
+        "tagline": "Lyria 4 (`lyria-4`) is Google's music generation and editing model.",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "vision": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "endpoints": [
+          "generateContent",
+          "streamGenerateContent"
+        ],
+        "last_updated": "2026-12-26"
       },
       {
         "id": "lyria-realtime-exp",
         "name": "lyria-realtime-exp",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-12-09",
-        "status": "active",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "model_type": "tts",
         "capabilities": {
           "streaming": true,
@@ -263771,8 +269040,10 @@ export const providers: ProviderWithModels[] = [
         ],
         "license": "proprietary",
         "open_weight": false,
-        "description": "The Live Music API (`BidiGenerateMusic` endpoint) supports only the `lyria-realtime-exp` model. Real-time streaming music generation will end, and the Google GenAI SDK `live.music.connect` methods will no longer work on the same date. Remove or disable calls to `lyria-realtime-exp` before December 15, 2026. For non-real-time music generation, use the `lyria-3.5` or `lyria-3-clip-preview` models. See Generate music with Lyria 3.5.",
-        "tagline": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content."
+        "description": "Lyria RealTime (`lyria-realtime-exp`) was an experimental model for real-time streaming music generation that was shut down on December 15, 2026. It streamed 48 kHz stereo PCM audio over WebSockets with weighted prompt steering, generating instrumental audio by default with an optional `VOCALIZATION` generation mode.",
+        "tagline": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content.",
+        "release_date": "2025-05-20",
+        "deprecation_date": "2026-12-15"
       },
       {
         "id": "mistral-medium-3@vertex",
@@ -263828,7 +269099,7 @@ export const providers: ProviderWithModels[] = [
         "name": "text-embedding-004",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-06-02",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2026-01-14",
         "model_type": "embed",
@@ -263843,14 +269114,15 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "text-embedding",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2024-04-09"
       },
       {
         "id": "veo-2.0-generate-001",
         "name": "veo-2.0-generate-001",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "model_type": "video",
         "capabilities": {
@@ -263883,7 +269155,8 @@ export const providers: ProviderWithModels[] = [
         "description": "A models available through the Gemini Enterprise Agent Platform to avoid service interruptions. Our robust and reliable stable video generation model, providing consistent performance for production-ready workflows. Veo 2.0 is best for standard 1080p content creation, social media assets, and high-volume video tasks that prioritize reliable character consistency and predictable sub-second generation speeds.",
         "tagline": "Our robust and reliable stable video generation model, providing consistent performance for production-ready workflows.",
         "deprecation_date": "2026-06-30",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-04-09"
       },
       {
         "id": "veo-3.0-fast-generate-001",
@@ -263903,16 +269176,17 @@ export const providers: ProviderWithModels[] = [
             "video"
           ]
         },
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-06-30",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-09-09"
       },
       {
         "id": "veo-3.0-fast-generate-preview",
         "name": "veo-3.0-fast-generate-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-11-12",
         "model_type": "video",
@@ -263927,7 +269201,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "veo-3.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-07-31"
       },
       {
         "id": "veo-3.0-generate-001",
@@ -263947,16 +269222,17 @@ export const providers: ProviderWithModels[] = [
             "video"
           ]
         },
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-06-30",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-09-09"
       },
       {
         "id": "veo-3.0-generate-preview",
         "name": "veo-3.0-generate-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "deprecation_date": "2025-11-12",
         "model_type": "video",
@@ -263971,7 +269247,8 @@ export const providers: ProviderWithModels[] = [
         },
         "family": "veo-3.0",
         "license": "proprietary",
-        "open_weight": false
+        "open_weight": false,
+        "release_date": "2025-07-31"
       },
       {
         "id": "veo-3.1-fast-generate-preview",
@@ -263991,16 +269268,17 @@ export const providers: ProviderWithModels[] = [
             "video"
           ]
         },
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-10-15"
       },
       {
         "id": "veo-3.1-generate-preview",
         "name": "veo-3.1-generate-preview",
         "created_by": "google",
         "source": "official",
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "status": "deprecated",
         "context_window": 1024,
         "model_type": "video",
@@ -264034,7 +269312,8 @@ export const providers: ProviderWithModels[] = [
         "description": "A models available through the Gemini Enterprise Agent Platform to avoid service interruptions. A state-of-the-art cinematic engine designed for high-end creative storytelling and experimental video production. Veo 3.1 is best for professional-grade 4K output, natively synchronized audio generation, and complex camera movements that require the highest level of temporal consistency and artistic control.",
         "tagline": "A state-of-the-art cinematic engine designed for high-end creative storytelling and experimental video production.",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2025-10-15"
       },
       {
         "id": "veo-3.1-lite-generate-preview",
@@ -264063,11 +269342,12 @@ export const providers: ProviderWithModels[] = [
           "generateContent",
           "streamGenerateContent"
         ],
-        "last_updated": "2026-11-22",
+        "last_updated": "2026-12-26",
         "description": "A models available through the Gemini Enterprise Agent Platform to avoid service interruptions. Veo 3.1 Lite Preview is a high-efficiency, developer-first video model providing high-fidelity video generation, editing, and cinematic control. It leverages the state-of-the-art Veo 3.1 model to democratize professional-grade video AI by offering a scalable, programmable interface for creators and enterprises.",
         "tagline": "The Interactions API is now generally available.",
         "deprecation_date": "2026-10-22",
-        "successor": "gemini-omni-1.2-flash"
+        "successor": "gemini-omni-1.2-flash",
+        "release_date": "2026-03-31"
       }
     ]
   },
@@ -267061,7 +272341,7 @@ export const providers: ProviderWithModels[] = [
         "name": "COGVIDEOX-3",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-08-31",
+        "last_updated": "2026-12-26",
         "license": "mit",
         "page_url": "https://docs.z.ai/guides/video/cogvideox-3",
         "modalities": {
@@ -267076,8 +272356,7 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "video",
         "description": "CogVideoX-3 features new frame generation capabilities that significantly improve image stability and clarity. It also delivers superior performance in handling subjects with significant movement, better adheres to instructions, and provides more realistic simulations. Additionally, it enhances the rendering of high-definition real-world and 3D-style scenes.",
-        "tagline": "CogVideoX-3 features new frame generation capabilities that significantly improve image stability and clarity.",
-        "status": "deprecated"
+        "tagline": "CogVideoX-3 features new frame generation capabilities that significantly improve image stability and clarity."
       },
       {
         "id": "cogview-4-250304",
@@ -267160,7 +272439,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GLM-4-32B-0414-128K",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-08-31",
+        "last_updated": "2026-12-26",
         "context_window": 128000,
         "max_output_tokens": 16000,
         "capabilities": {
@@ -267192,8 +272471,7 @@ export const providers: ProviderWithModels[] = [
           "output": 0.1
         },
         "description": "GLM-4-32B-0414-128K is a highly cost-effective foundation language model. It can efficiently perform complex tasks and has significantly enhanced capabilities in tool use, online search, and code-related intelligent tasks.",
-        "tagline": "GLM-4-32B-0414-128K is a highly cost-effective foundation language model.",
-        "status": "deprecated"
+        "tagline": "GLM-4-32B-0414-128K is a highly cost-effective foundation language model."
       },
       {
         "id": "glm-4.5-air",
@@ -267316,7 +272594,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GLM-4.5",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-08-31",
+        "last_updated": "2026-12-26",
         "context_window": 128000,
         "max_output_tokens": 96000,
         "capabilities": {
@@ -267353,15 +272631,14 @@ export const providers: ProviderWithModels[] = [
           "input": 0.6,
           "output": 2.2,
           "cached_input": 0.11
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "glm-4.5v",
         "name": "GLM-4.5V",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "max_output_tokens": 16000,
         "capabilities": {
           "streaming": true,
@@ -267393,15 +272670,14 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.11
         },
         "description": "GLM-4.5V is Z.AI's new generation of visual reasoning models based on the MOE architecture. With a total of 106B parameters and 12B activation parameters, it achieves SOTA performance among open-source VLMs of the same level in various benchmark tests, covering common tasks such as image, video, document understanding, and GUI tasks.",
-        "tagline": "GLM-4.5V is Z.AI's new generation of visual reasoning models based on the MOE architecture.",
-        "status": "deprecated"
+        "tagline": "GLM-4.5V is Z.AI's new generation of visual reasoning models based on the MOE architecture."
       },
       {
         "id": "glm-4.6",
         "name": "GLM-4.6",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "context_window": 200000,
         "max_output_tokens": 128000,
         "capabilities": {
@@ -267427,15 +272703,14 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.11
         },
         "description": "GLM-4.6 achieves comprehensive enhancements across multiple domains, including real-world coding, long-context processing, reasoning, searching, writing, and agentic applications. Details are as follows:",
-        "tagline": "GLM-4.6 achieves comprehensive enhancements across multiple domains, including real-world coding, long-context processing, reasoning, searching, writing, and agentic applications.",
-        "status": "deprecated"
+        "tagline": "GLM-4.6 achieves comprehensive enhancements across multiple domains, including real-world coding, long-context processing, reasoning, searching, writing, and agentic applications."
       },
       {
         "id": "glm-4.6v-flash",
         "name": "GLM-4.6V-Flash",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "context_window": 128000,
         "capabilities": {
           "streaming": true,
@@ -267465,15 +272740,14 @@ export const providers: ProviderWithModels[] = [
           "input": 0,
           "output": 0,
           "cached_input": 0
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "glm-4.6v-flashx",
         "name": "GLM-4.6V-FlashX",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "context_window": 128000,
         "capabilities": {
           "streaming": true,
@@ -267503,15 +272777,14 @@ export const providers: ProviderWithModels[] = [
           "input": 0.04,
           "output": 0.4,
           "cached_input": 0.004
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "glm-4.6v",
         "name": "GLM-4.6V",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "context_window": 128000,
         "capabilities": {
           "streaming": true,
@@ -267543,15 +272816,14 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.05
         },
         "description": "GLM-4.6V series are Z.ai's iterations in a multimodal large language model. GLM-4.6V scales its context window to 128k tokens in training, and achieves SoTA performance in visual understanding among models of similar parameter scales. Crucially, GLM-4.6V integrate native Function Calling capabilities for the first time. This effectively bridges the gap between \"visual perception\" and \"executable action,\" providing a unified technical foundation for multimodal agents in real-world business sce...",
-        "tagline": "GLM-4.6V series are Z.ai's iterations in a multimodal large language model.",
-        "status": "deprecated"
+        "tagline": "GLM-4.6V series are Z.ai's iterations in a multimodal large language model."
       },
       {
         "id": "glm-4.7-flash",
         "name": "GLM-4.7-Flash",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "context_window": 200000,
         "max_output_tokens": 128000,
         "capabilities": {
@@ -267585,15 +272857,14 @@ export const providers: ProviderWithModels[] = [
           "input": 0,
           "output": 0,
           "cached_input": 0
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "glm-4.7-flashx",
         "name": "GLM-4.7-FlashX",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "context_window": 200000,
         "max_output_tokens": 128000,
         "capabilities": {
@@ -267627,15 +272898,14 @@ export const providers: ProviderWithModels[] = [
           "input": 0.07,
           "output": 0.4,
           "cached_input": 0.01
-        },
-        "status": "deprecated"
+        }
       },
       {
         "id": "glm-4.7",
         "name": "GLM-4.7",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-08-31",
+        "last_updated": "2026-12-26",
         "context_window": 200000,
         "max_output_tokens": 128000,
         "capabilities": {
@@ -267669,8 +272939,7 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.11
         },
         "description": "GLM-4.7 Series are Z.AI's models, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while delivering more natural conversational experiences and superior front-end aesthetics.",
-        "tagline": "GLM-4.7 Series are Z.AI's models, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution.",
-        "status": "deprecated"
+        "tagline": "GLM-4.7 Series are Z.AI's models, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution."
       },
       {
         "id": "glm-5-turbo",
@@ -267750,10 +273019,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-26",
         "description": "GLM-5.1 is Z.AI’s latest flagship model, designed for long-horizon tasks. It can work continuously and autonomously on a single task for up to 8 hours, completing the full loop from planning and execution to iterative optimization and delivering production-grade results. \\ \\ In both general capability and coding performance, GLM-5.1 is overall aligned with Claude Opus 4.6. It demonstrates stronger sustained execution in long-horizon autonomous tasks, complex engineering optimization, and real...",
-        "tagline": "GLM-5.1 is Z.AI’s latest flagship model, designed for long-horizon tasks.",
-        "status": "deprecated"
+        "tagline": "GLM-5.1 is Z.AI’s latest flagship model, designed for long-horizon tasks."
       },
       {
         "id": "glm-5.2",
@@ -268023,7 +273291,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GLM-5",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-08-31",
+        "last_updated": "2026-12-26",
         "context_window": 200000,
         "max_output_tokens": 128000,
         "capabilities": {
@@ -268059,8 +273327,7 @@ export const providers: ProviderWithModels[] = [
           "cached_input": 0.2
         },
         "description": "GLM-5 is Z.AI's new-generation foundation model, designed for Agentic Engineering, capable of providing reliable productivity in complex system engineering and long-range Agent tasks. In terms of Coding and Agent capabilities, GLM-5 has achieved state-of-the-art (SOTA) performance in open source, with its usability in real programming scenarios approaching that of Claude Opus 4.5.",
-        "tagline": "GLM-5 is Z.AI's new-generation foundation model, designed for Agentic Engineering, capable of providing reliable productivity in complex system engineering and long-range Agent tasks.",
-        "status": "deprecated"
+        "tagline": "GLM-5 is Z.AI's new-generation foundation model, designed for Agentic Engineering, capable of providing reliable productivity in complex system engineering and long-range Agent tasks."
       },
       {
         "id": "glm-5v-turbo",
@@ -268151,7 +273418,7 @@ export const providers: ProviderWithModels[] = [
         "name": "GLM-IMAGE",
         "created_by": "zai",
         "source": "official",
-        "last_updated": "2026-08-31",
+        "last_updated": "2026-12-26",
         "family": "glm",
         "license": "mit",
         "page_url": "https://docs.z.ai/guides/image/glm-image",
@@ -268167,8 +273434,7 @@ export const providers: ProviderWithModels[] = [
         },
         "open_weight": true,
         "description": "GLM-Image is Z.AI's new flagship image generation model, which adopts an original hybrid architecture of \"autoregressive + diffusion decoder\", taking into account both global instruction understanding and local detail portrayal, overcoming the challenges in generating knowledge-intensive scenarios such as posters, PPTs, and science popularization diagrams. It represents an important exploration of the new generation of \"cognitive generative\" technology paradigm represented by Nano Banana Pro.",
-        "tagline": "GLM-Image is Z.AI's new flagship image generation model, which adopts an original hybrid architecture of \"autoregressive + diffusion decoder\", taking into account both global instruction understanding and local detail portrayal, overcoming the challenges in generating knowledge-intensive scenarios such as posters, PPTs, and science popularization diagrams.",
-        "status": "deprecated"
+        "tagline": "GLM-Image is Z.AI's new flagship image generation model, which adopts an original hybrid architecture of \"autoregressive + diffusion decoder\", taking into account both global instruction understanding and local detail portrayal, overcoming the challenges in generating knowledge-intensive scenarios such as posters, PPTs, and science popularization diagrams."
       },
       {
         "id": "glm-ocr",

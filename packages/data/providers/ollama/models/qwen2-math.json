@@ -1,0 +1,38 @@
+{
+  "id": "qwen2-math",
+  "name": "qwen2-math",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen2",
+  "description": "Qwen2 Math is a series of specialized math language models built upon the Qwen2 LLMs, which significantly outperforms the mathematical capabilities of open-source models and even closed-source models (e.g., GPT4o).",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/qwen2-math",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Qwen2 Math is a series of specialized math language models built upon the Qwen2 LLMs, which significantly outperforms the mathematical capabilities of open-source models and even closed-source models ",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "662e2a5d",
+    "family": "66ff794a",
+    "description": "572fa7ee",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "c533a884",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "6be62e1c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

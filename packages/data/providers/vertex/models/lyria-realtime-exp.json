@@ -3,8 +3,8 @@
   "name": "lyria-realtime-exp",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-12-09",
-  "status": "active",
+  "last_updated": "2026-12-26",
+  "status": "deprecated",
   "model_type": "tts",
   "capabilities": {
     "streaming": true,
@@ -23,7 +23,7 @@
   "endpoints": ["generateContent", "streamGenerateContent"],
   "_generated": {
     "name": "43fb9577",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "4e16a2cf",
     "capabilities": "47f1f394",
     "modalities": "601e776d",
@@ -31,11 +31,15 @@
     "endpoints": "20e16908",
     "license": "9186c466",
     "open_weight": "68934a3e",
-    "description": "522e73e8",
-    "tagline": "2c5b2556"
+    "description": "cb3b3869",
+    "tagline": "2c5b2556",
+    "release_date": "c5fedeb7",
+    "deprecation_date": "c9809fea"
   },
   "license": "proprietary",
   "open_weight": false,
-  "description": "The Live Music API (`BidiGenerateMusic` endpoint) supports only the `lyria-realtime-exp` model. Real-time streaming music generation will end, and the Google GenAI SDK `live.music.connect` methods will no longer work on the same date. Remove or disable calls to `lyria-realtime-exp` before December 15, 2026. For non-real-time music generation, use the `lyria-3.5` or `lyria-3-clip-preview` models. See Generate music with Lyria 3.5.",
-  "tagline": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content."
+  "description": "Lyria RealTime (`lyria-realtime-exp`) was an experimental model for real-time streaming music generation that was shut down on December 15, 2026. It streamed 48 kHz stereo PCM audio over WebSockets with weighted prompt steering, generating instrumental audio by default with an optional `VOCALIZATION` generation mode.",
+  "tagline": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content.",
+  "release_date": "2025-05-20",
+  "deprecation_date": "2026-12-15"
 }

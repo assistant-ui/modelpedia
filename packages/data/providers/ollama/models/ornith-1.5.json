@@ -30,12 +30,10 @@
     "tagline": "b5a3a947",
     "capabilities": "484b331c",
     "modalities": "6399757e",
-    "status": "2e2f74dc",
     "reasoning_tokens": "b326b506",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-11-18",
-  "status": "deprecated",
+  "last_updated": "2026-12-26",
   "reasoning_tokens": true,
   "tools": ["function_calling"]
 }

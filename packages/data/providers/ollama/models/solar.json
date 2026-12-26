@@ -1,0 +1,34 @@
+{
+  "id": "solar",
+  "name": "solar",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A compact, yet powerful 10.7B large language model designed for single-turn conversation.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 10.7,
+  "page_url": "https://ollama.com/library/solar",
+  "open_weight": true,
+  "tagline": "A compact, yet powerful 10.7B large language model designed for single-turn conversation.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "37716e7f",
+    "description": "4164a170",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "57a3270f",
+    "page_url": "4004fefe",
+    "open_weight": "b326b506",
+    "tagline": "4164a170",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

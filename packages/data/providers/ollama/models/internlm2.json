@@ -1,0 +1,34 @@
+{
+  "id": "internlm2",
+  "name": "internlm2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "InternLM2.5 is a 7B parameter model tailored for practical scenarios with outstanding reasoning capability.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/internlm2",
+  "open_weight": true,
+  "tagline": "InternLM2.5 is a 7B parameter model tailored for practical scenarios with outstanding reasoning capability.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "1a9140da",
+    "description": "70a53c69",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "907e9295",
+    "open_weight": "b326b506",
+    "tagline": "70a53c69",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

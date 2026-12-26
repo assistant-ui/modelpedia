@@ -34,10 +34,12 @@
     "modalities": "cc48d9a5",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
-    "description": "5d024b51",
-    "tagline": "2d10a322"
+    "description": "5f067229",
+    "tagline": "2d10a322",
+    "release_date": "424d10af"
   },
-  "last_updated": "2026-11-22",
-  "description": "Lyria 3.5 is Google's flagship music generation model. It is optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates high-quality, 44.1 kHz stereo audio from text prompts or image inputs.",
-  "tagline": "Lyria 3.5 is Google's flagship music generation model."
+  "last_updated": "2026-12-26",
+  "description": "Lyria 3.5 is a previous-generation music generation model optimized for generating full-length songs with complex structural coherence, including multiple verses, choruses, and bridges. It generates 44.1 kHz stereo audio from text prompts or image inputs. For 48 kHz audio, instrumental audio references, and multi-turn song and stem editing, see Lyria 4.",
+  "tagline": "Lyria 3.5 is Google's flagship music generation model.",
+  "release_date": "2026-09-03"
 }

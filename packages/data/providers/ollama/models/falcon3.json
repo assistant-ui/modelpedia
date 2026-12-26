@@ -1,0 +1,36 @@
+{
+  "id": "falcon3",
+  "name": "falcon3",
+  "created_by": "tii",
+  "source": "official",
+  "description": "A family of efficient AI models under 10B parameters performant in science, math, and coding through innovative training techniques.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/falcon3",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A family of efficient AI models under 10B parameters performant in science, math, and coding through innovative training techniques.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "640bcaf1",
+    "description": "95ef0236",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "ca11e4e8",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "95ef0236",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "everythinglm",
+  "name": "everythinglm",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Uncensored Llama2 based model with support for a 16K context window.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 13,
+  "page_url": "https://ollama.com/library/everythinglm",
+  "open_weight": true,
+  "tagline": "Uncensored Llama2 based model with support for a 16K context window.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "111a2ae3",
+    "description": "509c4dd4",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "c51ce410",
+    "page_url": "14d48d30",
+    "open_weight": "b326b506",
+    "tagline": "509c4dd4",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

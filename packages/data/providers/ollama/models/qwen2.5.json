@@ -1,0 +1,41 @@
+{
+  "id": "qwen2.5",
+  "name": "qwen2.5",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen2.5",
+  "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
+  "context_window": 32768,
+  "license": "apache-2.0",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/qwen2.5",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "45d84b68",
+    "family": "45d84b68",
+    "description": "c092306e",
+    "context_window": "f4376436",
+    "license": "60245731",
+    "parameters": "8f14e45f",
+    "page_url": "07cac9d8",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "bc6dcc09",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

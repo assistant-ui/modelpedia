@@ -1,0 +1,34 @@
+{
+  "id": "dolphincoder",
+  "name": "dolphincoder",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A 7B and 15B uncensored variant of the Dolphin model family that excels at coding, based on StarCoder2.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/dolphincoder",
+  "open_weight": true,
+  "tagline": "A 7B and 15B uncensored variant of the Dolphin model family that excels at coding, based on StarCoder2.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "58173fde",
+    "description": "b5f10e6f",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "d6380eb1",
+    "open_weight": "b326b506",
+    "tagline": "b5f10e6f",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "deepseek-v3",
+  "name": "deepseek-v3",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "A strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token.",
+  "context_window": 163840,
+  "license": "open-weight",
+  "parameters": 671,
+  "page_url": "https://ollama.com/library/deepseek-v3",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "61b133fc",
+    "family": "4b81b92d",
+    "description": "a5d751a5",
+    "context_window": "7edab444",
+    "license": "6327aaea",
+    "parameters": "5dd9db5e",
+    "page_url": "5dd095d6",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "a5d751a5",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

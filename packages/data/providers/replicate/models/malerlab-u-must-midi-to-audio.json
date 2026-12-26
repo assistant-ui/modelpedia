@@ -3,14 +3,14 @@
   "name": "U Must Midi To Audio",
   "created_by": "malerlab",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "audio",
   "page_url": "https://replicate.com/malerlab/u-must-midi-to-audio",
   "_generated": {
     "name": "240d869d",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "9f84c007",
     "page_url": "0a9691eb"
   },
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-12-26"
 }

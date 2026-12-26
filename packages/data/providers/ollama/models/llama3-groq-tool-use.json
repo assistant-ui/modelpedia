@@ -1,0 +1,39 @@
+{
+  "id": "llama3-groq-tool-use",
+  "name": "llama3-groq-tool-use",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A series of models from Groq that represent a significant advancement in open-source AI capabilities for tool use/function calling.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/llama3-groq-tool-use",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A series of models from Groq that represent a significant advancement in open-source AI capabilities for tool use/function calling.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "17eed5e4",
+    "description": "2e2fd536",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "6633dbf2",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "2e2fd536",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

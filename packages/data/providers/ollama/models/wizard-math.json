@@ -1,0 +1,34 @@
+{
+  "id": "wizard-math",
+  "name": "wizard-math",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Model focused on math and logic problems",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/wizard-math",
+  "open_weight": true,
+  "tagline": "Model focused on math and logic problems",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "e80a63bb",
+    "description": "17b9e1bd",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "9f9bb1e4",
+    "open_weight": "b326b506",
+    "tagline": "17b9e1bd",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

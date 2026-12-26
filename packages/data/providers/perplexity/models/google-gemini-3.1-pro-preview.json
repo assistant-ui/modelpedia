@@ -3,7 +3,7 @@
   "name": "Gemini 3.1 Pro Preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "family": "gemini-3.1",
   "capabilities": {
     "streaming": true
@@ -22,8 +22,7 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "modalities": "68e53d93",
-    "pricing_notes": "30fb49a4",
-    "status": "2e2f74dc"
+    "pricing_notes": "30fb49a4"
   },
   "model_type": "chat",
   "license": "proprietary",
@@ -34,6 +33,5 @@
   },
   "pricing_notes": [
     "Input: 2.00 (≤200k) 4.00 (>200k); Output: 12.00 (≤200k) 18.00 (>200k) per 1M tokens."
-  ],
-  "status": "deprecated"
+  ]
 }

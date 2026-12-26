@@ -4,7 +4,7 @@
   "created_by": "moonshot",
   "source": "official",
   "family": "kimi-k2.7",
-  "description": "Kimi K2.7 Code is Moonshot AI&#39;s coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
+  "description": "Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
   "release_date": "2026-06-12",
   "context_window": 262144,
   "reasoning_tokens": true,
@@ -12,7 +12,7 @@
   "page_url": "https://ollama.com/library/kimi-k2.7-code",
   "open_weight": true,
   "model_type": "chat",
-  "tagline": "Kimi K2.7 Code is Moonshot AI&#39;s coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
+  "tagline": "Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
   "capabilities": {
     "streaming": true,
     "vision": true,
@@ -21,14 +21,14 @@
     "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "tools": ["function_calling"],
   "_generated": {
     "name": "f0880691",
     "family": "4bc6ec57",
-    "description": "3897a058",
+    "description": "6741ec97",
     "release_date": "28358d71",
     "context_window": "4a1d32eb",
     "reasoning_tokens": "b326b506",
@@ -36,10 +36,10 @@
     "page_url": "1152916a",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "tagline": "3897a058",
+    "tagline": "6741ec97",
     "capabilities": "f7041f91",
-    "modalities": "68e53d93",
+    "modalities": "6399757e",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-09-29"
+  "last_updated": "2026-12-26"
 }

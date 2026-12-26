@@ -1,0 +1,41 @@
+{
+  "id": "mistral-nemo",
+  "name": "mistral-nemo",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "mistral-nemo",
+  "description": "A state-of-the-art 12B model with 128k context length, built by Mistral AI in collaboration with NVIDIA.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 12,
+  "page_url": "https://ollama.com/library/mistral-nemo",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A state-of-the-art 12B model with 128k context length, built by Mistral AI in collaboration with NVIDIA.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "75e1af53",
+    "family": "75e1af53",
+    "description": "66d90f56",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c20ad4d7",
+    "page_url": "d11c9274",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "66d90f56",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -4,7 +4,7 @@
   "created_by": "google",
   "source": "official",
   "family": "gemini-4",
-  "description": "Gemini 4 Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens. Use your coding agent to migrate to Gemini 4 Neon: ```prompt Migrate this project to gemini-4-neon using https://aistudio.google.com/docs/models/gemini-4-neon.md and https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me to confirm which files or directories to edit first. ```",
+  "description": "Gemini Neon (`gemini-4-neon`) brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows, featuring a unified 1M-token context window and long decode up to 1M tokens.",
   "status": "active",
   "context_window": 1048576,
   "max_output_tokens": 65536,
@@ -58,7 +58,7 @@
   "_generated": {
     "name": "b5e67c7d",
     "family": "bd0f233d",
-    "description": "0d17c9ed",
+    "description": "a816c605",
     "status": "379ac110",
     "context_window": "7d28a051",
     "max_output_tokens": "297ce0b3",
@@ -70,7 +70,9 @@
     "modalities": "c569b149",
     "pricing": "858361c6",
     "tools": "f0c1dc7e",
-    "endpoints": "20e16908"
+    "endpoints": "20e16908",
+    "release_date": "1b67f42e"
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-26",
+  "release_date": "2026-11-18"
 }

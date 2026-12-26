@@ -1,7 +1,7 @@
 {
   "id": "muse-spark-open",
   "name": "muse-spark-open",
-  "created_by": "unknown",
+  "created_by": "meta",
   "source": "official",
   "description": "Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.",
   "release_date": "2026-10-15",
@@ -19,7 +19,7 @@
     "reasoning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "tools": ["function_calling"],
@@ -34,10 +34,10 @@
     "open_weight": "b326b506",
     "tagline": "29f2f072",
     "capabilities": "3e581b07",
-    "modalities": "68e53d93",
+    "modalities": "6399757e",
     "tools": "f0c1dc7e",
     "reasoning_tokens": "b326b506"
   },
-  "last_updated": "2026-11-04",
+  "last_updated": "2026-12-26",
   "reasoning_tokens": true
 }

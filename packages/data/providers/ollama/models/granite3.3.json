@@ -1,0 +1,39 @@
+{
+  "id": "granite3.3",
+  "name": "granite3.3",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "IBM Granite 2B and 8B models are 128K context length language models that have been fine-tuned for improved reasoning and instruction-following capabilities.",
+  "context_window": 131072,
+  "license": "apache-2.0",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/granite3.3",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "IBM Granite 2B and 8B models are 128K context length language models that have been fine-tuned for improved reasoning and instruction-following capabilities.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "2c43a13b",
+    "description": "5f6f8b18",
+    "context_window": "f7de594e",
+    "license": "60245731",
+    "parameters": "c9f0f895",
+    "page_url": "4495850a",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "5f6f8b18",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

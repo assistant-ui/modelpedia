@@ -3,17 +3,18 @@
   "name": "devstral-2",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-07-31",
+  "last_updated": "2026-12-26",
   "family": "devstral",
   "capabilities": {
     "streaming": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "tool_call": true
   },
   "model_type": "code",
   "_generated": {
     "name": "00e7b6e7",
     "family": "e626e93e",
-    "capabilities": "9c665f5d",
+    "capabilities": "7c09924d",
     "model_type": "b6cc3ff4",
     "description": "ae45a6c5",
     "release_date": "57064400",
@@ -24,7 +25,7 @@
     "license": "3c4c3ba5",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
-    "status": "2e2f74dc"
+    "tools": "f0c1dc7e"
   },
   "description": "123B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
   "release_date": "2025-12-08",
@@ -38,5 +39,5 @@
     "input": ["text"],
     "output": ["text"]
   },
-  "status": "deprecated"
+  "tools": ["function_calling"]
 }

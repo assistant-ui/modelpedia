@@ -5,8 +5,10 @@ import {
   inferFamily,
   inferParameters,
   type ModelEntry,
+  readModelJson,
   readSources,
   runGenerate,
+  sanitizeModelId,
   upsertWithSnapshot,
 } from "./shared.ts";
 
@@ -107,6 +109,11 @@ async function main() {
     if (m.expiration_date) {
       entry.status = "deprecated";
       entry.deprecation_date = m.expiration_date;
+    } else if (
+      readModelJson("openrouter", sanitizeModelId(m.id))?.deprecation_date
+    ) {
+      // OpenRouter withdrew the expiration it had announced.
+      entry.status = "active";
     }
 
     if (m.context_length) entry.context_window = m.context_length;

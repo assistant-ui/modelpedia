@@ -1,0 +1,34 @@
+{
+  "id": "yarn-mistral",
+  "name": "yarn-mistral",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "An extension of Mistral to support context windows of 64K or 128K.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/yarn-mistral",
+  "open_weight": true,
+  "tagline": "An extension of Mistral to support context windows of 64K or 128K.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "734d16f5",
+    "description": "2c2ac5a6",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "e1d65cbc",
+    "open_weight": "b326b506",
+    "tagline": "2c2ac5a6",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

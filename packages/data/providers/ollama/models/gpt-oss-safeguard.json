@@ -1,0 +1,44 @@
+{
+  "id": "gpt-oss-safeguard",
+  "name": "gpt-oss-safeguard",
+  "created_by": "openai",
+  "source": "official",
+  "family": "gpt-oss",
+  "description": "gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss",
+  "context_window": 131072,
+  "reasoning_tokens": true,
+  "license": "apache-2.0",
+  "parameters": 20,
+  "page_url": "https://ollama.com/library/gpt-oss-safeguard",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "cc578d22",
+    "family": "82d0cb0b",
+    "description": "99c220e7",
+    "context_window": "f7de594e",
+    "reasoning_tokens": "b326b506",
+    "license": "60245731",
+    "parameters": "98f13708",
+    "page_url": "e40e94c8",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "99c220e7",
+    "capabilities": "4043afaa",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

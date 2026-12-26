@@ -3,7 +3,7 @@
   "name": "gemini-2.5-flash-preview-05-20",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-2.5",
   "status": "deprecated",
   "deprecation_date": "2025-11-18",
@@ -55,9 +55,11 @@
     "pricing": "556c5687",
     "model_type": "d669f408",
     "license": "9186c466",
-    "open_weight": "68934a3e"
+    "open_weight": "68934a3e",
+    "release_date": "c5fedeb7"
   },
   "model_type": "chat",
   "license": "proprietary",
-  "open_weight": false
+  "open_weight": false,
+  "release_date": "2025-05-20"
 }

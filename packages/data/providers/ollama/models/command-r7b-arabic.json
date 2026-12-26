@@ -1,0 +1,41 @@
+{
+  "id": "command-r7b-arabic",
+  "name": "command-r7b-arabic",
+  "created_by": "cohere",
+  "source": "official",
+  "family": "command-r",
+  "description": "A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/command-r7b-arabic",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "5f1f86fa",
+    "family": "439d5b76",
+    "description": "d4c8a094",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "5a4b6c4c",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "d4c8a094",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

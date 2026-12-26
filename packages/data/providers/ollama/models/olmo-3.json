@@ -12,7 +12,9 @@
   "tagline": "Olmo is a series of Open language models designed to enable the science of language models.",
   "capabilities": {
     "streaming": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "tool_call": true,
+    "reasoning": true
   },
   "modalities": {
     "input": ["text"],
@@ -27,10 +29,12 @@
     "page_url": "cbd1b3f5",
     "open_weight": "b326b506",
     "tagline": "d52d45d3",
-    "capabilities": "9c665f5d",
+    "capabilities": "dcffc891",
     "modalities": "68e53d93",
-    "status": "2e2f74dc"
+    "reasoning_tokens": "b326b506",
+    "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-07-31",
-  "status": "deprecated"
+  "last_updated": "2026-12-26",
+  "reasoning_tokens": true,
+  "tools": ["function_calling"]
 }

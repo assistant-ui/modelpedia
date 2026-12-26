@@ -1,0 +1,32 @@
+{
+  "id": "notux",
+  "name": "notux",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A top-performing mixture of experts model, fine-tuned with high-quality data.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/notux",
+  "open_weight": true,
+  "tagline": "A top-performing mixture of experts model, fine-tuned with high-quality data.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "58d9438d",
+    "description": "ae4c5269",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "page_url": "b8ade0da",
+    "open_weight": "b326b506",
+    "tagline": "ae4c5269",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "codeqwen",
+  "name": "codeqwen",
+  "created_by": "qwen",
+  "source": "official",
+  "description": "CodeQwen1.5 is a large language model pretrained on a large amount of code data.",
+  "context_window": 65536,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/codeqwen",
+  "open_weight": true,
+  "tagline": "CodeQwen1.5 is a large language model pretrained on a large amount of code data.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "73a75176",
+    "description": "1210825b",
+    "context_window": "297ce0b3",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "45ec4284",
+    "open_weight": "b326b506",
+    "tagline": "1210825b",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

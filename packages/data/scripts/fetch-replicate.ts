@@ -1,4 +1,6 @@
-import { fetchText } from "./parse.ts";
+import * as fs from "node:fs";
+import * as path from "node:path";
+import { fetchText, fetchWithRetry, pMap } from "./parse.ts";
 import {
   createdByFromModelId,
   displayNameFromId,
@@ -6,8 +8,10 @@ import {
   fetchJsonWithOptionalBearer,
 } from "./provider-fetch-utils.ts";
 import {
+  assertParsed,
   envOrNull,
   type ModelEntry,
+  PROVIDERS_DIR,
   readSources,
   runGenerate,
   upsertModel,
@@ -85,11 +89,59 @@ async function fetchExploreModels() {
   }));
 }
 
+/**
+ * Known models that are still online but not on the explore page.
+ *
+ * Explore is a showcase, not the catalog, and the catalog API needs a token.
+ * Without this the sweep retires every model that leaves the showcase. Only a
+ * 404 counts as gone; an error or a timeout says nothing about the model.
+ */
+async function fetchKnownModels(listed: Set<string>) {
+  const dir = path.join(PROVIDERS_DIR, "replicate", "models");
+  const known = fs
+    .readdirSync(dir)
+    .filter((file) => file.endsWith(".json"))
+    .map(
+      (file) =>
+        JSON.parse(fs.readFileSync(path.join(dir, file), "utf-8")) as {
+          id: string;
+          name: string;
+        },
+    )
+    .filter((model) => !listed.has(model.id));
+
+  const checked = await pMap(
+    known,
+    async ({ id, name }) => {
+      const page_url = `https://replicate.com/${id}`;
+      try {
+        const res = await fetchWithRetry(page_url, {
+          method: "HEAD",
+          signal: AbortSignal.timeout(20_000),
+        });
+        if (res.status === 404) return undefined;
+      } catch {}
+      return { id, name, page_url };
+    },
+    8,
+  );
+  return checked.filter((model) => model !== undefined);
+}
+
 async function main() {
   const token = envOrNull("REPLICATE_API_TOKEN", "REPLICATE_API_KEY");
-  const models = token
-    ? await fetchApiModels(token)
-    : await fetchExploreModels();
+  const models: Awaited<ReturnType<typeof fetchApiModels>> = [];
+  if (token) {
+    models.push(...(await fetchApiModels(token)));
+  } else {
+    const explore = await fetchExploreModels();
+    assertParsed(explore.length, "replicate (explore)");
+    const known = await fetchKnownModels(new Set(explore.map((m) => m.id)));
+    console.log(
+      `${explore.length} models on explore, ${known.length} more still online`,
+    );
+    models.push(...explore, ...known);
+  }
 
   console.log(`Parsed ${models.length} Replicate models`);
 

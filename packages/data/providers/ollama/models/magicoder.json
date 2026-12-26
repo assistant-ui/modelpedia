@@ -1,0 +1,34 @@
+{
+  "id": "magicoder",
+  "name": "magicoder",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "🎩 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/magicoder",
+  "open_weight": true,
+  "tagline": "🎩 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9f100f12",
+    "description": "3fbd6dc8",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "0c2bb9bd",
+    "open_weight": "b326b506",
+    "tagline": "3fbd6dc8",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

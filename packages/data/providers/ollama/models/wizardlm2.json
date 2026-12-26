@@ -1,0 +1,34 @@
+{
+  "id": "wizardlm2",
+  "name": "wizardlm2",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "State of the art large language model from Microsoft AI with improved performance on complex chat, multilingual, reasoning and agent use cases.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/wizardlm2",
+  "open_weight": true,
+  "tagline": "State of the art large language model from Microsoft AI with improved performance on complex chat, multilingual, reasoning and agent use cases.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "ead03932",
+    "description": "04ffda95",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "1e86913c",
+    "open_weight": "b326b506",
+    "tagline": "04ffda95",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

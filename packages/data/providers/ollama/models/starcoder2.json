@@ -1,0 +1,34 @@
+{
+  "id": "starcoder2",
+  "name": "starcoder2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "StarCoder2 is the next generation of transparently trained open code LLMs that comes in three sizes: 3B, 7B and 15B parameters.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/starcoder2",
+  "open_weight": true,
+  "tagline": "StarCoder2 is the next generation of transparently trained open code LLMs that comes in three sizes: 3B, 7B and 15B parameters.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "fb2e218b",
+    "description": "a8e50379",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "cd53b87f",
+    "open_weight": "b326b506",
+    "tagline": "a8e50379",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "snowflake-arctic-embed2",
+  "name": "snowflake-arctic-embed2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Snowflake's frontier embedding model. Arctic Embed 2.0 adds multilingual support without sacrificing English performance or scalability.",
+  "context_window": 8192,
+  "model_type": "embed",
+  "license": "apache-2.0",
+  "parameters": 1,
+  "page_url": "https://ollama.com/library/snowflake-arctic-embed2",
+  "open_weight": true,
+  "tagline": "Snowflake's frontier embedding model.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "4189299b",
+    "description": "ebb2fead",
+    "context_window": "77441296",
+    "model_type": "764cb3de",
+    "license": "60245731",
+    "parameters": "c4ca4238",
+    "page_url": "80df9719",
+    "open_weight": "b326b506",
+    "tagline": "f752874c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

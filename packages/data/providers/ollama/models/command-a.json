@@ -1,0 +1,41 @@
+{
+  "id": "command-a",
+  "name": "command-a",
+  "created_by": "cohere",
+  "source": "official",
+  "family": "command-a",
+  "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 111,
+  "page_url": "https://ollama.com/library/command-a",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "8e3865ab",
+    "family": "8e3865ab",
+    "description": "6b91e3c9",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "698d51a1",
+    "page_url": "caf25faf",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "6b91e3c9",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

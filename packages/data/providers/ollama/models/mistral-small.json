@@ -1,0 +1,41 @@
+{
+  "id": "mistral-small",
+  "name": "mistral-small",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "mistral-small",
+  "description": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B.",
+  "context_window": 32768,
+  "license": "apache-2.0",
+  "parameters": 24,
+  "page_url": "https://ollama.com/library/mistral-small",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "275918a5",
+    "family": "275918a5",
+    "description": "2faac7bd",
+    "context_window": "f4376436",
+    "license": "60245731",
+    "parameters": "1ff1de77",
+    "page_url": "b56b6d4b",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "2faac7bd",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "llava-phi3",
+  "name": "llava-phi3",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A new small LLaVA model fine-tuned from Phi 3 Mini.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 3.8,
+  "page_url": "https://ollama.com/library/llava-phi3",
+  "open_weight": true,
+  "tagline": "A new small LLaVA model fine-tuned from Phi 3 Mini.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "86f294d8",
+    "description": "a0793394",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "80a938c3",
+    "page_url": "e6081b57",
+    "open_weight": "b326b506",
+    "tagline": "a0793394",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

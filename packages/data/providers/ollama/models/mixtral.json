@@ -1,0 +1,41 @@
+{
+  "id": "mixtral",
+  "name": "mixtral",
+  "created_by": "mistral",
+  "source": "official",
+  "family": "mixtral",
+  "description": "A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 22,
+  "page_url": "https://ollama.com/library/mixtral",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "3c47d372",
+    "family": "3c47d372",
+    "description": "048bd9ea",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "b6d767d2",
+    "page_url": "0afdc59e",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "048bd9ea",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "embeddinggemma",
+  "name": "embeddinggemma",
+  "created_by": "google",
+  "source": "official",
+  "family": "embed",
+  "description": "EmbeddingGemma is a 300M parameter embedding model from Google.",
+  "context_window": 2048,
+  "model_type": "embed",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/embeddinggemma",
+  "open_weight": true,
+  "tagline": "EmbeddingGemma is a 300M parameter embedding model from Google.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "d85d5155",
+    "family": "764cb3de",
+    "description": "132ee493",
+    "context_window": "05192834",
+    "model_type": "764cb3de",
+    "license": "6327aaea",
+    "page_url": "4e2f1985",
+    "open_weight": "b326b506",
+    "tagline": "132ee493",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

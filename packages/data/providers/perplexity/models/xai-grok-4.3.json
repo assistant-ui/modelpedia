@@ -28,12 +28,10 @@
     "pricing": "64e647aa",
     "open_weight": "68934a3e",
     "modalities": "68e53d93",
-    "pricing_notes": "53a4ac8c",
-    "status": "2e2f74dc"
+    "pricing_notes": "53a4ac8c"
   },
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "pricing_notes": [
     "Input: 1.25 (\\<200k) 2.50 (≥200k); Output: 2.50 (\\<200k) 5.00 (≥200k) per 1M tokens."
-  ],
-  "status": "deprecated"
+  ]
 }

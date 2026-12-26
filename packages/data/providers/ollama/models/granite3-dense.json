@@ -1,0 +1,39 @@
+{
+  "id": "granite3-dense",
+  "name": "granite3-dense",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
+  "context_window": 4096,
+  "license": "apache-2.0",
+  "parameters": 2,
+  "page_url": "https://ollama.com/library/granite3-dense",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "6ef7e3c8",
+    "description": "b0de5873",
+    "context_window": "f7efa4f8",
+    "license": "60245731",
+    "parameters": "c81e728d",
+    "page_url": "390c238f",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "b0de5873",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

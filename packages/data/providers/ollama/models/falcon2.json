@@ -1,0 +1,36 @@
+{
+  "id": "falcon2",
+  "name": "falcon2",
+  "created_by": "tii",
+  "source": "official",
+  "description": "Falcon2 is an 11B parameters causal decoder-only model built by TII and trained over 5T tokens.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 11,
+  "page_url": "https://ollama.com/library/falcon2",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Falcon2 is an 11B parameters causal decoder-only model built by TII and trained over 5T tokens.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "5058b2a8",
+    "description": "3283f85e",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "6512bd43",
+    "page_url": "76aff2fc",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "3283f85e",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

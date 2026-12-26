@@ -1,0 +1,32 @@
+{
+  "id": "mxbai-embed-large",
+  "name": "mxbai-embed-large",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "State-of-the-art large embedding model from mixedbread.ai",
+  "model_type": "embed",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/mxbai-embed-large",
+  "open_weight": true,
+  "tagline": "State-of-the-art large embedding model from mixedbread.ai",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "aa70d763",
+    "description": "15af66a6",
+    "model_type": "764cb3de",
+    "license": "6327aaea",
+    "page_url": "39acc9b0",
+    "open_weight": "b326b506",
+    "tagline": "15af66a6",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

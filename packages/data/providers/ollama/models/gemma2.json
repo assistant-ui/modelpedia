@@ -1,0 +1,36 @@
+{
+  "id": "gemma2",
+  "name": "gemma2",
+  "created_by": "google",
+  "source": "official",
+  "description": "Google Gemma 2 is a high-performing and efficient model available in three sizes: 2B, 9B, and 27B.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 9,
+  "page_url": "https://ollama.com/library/gemma2",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Google Gemma 2 is a high-performing and efficient model available in three sizes: 2B, 9B, and 27B.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b0fe5348",
+    "description": "b48a3621",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "45c48cce",
+    "page_url": "b205a5cb",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "b48a3621",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

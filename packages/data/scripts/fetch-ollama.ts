@@ -1,5 +1,6 @@
-import { fetchJson, fetchText, pMap } from "./parse.ts";
+import { fetchJson, fetchText, pMap, unescapeHtml } from "./parse.ts";
 import {
+  assertParsed,
   inferFamily,
   type ModelEntry,
   readSources,
@@ -14,7 +15,7 @@ import {
 
 const sources = readSources("ollama");
 const API_URL = sources.api as string;
-const SEARCH_URL = sources.search as string;
+const LIBRARY_URL = sources.library as string;
 const CONCURRENCY = 8;
 
 // ── Types ──
@@ -26,42 +27,46 @@ interface OllamaApiModel {
   size: number;
 }
 
-interface SearchModelInfo {
+interface LibraryModelInfo {
   capabilities: string[];
   paramSizes: number[];
 }
 
 // ── Helpers ──
 
-function extractCreator(name: string): string {
-  const n = name.toLowerCase();
-  if (n.includes("llama") || n.includes("maverick") || n.includes("scout"))
-    return "meta";
-  if (n.includes("qwen")) return "qwen";
-  if (n.includes("gemma") || n.includes("gemini")) return "google";
-  if (
-    n.includes("mistral") ||
-    n.includes("ministral") ||
-    n.includes("devstral") ||
-    n.includes("codestral") ||
-    n.includes("pixtral") ||
-    n.includes("magistral")
-  )
-    return "mistral";
-  if (n.includes("deepseek")) return "deepseek";
-  if (n.includes("nemotron")) return "nvidia";
-  if (n.includes("glm")) return "zai";
-  if (n.includes("kimi")) return "moonshot";
-  if (n.includes("minimax")) return "minimax";
-  if (n.includes("gpt-oss")) return "openai";
-  if (n.includes("phi")) return "microsoft";
-  if (n.includes("granite")) return "ibm";
-  if (n.includes("mimo")) return "xiaomi";
-  if (n.includes("lfm")) return "liquid";
-  if (n.includes("falcon")) return "tii";
-  if (n.includes("rnj")) return "essentialai";
-  if (n.includes("cogito")) return "deepcogito";
-  return "unknown";
+/**
+ * Creators by how their models are named. Matched at the start of the name
+ * only: "dolphin3" contains "phi", and community fine-tunes such as
+ * "medllama2" are not made by the lab whose model they build on.
+ */
+const CREATORS: [RegExp, string][] = [
+  [/^(?:code)?llama(?!-pro|2-|3-(?:chatqa|gradient|groq))|^muse-/, "meta"],
+  [/^llama3-chatqa|^nemotron/, "nvidia"],
+  [/^(?:code)?qwen|^qwq/, "qwen"],
+  [/^(?:code|embedding|function|med|shield|translate)?gemma|^gemini/, "google"],
+  [
+    /^(?:mistral(?!-openorca|lite)|ministral|mixtral|devstral|codestral|pixtral|magistral|mathstral)/,
+    "mistral",
+  ],
+  [/^deepseek/, "deepseek"],
+  [/^glm|^codegeex/, "zai"],
+  [/^kimi/, "moonshot"],
+  [/^minimax/, "minimax"],
+  [/^gpt-oss/, "openai"],
+  [/^phi\d?(?:[.-]|$)|^orca2|^wizardlm2/, "microsoft"],
+  [/^granite/, "ibm"],
+  [/^mimo/, "xiaomi"],
+  [/^lfm/, "liquid"],
+  [/^falcon/, "tii"],
+  [/^rnj/, "essentialai"],
+  [/^cogito/, "deepcogito"],
+  [/^command-|^aya/, "cohere"],
+  [/^stable-code|^stablelm\d?$/, "stability"],
+];
+
+export function extractCreator(name: string): string {
+  const id = name.toLowerCase();
+  return CREATORS.find(([pattern]) => pattern.test(id))?.[1] ?? "unknown";
 }
 
 /** Extract parameter count (billions) from an API tag like ":70b", ":235b", ":1t". */
@@ -75,7 +80,7 @@ function parseTagParams(modelName: string): number | undefined {
   return undefined;
 }
 
-/** Map Ollama search-page capability tags to ModelEntry capabilities. */
+/** Map Ollama library-page capability tags to ModelEntry capabilities. */
 function mapCapabilities(tags: string[]): Record<string, boolean> {
   const caps: Record<string, boolean> = { streaming: true };
   for (const tag of tags) {
@@ -94,7 +99,7 @@ function extractPageDescription(html: string): string | undefined {
   ]) {
     const m = html.match(re);
     if (m?.[1]) {
-      const desc = m[1].trim();
+      const desc = unescapeHtml(m[1]).trim();
       // Skip generic Ollama tagline
       if (desc.length > 30 && !desc.startsWith("Get up and running"))
         return desc;
@@ -181,43 +186,42 @@ async function fetchFromApi(): Promise<OllamaApiModel[]> {
   }
 }
 
-/** Parse search page for model names, descriptions, and capability tags. */
-async function fetchFromSearch(): Promise<Map<string, SearchModelInfo>> {
-  const result = new Map<string, SearchModelInfo>();
-  try {
-    const html = await fetchText(SEARCH_URL);
-    const modelMatches = [...html.matchAll(/href="\/library\/([\w.-]+)"/g)];
-    const seen = new Set<string>();
+/** Parse the library page, which lists every model, for names and tags. */
+export function parseLibrary(html: string): Map<string, LibraryModelInfo> {
+  const result = new Map<string, LibraryModelInfo>();
+  // One <li> per model, so a model never picks up its neighbour's tags.
+  for (const item of html.split(/<li\b/).slice(1)) {
+    const name = item.match(/href="\/library\/([\w.-]+)"/)?.[1];
+    if (!name || result.has(name)) continue;
 
-    for (const match of modelMatches) {
-      const name = match[1];
-      if (seen.has(name)) continue;
-      seen.add(name);
-
-      // Get surrounding HTML for tag extraction
-      const idx = html.indexOf(match[0]);
-      const block = html.slice(idx, idx + 2000);
-
-      const capabilities: string[] = [];
-      for (const cap of ["vision", "tools", "thinking"]) {
-        if (block.match(new RegExp(`>${cap}<`, "i"))) capabilities.push(cap);
-      }
-
-      // Extract parameter size tags like ">30b<", ">120b<"
-      const paramSizes = [
+    const tags = [...item.matchAll(/<span[^>]*>\s*([^<>]+?)\s*<\/span>/g)].map(
+      (match) => match[1].toLowerCase(),
+    );
+    result.set(name, {
+      capabilities: ["vision", "tools", "thinking", "embedding"].filter((cap) =>
+        tags.includes(cap),
+      ),
+      // Size tags like "30b" or "120b"
+      paramSizes: [
         ...new Set(
-          [...block.matchAll(/>(\d+(?:\.\d+)?)[bB]</g)].map((m) =>
-            Number.parseFloat(m[1]),
-          ),
+          tags
+            .map((tag) => tag.match(/^(\d+(?:\.\d+)?)b$/)?.[1])
+            .filter((size) => size !== undefined)
+            .map(Number),
         ),
-      ];
-
-      result.set(name, { capabilities, paramSizes });
-    }
-  } catch {
-    /* ignore */
+      ],
+    });
   }
   return result;
+}
+
+async function fetchFromLibrary(): Promise<Map<string, LibraryModelInfo>> {
+  try {
+    return parseLibrary(await fetchText(LIBRARY_URL));
+  } catch (err) {
+    console.warn("Could not fetch the library page:", err);
+    return new Map();
+  }
 }
 
 /** Fetch a model's library page for description. */
@@ -234,9 +238,9 @@ async function fetchModelPage(name: string): Promise<string | null> {
 async function main() {
   console.log("Fetching Ollama models...");
 
-  const [apiModels, searchData] = await Promise.all([
+  const [apiModels, libraryData] = await Promise.all([
     fetchFromApi(),
-    fetchFromSearch(),
+    fetchFromLibrary(),
   ]);
 
   // Group API models by base name, collect params and latest date
@@ -261,10 +265,14 @@ async function main() {
     }
   }
 
+  // The API alone lists a few dozen cloud models, so going on without the
+  // library would retire everything else.
+  assertParsed(libraryData.size, "ollama (library)");
+
   // Merge model names from both sources
-  const allNames = [...new Set([...apiMap.keys(), ...searchData.keys()])];
+  const allNames = [...new Set([...apiMap.keys(), ...libraryData.keys()])];
   console.log(
-    `Found ${allNames.length} unique models (${apiMap.size} from API, ${searchData.size} from search)`,
+    `Found ${allNames.length} unique models (${apiMap.size} from API, ${libraryData.size} from library)`,
   );
 
   // Fetch model pages for descriptions
@@ -277,7 +285,7 @@ async function main() {
   for (let i = 0; i < allNames.length; i++) {
     const name = allNames[i];
     const api = apiMap.get(name);
-    const search = searchData.get(name);
+    const library = libraryData.get(name);
     const page = pages[i];
 
     // Description from model page
@@ -289,22 +297,22 @@ async function main() {
     // Context window from model page
     const context_window = page ? extractContextWindow(page) : undefined;
 
-    // Capabilities from search page tags
-    const capabilities = mapCapabilities(search?.capabilities ?? []);
+    // Capabilities from library page tags
+    const capabilities = mapCapabilities(library?.capabilities ?? []);
 
     // Release date from API modified_at
     const release_date = api?.modified_at?.split("T")[0];
 
     // Parameters resolution:
     // 1. API tags — use if all variants agree on one value
-    // 2. Search page — use if exactly one param size tag
+    // 2. Library page — use if exactly one param size tag
     // 3. Model page — extract from "latest" variant or description
     let parameters: number | undefined;
     let active_parameters: number | undefined;
     if (api?.allParams.size === 1) {
       parameters = [...api.allParams][0];
-    } else if (search?.paramSizes.length === 1) {
-      parameters = search.paramSizes[0];
+    } else if (library?.paramSizes.length === 1) {
+      parameters = library.paramSizes[0];
     }
     // Always try model page for MoE active_parameters (and parameters fallback)
     if (page) {
@@ -326,6 +334,9 @@ async function main() {
       name,
       created_by: extractCreator(name),
       family: inferFamily(name),
+      model_type: library?.capabilities.includes("embedding")
+        ? "embed"
+        : undefined,
       description,
       page_url: `https://ollama.com/library/${name}`,
       release_date,
@@ -346,7 +357,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

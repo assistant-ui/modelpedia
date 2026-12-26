@@ -1,0 +1,39 @@
+{
+  "id": "nemotron-mini",
+  "name": "nemotron-mini",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "A commercial-friendly small language model by NVIDIA optimized for roleplay, RAG QA, and function calling.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 4,
+  "page_url": "https://ollama.com/library/nemotron-mini",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A commercial-friendly small language model by NVIDIA optimized for roleplay, RAG QA, and function calling.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "894b3b62",
+    "description": "80e81fb9",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "a87ff679",
+    "page_url": "fdfcb9f4",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "80e81fb9",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

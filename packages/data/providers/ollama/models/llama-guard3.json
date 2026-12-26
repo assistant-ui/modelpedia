@@ -1,0 +1,38 @@
+{
+  "id": "llama-guard3",
+  "name": "llama-guard3",
+  "created_by": "meta",
+  "source": "official",
+  "family": "llama-guard",
+  "description": "Llama Guard 3 is a series of models fine-tuned for content safety classification of LLM inputs and responses.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/llama-guard3",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Llama Guard 3 is a series of models fine-tuned for content safety classification of LLM inputs and responses.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "fe22f94c",
+    "family": "3190be28",
+    "description": "5ddea444",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "5719db0d",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "5ddea444",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

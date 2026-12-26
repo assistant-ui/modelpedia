@@ -1,0 +1,34 @@
+{
+  "id": "stablelm2",
+  "name": "stablelm2",
+  "created_by": "stability",
+  "source": "official",
+  "description": "Stable LM 2 is a state-of-the-art 1.6B and 12B parameter language model trained on multilingual data in English, Spanish, German, Italian, French, Portuguese, and Dutch.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 1.6,
+  "page_url": "https://ollama.com/library/stablelm2",
+  "open_weight": true,
+  "tagline": "Stable LM 2 is a state-of-the-art 1.6B and 12B parameter language model trained on multilingual data in English, Spanish, German, Italian, French, Portuguese, and Dutch.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "a0b88a86",
+    "description": "9942ace4",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "4341447b",
+    "page_url": "e81a45e1",
+    "open_weight": "b326b506",
+    "tagline": "9942ace4",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

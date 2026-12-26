@@ -1,0 +1,34 @@
+{
+  "id": "dbrx",
+  "name": "dbrx",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "DBRX is an open, general-purpose LLM created by Databricks.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 132,
+  "page_url": "https://ollama.com/library/dbrx",
+  "open_weight": true,
+  "tagline": "DBRX is an open, general-purpose LLM created by Databricks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "60ec9ba3",
+    "description": "da9f1b9e",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "65ded535",
+    "page_url": "a8589efa",
+    "open_weight": "b326b506",
+    "tagline": "da9f1b9e",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

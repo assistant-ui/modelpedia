@@ -1,0 +1,34 @@
+{
+  "id": "wizard-vicuna-uncensored",
+  "name": "wizard-vicuna-uncensored",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/wizard-vicuna-uncensored",
+  "open_weight": true,
+  "tagline": "Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "c523fee8",
+    "description": "976154ab",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "cf547f16",
+    "open_weight": "b326b506",
+    "tagline": "976154ab",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "r1-1776",
+  "name": "r1-1776",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "parameters": 70,
+  "page_url": "https://ollama.com/library/r1-1776",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "63563887",
+    "description": "190a6904",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "parameters": "7cbbc409",
+    "page_url": "8330a79b",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "190a6904",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

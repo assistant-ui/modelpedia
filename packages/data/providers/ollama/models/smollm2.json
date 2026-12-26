@@ -1,0 +1,37 @@
+{
+  "id": "smollm2",
+  "name": "smollm2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 1.7,
+  "page_url": "https://ollama.com/library/smollm2",
+  "open_weight": true,
+  "tagline": "SmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "8857b673",
+    "description": "7854af1c",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "7fd3cdaa",
+    "page_url": "df2527cf",
+    "open_weight": "b326b506",
+    "tagline": "7854af1c",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

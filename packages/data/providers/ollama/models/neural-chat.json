@@ -1,0 +1,34 @@
+{
+  "id": "neural-chat",
+  "name": "neural-chat",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A fine-tuned model based on Mistral with good coverage of domain and language.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/neural-chat",
+  "open_weight": true,
+  "tagline": "A fine-tuned model based on Mistral with good coverage of domain and language.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "3dc418d7",
+    "description": "73fcffd0",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "e023d85e",
+    "open_weight": "b326b506",
+    "tagline": "73fcffd0",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

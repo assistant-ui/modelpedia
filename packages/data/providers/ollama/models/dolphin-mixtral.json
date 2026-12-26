@@ -1,0 +1,32 @@
+{
+  "id": "dolphin-mixtral",
+  "name": "dolphin-mixtral",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks. Created by Eric Hartford.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/dolphin-mixtral",
+  "open_weight": true,
+  "tagline": "Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "61fd7c7e",
+    "description": "15275830",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "page_url": "74c574fa",
+    "open_weight": "b326b506",
+    "tagline": "221e0e70",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

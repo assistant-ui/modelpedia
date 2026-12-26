@@ -1,0 +1,36 @@
+{
+  "id": "llama2-chinese",
+  "name": "llama2-chinese",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Llama 2 based model fine tuned to improve Chinese dialogue ability.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "parameters": 7,
+  "page_url": "https://ollama.com/library/llama2-chinese",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Llama 2 based model fine tuned to improve Chinese dialogue ability.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b978900c",
+    "description": "a27bcf7a",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "parameters": "8f14e45f",
+    "page_url": "b74c3fa0",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "a27bcf7a",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

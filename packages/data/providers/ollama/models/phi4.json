@@ -1,0 +1,36 @@
+{
+  "id": "phi4",
+  "name": "phi4",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Phi-4 is a 14B parameter, state-of-the-art open model from Microsoft.",
+  "context_window": 16384,
+  "license": "open-weight",
+  "parameters": 14,
+  "page_url": "https://ollama.com/library/phi4",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Phi-4 is a 14B parameter, state-of-the-art open model from Microsoft.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "d2fb7924",
+    "description": "2961d2d5",
+    "context_window": "c76fe1d8",
+    "license": "6327aaea",
+    "parameters": "aab32389",
+    "page_url": "048ab55b",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "2961d2d5",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

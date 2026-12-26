@@ -1,0 +1,35 @@
+{
+  "id": "minicpm-v",
+  "name": "minicpm-v",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A series of multimodal LLMs (MLLMs) designed for vision-language understanding.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/minicpm-v",
+  "open_weight": true,
+  "tagline": "A series of multimodal LLMs (MLLMs) designed for vision-language understanding.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "c03dc88d",
+    "description": "0c770fca",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "c9f0f895",
+    "page_url": "732991ae",
+    "open_weight": "b326b506",
+    "tagline": "0c770fca",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

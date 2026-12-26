@@ -1,0 +1,32 @@
+{
+  "id": "granite-embedding",
+  "name": "granite-embedding",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases.",
+  "model_type": "embed",
+  "license": "apache-2.0",
+  "page_url": "https://ollama.com/library/granite-embedding",
+  "open_weight": true,
+  "tagline": "The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "173c9b9f",
+    "description": "430315e1",
+    "model_type": "764cb3de",
+    "license": "60245731",
+    "page_url": "78f4934a",
+    "open_weight": "b326b506",
+    "tagline": "430315e1",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

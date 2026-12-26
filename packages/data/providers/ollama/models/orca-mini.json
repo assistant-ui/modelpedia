@@ -1,0 +1,34 @@
+{
+  "id": "orca-mini",
+  "name": "orca-mini",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "A general-purpose model ranging from 3 billion parameters to 70 billion, suitable for entry-level hardware.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/orca-mini",
+  "open_weight": true,
+  "tagline": "A general-purpose model ranging from 3 billion parameters to 70 billion, suitable for entry-level hardware.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "63bceaad",
+    "description": "467bcd21",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "c971a60a",
+    "open_weight": "b326b506",
+    "tagline": "467bcd21",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

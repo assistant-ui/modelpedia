@@ -3,7 +3,7 @@
   "name": "veo-3.1-generate-preview",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "status": "deprecated",
   "context_window": 1024,
   "model_type": "video",
@@ -37,7 +37,8 @@
     "description": "5af40e04",
     "tagline": "0cc905e7",
     "deprecation_date": "59575a1a",
-    "successor": "18025669"
+    "successor": "18025669",
+    "release_date": "3c659a30"
   },
   "family": "veo-3.1",
   "license": "proprietary",
@@ -45,5 +46,6 @@
   "description": "A models available through the Gemini Enterprise Agent Platform to avoid service interruptions. A state-of-the-art cinematic engine designed for high-end creative storytelling and experimental video production. Veo 3.1 is best for professional-grade 4K output, natively synchronized audio generation, and complex camera movements that require the highest level of temporal consistency and artistic control.",
   "tagline": "A state-of-the-art cinematic engine designed for high-end creative storytelling and experimental video production.",
   "deprecation_date": "2026-10-22",
-  "successor": "gemini-omni-1.2-flash"
+  "successor": "gemini-omni-1.2-flash",
+  "release_date": "2025-10-15"
 }

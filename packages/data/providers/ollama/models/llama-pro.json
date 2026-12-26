@@ -1,0 +1,34 @@
+{
+  "id": "llama-pro",
+  "name": "llama-pro",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
+  "context_window": 4096,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/llama-pro",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "45f3c17f",
+    "description": "f3c5d95b",
+    "context_window": "f7efa4f8",
+    "license": "6327aaea",
+    "page_url": "8ef23346",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "f3c5d95b",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

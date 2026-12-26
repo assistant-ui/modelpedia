@@ -1,0 +1,36 @@
+{
+  "id": "granite3-guardian",
+  "name": "granite3-guardian",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.",
+  "context_window": 8192,
+  "license": "apache-2.0",
+  "parameters": 2,
+  "page_url": "https://ollama.com/library/granite3-guardian",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9a544892",
+    "description": "e9708be8",
+    "context_window": "77441296",
+    "license": "60245731",
+    "parameters": "c81e728d",
+    "page_url": "515a9e8b",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "e9708be8",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

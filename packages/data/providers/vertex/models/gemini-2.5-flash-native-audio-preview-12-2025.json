@@ -3,7 +3,7 @@
   "name": "gemini-2.5-flash-native-audio-preview-12-2025",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-26",
   "family": "gemini-2.5",
   "status": "active",
   "knowledge_cutoff": "2025-01",
@@ -68,11 +68,13 @@
     "license": "9186c466",
     "open_weight": "68934a3e",
     "description": "a9e836f5",
-    "tagline": "e7ba59e3"
+    "tagline": "e7ba59e3",
+    "release_date": "23dc170c"
   },
   "model_type": "chat",
   "license": "proprietary",
   "open_weight": false,
   "description": "The Live API enables low-latency, real-time voice and video interactions with Gemini 2.5 Flash. It processes continuous streams of audio, video, or text to deliver immediate, human-like spoken responses, creating a natural conversational experience for your users.",
-  "tagline": "The Live API enables low-latency, real-time voice and video interactions with Gemini 2.5 Flash."
+  "tagline": "The Live API enables low-latency, real-time voice and video interactions with Gemini 2.5 Flash.",
+  "release_date": "2025-12-12"
 }

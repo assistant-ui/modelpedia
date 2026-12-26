@@ -1,0 +1,37 @@
+{
+  "id": "gemma3n",
+  "name": "gemma3n",
+  "created_by": "google",
+  "source": "official",
+  "description": "Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 4,
+  "page_url": "https://ollama.com/library/gemma3n",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "092410e6",
+    "description": "254de45d",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "a87ff679",
+    "page_url": "818ccd0f",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "254de45d",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

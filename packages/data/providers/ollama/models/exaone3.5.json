@@ -1,0 +1,34 @@
+{
+  "id": "exaone3.5",
+  "name": "exaone3.5",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 7.8,
+  "page_url": "https://ollama.com/library/exaone3.5",
+  "open_weight": true,
+  "tagline": "EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "2427f334",
+    "description": "e6c46ebb",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "90cc3a10",
+    "page_url": "5732fa83",
+    "open_weight": "b326b506",
+    "tagline": "e6c46ebb",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

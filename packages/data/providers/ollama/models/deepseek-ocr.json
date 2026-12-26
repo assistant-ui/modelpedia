@@ -1,0 +1,37 @@
+{
+  "id": "deepseek-ocr",
+  "name": "deepseek-ocr",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "DeepSeek-OCR is a vision-language model that can perform token-efficient OCR.",
+  "context_window": 8192,
+  "license": "open-weight",
+  "parameters": 3,
+  "page_url": "https://ollama.com/library/deepseek-ocr",
+  "open_weight": true,
+  "tagline": "DeepSeek-OCR is a vision-language model that can perform token-efficient OCR.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "85797ef2",
+    "family": "4b81b92d",
+    "description": "0d37ba76",
+    "context_window": "77441296",
+    "license": "6327aaea",
+    "parameters": "eccbc87e",
+    "page_url": "51ff6cac",
+    "open_weight": "b326b506",
+    "tagline": "0d37ba76",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

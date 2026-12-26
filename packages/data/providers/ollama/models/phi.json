@@ -1,0 +1,36 @@
+{
+  "id": "phi",
+  "name": "phi",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Phi-2: a 2.7B language model by Microsoft Research that demonstrates outstanding reasoning and language understanding capabilities.",
+  "context_window": 2048,
+  "license": "open-weight",
+  "parameters": 2.7,
+  "page_url": "https://ollama.com/library/phi",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Phi-2: a 2.7B language model by Microsoft Research that demonstrates outstanding reasoning and language understanding capabilities.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "f45267fc",
+    "description": "ae21fee4",
+    "context_window": "05192834",
+    "license": "6327aaea",
+    "parameters": "23cb05d4",
+    "page_url": "716a009a",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "ae21fee4",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

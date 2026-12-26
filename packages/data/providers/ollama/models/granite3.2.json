@@ -1,0 +1,39 @@
+{
+  "id": "granite3.2",
+  "name": "granite3.2",
+  "created_by": "ibm",
+  "source": "official",
+  "description": "Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.",
+  "context_window": 131072,
+  "license": "apache-2.0",
+  "parameters": 8,
+  "page_url": "https://ollama.com/library/granite3.2",
+  "open_weight": true,
+  "model_type": "chat",
+  "tagline": "Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "84d879ee",
+    "description": "12ab29ae",
+    "context_window": "f7de594e",
+    "license": "60245731",
+    "parameters": "c9f0f895",
+    "page_url": "d4f29acd",
+    "open_weight": "b326b506",
+    "model_type": "d669f408",
+    "tagline": "12ab29ae",
+    "capabilities": "5780d00a",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -3,14 +3,14 @@
   "name": "Lipsync",
   "created_by": "tmappdev",
   "source": "official",
-  "status": "deprecated",
+  "status": "active",
   "model_type": "other",
   "page_url": "https://replicate.com/tmappdev/lipsync",
   "_generated": {
     "name": "65a438d3",
-    "status": "2e2f74dc",
+    "status": "379ac110",
     "model_type": "ddb0b7bc",
     "page_url": "618f74f7"
   },
-  "last_updated": "2026-11-11"
+  "last_updated": "2026-12-26"
 }

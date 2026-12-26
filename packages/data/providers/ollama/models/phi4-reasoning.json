@@ -1,0 +1,36 @@
+{
+  "id": "phi4-reasoning",
+  "name": "phi4-reasoning",
+  "created_by": "microsoft",
+  "source": "official",
+  "description": "Phi 4 reasoning and reasoning plus are 14-billion parameter open-weight reasoning models that rival much larger models on complex reasoning tasks.",
+  "context_window": 32768,
+  "license": "open-weight",
+  "parameters": 14,
+  "page_url": "https://ollama.com/library/phi4-reasoning",
+  "open_weight": true,
+  "model_type": "reasoning",
+  "tagline": "Phi 4 reasoning and reasoning plus are 14-billion parameter open-weight reasoning models that rival much larger models on complex reasoning tasks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "746dd48d",
+    "description": "463d57d2",
+    "context_window": "f4376436",
+    "license": "6327aaea",
+    "parameters": "aab32389",
+    "page_url": "0a340e40",
+    "open_weight": "b326b506",
+    "model_type": "17475f7f",
+    "tagline": "463d57d2",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}
