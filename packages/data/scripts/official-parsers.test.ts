@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { parseTables } from "./fetch-alibaba.ts";
+import { parseLibrary } from "./fetch-baseten.ts";
 import {
   parseDeprecations as parseCerebrasDeprecations,
   parseOverview,
@@ -8,6 +9,7 @@ import {
   parseChangelog,
   parsePricingPage as parseDeepSeek,
 } from "./fetch-deepseek.ts";
+import { parseCatalog as parseMinimax } from "./fetch-minimax.ts";
 import {
   parseModelList,
   parsePricingPage as parseMoonshot,
@@ -290,5 +292,57 @@ describe("alibaba tables", () => {
       expect(table.rows[0].cells).toEqual(expected.cells);
       expect(table.rows[0].ids).toEqual(expected.ids);
     }
+  });
+});
+
+describe("baseten", () => {
+  test("reads the model list, not links or text on the page", () => {
+    const item = (url: string) => ({
+      id: "PooHGVuAR_K99KttpkosMQ",
+      name: "GLM-5.4",
+      releaseDate: "2026-11-23",
+      details: "Z AI/GLM-5.4",
+      url,
+      badges: [{ text: "Model API" }],
+      filters: { tag: ["model-apis", "llms"], publisher: ["z-ai"] },
+    });
+    const list = JSON.stringify([
+      item("/library/glm-54/"),
+      item("https://example.org/library/gpt-demo/"),
+      item("/blog/gpt-2-to-kimi-k3-explained/"),
+    ]);
+    // Cut mid-record: the page streams the list in chunks.
+    const push = (chunk: string) =>
+      `<script>self.__next_f.push([1,${JSON.stringify(chunk)}])</script>`;
+    expect(
+      parseLibrary(`<a href="/library/gpt-link/">x</a>
+<p>"/library/gpt-text/"</p><a href="/author/philip-kiely/">Philip</a>
+${push(list.slice(0, 60))}${push(list.slice(60))}`),
+    ).toEqual([
+      {
+        slug: "glm-54",
+        name: "GLM-5.4",
+        releaseDate: "2026-11-23",
+        publisher: ["z-ai"],
+        tag: ["model-apis", "llms"],
+      },
+    ]);
+  });
+});
+
+describe("minimax", () => {
+  test("splits a row that covers several models", () => {
+    const models = parseMinimax(
+      `## Available Models
+
+### Video Models
+
+| Model | Description |
+| :- | :- |
+| [T2V-01 / T2V-01-Director](https://platform.minimax.io/docs/t2v.md) | Legacy text-to-video models. |
+`,
+      "",
+    );
+    expect(models.map((m) => m.name)).toEqual(["T2V-01", "T2V-01-Director"]);
   });
 });

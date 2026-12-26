@@ -17,7 +17,9 @@
     "open_weight": "b326b506",
     "model_type": "477930e6",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "56b6ca88"
   },
-  "last_updated": "2026-10-22"
+  "last_updated": "2026-12-26",
+  "page_url": "https://www.baseten.co/library/nemotron-35-rerank/"
 }

@@ -18925,26 +18925,6 @@ export const providers: ProviderWithModels[] = [
     "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" fill-rule=\"evenodd\">\n  <path d=\"M2.316 4.8h14.682v4.8H7.31a.302.302 0 00-.308.3v4.2c0 .171.14.3.308.3h9.688v4.8h-4.686a.302.302 0 00-.308.3v4.2c0 .171.141.3.308.3h4.378a.297.297 0 00.308-.3v-4.5h4.694a.302.302 0 00.308-.3v-4.2c0-.171-.14-.3-.308-.3h-4.694V9.6h4.694A.302.302 0 0022 9.3V5.1c0-.171-.14-.3-.308-.3h-4.694V.3c0-.171-.14-.3-.308-.3H2.316A.31.31 0 002 .3v4.2c0 .171.14.3.316.3z\"/>\n</svg>",
     "models": [
       {
-        "id": "deepseek-ai",
-        "name": "deepseek-ai",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-08-02"
-      },
-      {
         "id": "deepseek-prover-v2-671b",
         "name": "deepseek-prover-v2-671b",
         "created_by": "deepseek",
@@ -18963,14 +18943,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-prover-v2-671b/"
       },
       {
         "id": "deepseek-r1-llama-70b",
         "name": "deepseek-r1-llama-70b",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "deepseek-r1",
         "capabilities": {
           "streaming": true
@@ -18985,14 +18966,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "deepseek-r1-qwen-32b",
         "name": "deepseek-r1-qwen-32b",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "deepseek-r1",
         "capabilities": {
           "streaming": true
@@ -19007,14 +18989,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "deepseek-r1-qwen-7b",
         "name": "deepseek-r1-qwen-7b",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "deepseek-r1",
         "capabilities": {
           "streaming": true
@@ -19029,7 +19012,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "deepseek-r1-zero",
@@ -19050,14 +19034,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "deepseek-r1",
         "name": "deepseek-r1",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "deepseek-r1",
         "capabilities": {
           "streaming": true
@@ -19071,14 +19056,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/deepseek-r1/"
       },
       {
         "id": "deepseek-v3-1",
         "name": "deepseek-v3-1",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "deepseek",
         "capabilities": {
           "streaming": true
@@ -19092,14 +19078,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "model_type": "chat"
+        "model_type": "chat",
+        "status": "deprecated"
       },
       {
         "id": "deepseek-v3-2",
         "name": "deepseek-v3-2",
         "created_by": "deepseek",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "deepseek",
         "capabilities": {
           "streaming": true
@@ -19113,7 +19100,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "model_type": "chat"
+        "model_type": "chat",
+        "status": "deprecated"
       },
       {
         "id": "deepseek-v3",
@@ -19134,28 +19122,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-17"
-      },
-      {
-        "id": "deepseek-v4-1-flash-1017",
-        "name": "deepseek-v4-1-flash-1017",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-18"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "deepseek-v4-flash-0731",
@@ -19176,7 +19144,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-08-02"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v4-flash-0731/"
       },
       {
         "id": "deepseek-v4-flash-vision-exp",
@@ -19201,7 +19170,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-09-09",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "description": "DeepSeek-V4 hybrid model with both non-thinking and thinking (default) modes.",
         "tagline": "DeepSeek-V4 hybrid model with both non-thinking and thinking (default) modes.",
         "context_window": 1000000,
@@ -19227,7 +19197,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-08-16"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v4-pro-0813/"
       },
       {
         "id": "deepseek-v4-pro",
@@ -19252,117 +19223,13 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-07-17",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "description": "DeepSeek-V4-Pro-0813 hybrid model with both non-thinking and thinking (default) modes.",
         "tagline": "DeepSeek-V4-Pro hybrid model with both non-thinking and thinking (default) modes.",
         "context_window": 1000000,
         "max_output_tokens": 384000,
         "license": "mit"
-      },
-      {
-        "id": "deepseek-v4.1-flash-1017-fast",
-        "name": "deepseek-v4.1-flash-1017-fast",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-30"
-      },
-      {
-        "id": "deepseek-v4.1-flash-1017",
-        "name": "deepseek-v4.1-flash-1017",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-18"
-      },
-      {
-        "id": "deepseek-v4.1-flash-1214",
-        "name": "deepseek-v4.1-flash-1214",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-15"
-      },
-      {
-        "id": "deepseek-v4.1-flash-fast",
-        "name": "deepseek-v4.1-flash-fast",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-11"
-      },
-      {
-        "id": "deepseek-v4.1-flash",
-        "name": "deepseek-v4.1-flash",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-09-11"
       },
       {
         "id": "deepseek-v4",
@@ -19383,7 +19250,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-25"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "deepseek-v41-flash-1017-fast",
@@ -19404,7 +19272,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-29"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017-fast/"
       },
       {
         "id": "deepseek-v41-flash-1017",
@@ -19425,7 +19294,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-18"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017/"
       },
       {
         "id": "deepseek-v41-flash-1214-fast",
@@ -19446,7 +19316,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-17"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214-fast/"
       },
       {
         "id": "deepseek-v41-flash-1214",
@@ -19467,7 +19338,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-15"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214/"
       },
       {
         "id": "deepseek-v41-flash-fast",
@@ -19488,28 +19360,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-11"
-      },
-      {
-        "id": "deepseek-v41-flash-more-efficient-prefill-for-coding-agents",
-        "name": "deepseek-v41-flash-more-efficient-prefill-for-coding-agents",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-09-12"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-fast/"
       },
       {
         "id": "deepseek-v41-flash",
@@ -19530,50 +19382,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-09-11"
-      },
-      {
-        "id": "deepseekv4",
-        "name": "deepseekv4",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-04-25"
-      },
-      {
-        "id": "gemma-2-26b-a4b-it",
-        "name": "gemma-2-26b-a4b-it",
-        "created_by": "google",
-        "source": "official",
-        "family": "gemma-2",
-        "parameters": 26,
-        "active_parameters": 4,
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-09"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash/"
       },
       {
         "id": "gemma-3-27b-it",
@@ -19595,7 +19405,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "gemma-4-26b-a4b-it",
@@ -19618,7 +19429,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/gemma-4-26b-a4b-it/"
       },
       {
         "id": "gemma-4-31b-it",
@@ -19640,7 +19452,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/gemma-4-31b-it/"
       },
       {
         "id": "gemma-4-e2b-it",
@@ -19661,7 +19474,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/gemma-4-e2b-it/"
       },
       {
         "id": "gemma-4-e4b-it",
@@ -19682,27 +19496,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-03"
-      },
-      {
-        "id": "gpt-2-to-kimi-k3-explained",
-        "name": "gpt-2-to-kimi-k3-explained",
-        "created_by": "openai",
-        "source": "official",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/gemma-4-e4b-it/"
       },
       {
         "id": "gpt-oss-120b-h100-throughput",
@@ -19724,14 +19519,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-07"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "gpt-oss-120b",
         "name": "gpt-oss-120b",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "gpt-oss",
         "capabilities": {
           "streaming": true,
@@ -19754,6 +19550,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "page_url": "https://www.baseten.co/library/gpt-oss-120b/",
         "description": "`gpt-oss-120b`is our most powerful open-weight model, which fits into a single  H100 GPU (117B parameters with 5.1B active parameters).",
         "tagline": "Most powerful open-weight model, fits into an H100 GPU",
         "context_window": 131072,
@@ -19766,7 +19563,7 @@ export const providers: ProviderWithModels[] = [
         "name": "gpt-oss-20b",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "gpt-oss",
         "capabilities": {
           "streaming": true,
@@ -19789,6 +19586,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "page_url": "https://www.baseten.co/library/gpt-oss-20b/",
         "description": "`gpt-oss-20b` is our medium-sized open-weight model for low latency, local, or  specialized use-cases (21B parameters with 3.6B active parameters).",
         "tagline": "Medium-sized open-weight model for low latency",
         "context_window": 131072,
@@ -19797,30 +19595,11 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0"
       },
       {
-        "id": "gptkua",
-        "name": "gptkua",
-        "created_by": "openai",
-        "source": "official",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-24"
-      },
-      {
         "id": "llama-3-1-405b-instruct",
         "name": "llama-3-1-405b-instruct",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-3",
         "capabilities": {
           "streaming": true
@@ -19835,7 +19614,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/llama-3-1-405b-instruct/"
       },
       {
         "id": "llama-3-1-70b-instruct",
@@ -19857,14 +19637,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "llama-3-1-8b-instruct",
         "name": "llama-3-1-8b-instruct",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-3",
         "capabilities": {
           "streaming": true
@@ -19879,7 +19660,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "llama-3-1-nemotron-70b-instruct",
@@ -19901,7 +19683,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "llama-3-1-nemotron-ultra-253b",
@@ -19923,14 +19706,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/llama-3-1-nemotron-ultra-253b/"
       },
       {
         "id": "llama-3-2-11b-vision-instruct",
         "name": "llama-3-2-11b-vision-instruct",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-3",
         "capabilities": {
           "streaming": true
@@ -19945,7 +19729,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/llama-3-2-11b-vision-instruct/"
       },
       {
         "id": "llama-3-2-90b-vision-instruct",
@@ -19967,14 +19752,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/llama-3-2-90b-vision-instruct/"
       },
       {
         "id": "llama-3-3-70b-instruct",
         "name": "llama-3-3-70b-instruct",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-3",
         "capabilities": {
           "streaming": true
@@ -19989,7 +19775,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/llama-3-3-70b-instruct/"
       },
       {
         "id": "llama-3-3-nemotron-49b-super-nvidia-nim",
@@ -20011,14 +19798,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/llama-3-3-nemotron-49b-super-nvidia-nim/"
       },
       {
         "id": "llama-4-maverick",
         "name": "llama-4-maverick",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-4",
         "capabilities": {
           "streaming": true
@@ -20032,14 +19820,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/llama-4-maverick/"
       },
       {
         "id": "llama-4-scout",
         "name": "llama-4-scout",
         "created_by": "meta",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "llama-4",
         "capabilities": {
           "streaming": true
@@ -20053,7 +19842,30 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/llama-4-scout/"
+      },
+      {
+        "id": "medgemma-2-26b-a4b-it",
+        "name": "medgemma-2-26b-a4b-it",
+        "created_by": "google",
+        "source": "official",
+        "parameters": 26,
+        "active_parameters": 4,
+        "page_url": "https://www.baseten.co/library/medgemma-2-26b-a4b-it/",
+        "open_weight": true,
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "mistral-7b-instruct",
@@ -20075,27 +19887,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "mistral-ai",
-        "name": "mistral-ai",
-        "created_by": "mistral",
-        "source": "official",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "mistral-large-3-2512",
@@ -20104,7 +19897,6 @@ export const providers: ProviderWithModels[] = [
         "source": "official",
         "family": "mistral-large",
         "model_type": "chat",
-        "alias": "mistral-large-3",
         "open_weight": true,
         "capabilities": {
           "streaming": true
@@ -20117,31 +19909,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "mistral-large-3",
-        "name": "mistral-large-3",
-        "created_by": "mistral",
-        "source": "official",
-        "family": "mistral-large",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "snapshots": [
-          "mistral-large-3-2512"
-        ],
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/mistral-large-3-2512/"
       },
       {
         "id": "mistral-small-3-1",
@@ -20162,7 +19931,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/mistral-small-3-1/"
       },
       {
         "id": "nemotron-3-5-content-safety",
@@ -20182,7 +19952,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-3-5-content-safety/"
       },
       {
         "id": "nemotron-3-diarization",
@@ -20202,7 +19973,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-09-24"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-3-diarization/"
       },
       {
         "id": "nemotron-3-embed-1b",
@@ -20223,7 +19995,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-3-embed-1b/"
       },
       {
         "id": "nemotron-3-embed-8b",
@@ -20244,7 +20017,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-3-embed-8b/"
       },
       {
         "id": "nemotron-3-nano-omni",
@@ -20264,7 +20038,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-05-01"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "nemotron-35-decision",
@@ -20284,7 +20059,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-35-decision/"
       },
       {
         "id": "nemotron-35-embed",
@@ -20304,7 +20080,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-35-embed/"
       },
       {
         "id": "nemotron-35-lightning",
@@ -20324,7 +20101,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-08-13"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-35-lightning/"
       },
       {
         "id": "nemotron-35-parse",
@@ -20344,7 +20122,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-35-parse/"
       },
       {
         "id": "nemotron-35-rerank",
@@ -20364,7 +20143,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-10-22"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-35-rerank/"
       },
       {
         "id": "nemotron-35-super-vl",
@@ -20384,86 +20164,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "nemotronsuper",
-        "name": "nemotronsuper",
-        "created_by": "nvidia",
-        "source": "official",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-04-07"
-      },
-      {
-        "id": "nemotronultra",
-        "name": "nemotronultra",
-        "created_by": "nvidia",
-        "source": "official",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-06-18"
-      },
-      {
-        "id": "nvidia-nemotron-3-diarization",
-        "name": "nvidia-nemotron-3-diarization",
-        "created_by": "nvidia",
-        "source": "official",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-09-24"
-      },
-      {
-        "id": "nvidia-nemotron-3-embed",
-        "name": "nvidia-nemotron-3-embed",
-        "created_by": "nvidia",
-        "source": "official",
-        "open_weight": true,
-        "model_type": "embed",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-17"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-35-super-vl/"
       },
       {
         "id": "nvidia-nemotron-3-nano",
@@ -20482,47 +20184,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "nvidia-nemotron-3-ultra-550b-a55b",
-        "name": "nvidia-nemotron-3-ultra-550b-a55b",
-        "created_by": "nvidia",
-        "source": "official",
-        "parameters": 550,
-        "active_parameters": 55,
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-17"
-      },
-      {
-        "id": "nvidia-nemotron-3-ultra-and-langchain-deep-agents-on-baseten",
-        "name": "nvidia-nemotron-3-ultra-and-langchain-deep-agents-on-baseten",
-        "created_by": "nvidia",
-        "source": "official",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-09"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "nvidia-nemotron-35-bolt-74b-a9b-24gb",
@@ -20543,26 +20206,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "nvidia-nemotron-35-super-vl-launch",
-        "name": "nvidia-nemotron-35-super-vl-launch",
-        "created_by": "nvidia",
-        "source": "official",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-16"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-bolt-74b-a9b-24gb/"
       },
       {
         "id": "nvidia-nemotron-35-transcribe",
@@ -20582,26 +20227,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "nvidia-nemotron-3x-model-family",
-        "name": "nvidia-nemotron-3x-model-family",
-        "created_by": "nvidia",
-        "source": "official",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-06-10"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-transcribe/"
       },
       {
         "id": "nvidia-nemotron-nano-12b-v2-vl",
@@ -20621,14 +20248,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-nano-12b-v2-vl/"
       },
       {
         "id": "nvidia-nemotron-super",
         "name": "nvidia-nemotron-super",
         "created_by": "nvidia",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
@@ -20640,7 +20268,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "nvidia-nemotron-ultra",
@@ -20659,14 +20288,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-06-10"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-ultra/"
       },
       {
         "id": "orpheus-3b-websockets",
         "name": "orpheus-3b-websockets",
         "created_by": "unknown",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
@@ -20680,7 +20310,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/orpheus-3b-websockets/"
       },
       {
         "id": "orpheus-v1",
@@ -20700,7 +20331,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/orpheus-v1/"
       },
       {
         "id": "phi-3-5-mini-instruct",
@@ -20720,7 +20352,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "phi-3-mini-128k-instruct",
@@ -20740,7 +20373,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "phi-3-mini-4k-instruct",
@@ -20760,47 +20394,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "philip-kiely",
-        "name": "philip-kiely",
-        "created_by": "microsoft",
-        "source": "official",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-09"
-      },
-      {
-        "id": "philip",
-        "name": "philip",
-        "created_by": "microsoft",
-        "source": "official",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-09"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "qwen-3-235b",
@@ -20822,7 +20417,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen-3-235b/"
       },
       {
         "id": "qwen-3-32b",
@@ -20850,7 +20446,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "context_window": 256000,
         "license": "apache-2.0"
       },
@@ -20880,7 +20477,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen-3-4b/",
         "context_window": 256000,
         "license": "apache-2.0"
       },
@@ -20904,14 +20502,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-03-26"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen-image-2512/"
       },
       {
         "id": "qwen-image",
         "name": "qwen-image",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-26",
+        "last_updated": "2026-12-26",
         "family": "qwen",
         "capabilities": {
           "streaming": true,
@@ -20931,6 +20530,7 @@ export const providers: ProviderWithModels[] = [
         "snapshots": [
           "qwen-image-2512"
         ],
+        "page_url": "https://www.baseten.co/library/qwen-image/",
         "max_output_tokens": 1,
         "license": "apache-2.0"
       },
@@ -20939,9 +20539,8 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-235b-a22b-instruct-2507",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
-        "alias": "qwen3-235b-a22b-instruct",
         "capabilities": {
           "streaming": true,
           "tool_call": true,
@@ -20963,40 +20562,7 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "context_window": 256000,
-        "license": "apache-2.0"
-      },
-      {
-        "id": "qwen3-235b-a22b-instruct",
-        "name": "qwen3-235b-a22b-instruct",
-        "created_by": "qwen",
-        "source": "official",
-        "last_updated": "2026-03-23",
-        "family": "qwen3",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "structured_output": true,
-          "batch": true,
-          "fine_tuning": true,
-          "json_mode": true
-        },
-        "snapshots": [
-          "qwen3-235b-a22b-instruct-2507"
-        ],
-        "model_type": "chat",
-        "parameters": 235,
-        "active_parameters": 22,
-        "open_weight": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
+        "status": "deprecated",
         "context_window": 256000,
         "license": "apache-2.0"
       },
@@ -21005,7 +20571,7 @@ export const providers: ProviderWithModels[] = [
         "name": "qwen3-5-122b-a10b-latency",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true
@@ -21021,14 +20587,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "qwen3-5-122b-a10b",
         "name": "qwen3-5-122b-a10b",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "parameters": 122,
         "active_parameters": 10,
@@ -21044,14 +20611,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/qwen3-5-122b-a10b/"
       },
       {
         "id": "qwen3-5-35b-a3b-latency",
         "name": "qwen3-5-35b-a3b-latency",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true
@@ -21067,14 +20635,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "qwen3-5-35b-a3b",
         "name": "qwen3-5-35b-a3b",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "parameters": 35,
         "active_parameters": 3,
@@ -21090,14 +20659,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/qwen3-5-35b-a3b/"
       },
       {
         "id": "qwen3-5-4b",
         "name": "qwen3-5-4b",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "parameters": 4,
         "open_weight": true,
@@ -21112,14 +20682,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/qwen3-5-4b/"
       },
       {
         "id": "qwen3-5-9b-latency",
         "name": "qwen3-5-9b-latency",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "capabilities": {
           "streaming": true
@@ -21134,14 +20705,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "qwen3-5-9b",
         "name": "qwen3-5-9b",
         "created_by": "qwen",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "qwen3",
         "parameters": 9,
         "open_weight": true,
@@ -21156,7 +20728,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/qwen3-5-9b/"
       },
       {
         "id": "qwen3-6-27b",
@@ -21178,7 +20751,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-05-23"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen3-6-27b/"
       },
       {
         "id": "qwen3-6-35b-a3b",
@@ -21201,7 +20775,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen3-6-35b-a3b/"
       },
       {
         "id": "qwen3-coder-30b",
@@ -21223,7 +20798,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "qwen3-coder-480b-a35b-instruct",
@@ -21252,7 +20828,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "context_window": 256000,
         "license": "apache-2.0"
       },
@@ -21283,7 +20860,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "context_window": 256000,
         "license": "apache-2.0"
       },
@@ -21314,7 +20892,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03",
+        "last_updated": "2026-12-26",
+        "status": "deprecated",
         "context_window": 256000,
         "license": "apache-2.0"
       },
@@ -21337,7 +20916,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "qwen3-vl-235b",
@@ -21359,94 +20939,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
-      },
-      {
-        "id": "qwen3.5",
-        "name": "qwen3.5",
-        "created_by": "qwen",
-        "source": "official",
-        "last_updated": "2026-03-23",
-        "family": "qwen3.5",
-        "capabilities": {
-          "streaming": true
-        },
-        "model_type": "chat",
-        "open_weight": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      {
-        "id": "qwen3.6",
-        "name": "qwen3.6",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen3.6",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-05-23"
-      },
-      {
-        "id": "qwen3.8-27b",
-        "name": "qwen3.8-27b",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen3.8",
-        "parameters": 27,
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-08-30",
-        "license": "apache-2.0"
-      },
-      {
-        "id": "qwen3.8-flash-next",
-        "name": "qwen3.8-flash-next",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen3.8",
-        "open_weight": true,
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen3-vl-235b/"
       },
       {
         "id": "qwen38-27b",
@@ -21468,7 +20962,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-08-30"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen38-27b/"
       },
       {
         "id": "qwen38-flash-next",
@@ -21489,7 +20984,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen38-flash-next/"
       },
       {
         "id": "qwen4-35b-a3b",
@@ -21517,28 +21013,10 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-15",
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/qwen4-35b-a3b/",
         "context_window": 1000000,
         "license": "apache-2.0"
-      },
-      {
-        "id": "stable-studiofreight.vercel.app",
-        "name": "stable-studiofreight.vercel.app",
-        "created_by": "unknown",
-        "source": "official",
-        "open_weight": true,
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-03"
       },
       {
         "id": "stable-video-diffusion",
@@ -21557,14 +21035,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "ultravox-v0-6-70b",
         "name": "ultravox-v0-6-70b",
         "created_by": "unknown",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
@@ -21578,7 +21057,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "model_type": "audio"
+        "model_type": "audio",
+        "status": "deprecated"
       },
       {
         "id": "voxtral-mini-3b",
@@ -21600,15 +21080,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/voxtral-mini-3b/"
       },
       {
         "id": "voxtral-mini-4b-realtime-2602",
         "name": "voxtral-mini-4b-realtime-2602",
         "created_by": "unknown",
         "source": "official",
-        "last_updated": "2026-03-23",
-        "alias": "voxtral-mini-4b-realtime",
+        "last_updated": "2026-12-26",
         "capabilities": {
           "streaming": true
         },
@@ -21623,32 +21103,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
-      },
-      {
-        "id": "voxtral-mini-4b-realtime",
-        "name": "voxtral-mini-4b-realtime",
-        "created_by": "unknown",
-        "source": "official",
-        "last_updated": "2026-03-23",
-        "capabilities": {
-          "streaming": true
         },
-        "snapshots": [
-          "voxtral-mini-4b-realtime-2602"
-        ],
-        "model_type": "audio",
-        "family": "voxtral",
-        "parameters": 4,
-        "open_weight": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
+        "page_url": "https://www.baseten.co/library/voxtral-mini-4b-realtime-2602/"
       },
       {
         "id": "voxtral-small-24b",
@@ -21670,14 +21126,15 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-11-03"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       },
       {
         "id": "whisper-large-turbo",
         "name": "whisper-large-turbo",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "whisper",
         "capabilities": {
           "streaming": true
@@ -21691,14 +21148,15 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "page_url": "https://www.baseten.co/library/whisper-large-turbo/"
       },
       {
         "id": "whisper-large-v2",
         "name": "whisper-large-v2",
         "created_by": "openai",
         "source": "official",
-        "last_updated": "2026-03-23",
+        "last_updated": "2026-12-26",
         "family": "whisper",
         "capabilities": {
           "streaming": true
@@ -21712,7 +21170,8 @@ export const providers: ProviderWithModels[] = [
           "output": [
             "text"
           ]
-        }
+        },
+        "status": "deprecated"
       },
       {
         "id": "whisper-large-v3",
@@ -21733,7 +21192,8 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-04-07"
+        "last_updated": "2026-12-26",
+        "status": "deprecated"
       }
     ]
   },
@@ -33150,35 +32610,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-09-30"
       },
       {
-        "id": "north-mini-code-1-0",
-        "name": "north-mini-code-1-0",
-        "created_by": "cohere",
-        "source": "official",
-        "description": "North Mini Code is a 30B total / 3B active parameter MoE model trained for agentic coding.",
-        "status": "deprecated",
-        "context_window": 256000,
-        "max_output_tokens": 64000,
-        "license": "proprietary",
-        "page_url": "https://docs.cohere.com/docs/models#north-mini-code-1-0",
-        "tagline": "North Mini Code is a 30B total / 3B active parameter MoE model trained for agentic coding.",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": false,
-        "endpoints": [
-          "chat"
-        ],
-        "last_updated": "2026-10-29"
-      },
-      {
         "id": "north-mini-code-1.0",
         "name": "north-mini-code-1.0",
         "created_by": "cohere",
@@ -33236,36 +32667,6 @@ export const providers: ProviderWithModels[] = [
           "chat"
         ],
         "last_updated": "2026-10-29"
-      },
-      {
-        "id": "north-small-translate-1-0",
-        "name": "north-small-translate-1-0",
-        "created_by": "cohere",
-        "source": "official",
-        "description": "North Small Translate is a 218B total / 25B active parameter MoE model purpose-built for machine translation across more than 50 languages.",
-        "status": "deprecated",
-        "context_window": 16000,
-        "max_output_tokens": 16000,
-        "license": "proprietary",
-        "page_url": "https://docs.cohere.com/docs/models#north-small-translate-1-0",
-        "model_type": "translation",
-        "tagline": "North Small Translate is a 218B total / 25B active parameter MoE model purpose-built for machine translation across more than 50 languages.",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": false,
-        "endpoints": [
-          "chat"
-        ],
-        "last_updated": "2026-10-17"
       },
       {
         "id": "north-small-translate-1.0",
@@ -46165,38 +45566,6 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ]
-      },
-      {
-        "id": "deepseek-flash (1) deepseek-v4-pro",
-        "name": "DeepSeek V4",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek-chat",
-        "description": "DeepSeek-V4 hybrid model with both non-thinking and thinking (default) modes.",
-        "status": "deprecated",
-        "model_type": "chat",
-        "reasoning_tokens": true,
-        "license": "mit",
-        "tagline": "DeepSeek-V4 hybrid model with both non-thinking and thinking (default) modes.",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "endpoints": [
-          "chat_completions",
-          "completions"
-        ],
-        "last_updated": "2026-10-29"
       },
       {
         "id": "deepseek-flash-2026-09-10",
@@ -107407,46 +106776,6 @@ export const providers: ProviderWithModels[] = [
         "release_date": "2025-06-24"
       },
       {
-        "id": "imagen",
-        "name": "imagen",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-11-22",
-        "status": "deprecated",
-        "context_window": 480,
-        "model_type": "image",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
-          "batch": true,
-          "vision": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "image"
-          ]
-        },
-        "tools": [
-          "function_calling"
-        ],
-        "endpoints": [
-          "generateContent",
-          "streamGenerateContent"
-        ],
-        "family": "imagen",
-        "license": "proprietary",
-        "page_url": "https://ai.google.dev/gemini-api/docs/models/imagen",
-        "open_weight": false,
-        "description": "The Imagen 4 standard, ultra, and fast endpoints are deprecated and will be shut down on **August 17, 2026**; migrate to Gemini 3.1 Flash Image to avoid service interruptions. A high-performance engine for advanced visual synthesis, offering sophisticated creative control and photorealistic output. Use Imagen 4 for professional branding, intricate scene composition, and high-fidelity design tasks that require precise text rendering and complex lighting.",
-        "tagline": "A high-performance engine for advanced visual synthesis, offering sophisticated creative control and photorealistic output."
-      },
-      {
         "id": "lyria-3-clip-preview",
         "name": "lyria-3-clip-preview",
         "created_by": "google",
@@ -124310,8 +123639,8 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-15"
       },
       {
-        "id": "i2v-01-/-i2v-01-live-/-i2v-01-director",
-        "name": "I2V-01 / I2V-01-live / I2V-01-Director",
+        "id": "i2v-01-director",
+        "name": "I2V-01-Director",
         "created_by": "minimax",
         "source": "official",
         "family": "minimax",
@@ -124336,7 +123665,65 @@ export const providers: ProviderWithModels[] = [
           "input": null,
           "output": null
         },
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "i2v-01-live",
+        "name": "I2V-01-live",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "Legacy 01-series image-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+        "status": "active",
+        "model_type": "video",
+        "tagline": "Legacy 01-series image-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+        "capabilities": {
+          "streaming": false,
+          "tool_call": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "pricing": {
+          "input": null,
+          "output": null
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "i2v-01",
+        "name": "I2V-01",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "Legacy 01-series image-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+        "status": "active",
+        "model_type": "video",
+        "tagline": "Legacy 01-series image-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+        "capabilities": {
+          "streaming": false,
+          "tool_call": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "pricing": {
+          "input": null,
+          "output": null
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "image-01-live",
@@ -125262,8 +124649,8 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-16"
       },
       {
-        "id": "speech-01-hd-/-speech-01-turbo",
-        "name": "speech-01-hd / speech-01-turbo",
+        "id": "speech-01-hd",
+        "name": "speech-01-hd",
         "created_by": "minimax",
         "source": "official",
         "family": "minimax",
@@ -125283,7 +124670,31 @@ export const providers: ProviderWithModels[] = [
             "audio"
           ]
         },
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "speech-01-turbo",
+        "name": "speech-01-turbo",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "Legacy 01-series speech synthesis models (retained for backward compatibility; speech-2.8 series recommended for new integrations)",
+        "status": "active",
+        "model_type": "audio",
+        "tagline": "Legacy 01-series speech synthesis models (retained for backward compatibility; speech-2.8 series recommended for new integrations)",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": false
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "speech-02-hd",
@@ -125430,8 +124841,8 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-29"
       },
       {
-        "id": "t2v-01-/-t2v-01-director",
-        "name": "T2V-01 / T2V-01-Director",
+        "id": "t2v-01-director",
+        "name": "T2V-01-Director",
         "created_by": "minimax",
         "source": "official",
         "family": "minimax",
@@ -125456,7 +124867,36 @@ export const providers: ProviderWithModels[] = [
           "input": null,
           "output": null
         },
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "t2v-01",
+        "name": "T2V-01",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "Legacy 01-series text-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+        "status": "active",
+        "model_type": "video",
+        "tagline": "Legacy 01-series text-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+        "capabilities": {
+          "streaming": false,
+          "tool_call": false
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "pricing": {
+          "input": null,
+          "output": null
+        },
+        "last_updated": "2026-12-26"
       }
     ]
   },
@@ -240700,1957 +240140,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-26"
       },
       {
-        "id": "s/boreal-h3",
-        "name": "Boreal H3",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/boreal-h3",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.0975,
-          "output": 0.195
-        },
-        "last_updated": "2026-11-17",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/cartesia-sonic-3",
-        "name": "Cartesia Sonic 3",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/cartesia-sonic-3",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/cartesia-sonic-35",
-        "name": "Cartesia Sonic 35",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/cartesia-sonic-35",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-08-16",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/deepseek-v3-1",
-        "name": "Deepseek V3 1",
-        "created_by": "deepseek",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "deepseek",
-        "context_window": 128000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.6,
-          "output": 1.7
-        },
-        "page_url": "https://www.together.ai/models/deepseek-v3-1",
-        "model_type": "chat",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/deepseek-v3-2-exp",
-        "name": "Deepseek V3 2 Exp",
-        "created_by": "deepseek",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "deepseek",
-        "context_window": 128000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 2.8
-        },
-        "page_url": "https://www.together.ai/models/deepseek-v3-2-exp",
-        "model_type": "chat",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/deepseek-v4-flash-0731",
-        "name": "Deepseek V4 Flash 0731",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "page_url": "https://www.together.ai/models/deepseek-v4-flash-0731",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.28
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-12",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/deepseek-v4-flash",
-        "name": "Deepseek V4 Flash",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "page_url": "https://www.together.ai/models/deepseek-v4-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "json_mode": true,
-          "tool_call": true,
-          "reasoning": true,
-          "fine_tuning": true
-        },
-        "pricing": {
-          "input": 0.3,
-          "output": 1.2
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated",
-        "description": "DeepSeek-V4-Flash hybrid model with both non-thinking and thinking (default) modes.",
-        "tagline": "DeepSeek-V4-Flash hybrid model with both non-thinking and thinking (default) modes.",
-        "context_window": 1000000,
-        "max_output_tokens": 384000,
-        "license": "mit",
-        "open_weight": true
-      },
-      {
-        "id": "s/deepseek-v4-pro-0813",
-        "name": "Deepseek V4 Pro 0813",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "context_window": 512000,
-        "page_url": "https://www.together.ai/models/deepseek-v4-pro-0813",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.13,
-          "output": 3.96
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-19",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/deepseek-v4-pro",
-        "name": "Deepseek V4 Pro",
-        "created_by": "deepseek",
-        "source": "official",
-        "family": "deepseek",
-        "context_window": 512000,
-        "page_url": "https://www.together.ai/models/deepseek-v4-pro",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "json_mode": true,
-          "tool_call": true,
-          "reasoning": true,
-          "fine_tuning": true
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.5
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-18",
-        "status": "deprecated",
-        "description": "DeepSeek-V4-Pro-0813 hybrid model with both non-thinking and thinking (default) modes.",
-        "tagline": "DeepSeek-V4-Pro hybrid model with both non-thinking and thinking (default) modes.",
-        "max_output_tokens": 384000,
-        "license": "mit",
-        "open_weight": true
-      },
-      {
-        "id": "s/flux-2-pro",
-        "name": "Flux 2 Pro",
-        "created_by": "black-forest-labs",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 32000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.134,
-          "output": 0.03
-        },
-        "model_type": "image",
-        "page_url": "https://www.together.ai/models/flux-2-pro",
-        "status": "deprecated",
-        "description": "Production-grade default model for FLUX.2 text-to-image generation and image editing. Supports up to 10 reference images and 4MP output.",
-        "tagline": "Recommended default for image generation and editing.",
-        "license": "proprietary",
-        "open_weight": false,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "image"
-          ]
-        }
-      },
-      {
-        "id": "s/flux-3",
-        "name": "Flux 3",
-        "created_by": "black-forest-labs",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/flux-3",
-        "model_type": "image",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.195,
-          "output": 0.17
-        },
-        "last_updated": "2026-11-20",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/gemma-3-27b",
-        "name": "Gemma 3 27b",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "gemma-3",
-        "context_window": 64000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.3,
-          "output": 1.2
-        },
-        "model_type": "chat",
-        "parameters": 27,
-        "page_url": "https://www.together.ai/models/gemma-3-27b",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/gemma-4-31b-it-pearl",
-        "name": "Gemma 4 31b It Pearl",
-        "created_by": "google",
-        "source": "official",
-        "family": "gemma-4",
-        "context_window": 32000,
-        "parameters": 31,
-        "page_url": "https://www.together.ai/models/gemma-4-31b-it-pearl",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.28,
-          "output": 0.86
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/gemma-4-31b",
-        "name": "Gemma 4 31b",
-        "created_by": "google",
-        "source": "official",
-        "family": "gemma-4",
-        "context_window": 256000,
-        "parameters": 31,
-        "page_url": "https://www.together.ai/models/gemma-4-31b",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.6,
-          "output": 3
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-22",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/glm-4-7",
-        "name": "Glm 4 7",
-        "created_by": "zhipu",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 202000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.45,
-          "output": 2
-        },
-        "family": "glm-4",
-        "model_type": "chat",
-        "page_url": "https://www.together.ai/models/glm-4-7",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/glm-5",
-        "name": "Glm 5",
-        "created_by": "zhipu",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 202000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 3.2
-        },
-        "family": "glm-5",
-        "model_type": "chat",
-        "page_url": "https://www.together.ai/models/glm-5",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/glm-51",
-        "name": "Glm 51",
-        "created_by": "zhipu",
-        "source": "official",
-        "family": "glm-51",
-        "context_window": 200000,
-        "page_url": "https://www.together.ai/models/glm-51",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.26,
-          "output": 4.4
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/glm-52",
-        "name": "Glm 52",
-        "created_by": "zai",
-        "source": "official",
-        "family": "glm-52",
-        "page_url": "https://www.together.ai/models/glm-52",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.26,
-          "output": 4.4
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-12",
-        "context_window": 256000,
-        "status": "deprecated"
-      },
-      {
-        "id": "s/google-veo-3-0",
-        "name": "Google Veo 3 0",
-        "created_by": "unknown",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.19,
-          "output": 1.6
-        },
-        "page_url": "https://www.together.ai/models/google-veo-3-0",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/gpt-image-1-5",
-        "name": "Gpt Image 1 5",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "gpt-image-1",
-        "context_window": 32000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.053,
-          "output": 0.034
-        },
-        "model_type": "image",
-        "page_url": "https://www.together.ai/models/gpt-image-1-5",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/gpt-image-2",
-        "name": "Gpt Image 2",
-        "created_by": "openai",
-        "source": "official",
-        "family": "gpt-image-2",
-        "page_url": "https://www.together.ai/models/gpt-image-2",
-        "model_type": "image",
-        "capabilities": {
-          "streaming": true,
-          "vision": false,
-          "tool_call": false,
-          "structured_output": false,
-          "json_mode": false,
-          "fine_tuning": false,
-          "reasoning": false,
-          "batch": true
-        },
-        "pricing": {
-          "input": 0.00225,
-          "output": 0.053
-        },
-        "last_updated": "2026-12-19",
-        "context_window": 32000,
-        "status": "deprecated",
-        "description": "Status: Deprecated",
-        "tagline": "State-of-the-art image generation model",
-        "license": "proprietary",
-        "open_weight": false,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "image"
-          ]
-        }
-      },
-      {
-        "id": "s/gpt-oss-120b",
-        "name": "Gpt Oss 120b",
-        "created_by": "openai",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "gpt-oss",
-        "context_window": 128000,
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "structured_output": false,
-          "reasoning": true,
-          "fine_tuning": false,
-          "json_mode": false,
-          "vision": false,
-          "batch": true
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.6
-        },
-        "model_type": "chat",
-        "parameters": 120,
-        "page_url": "https://www.together.ai/models/gpt-oss-120b",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated",
-        "description": "`gpt-oss-120b`is our most powerful open-weight model, which fits into a single  H100 GPU (117B parameters with 5.1B active parameters).",
-        "tagline": "Most powerful open-weight model, fits into an H100 GPU",
-        "max_output_tokens": 131072,
-        "knowledge_cutoff": "2024-06",
-        "license": "apache-2.0",
-        "open_weight": true
-      },
-      {
-        "id": "s/happyhorse-1-0-i2v",
-        "name": "Happyhorse 1 0 I2v",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/happyhorse-1-0-i2v",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-08-13",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/happyhorse-1-0-r2v",
-        "name": "Happyhorse 1 0 R2v",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/happyhorse-1-0-r2v",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-08-13",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/happyhorse-1-0-t2v",
-        "name": "Happyhorse 1 0 T2v",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/happyhorse-1-0-t2v",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-08-13",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/happyhorse-1-1-i2v",
-        "name": "Happyhorse 1 1 I2v",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/happyhorse-1-1-i2v",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-08-05",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/happyhorse-1-1-r2v",
-        "name": "Happyhorse 1 1 R2v",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/happyhorse-1-1-r2v",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/happyhorse-1-1-t2v",
-        "name": "Happyhorse 1 1 T2v",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/happyhorse-1-1-t2v",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-08-05",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/ideogram-40",
-        "name": "Ideogram 40",
-        "created_by": "unknown",
-        "source": "official",
-        "context_window": 32000,
-        "page_url": "https://www.together.ai/models/ideogram-40",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.053,
-          "output": 0.06
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/inkling-small",
-        "name": "Inkling Small",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/inkling-small",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 2,
-          "output": 6
-        },
-        "last_updated": "2026-09-16",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/inkling",
-        "name": "Inkling",
-        "created_by": "unknown",
-        "source": "official",
-        "context_window": 524000,
-        "page_url": "https://www.together.ai/models/inkling",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.6,
-          "output": 3
-        },
-        "last_updated": "2026-12-22",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/kimi-k2-0905",
-        "name": "Kimi K2 0905",
-        "created_by": "moonshot",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 262000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 1,
-          "output": 3
-        },
-        "family": "kimi-k2",
-        "model_type": "chat",
-        "page_url": "https://www.together.ai/models/kimi-k2-0905",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/kimi-k2-5",
-        "name": "Kimi K2 5",
-        "created_by": "moonshot",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 262000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 2.8
-        },
-        "family": "kimi-k2",
-        "model_type": "chat",
-        "page_url": "https://www.together.ai/models/kimi-k2-5",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/kimi-k26",
-        "name": "Kimi K26",
-        "created_by": "moonshot",
-        "source": "official",
-        "family": "kimi-k26",
-        "context_window": 256000,
-        "page_url": "https://www.together.ai/models/kimi-k26",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 4.5
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-08-30",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/kimi-k27-code",
-        "name": "Kimi K27 Code",
-        "created_by": "moonshot",
-        "source": "official",
-        "family": "kimi-k27",
-        "context_window": 256000,
-        "page_url": "https://www.together.ai/models/kimi-k27-code",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.19,
-          "output": 4
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-09-01",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/kimi-k3-2-flash",
-        "name": "Kimi K3 2 Flash",
-        "created_by": "moonshot",
-        "source": "official",
-        "family": "kimi-k3",
-        "page_url": "https://www.together.ai/models/kimi-k3-2-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 0.6
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-26",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/kimi-k3",
-        "name": "Kimi K3",
-        "created_by": "moonshot",
-        "source": "official",
-        "family": "kimi-k3",
-        "page_url": "https://www.together.ai/models/kimi-k3",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.3,
-          "output": 15
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-12",
-        "status": "deprecated",
-        "context_window": 1048576,
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "s/lfm2-24b-a2b",
-        "name": "Lfm2 24b A2b",
-        "created_by": "liquid",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 32000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.12
-        },
-        "parameters": 24,
-        "active_parameters": 2,
-        "page_url": "https://www.together.ai/models/lfm2-24b-a2b",
-        "model_type": "chat",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/lfm2-5-8b-a1b",
-        "name": "Lfm2 5 8b A1b",
-        "created_by": "liquid",
-        "source": "official",
-        "context_window": 128000,
-        "parameters": 8,
-        "active_parameters": 1,
-        "page_url": "https://www.together.ai/models/lfm2-5-8b-a1b",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.12
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/liquid-lfm2-5-8b-a1b",
-        "name": "Liquid Lfm2 5 8b A1b",
-        "created_by": "liquid",
-        "source": "official",
-        "context_window": 128000,
-        "parameters": 8,
-        "active_parameters": 1,
-        "page_url": "https://www.together.ai/models/liquid-lfm2-5-8b-a1b",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.12
-        },
-        "last_updated": "2026-09-18",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/llama-4-maverick",
-        "name": "Llama 4 Maverick",
-        "created_by": "meta",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "llama-4",
-        "context_window": 1048000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.27,
-          "output": 0.85
-        },
-        "model_type": "chat",
-        "page_url": "https://www.together.ai/models/llama-4-maverick",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/minimax-h3",
-        "name": "Minimax H3",
-        "created_by": "minimax",
-        "source": "official",
-        "family": "minimax",
-        "page_url": "https://www.together.ai/models/minimax-h3",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": false
-        },
-        "pricing": {
-          "input": 0.195,
-          "output": 0.1391
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-15",
-        "status": "deprecated",
-        "description": "Next-generation open, general-purpose multimodal video model supporting text-to-video, image-to-video, first-and-last-frame generation, and multimodal references. Supports 768P / 2K output and videos from 4 to 15 seconds",
-        "tagline": "Next-generation open, general-purpose multimodal video model supporting text-to-video, image-to-video, first-and-last-frame generation, and multimodal references.",
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "s/minimax-m2-5",
-        "name": "Minimax M2 5",
-        "created_by": "minimax",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 192000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.06,
-          "output": 1.2
-        },
-        "family": "minimax",
-        "model_type": "chat",
-        "page_url": "https://www.together.ai/models/minimax-m2-5",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/minimax-m2-7",
-        "name": "Minimax M2 7",
-        "created_by": "minimax",
-        "source": "official",
-        "family": "minimax",
-        "page_url": "https://www.together.ai/models/minimax-m2-7",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.06,
-          "output": 1.2
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/minimax-m3",
-        "name": "Minimax M3",
-        "created_by": "minimax",
-        "source": "official",
-        "family": "minimax",
-        "page_url": "https://www.together.ai/models/minimax-m3",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true
-        },
-        "pricing": {
-          "input": 0.06,
-          "output": 1.2
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-12",
-        "status": "deprecated",
-        "description": "Frontier multimodal coding model with a 1M context window",
-        "tagline": "Latest M-series language model for agentic reasoning, tool use, coding, and long-context tasks",
-        "context_window": 1000000,
-        "license": "proprietary",
-        "open_weight": false
-      },
-      {
-        "id": "s/minimax-speech-2-6-turbo",
-        "name": "Minimax Speech 2 6 Turbo",
-        "created_by": "minimax",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true
-        },
-        "family": "minimax",
-        "model_type": "chat",
-        "page_url": "https://www.together.ai/models/minimax-speech-2-6-turbo",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/minimax-speech-28",
-        "name": "Minimax Speech 28",
-        "created_by": "minimax",
-        "source": "official",
-        "family": "minimax",
-        "page_url": "https://www.together.ai/models/minimax-speech-28",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/ministral-3-8b-instruct-2512",
-        "name": "Ministral 3 8b Instruct 2512",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "ministral",
-        "context_window": 256000,
-        "alias": "s/ministral-3-8b-instruct",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 2.8
-        },
-        "model_type": "chat",
-        "parameters": 8,
-        "page_url": "https://www.together.ai/models/ministral-3-8b-instruct-2512",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/ministral-3-8b-instruct",
-        "name": "Ministral 3 8b Instruct 2512",
-        "created_by": "mistral",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "ministral",
-        "context_window": 256000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 2.8
-        },
-        "snapshots": [
-          "s/ministral-3-8b-instruct-2512"
-        ],
-        "model_type": "chat",
-        "parameters": 8,
-        "page_url": "https://www.together.ai/models/ministral-3-8b-instruct-2512",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/muse-glimmer",
-        "name": "Muse Glimmer",
-        "created_by": "unknown",
-        "source": "official",
-        "context_window": 128000,
-        "page_url": "https://www.together.ai/models/muse-glimmer",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.04,
-          "output": 1.5
-        },
-        "last_updated": "2026-10-15",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/muse-spark-open-promo",
-        "name": "Muse Spark Open Promo",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/muse-spark-open-promo",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.47
-        },
-        "last_updated": "2026-10-19",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/nano-banana-pro",
-        "name": "Nano Banana Pro",
-        "created_by": "unknown",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "context_window": 32000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.134
-        },
-        "page_url": "https://www.together.ai/models/nano-banana-pro",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/nemotron-3-5-lightning",
-        "name": "Nemotron 3 5 Lightning",
-        "created_by": "nvidia",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/nemotron-3-5-lightning",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.47
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-15",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/nemotron-3-asr-streaming-0-6b",
-        "name": "Nemotron 3 Asr Streaming 0 6b",
-        "created_by": "nvidia",
-        "source": "official",
-        "parameters": 6,
-        "page_url": "https://www.together.ai/models/nemotron-3-asr-streaming-0-6b",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.0045,
-          "output": 0.0015
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-08-13",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/nvidia-nemotron-3-nano-omni",
-        "name": "Nvidia Nemotron 3 Nano Omni",
-        "created_by": "nvidia",
-        "source": "official",
-        "context_window": 256000,
-        "page_url": "https://www.together.ai/models/nvidia-nemotron-3-nano-omni",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 1.25,
-          "output": 3.75
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/nvidia-nemotron-3-super",
-        "name": "Nvidia Nemotron 3 Super",
-        "created_by": "nvidia",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.3,
-          "output": 1.2
-        },
-        "page_url": "https://www.together.ai/models/nvidia-nemotron-3-super",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/nvidia-nemotron-3-ultra",
-        "name": "Nvidia Nemotron 3 Ultra",
-        "created_by": "nvidia",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/nvidia-nemotron-3-ultra",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.6,
-          "output": 3
-        },
-        "last_updated": "2026-12-22",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/nvidia-nemotron-35-asr",
-        "name": "Nvidia Nemotron 35 Asr",
-        "created_by": "nvidia",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/nvidia-nemotron-35-asr",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.0015,
-          "output": 0.0045
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/parakeet-tdt-0-6b-v3-realtime",
-        "name": "Parakeet Tdt 0 6b V3 Realtime",
-        "created_by": "unknown",
-        "source": "official",
-        "parameters": 6,
-        "page_url": "https://www.together.ai/models/parakeet-tdt-0-6b-v3-realtime",
-        "model_type": "audio",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.0035,
-          "output": 0.0035
-        },
-        "last_updated": "2026-11-12",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/parakeet-tdt-0-6b-v3",
-        "name": "Parakeet Tdt 0 6b V3",
-        "created_by": "unknown",
-        "source": "official",
-        "parameters": 6,
-        "page_url": "https://www.together.ai/models/parakeet-tdt-0-6b-v3",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.0015,
-          "output": 0.0015
-        },
-        "last_updated": "2026-12-19",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/prism-ml-ternary-bonsai-27b",
-        "name": "Prism Ml Ternary Bonsai 27b",
-        "created_by": "unknown",
-        "source": "official",
-        "context_window": 262000,
-        "parameters": 27,
-        "page_url": "https://www.together.ai/models/prism-ml-ternary-bonsai-27b",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.47
-        },
-        "last_updated": "2026-11-12",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen3-235b-a22b-instruct-2507-fp8",
-        "name": "Qwen3 235b A22b Instruct 2507 Fp8",
-        "created_by": "qwen",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "qwen3",
-        "context_window": 262000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 0.6
-        },
-        "model_type": "chat",
-        "parameters": 235,
-        "active_parameters": 22,
-        "page_url": "https://www.together.ai/models/qwen3-235b-a22b-instruct-2507-fp8",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen3-5-397b-a17b",
-        "name": "Qwen3 5 397b A17b",
-        "created_by": "qwen",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "qwen3",
-        "context_window": 256000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.35,
-          "output": 3.6
-        },
-        "model_type": "chat",
-        "parameters": 397,
-        "active_parameters": 17,
-        "page_url": "https://www.together.ai/models/qwen3-5-397b-a17b",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen3-5-9b",
-        "name": "Qwen3 5 9b",
-        "created_by": "qwen",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "qwen3",
-        "context_window": 262000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.17,
-          "output": 0.25
-        },
-        "model_type": "chat",
-        "parameters": 9,
-        "page_url": "https://www.together.ai/models/qwen3-5-9b",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen3-6-35b-a3b-fp8",
-        "name": "Qwen3 6 35b A3b Fp8",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen3",
-        "context_window": 262000,
-        "parameters": 35,
-        "active_parameters": 3,
-        "page_url": "https://www.together.ai/models/qwen3-6-35b-a3b-fp8",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.95,
-          "output": 4
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen3-8-flash",
-        "name": "Qwen3 8 Flash",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen3",
-        "page_url": "https://www.together.ai/models/qwen3-8-flash",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.15,
-          "output": 0.47
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-10-17",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen3-8-max",
-        "name": "Qwen3 8 Max",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen3",
-        "page_url": "https://www.together.ai/models/qwen3-8-max",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.25,
-          "output": 6
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-10",
-        "context_window": 256000,
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen3-coder-next",
-        "name": "Qwen3 Coder Next",
-        "created_by": "qwen",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "family": "qwen3",
-        "context_window": 262000,
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "reasoning": true,
-          "tool_call": true,
-          "structured_output": true,
-          "batch": true,
-          "json_mode": true
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 1.2
-        },
-        "model_type": "code",
-        "page_url": "https://www.together.ai/models/qwen3-coder-next",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "status": "deprecated",
-        "description": "An open-source code model from Qwen. The latest Qwen3-Coder series delivers strong Coding Agent capabilities. It excels at tool calling and environment interaction. It supports autonomous programming and delivers outstanding coding performance while maintaining broad general-purpose abilities.[How to use](https://www.alibabacloud.com/help/en/document_detail/2850166.html) \\| [API reference](https://www.alibabacloud.com/help/en/document_detail/2712576.html) #### International If you select the [International](https://www.alibabacloud.com/help/en/document_detail/3004398.html#080da663a75xh) deployment scope, model inference compute resources are dynamically scheduled worldwide, excluding the Chinese mainland. Static data is stored in your selected region. Supported region: Singapore.",
-        "tagline": "The open-source Qwen code model.",
-        "max_output_tokens": 65536,
-        "license": "apache-2.0",
-        "open_weight": true
-      },
-      {
-        "id": "s/qwen36-plus",
-        "name": "Qwen36 Plus",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen36",
-        "page_url": "https://www.together.ai/models/qwen36-plus",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 3
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen37-max",
-        "name": "Qwen37 Max",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen37",
-        "page_url": "https://www.together.ai/models/qwen37-max",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.5,
-          "output": 7.5
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-12",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen37-plus",
-        "name": "Qwen37 Plus",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen37",
-        "page_url": "https://www.together.ai/models/qwen37-plus",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.32,
-          "output": 1.28
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-11-17",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/qwen4-35b-a3b",
-        "name": "Qwen4 35b A3b",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen4",
-        "context_window": 262000,
-        "parameters": 35,
-        "active_parameters": 3,
-        "page_url": "https://www.together.ai/models/qwen4-35b-a3b",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "fine_tuning": true,
-          "reasoning": true,
-          "tool_call": true,
-          "structured_output": true,
-          "json_mode": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 0.6
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-26",
-        "status": "deprecated",
-        "license": "apache-2.0",
-        "open_weight": true
-      },
-      {
-        "id": "s/qwen4-max",
-        "name": "Qwen4 Max",
-        "created_by": "qwen",
-        "source": "official",
-        "family": "qwen4",
-        "page_url": "https://www.together.ai/models/qwen4-max",
-        "model_type": "chat",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true,
-          "tool_call": true,
-          "structured_output": true,
-          "fine_tuning": true,
-          "json_mode": true
-        },
-        "pricing": {
-          "input": 0.075,
-          "output": 4.5
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "last_updated": "2026-12-19",
-        "status": "deprecated",
-        "context_window": 1000000,
-        "license": "apache-2.0",
-        "open_weight": true
-      },
-      {
-        "id": "s/reflection-beam",
-        "name": "Reflection Beam",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/reflection-beam",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 0.6
-        },
-        "last_updated": "2026-12-26",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/rime-arcana-v3",
-        "name": "Rime Arcana V3",
-        "created_by": "unknown",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true
-        },
-        "page_url": "https://www.together.ai/models/rime-arcana-v3",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/rime-mist-v3-omni",
-        "name": "Rime Mist V3 Omni",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/rime-mist-v3-omni",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/seedance-2-0",
-        "name": "Seedance 2 0",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/seedance-2-0",
-        "model_type": "video",
-        "capabilities": {
-          "streaming": true
-        },
-        "last_updated": "2026-11-17",
-        "pricing": {
-          "input": 0.195,
-          "output": 0.16
-        },
-        "status": "deprecated"
-      },
-      {
-        "id": "s/seedance-2-5",
-        "name": "Seedance 2 5",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/seedance-2-5",
-        "model_type": "video",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.195,
-          "output": 0.115
-        },
-        "last_updated": "2026-12-19",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/seedream-50-lite",
-        "name": "Seedream 50 Lite",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/seedream-50-lite",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.04
-        },
-        "last_updated": "2026-07-31",
-        "context_window": 32000,
-        "status": "deprecated"
-      },
-      {
-        "id": "s/sora-2-pro",
-        "name": "Sora 2 Pro",
-        "created_by": "unknown",
-        "source": "official",
-        "last_updated": "2026-07-31",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.8,
-          "output": 3
-        },
-        "model_type": "video",
-        "family": "sora-2",
-        "page_url": "https://www.together.ai/models/sora-2-pro",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/step-5-preview",
-        "name": "Step 5 Preview",
-        "created_by": "unknown",
-        "source": "official",
-        "page_url": "https://www.together.ai/models/step-5-preview",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 0.6
-        },
-        "last_updated": "2026-11-17",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/ternary-bonsai-2-27b",
-        "name": "Ternary Bonsai 2 27b",
-        "created_by": "unknown",
-        "source": "official",
-        "parameters": 27,
-        "page_url": "https://www.together.ai/models/ternary-bonsai-2-27b",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.6,
-          "output": 3
-        },
-        "last_updated": "2026-12-22",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/tev1-4b-experimental",
-        "name": "Tev1 4b Experimental",
-        "created_by": "unknown",
-        "source": "official",
-        "parameters": 4,
-        "page_url": "https://www.together.ai/models/tev1-4b-experimental",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 3,
-          "output": 0.042
-        },
-        "last_updated": "2026-12-10",
-        "context_window": 32000,
-        "status": "deprecated"
-      },
-      {
-        "id": "s/wan-2-6-image",
-        "name": "Wan 2 6 Image",
-        "created_by": "unknown",
-        "source": "official",
-        "last_updated": "2026-11-12",
-        "context_window": 32000,
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 0.00225,
-          "output": 0.03
-        },
-        "family": "wan",
-        "model_type": "image",
-        "page_url": "https://www.together.ai/models/wan-2-6-image",
-        "status": "deprecated"
-      },
-      {
-        "id": "s/wan-27",
-        "name": "Wan 27",
-        "created_by": "unknown",
-        "source": "official",
-        "family": "wan",
-        "page_url": "https://www.together.ai/models/wan-27",
-        "model_type": "video",
-        "capabilities": {
-          "streaming": true
-        },
-        "pricing": {
-          "input": 3,
-          "output": 0.8
-        },
-        "last_updated": "2026-07-31",
-        "status": "deprecated"
-      },
-      {
         "id": "stepfun-ai/Step-5",
         "name": "StepFun Step 5",
         "created_by": "stepfun",
@@ -268701,45 +266190,6 @@ export const providers: ProviderWithModels[] = [
         "release_date": "2025-06-24"
       },
       {
-        "id": "imagen",
-        "name": "imagen",
-        "created_by": "google",
-        "source": "official",
-        "last_updated": "2026-11-22",
-        "status": "deprecated",
-        "context_window": 480,
-        "model_type": "image",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
-          "batch": true,
-          "vision": true,
-          "json_mode": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "image"
-          ]
-        },
-        "tools": [
-          "function_calling"
-        ],
-        "endpoints": [
-          "generateContent",
-          "streamGenerateContent"
-        ],
-        "family": "imagen",
-        "license": "proprietary",
-        "open_weight": false,
-        "description": "The Imagen 4 standard, ultra, and fast endpoints are deprecated and will be shut down on **August 17, 2026**; migrate to Gemini 3.1 Flash Image to avoid service interruptions. A high-performance engine for advanced visual synthesis, offering sophisticated creative control and photorealistic output. Use Imagen 4 for professional branding, intricate scene composition, and high-fidelity design tasks that require precise text rendering and complex lighting.",
-        "tagline": "A high-performance engine for advanced visual synthesis, offering sophisticated creative control and photorealistic output."
-      },
-      {
         "id": "jamba-1.5-large@vertex",
         "name": "Jamba 1.5 Large",
         "created_by": "ai21",
@@ -272400,41 +269850,6 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-29"
       },
       {
-        "id": "curl",
-        "name": "cURL",
-        "created_by": "zai",
-        "source": "official",
-        "last_updated": "2026-10-29",
-        "license": "mit",
-        "page_url": "https://docs.z.ai/guides/llm/glm-5.3",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "description": "GLM-5.3 is Z.ai's latest flagship model, delivering comprehensive advancements in complex software engineering and agent capabilities. It uses the same base model as GLM-5.2, with all improvements driven by post-training. Compared with GLM-5.2, it delivers significantly stronger performance in complex programming and long-horizon tasks:",
-        "context_window": 128000,
-        "max_output_tokens": 128000,
-        "tagline": "GLM-5.2 is a flagship model built for the era of long-horizon tasks.",
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "structured_output": true,
-          "reasoning": true,
-          "prompt_caching": true,
-          "fine_tuning": true,
-          "json_mode": true
-        },
-        "tools": [
-          "function_calling"
-        ],
-        "status": "deprecated"
-      },
-      {
         "id": "glm-4-32b-0414-128k",
         "name": "GLM-4-32B-0414-128K",
         "created_by": "zai",
@@ -273467,104 +270882,6 @@ export const providers: ProviderWithModels[] = [
         },
         "description": "GLM-OCR is a lightweight professional OCR model with parameters as small as 0.9B, yet it achieves state-of-the-art performance across multiple capabilities. It sets a new benchmark for document parsing with its “small size and high accuracy.” Key features include:",
         "tagline": "GLM-OCR is a lightweight professional OCR model with parameters as small as 0.9B, yet it achieves state-of-the-art performance across multiple capabilities."
-      },
-      {
-        "id": "grounding",
-        "name": "Grounding",
-        "created_by": "zai",
-        "source": "official",
-        "last_updated": "2026-08-31",
-        "max_output_tokens": 16000,
-        "license": "mit",
-        "parameters": 106,
-        "active_parameters": 12,
-        "page_url": "https://docs.z.ai/guides/vlm/glm-4.5v",
-        "architecture": "moe",
-        "capabilities": {
-          "streaming": true,
-          "reasoning": true,
-          "fine_tuning": true
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "description": "GLM-4.5V is Z.AI's new generation of visual reasoning models based on the MOE architecture. With a total of 106B parameters and 12B activation parameters, it achieves SOTA performance among open-source VLMs of the same level in various benchmark tests, covering common tasks such as image, video, document understanding, and GUI tasks.",
-        "tagline": "GLM-4.5V is Z.AI's new generation of visual reasoning models based on the MOE architecture.",
-        "status": "deprecated"
-      },
-      {
-        "id": "java",
-        "name": "Java",
-        "created_by": "zai",
-        "source": "official",
-        "last_updated": "2026-10-29",
-        "license": "mit",
-        "page_url": "https://docs.z.ai/guides/vlm/glm-ocr",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "description": "GLM-OCR is a lightweight professional OCR model with parameters as small as 0.9B, yet it achieves state-of-the-art performance across multiple capabilities. It sets a new benchmark for document parsing with its “small size and high accuracy.” Key features include:",
-        "tagline": "CogView-4 is Z.AI’s first open-source text-to-image model.",
-        "context_window": 200000,
-        "max_output_tokens": 128000,
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "prompt_caching": true,
-          "fine_tuning": true
-        },
-        "tools": [
-          "function_calling"
-        ],
-        "parameters": 0.9,
-        "status": "deprecated"
-      },
-      {
-        "id": "python",
-        "name": "Python",
-        "created_by": "zai",
-        "source": "official",
-        "last_updated": "2026-10-29",
-        "license": "mit",
-        "page_url": "https://docs.z.ai/guides/vlm/glm-ocr",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight": true,
-        "description": "GLM-OCR is a lightweight professional OCR model with parameters as small as 0.9B, yet it achieves state-of-the-art performance across multiple capabilities. It sets a new benchmark for document parsing with its “small size and high accuracy.” Key features include:",
-        "tagline": "CogView-4 is Z.AI’s first open-source text-to-image model.",
-        "context_window": 200000,
-        "max_output_tokens": 128000,
-        "capabilities": {
-          "streaming": true,
-          "tool_call": true,
-          "reasoning": true,
-          "prompt_caching": true,
-          "fine_tuning": true
-        },
-        "tools": [
-          "function_calling"
-        ],
-        "parameters": 0.9,
-        "status": "deprecated"
       },
       {
         "id": "vidu2-image",

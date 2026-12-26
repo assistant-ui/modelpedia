@@ -1,4 +1,4 @@
-import { fetchText } from "./parse.ts";
+import { fetchText, jsonAt, reactPayload } from "./parse.ts";
 import {
   assertParsed,
   buildPricing,
@@ -59,30 +59,9 @@ export interface MistralModel {
   aliases: string[];
 }
 
-/** The JSON value starting at `start`, delimited by balanced brackets. */
-function jsonAt(text: string, start: number): string | undefined {
-  let depth = 0;
-  let quoted = false;
-  for (let i = start; i < text.length; i++) {
-    const c = text[i];
-    if (quoted) {
-      if (c === "\\") i++;
-      else if (c === '"') quoted = false;
-    } else if (c === '"') quoted = true;
-    else if (c === "{" || c === "[") depth++;
-    else if ((c === "}" || c === "]") && --depth === 0)
-      return text.slice(start, i + 1);
-  }
-  return undefined;
-}
-
 /** Model records in the page's React payload, one per slug. */
 export function parseRecords(html: string): MistralRecord[] {
-  const payload = [
-    ...html.matchAll(/self\.__next_f\.push\(\[1,("(?:[^"\\]|\\[\s\S])*")\]\)/g),
-  ]
-    .map((m) => JSON.parse(m[1]) as string)
-    .join("");
+  const payload = reactPayload(html);
 
   const records = new Map<string, MistralRecord>();
   for (const m of payload.matchAll(/\{"id":\d+,"slug":"/g)) {

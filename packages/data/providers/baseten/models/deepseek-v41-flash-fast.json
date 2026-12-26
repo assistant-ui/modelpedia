@@ -19,7 +19,9 @@
     "open_weight": "b326b506",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "b39705fa"
   },
-  "last_updated": "2026-10-11"
+  "last_updated": "2026-12-26",
+  "page_url": "https://www.baseten.co/library/deepseek-v41-flash-fast/"
 }

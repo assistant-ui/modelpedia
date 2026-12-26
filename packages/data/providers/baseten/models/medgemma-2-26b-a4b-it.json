@@ -1,0 +1,27 @@
+{
+  "id": "medgemma-2-26b-a4b-it",
+  "name": "medgemma-2-26b-a4b-it",
+  "created_by": "google",
+  "source": "official",
+  "parameters": 26,
+  "active_parameters": 4,
+  "page_url": "https://www.baseten.co/library/medgemma-2-26b-a4b-it/",
+  "open_weight": true,
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "403d221f",
+    "parameters": "4e732ced",
+    "active_parameters": "a87ff679",
+    "page_url": "92736114",
+    "open_weight": "b326b506",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

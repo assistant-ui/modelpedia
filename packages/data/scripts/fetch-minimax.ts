@@ -75,7 +75,7 @@ interface CatalogModel {
   model_type: "chat" | "video" | "audio" | "image";
 }
 
-function parseCatalog(md: string, pricingMd: string): CatalogModel[] {
+export function parseCatalog(md: string, pricingMd: string): CatalogModel[] {
   const available =
     md.split("## Available Models")[1]?.split("\n## Retired Models")[0] ?? "";
   const models = new Map<string, CatalogModel>();
@@ -97,11 +97,14 @@ function parseCatalog(md: string, pricingMd: string): CatalogModel[] {
     }
     const row = line.match(/^\|\s*\[([^\]]+)\]\([^)]+\)\s*\|\s*(.*?)\s*\|$/);
     if (!row || !modelType) continue;
-    models.set(toId(row[1]), {
-      name: row[1],
-      description: row[2].replace(/\.\s*$/, ""),
-      model_type: modelType,
-    });
+    // One row can cover several models: "T2V-01 / T2V-01-Director"
+    for (const name of row[1].split(/\s+\/\s+/)) {
+      models.set(toId(name), {
+        name,
+        description: row[2].replace(/\.\s*$/, ""),
+        model_type: modelType,
+      });
+    }
   }
 
   const videoPricing =
@@ -189,7 +192,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

@@ -3,7 +3,7 @@
   "name": "orpheus-3b-websockets",
   "created_by": "unknown",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "capabilities": {
     "streaming": true
   },
@@ -14,12 +14,14 @@
     "model_type": "4e16a2cf",
     "parameters": "eccbc87e",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "7ef7f2a2"
   },
   "parameters": 3,
   "open_weight": true,
   "modalities": {
     "input": ["text"],
     "output": ["text"]
-  }
+  },
+  "page_url": "https://www.baseten.co/library/orpheus-3b-websockets/"
 }

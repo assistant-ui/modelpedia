@@ -3,7 +3,7 @@
   "name": "llama-3-2-11b-vision-instruct",
   "created_by": "meta",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "family": "llama-3",
   "capabilities": {
     "streaming": true
@@ -15,7 +15,8 @@
     "model_type": "d669f408",
     "parameters": "6512bd43",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "c6d1fdf9"
   },
   "model_type": "chat",
   "parameters": 11,
@@ -23,5 +24,6 @@
   "modalities": {
     "input": ["text"],
     "output": ["text"]
-  }
+  },
+  "page_url": "https://www.baseten.co/library/llama-3-2-11b-vision-instruct/"
 }

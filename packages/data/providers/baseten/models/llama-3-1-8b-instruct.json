@@ -3,7 +3,7 @@
   "name": "llama-3-1-8b-instruct",
   "created_by": "meta",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "family": "llama-3",
   "capabilities": {
     "streaming": true
@@ -15,7 +15,8 @@
     "model_type": "d669f408",
     "parameters": "c9f0f895",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "status": "2e2f74dc"
   },
   "model_type": "chat",
   "parameters": 8,
@@ -23,5 +24,6 @@
   "modalities": {
     "input": ["text"],
     "output": ["text"]
-  }
+  },
+  "status": "deprecated"
 }

@@ -3,7 +3,7 @@
   "name": "deepseek-v3-1",
   "created_by": "deepseek",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "family": "deepseek",
   "capabilities": {
     "streaming": true
@@ -14,12 +14,14 @@
     "capabilities": "0fa77dc6",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
-    "model_type": "d669f408"
+    "model_type": "d669f408",
+    "status": "2e2f74dc"
   },
   "open_weight": true,
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
-  "model_type": "chat"
+  "model_type": "chat",
+  "status": "deprecated"
 }

@@ -3,8 +3,7 @@
   "name": "voxtral-mini-4b-realtime-2602",
   "created_by": "unknown",
   "source": "official",
-  "last_updated": "2026-03-23",
-  "alias": "voxtral-mini-4b-realtime",
+  "last_updated": "2026-12-26",
   "capabilities": {
     "streaming": true
   },
@@ -15,7 +14,8 @@
     "family": "88a5dabd",
     "parameters": "a87ff679",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "ce341fd3"
   },
   "model_type": "audio",
   "family": "voxtral",
@@ -24,5 +24,6 @@
   "modalities": {
     "input": ["text"],
     "output": ["text"]
-  }
+  },
+  "page_url": "https://www.baseten.co/library/voxtral-mini-4b-realtime-2602/"
 }

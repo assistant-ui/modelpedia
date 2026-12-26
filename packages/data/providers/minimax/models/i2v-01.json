@@ -1,0 +1,35 @@
+{
+  "id": "i2v-01",
+  "name": "I2V-01",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "description": "Legacy 01-series image-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+  "status": "active",
+  "model_type": "video",
+  "tagline": "Legacy 01-series image-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations)",
+  "capabilities": {
+    "streaming": false,
+    "tool_call": false
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["video"]
+  },
+  "pricing": {
+    "input": null,
+    "output": null
+  },
+  "_generated": {
+    "name": "7346782b",
+    "family": "c85916f0",
+    "description": "067407bc",
+    "status": "379ac110",
+    "model_type": "4d1b75ca",
+    "tagline": "067407bc",
+    "capabilities": "064e1c4e",
+    "modalities": "85fd0565",
+    "pricing": "4ca5d833"
+  },
+  "last_updated": "2026-12-26"
+}
