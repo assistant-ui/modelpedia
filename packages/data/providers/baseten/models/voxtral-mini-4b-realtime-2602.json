@@ -1,29 +1,33 @@
 {
   "id": "voxtral-mini-4b-realtime-2602",
-  "name": "voxtral-mini-4b-realtime-2602",
-  "created_by": "unknown",
+  "name": "Voxtral Mini 4B Realtime 2602",
+  "created_by": "mistral",
   "source": "official",
   "last_updated": "2026-12-26",
-  "capabilities": {
-    "streaming": true
-  },
   "_generated": {
-    "name": "144423ec",
-    "capabilities": "0fa77dc6",
-    "model_type": "9f84c007",
+    "name": "93403c0e",
+    "model_type": "5e12d29a",
     "family": "88a5dabd",
     "parameters": "a87ff679",
     "open_weight": "b326b506",
-    "modalities": "68e53d93",
-    "page_url": "ce341fd3"
+    "modalities": "b8e84832",
+    "page_url": "ce341fd3",
+    "description": "668737d1",
+    "status": "379ac110",
+    "release_date": "7e13f8bd",
+    "tagline": "668737d1"
   },
-  "model_type": "audio",
+  "model_type": "transcription",
   "family": "voxtral",
   "parameters": 4,
   "open_weight": true,
   "modalities": {
-    "input": ["text"],
+    "input": ["audio"],
     "output": ["text"]
   },
-  "page_url": "https://www.baseten.co/library/voxtral-mini-4b-realtime-2602/"
+  "page_url": "https://www.baseten.co/library/voxtral-mini-4b-realtime-2602/",
+  "description": "SOTA streaming ASR model developed by Mistral",
+  "status": "active",
+  "release_date": "2026-02-04",
+  "tagline": "SOTA streaming ASR model developed by Mistral"
 }

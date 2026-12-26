@@ -1,0 +1,33 @@
+{
+  "id": "flux-2-dev",
+  "name": "Flux.2 [dev]",
+  "created_by": "black-forest-labs",
+  "source": "official",
+  "description": "High-quality 32B parameter image generation model from Black Forest Labs.",
+  "status": "active",
+  "release_date": "2025-11-25",
+  "model_type": "image",
+  "license": "FLUX Non-Commercial License v2.1",
+  "parameters": 32,
+  "page_url": "https://www.baseten.co/library/flux-2-dev/",
+  "open_weight": true,
+  "tagline": "High-quality 32B parameter image generation model from Black Forest Labs.",
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "_generated": {
+    "name": "141d974c",
+    "description": "b126d335",
+    "status": "379ac110",
+    "release_date": "a4a8a70d",
+    "model_type": "db8857fe",
+    "license": "f61c962f",
+    "parameters": "6364d3f0",
+    "page_url": "0d49d21d",
+    "open_weight": "b326b506",
+    "tagline": "b126d335",
+    "modalities": "bbf9b8bb"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "zerank-2",
+  "name": "Zerank 2",
+  "created_by": "zeroentropy",
+  "source": "official",
+  "description": "Zerank 2 is our state-of-the-art reranker. Get dramatically more accurate retrieval with one line of code.",
+  "status": "active",
+  "release_date": "2025-11-18",
+  "model_type": "rerank",
+  "page_url": "https://www.baseten.co/library/zerank-2/",
+  "tagline": "Zerank 2 is our state-of-the-art reranker.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "6c5e8368",
+    "description": "611a0706",
+    "status": "379ac110",
+    "release_date": "10547878",
+    "model_type": "477930e6",
+    "page_url": "70cccdb5",
+    "tagline": "31f5059b",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

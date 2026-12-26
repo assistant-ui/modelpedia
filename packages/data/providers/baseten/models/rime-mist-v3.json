@@ -1,0 +1,27 @@
+{
+  "id": "rime-mist-v3",
+  "name": "Rime Mist v3",
+  "created_by": "rime",
+  "source": "official",
+  "description": "Rime Mist v3 is an updated inference engine for the Mist text-to-speech model.",
+  "status": "active",
+  "release_date": "2026-04-06",
+  "model_type": "tts",
+  "page_url": "https://www.baseten.co/library/rime-mist-v3/",
+  "tagline": "Rime Mist v3 is an updated inference engine for the Mist text-to-speech model.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["audio"]
+  },
+  "_generated": {
+    "name": "d0748127",
+    "description": "2f7396ae",
+    "status": "379ac110",
+    "release_date": "8450b0e1",
+    "model_type": "4e16a2cf",
+    "page_url": "838748c2",
+    "tagline": "2f7396ae",
+    "modalities": "601e776d"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mellum2-12b-a25b-instruct",
+  "name": "Mellum2 12B A2.5B Instruct",
+  "created_by": "jetbrains",
+  "source": "official",
+  "description": "A post-trained MoE assistant model (64 experts, 8 active/token), mixing sliding-window/full attention, 131,072-token context.",
+  "status": "active",
+  "release_date": "2026-06-01",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 12,
+  "page_url": "https://www.baseten.co/library/mellum2-12b-a25b-instruct/",
+  "open_weight": true,
+  "tagline": "A post-trained MoE assistant model (64 experts, 8 active/token), mixing sliding-window/full attention, 131,072-token context.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b18e7ed2",
+    "description": "dd171ffe",
+    "status": "379ac110",
+    "release_date": "80eaf594",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "c20ad4d7",
+    "page_url": "d73acd28",
+    "open_weight": "b326b506",
+    "tagline": "dd171ffe",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

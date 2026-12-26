@@ -1,0 +1,49 @@
+{
+  "id": "glm-53-flash",
+  "name": "GLM-5.3-Flash",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-53",
+  "description": "GLM-5.3-Flash is Z.AI’s first natively multimodal GLM-5 model, delivering frontier coding and agentic intelligence.",
+  "status": "active",
+  "release_date": "2026-08-26",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 320,
+  "active_parameters": 18,
+  "page_url": "https://www.baseten.co/library/glm-53-flash/",
+  "open_weight": true,
+  "tagline": "GLM-5.3-Flash is Z.AI’s first natively multimodal GLM-5 model, delivering frontier coding and agentic intelligence.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.03
+  },
+  "_generated": {
+    "name": "76e00113",
+    "family": "97e0a5ca",
+    "description": "42ef7b14",
+    "status": "379ac110",
+    "release_date": "7d843204",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "32072254",
+    "active_parameters": "6f4922f4",
+    "page_url": "60425318",
+    "open_weight": "b326b506",
+    "tagline": "42ef7b14",
+    "capabilities": "91e36286",
+    "modalities": "3ad4060a",
+    "pricing": "bd8fa987"
+  },
+  "last_updated": "2026-12-26"
+}

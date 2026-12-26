@@ -1,0 +1,43 @@
+{
+  "id": "glm-53",
+  "name": "GLM-5.3",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-53",
+  "description": "GLM-5.3 is Z.AI's latest model for agentic engineering, with stronger coding, long-horizon agentic capabilities, and emergent cybersecurity analysis.",
+  "status": "active",
+  "release_date": "2026-08-14",
+  "model_type": "chat",
+  "parameters": 753,
+  "active_parameters": 40,
+  "page_url": "https://www.baseten.co/library/glm-53/",
+  "tagline": "GLM-5.3 is Z.AI's latest model for agentic engineering, with stronger coding, long-horizon agentic capabilities, and emergent cybersecurity analysis.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.14
+  },
+  "_generated": {
+    "name": "7fca6967",
+    "family": "97e0a5ca",
+    "description": "fc5475fe",
+    "status": "379ac110",
+    "release_date": "16d713cd",
+    "model_type": "d669f408",
+    "parameters": "6f2268bd",
+    "active_parameters": "d645920e",
+    "page_url": "27ad3bcc",
+    "tagline": "fc5475fe",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "pricing": "a069087f"
+  },
+  "last_updated": "2026-12-26"
+}

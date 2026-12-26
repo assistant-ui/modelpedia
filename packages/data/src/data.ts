@@ -18925,13 +18925,41 @@ export const providers: ProviderWithModels[] = [
     "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" fill-rule=\"evenodd\">\n  <path d=\"M2.316 4.8h14.682v4.8H7.31a.302.302 0 00-.308.3v4.2c0 .171.14.3.308.3h9.688v4.8h-4.686a.302.302 0 00-.308.3v4.2c0 .171.141.3.308.3h4.378a.297.297 0 00.308-.3v-4.5h4.694a.302.302 0 00.308-.3v-4.2c0-.171-.14-.3-.308-.3h-4.694V9.6h4.694A.302.302 0 0022 9.3V5.1c0-.171-.14-.3-.308-.3h-4.694V.3c0-.171-.14-.3-.308-.3H2.316A.31.31 0 002 .3v4.2c0 .171.14.3.316.3z\"/>\n</svg>",
     "models": [
       {
-        "id": "deepseek-prover-v2-671b",
-        "name": "deepseek-prover-v2-671b",
-        "created_by": "deepseek",
+        "id": "aleph-2",
+        "name": "Aleph 2.0",
+        "created_by": "runway",
         "source": "official",
-        "family": "deepseek",
-        "parameters": 671,
-        "open_weight": true,
+        "description": "A video editing model that applies precise changes across clips while preserving motion, lighting, backgrounds, and details.",
+        "status": "active",
+        "release_date": "2026-05-21",
+        "model_type": "video",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/aleph-2/",
+        "open_weight": false,
+        "tagline": "A video editing model that applies precise changes across clips while preserving motion, lighting, backgrounds, and details.",
+        "modalities": {
+          "input": [
+            "video",
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "apt-1",
+        "name": "APT-1 (Agentic Pretrained Transformer)",
+        "created_by": "scaled-cognition",
+        "source": "official",
+        "description": "Action-prediction model for enterprise CX, delivering deterministic, hallucination-free agents that verify actions and enforce policy architecturally.",
+        "status": "active",
+        "release_date": "2025-02-12",
+        "model_type": "chat",
+        "page_url": "https://www.baseten.co/library/apt-1/",
+        "tagline": "Action-prediction model for enterprise CX, delivering deterministic, hallucination-free agents that verify actions and enforce policy architecturally.",
         "capabilities": {
           "streaming": true
         },
@@ -18943,8 +18971,568 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "baseten-diarized-transcription",
+        "name": "Baseten Diarized Transcription",
+        "created_by": "baseten",
+        "source": "official",
+        "description": "Our offerings for speaker-attributed transcripts for your batch and real-time use cases.",
+        "status": "active",
+        "release_date": "2026-11-04",
+        "model_type": "transcription",
+        "page_url": "https://www.baseten.co/library/baseten-diarized-transcription/",
+        "tagline": "Our offerings for speaker-attributed transcripts for your batch and real-time use cases.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "beam",
+        "name": "Beam",
+        "created_by": "reflection",
+        "source": "official",
+        "description": "Reflection’s open-weight, text-only MoE model with 501B total and 23B active parameters, built for efficient coding, reasoning, and agentic workloads.⁠",
+        "status": "active",
+        "release_date": "2026-10-16",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 501,
+        "active_parameters": 23,
+        "page_url": "https://www.baseten.co/library/beam/",
+        "open_weight": true,
+        "tagline": "Reflection’s open-weight, text-only MoE model with 501B total and 23B active parameters, built for efficient coding, reasoning, and agentic workloads.⁠",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.4,
+          "output": 1.2,
+          "cached_input": 0.04
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bge-embedding-icl",
+        "name": "BGE Embedding ICL",
+        "created_by": "baai",
+        "source": "official",
+        "description": "BGE Embedding ICL is an excellent all-around model for text embedding.",
+        "status": "active",
+        "release_date": "2024-07-26",
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/bge-embedding-icl/",
+        "open_weight": true,
+        "tagline": "BGE Embedding ICL is an excellent all-around model for text embedding.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-boltz2",
+        "name": "BioNeMo Boltz2",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for Boltz-2 structure prediction and binding-affinity prediction.",
+        "status": "active",
+        "release_date": "2025-06-06",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-boltz2/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for Boltz-2 structure prediction and binding-affinity prediction.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-diffdock",
+        "name": "BioNeMo DiffDock",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for DiffDock blind protein-ligand docking.",
+        "status": "active",
+        "release_date": "2022-10-04",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-diffdock/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for DiffDock blind protein-ligand docking.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-evo2-40b",
+        "name": "BioNeMo Evo2 40B",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for Evo 2 40B genomic DNA sequence generation and embeddings.",
+        "status": "active",
+        "release_date": "2025-02-19",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "parameters": 40,
+        "page_url": "https://www.baseten.co/library/bionemo-evo2-40b/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for Evo 2 40B genomic DNA sequence generation and embeddings.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-evo2-7b",
+        "name": "BioNeMo Evo2 7B",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for Evo 2 7B genomic DNA sequence generation and embeddings.",
+        "status": "active",
+        "release_date": "2025-02-19",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "parameters": 7,
+        "page_url": "https://www.baseten.co/library/bionemo-evo2-7b/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for Evo 2 7B genomic DNA sequence generation and embeddings.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-genmol",
+        "name": "BioNeMo GenMol",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for GenMol molecule generation and scaffold decoration.",
+        "status": "active",
+        "release_date": "2025-01-13",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-genmol/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for GenMol molecule generation and scaffold decoration.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-molmim",
+        "name": "BioNeMo MolMIM",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for MolMIM molecule generation, embedding, and property optimization.",
+        "status": "active",
+        "release_date": "2024-03-18",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-molmim/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for MolMIM molecule generation, embedding, and property optimization.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-msa-search",
+        "name": "BioNeMo MSA-Search",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for MSA-Search multiple sequence alignment generation.",
+        "status": "active",
+        "release_date": "2026-03-03",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-msa-search/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for MSA-Search multiple sequence alignment generation.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-openfold2",
+        "name": "BioNeMo OpenFold2",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for OpenFold2 single-chain protein structure prediction.",
+        "status": "active",
+        "release_date": "2025-03-17",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-openfold2/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for OpenFold2 single-chain protein structure prediction.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-openfold3",
+        "name": "BioNeMo OpenFold3",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for OpenFold3 diffusion-based structure prediction.",
+        "status": "active",
+        "release_date": "2025-10-28",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-openfold3/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for OpenFold3 diffusion-based structure prediction.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-proteinmpnn",
+        "name": "BioNeMo ProteinMPNN",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for ProteinMPNN inverse folding and protein sequence design.",
+        "status": "active",
+        "release_date": "2022-06-04",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-proteinmpnn/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for ProteinMPNN inverse folding and protein sequence design.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bionemo-rfdiffusion",
+        "name": "BioNeMo RFdiffusion",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA NIM for RFdiffusion de novo protein backbone design.",
+        "status": "active",
+        "release_date": "2023-03-30",
+        "model_type": "other",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "page_url": "https://www.baseten.co/library/bionemo-rfdiffusion/",
+        "open_weight": true,
+        "tagline": "NVIDIA NIM for RFdiffusion de novo protein backbone design.",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "bison-1",
+        "name": "bison-1",
+        "created_by": "base-labs",
+        "source": "official",
+        "description": "A long-context, multimodal decision model from Base Labs",
+        "status": "active",
+        "release_date": "2026-11-20",
+        "model_type": "classification",
+        "license": "mit",
+        "parameters": 31,
+        "page_url": "https://www.baseten.co/library/bison-1/",
+        "open_weight": true,
+        "tagline": "A long-context, multimodal decision model from Base Labs",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "clef-flash",
+        "name": "Clef-Flash",
+        "created_by": "cloudflare",
+        "source": "official",
+        "description": "Cloudflare’s 9B multimodal decision model scores choices, yes/no checks, and rating scales from text, images, and video without generating text.",
+        "status": "active",
+        "release_date": "2026-10-01",
+        "model_type": "classification",
+        "license": "apache-2.0",
+        "parameters": 9,
+        "page_url": "https://www.baseten.co/library/clef-flash/",
+        "open_weight": true,
+        "tagline": "Cloudflare’s 9B multimodal decision model scores choices, yes/no checks, and rating scales from text, images, and video without generating text.",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "clef",
+        "name": "Clef",
+        "created_by": "cloudflare",
+        "source": "official",
+        "description": "Cloudflare’s 27B multimodal decision model returns classification, yes/no, and scoring probabilities from text, images, and video in one forward pass.",
+        "status": "active",
+        "release_date": "2026-10-01",
+        "model_type": "classification",
+        "license": "apache-2.0",
+        "parameters": 27,
+        "page_url": "https://www.baseten.co/library/clef/",
+        "open_weight": true,
+        "tagline": "Cloudflare’s 27B multimodal decision model returns classification, yes/no, and scoring probabilities from text, images, and video in one forward pass.",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "cogito-v2-1-671b",
+        "name": "Cogito v2.1 671B",
+        "created_by": "deepcogito",
+        "source": "official",
+        "description": "A 671B MoE model trained for better outputs from shorter reasoning chains",
+        "status": "active",
+        "release_date": "2025-11-19",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 671,
+        "page_url": "https://www.baseten.co/library/cogito-v2-1-671b/",
+        "open_weight": true,
+        "tagline": "A 671B MoE model trained for better outputs from shorter reasoning chains",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "cogito-v2-671b",
+        "name": "Cogito v2 671B",
+        "created_by": "deepcogito",
+        "source": "official",
+        "description": "SOTA 671B MoE model trained for better outputs from shorter reasoning chains",
+        "status": "active",
+        "release_date": "2025-07-31",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 671,
+        "page_url": "https://www.baseten.co/library/cogito-v2-671b/",
+        "open_weight": true,
+        "tagline": "SOTA 671B MoE model trained for better outputs from shorter reasoning chains",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "community-1",
+        "name": "Community-1 Speaker Diarization",
+        "created_by": "pyannote",
+        "source": "official",
+        "description": "Open-source speaker diarization model by pyannoteAI featuring improved counting, offline use, and exclusive single-speaker mode.",
+        "status": "active",
+        "release_date": "2025-09-29",
+        "model_type": "other",
+        "license": "CC BY 4.0",
+        "page_url": "https://www.baseten.co/library/community-1/",
+        "open_weight": true,
+        "tagline": "Open-source speaker diarization model by pyannoteAI featuring improved counting, offline use, and exclusive single-speaker mode.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "cosmos3-nano",
+        "name": "NVIDIA Cosmos 3 Nano (8B)",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "NVIDIA Cosmos 3 Nano (8B) world foundation model with six omni modes: text2image, text2video, image2video, forward/inverse dynamics, and policy. Single H100.",
+        "status": "active",
+        "release_date": "2026-05-31",
+        "model_type": "image",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "parameters": 8,
+        "page_url": "https://www.baseten.co/library/cosmos3-nano/",
+        "open_weight": true,
+        "tagline": "NVIDIA Cosmos 3 Nano (8B) world foundation model with six omni modes: text2image, text2video, image2video, forward/inverse dynamics, and policy.",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "image",
+            "video"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "d3-mini",
+        "name": "D3-mini",
+        "created_by": "vllm-semantic-router",
+        "source": "official",
+        "description": "A compact multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, without generating text.",
+        "status": "active",
+        "release_date": "2026-10-10",
+        "model_type": "classification",
+        "license": "apache-2.0",
+        "parameters": 4,
+        "page_url": "https://www.baseten.co/library/d3-mini/",
+        "open_weight": true,
+        "tagline": "A compact multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, without generating text.",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "d3",
+        "name": "D3",
+        "created_by": "vllm-semantic-router",
+        "source": "official",
+        "description": "A 27B multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, with probability-based outputs.",
+        "status": "active",
+        "release_date": "2026-10-10",
+        "model_type": "classification",
+        "license": "apache-2.0",
+        "parameters": 27,
+        "page_url": "https://www.baseten.co/library/d3/",
+        "open_weight": true,
+        "tagline": "A 27B multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, with probability-based outputs.",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "decider-4b",
+        "name": "Decider-4B",
+        "created_by": "mapika",
+        "source": "official",
+        "description": "A 4B text decision model for classification, routing, yes/no checks, and scoring, returning probabilities over defined options without generating text.",
+        "status": "active",
+        "release_date": "2026-09-22",
+        "model_type": "classification",
+        "license": "apache-2.0",
+        "parameters": 4,
+        "page_url": "https://www.baseten.co/library/decider-4b/",
+        "open_weight": true,
+        "tagline": "A 4B text decision model for classification, routing, yes/no checks, and scoring, returning probabilities over defined options without generating text.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "decision-2-0-kai-0-6b",
+        "name": "Decision 2.0 Kai 0.6B",
+        "created_by": "vllm-semantic-router",
+        "source": "official",
+        "description": "A compact model for classification, yes/no decisions, and scoring via the SystemOne API, with probability-based outputs.",
+        "status": "active",
+        "release_date": "2026-10-02",
+        "model_type": "classification",
+        "license": "apache-2.0",
+        "parameters": 0.6,
+        "page_url": "https://www.baseten.co/library/decision-2-0-kai-0-6b/",
+        "open_weight": true,
+        "tagline": "A compact model for classification, yes/no decisions, and scoring via the SystemOne API, with probability-based outputs.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "deepseek-prover-v2-671b",
+        "name": "DeepSeek Prover V2 671B",
+        "created_by": "deepseek",
+        "source": "official",
+        "family": "deepseek",
+        "parameters": 671,
+        "open_weight": true,
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-prover-v2-671b/"
+        "page_url": "https://www.baseten.co/library/deepseek-prover-v2-671b/",
+        "description": "A frontier model for writing math proofs",
+        "status": "active",
+        "release_date": "2025-04-30",
+        "model_type": "chat",
+        "license": "mit",
+        "tagline": "A frontier model for writing math proofs"
       },
       {
         "id": "deepseek-r1-llama-70b",
@@ -19039,13 +19627,14 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "deepseek-r1",
-        "name": "deepseek-r1",
+        "name": "DeepSeek R1 0528",
         "created_by": "deepseek",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "deepseek-r1",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "model_type": "reasoning",
         "open_weight": true,
@@ -19057,7 +19646,13 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/deepseek-r1/"
+        "page_url": "https://www.baseten.co/library/deepseek-r1/",
+        "description": "A state-of-the-art 671B-parameter MoE LLM with o1-style reasoning licensed for commercial use",
+        "status": "active",
+        "release_date": "2025-05-28",
+        "license": "mit",
+        "parameters": 671,
+        "tagline": "A state-of-the-art 671B-parameter MoE LLM with o1-style reasoning licensed for commercial use"
       },
       {
         "id": "deepseek-v3-1",
@@ -19127,14 +19722,15 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "deepseek-v4-flash-0731",
-        "name": "deepseek-v4-flash-0731",
+        "name": "DeepSeek-V4-Flash-0731",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -19145,7 +19741,19 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v4-flash-0731/"
+        "page_url": "https://www.baseten.co/library/deepseek-v4-flash-0731/",
+        "description": "DeepSeek V4-Flash-0731 is an open-weight 284B MoE (13B active) with 1M context and selectable reasoning effort, tuned for coding, chat, and agent workflows.",
+        "status": "active",
+        "release_date": "2026-07-31",
+        "license": "mit",
+        "parameters": 284,
+        "active_parameters": 13,
+        "tagline": "DeepSeek V4-Flash-0731 is an open-weight 284B MoE (13B active) with 1M context and selectable reasoning effort, tuned for coding, chat, and agent workflows.",
+        "pricing": {
+          "input": 0.13,
+          "output": 0.26,
+          "cached_input": 0.028
+        }
       },
       {
         "id": "deepseek-v4-flash-vision-exp",
@@ -19180,14 +19788,15 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "deepseek-v4-pro-0813",
-        "name": "deepseek-v4-pro-0813",
+        "name": "DeepSeek V4 Pro 0813",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -19198,7 +19807,19 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v4-pro-0813/"
+        "page_url": "https://www.baseten.co/library/deepseek-v4-pro-0813/",
+        "description": "DeepSeek V4 Pro 0813 is the latest 1.6T-parameter open frontier model from DeepSeek AI",
+        "status": "active",
+        "release_date": "2026-08-13",
+        "license": "mit",
+        "parameters": 1600,
+        "active_parameters": 49,
+        "tagline": "DeepSeek V4 Pro 0813 is the latest 1.6T-parameter open frontier model from DeepSeek AI",
+        "pricing": {
+          "input": 1.32,
+          "output": 3.96,
+          "cached_input": 0.132
+        }
       },
       {
         "id": "deepseek-v4-pro",
@@ -19255,125 +19876,261 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "deepseek-v41-flash-1017-fast",
-        "name": "deepseek-v41-flash-1017-fast",
+        "name": "DeepSeek V4.1 Flash 1017 Fast",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017-fast/"
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017-fast/",
+        "description": "Multimodal MoE with a 1M-token context, built for faster coding agents and interactive workflows. The Fast API reports 611 tokens/s, about 2× standard speed.",
+        "status": "active",
+        "release_date": "2026-10-17",
+        "license": "mit",
+        "parameters": 552,
+        "tagline": "Multimodal MoE with a 1M-token context, built for faster coding agents and interactive workflows.",
+        "pricing": {
+          "input": 0.6,
+          "output": 2.4,
+          "cached_input": 0.014
+        }
       },
       {
         "id": "deepseek-v41-flash-1017",
-        "name": "deepseek-v41-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017/"
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017/",
+        "description": "Multimodal MoE with 552B backbone parameters, 8B active during prefill and 16B during decoding, and a 1M-token context for agentic workloads.",
+        "status": "active",
+        "release_date": "2026-10-17",
+        "license": "mit",
+        "parameters": 552,
+        "tagline": "Multimodal MoE with 552B backbone parameters, 8B active during prefill and 16B during decoding, and a 1M-token context for agentic workloads.",
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.007
+        }
       },
       {
         "id": "deepseek-v41-flash-1214-fast",
-        "name": "deepseek-v41-flash-1214-fast",
+        "name": "DeepSeek V4.1 Flash 1214 Fast",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214-fast/"
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214-fast/",
+        "description": "DeepSeek's latest V4.1 Flash checkpoint on a high-throughput endpoint, built for coding agents and computer-use agents where wall-clock time matters.",
+        "status": "active",
+        "release_date": "2026-12-14",
+        "license": "mit",
+        "parameters": 552,
+        "tagline": "DeepSeek's latest V4.1 Flash checkpoint on a high-throughput endpoint, built for coding agents and computer-use agents where wall-clock time matters.",
+        "pricing": {
+          "input": 0.5,
+          "output": 2,
+          "cached_input": 0.01
+        }
       },
       {
         "id": "deepseek-v41-flash-1214",
-        "name": "deepseek-v41-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214/"
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214/",
+        "description": "Multimodal MoE with 552B backbone parameters, 8B active during prefill and 16B during decoding, and a 1M-token context, built for faster agentic task completion.",
+        "status": "active",
+        "release_date": "2026-12-14",
+        "license": "mit",
+        "parameters": 552,
+        "tagline": "Multimodal MoE with 552B backbone parameters, 8B active during prefill and 16B during decoding, and a 1M-token context, built for faster agentic task completion.",
+        "pricing": {
+          "input": 0.25,
+          "output": 1,
+          "cached_input": 0.005
+        }
       },
       {
         "id": "deepseek-v41-flash-fast",
-        "name": "deepseek-v41-flash-fast",
+        "name": "DeepSeek V4.1 Flash Fast",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-fast/"
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash-fast/",
+        "description": "A speed-optimized DeepSeek v4.1 Flash Model API built for real-time workloads",
+        "status": "active",
+        "release_date": "2026-09-10",
+        "license": "mit",
+        "parameters": 552,
+        "tagline": "A speed-optimized DeepSeek v4.1 Flash Model API built for real-time workloads",
+        "pricing": {
+          "input": 0.6,
+          "output": 2.4,
+          "cached_input": 0.014
+        }
       },
       {
         "id": "deepseek-v41-flash",
-        "name": "deepseek-v41-flash",
+        "name": "DeepSeek V4.1 Flash",
         "created_by": "deepseek",
         "source": "official",
         "family": "deepseek",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/deepseek-v41-flash/",
+        "description": "A 552B-parameter multimodal MoE model activating 8B/16B per token, with a 1M-token context for agentic workloads.",
+        "status": "active",
+        "release_date": "2026-09-10",
+        "license": "mit",
+        "parameters": 552,
+        "tagline": "A 552B-parameter multimodal MoE model activating 8B/16B per token, with a 1M-token context for agentic workloads.",
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.007
+        }
+      },
+      {
+        "id": "elephant-1",
+        "name": "elephant-1",
+        "created_by": "base-labs",
+        "source": "official",
+        "description": "A 9B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+        "status": "active",
+        "release_date": "2026-10-21",
+        "model_type": "classification",
+        "license": "mit",
+        "parameters": 9,
+        "page_url": "https://www.baseten.co/library/elephant-1/",
+        "open_weight": true,
+        "tagline": "A 9B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.035
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "embeddinggemma",
+        "name": "EmbeddingGemma",
+        "created_by": "google",
+        "source": "official",
+        "family": "embed",
+        "description": "A 300-million-parameter embedding model by Google with leading size-adjusted performance",
+        "status": "active",
+        "release_date": "2025-09-04",
+        "model_type": "embed",
+        "parameters": 0.3,
+        "page_url": "https://www.baseten.co/library/embeddinggemma/",
+        "tagline": "A 300-million-parameter embedding model by Google with leading size-adjusted performance",
         "modalities": {
           "input": [
             "text"
@@ -19382,8 +20139,103 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/deepseek-v41-flash/"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "eraser",
+        "name": "Eraser",
+        "created_by": "bria",
+        "source": "official",
+        "description": "Bria Eraser enables precise removal of unwanted objects from images while maintaining high-quality outputs.",
+        "status": "active",
+        "release_date": "2025-12-19",
+        "model_type": "image",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/eraser/",
+        "open_weight": false,
+        "tagline": "Bria Eraser enables precise removal of unwanted objects from images while maintaining high-quality outputs.",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "flux-2-dev",
+        "name": "Flux.2 [dev]",
+        "created_by": "black-forest-labs",
+        "source": "official",
+        "description": "High-quality 32B parameter image generation model from Black Forest Labs.",
+        "status": "active",
+        "release_date": "2025-11-25",
+        "model_type": "image",
+        "license": "FLUX Non-Commercial License v2.1",
+        "parameters": 32,
+        "page_url": "https://www.baseten.co/library/flux-2-dev/",
+        "open_weight": true,
+        "tagline": "High-quality 32B parameter image generation model from Black Forest Labs.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "flux-dev",
+        "name": "flux-dev",
+        "created_by": "black-forest-labs",
+        "source": "official",
+        "description": "state-of-the-art image generation model with cutting edge output quality, second only to FLUX.1 pro",
+        "status": "active",
+        "release_date": "2024-08-01",
+        "model_type": "image",
+        "license": "FLUX.1 [dev] Non-Commercial License",
+        "parameters": 12,
+        "page_url": "https://www.baseten.co/library/flux-dev/",
+        "open_weight": true,
+        "tagline": "state-of-the-art image generation model with cutting edge output quality, second only to FLUX.1 pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "flux-schnell",
+        "name": "flux-schnell",
+        "created_by": "black-forest-labs",
+        "source": "official",
+        "description": "state-of-the-art image generation model",
+        "status": "active",
+        "release_date": "2024-08-01",
+        "model_type": "image",
+        "license": "apache-2.0",
+        "parameters": 12,
+        "page_url": "https://www.baseten.co/library/flux-schnell/",
+        "open_weight": true,
+        "tagline": "state-of-the-art image generation model",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gemma-3-27b-it",
@@ -19410,7 +20262,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "gemma-4-26b-a4b-it",
-        "name": "gemma-4-26b-a4b-it",
+        "name": "Gemma 4 26B A4B IT",
         "created_by": "google",
         "source": "official",
         "family": "gemma-4",
@@ -19419,22 +20271,30 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/gemma-4-26b-a4b-it/"
+        "page_url": "https://www.baseten.co/library/gemma-4-26b-a4b-it/",
+        "description": "Mixture-of-experts model with 26B total parameters and 4B active, delivering strong performance with efficient inference.",
+        "status": "active",
+        "release_date": "2026-03-31",
+        "license": "Gemma",
+        "tagline": "Mixture-of-experts model with 26B total parameters and 4B active, delivering strong performance with efficient inference."
       },
       {
         "id": "gemma-4-31b-it",
-        "name": "gemma-4-31b-it",
+        "name": "Gemma 4 31B IT",
         "created_by": "google",
         "source": "official",
         "family": "gemma-4",
@@ -19442,49 +20302,287 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/gemma-4-31b-it/"
+        "page_url": "https://www.baseten.co/library/gemma-4-31b-it/",
+        "description": "Largest dense model in the Gemma 4 family with multimodal vision capabilities and strong benchmark performance.",
+        "status": "active",
+        "release_date": "2026-03-31",
+        "license": "Gemma",
+        "tagline": "Largest dense model in the Gemma 4 family with multimodal vision capabilities and strong benchmark performance."
       },
       {
         "id": "gemma-4-e2b-it",
-        "name": "gemma-4-e2b-it",
+        "name": "Gemma 4 E2B IT",
         "created_by": "google",
         "source": "official",
         "family": "gemma-4",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image",
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/gemma-4-e2b-it/"
+        "page_url": "https://www.baseten.co/library/gemma-4-e2b-it/",
+        "description": "Compact 2B instruct model from Google Gemma 4 family with multimodal vision capabilities.",
+        "status": "active",
+        "release_date": "2026-03-31",
+        "license": "Gemma",
+        "parameters": 2,
+        "tagline": "Compact 2B instruct model from Google Gemma 4 family with multimodal vision capabilities."
       },
       {
         "id": "gemma-4-e4b-it",
-        "name": "gemma-4-e4b-it",
+        "name": "Gemma 4 E4B IT",
         "created_by": "google",
         "source": "official",
         "family": "gemma-4",
         "open_weight": true,
         "model_type": "chat",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/gemma-4-e4b-it/",
+        "description": "Efficient 4B instruct model from Google Gemma 4 family with multimodal vision capabilities.",
+        "status": "active",
+        "release_date": "2026-03-31",
+        "license": "Gemma",
+        "parameters": 4,
+        "tagline": "Efficient 4B instruct model from Google Gemma 4 family with multimodal vision capabilities."
+      },
+      {
+        "id": "gen-45",
+        "name": "Gen-4.5",
+        "created_by": "runway",
+        "source": "official",
+        "description": "A video generation model delivering cinematic motion, precise prompt adherence, realistic physics, and consistent visual quality.",
+        "status": "active",
+        "release_date": "2025-12-01",
+        "model_type": "video",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/gen-45/",
+        "open_weight": false,
+        "tagline": "A video generation model delivering cinematic motion, precise prompt adherence, realistic physics, and consistent visual quality.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-4-5-air",
+        "name": "GLM-4.5 Air",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-4",
+        "description": "Frontier open model with reasoning, coding, and agentic capabilities",
+        "status": "active",
+        "release_date": "2025-07-28",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 106,
+        "page_url": "https://www.baseten.co/library/glm-4-5-air/",
+        "open_weight": true,
+        "tagline": "Frontier open model with reasoning, coding, and agentic capabilities",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-4-5-v",
+        "name": "GLM-4.5V",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-4",
+        "description": "A frontier vision language model by Z AI",
+        "status": "active",
+        "release_date": "2025-08-11",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 106,
+        "page_url": "https://www.baseten.co/library/glm-4-5-v/",
+        "open_weight": true,
+        "tagline": "A frontier vision language model by Z AI",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-4-7-flash",
+        "name": "GLM 4.7 Flash",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-4",
+        "description": "Fast and efficient Flash variant of the GLM-4.7 model family from Zhipu AI, optimized for low-latency inference on 2xH100.",
+        "status": "active",
+        "release_date": "2026-01-19",
+        "model_type": "chat",
+        "license": "mit",
+        "page_url": "https://www.baseten.co/library/glm-4-7-flash/",
+        "open_weight": true,
+        "tagline": "Fast and efficient Flash variant of the GLM-4.7 model family from Zhipu AI, optimized for low-latency inference on 2xH100.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-52-fast",
+        "name": "GLM-5.2 Fast",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-52",
+        "description": "A speed-optimized GLM-5.2 Model API built for real-time workloads",
+        "status": "active",
+        "release_date": "2026-06-16",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 753,
+        "active_parameters": 40,
+        "page_url": "https://www.baseten.co/library/glm-52-fast/",
+        "open_weight": true,
+        "tagline": "A speed-optimized GLM-5.2 Model API built for real-time workloads",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2.1,
+          "output": 6.6,
+          "cached_input": 0.21
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-52",
+        "name": "GLM-5.2",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-52",
+        "description": "GLM-5.2 is Z.AI's next-gen model for agentic engineering, with stronger coding and agentic capabilities and sustained execution on long-horizon tasks.",
+        "status": "active",
+        "release_date": "2026-06-16",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 753,
+        "active_parameters": 40,
+        "page_url": "https://www.baseten.co/library/glm-52/",
+        "open_weight": true,
+        "tagline": "GLM-5.2 is Z.AI's next-gen model for agentic engineering, with stronger coding and agentic capabilities and sustained execution on long-horizon tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.4,
+          "output": 4.4,
+          "cached_input": 0.14
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-53-fast",
+        "name": "GLM-5.3 Fast",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-53",
+        "description": "A speed-optimized GLM-5.3 Model API built for real-time workloads",
+        "status": "active",
+        "release_date": "2026-08-14",
+        "model_type": "chat",
+        "parameters": 753,
+        "active_parameters": 40,
+        "page_url": "https://www.baseten.co/library/glm-53-fast/",
+        "tagline": "A speed-optimized GLM-5.3 Model API built for real-time workloads",
         "capabilities": {
           "streaming": true
         },
@@ -19496,8 +20594,119 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/gemma-4-e4b-it/"
+        "pricing": {
+          "input": 2.1,
+          "output": 6.6,
+          "cached_input": 0.21
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-53-flash",
+        "name": "GLM-5.3-Flash",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-53",
+        "description": "GLM-5.3-Flash is Z.AI’s first natively multimodal GLM-5 model, delivering frontier coding and agentic intelligence.",
+        "status": "active",
+        "release_date": "2026-08-26",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 320,
+        "active_parameters": 18,
+        "page_url": "https://www.baseten.co/library/glm-53-flash/",
+        "open_weight": true,
+        "tagline": "GLM-5.3-Flash is Z.AI’s first natively multimodal GLM-5 model, delivering frontier coding and agentic intelligence.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.15,
+          "output": 0.5,
+          "cached_input": 0.03
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-53",
+        "name": "GLM-5.3",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-53",
+        "description": "GLM-5.3 is Z.AI's latest model for agentic engineering, with stronger coding, long-horizon agentic capabilities, and emergent cybersecurity analysis.",
+        "status": "active",
+        "release_date": "2026-08-14",
+        "model_type": "chat",
+        "parameters": 753,
+        "active_parameters": 40,
+        "page_url": "https://www.baseten.co/library/glm-53/",
+        "tagline": "GLM-5.3 is Z.AI's latest model for agentic engineering, with stronger coding, long-horizon agentic capabilities, and emergent cybersecurity analysis.",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.4,
+          "output": 4.4,
+          "cached_input": 0.14
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "glm-54",
+        "name": "GLM-5.4",
+        "created_by": "zai",
+        "source": "official",
+        "family": "glm-54",
+        "description": "Z.AI's first Loop Transformer, built for generalized coding with native vision and a 1M-token context window.",
+        "status": "active",
+        "release_date": "2026-11-23",
+        "model_type": "chat",
+        "license": "GLM-5.4 License",
+        "parameters": 754,
+        "active_parameters": 40,
+        "page_url": "https://www.baseten.co/library/glm-54/",
+        "open_weight": true,
+        "tagline": "Z.AI's first Loop Transformer, built for generalized coding with native vision and a 1M-token context window.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.4,
+          "output": 4.4,
+          "cached_input": 0.18
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "gpt-oss-120b-h100-throughput",
@@ -19524,23 +20733,23 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "gpt-oss-120b",
-        "name": "gpt-oss-120b",
+        "name": "GPT OSS 120B",
         "created_by": "openai",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "gpt-oss",
         "capabilities": {
           "streaming": true,
+          "fine_tuning": true,
           "tool_call": true,
           "structured_output": false,
           "reasoning": true,
-          "fine_tuning": false,
           "json_mode": false,
           "vision": false,
           "batch": true
         },
         "model_type": "chat",
-        "parameters": 120,
+        "parameters": 117,
         "open_weight": true,
         "modalities": {
           "input": [
@@ -19551,26 +20760,33 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "page_url": "https://www.baseten.co/library/gpt-oss-120b/",
-        "description": "`gpt-oss-120b`is our most powerful open-weight model, which fits into a single  H100 GPU (117B parameters with 5.1B active parameters).",
-        "tagline": "Most powerful open-weight model, fits into an H100 GPU",
+        "description": "120B MoE open model by OpenAI",
+        "status": "active",
+        "release_date": "2025-08-05",
+        "license": "apache-2.0",
+        "active_parameters": 5.1,
+        "tagline": "120B MoE open model by OpenAI",
+        "pricing": {
+          "input": 0.1,
+          "output": 0.5
+        },
         "context_window": 131072,
         "max_output_tokens": 131072,
-        "knowledge_cutoff": "2024-06",
-        "license": "apache-2.0"
+        "knowledge_cutoff": "2024-06"
       },
       {
         "id": "gpt-oss-20b",
-        "name": "gpt-oss-20b",
+        "name": "GPT OSS 20B",
         "created_by": "openai",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "gpt-oss",
         "capabilities": {
           "streaming": true,
+          "fine_tuning": true,
           "tool_call": true,
           "structured_output": false,
           "reasoning": true,
-          "fine_tuning": false,
           "json_mode": false,
           "vision": false,
           "batch": true
@@ -19587,22 +20803,614 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "page_url": "https://www.baseten.co/library/gpt-oss-20b/",
-        "description": "`gpt-oss-20b` is our medium-sized open-weight model for low latency, local, or  specialized use-cases (21B parameters with 3.6B active parameters).",
-        "tagline": "Medium-sized open-weight model for low latency",
+        "description": "20B MoE open model by OpenAI",
+        "status": "active",
+        "release_date": "2025-08-05",
+        "license": "apache-2.0",
+        "tagline": "20B MoE open model by OpenAI",
         "context_window": 131072,
         "max_output_tokens": 131072,
-        "knowledge_cutoff": "2024-06",
-        "license": "apache-2.0"
+        "knowledge_cutoff": "2024-06"
+      },
+      {
+        "id": "gradium-tts",
+        "name": "Gradium Text-to-Speech",
+        "created_by": "gradium",
+        "source": "official",
+        "description": "Gradium TTS is a proprietary text-to-speech model that converts text input into audio output.",
+        "status": "active",
+        "release_date": "2026-07-30",
+        "model_type": "tts",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/gradium-tts/",
+        "open_weight": false,
+        "tagline": "Gradium TTS is a proprietary text-to-speech model that converts text input into audio output.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "groundhog-1",
+        "name": "groundhog-1",
+        "created_by": "base-labs",
+        "source": "official",
+        "description": "A long-context, multimodal mixture-of-experts decision model from Base Labs",
+        "status": "active",
+        "release_date": "2026-11-20",
+        "model_type": "classification",
+        "license": "mit",
+        "parameters": 26,
+        "active_parameters": 4,
+        "page_url": "https://www.baseten.co/library/groundhog-1/",
+        "open_weight": true,
+        "tagline": "A long-context, multimodal mixture-of-experts decision model from Base Labs",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.035
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "holo-3-1-35b-a3b-throughput",
+        "name": "Holo 3.1 35B-A3B",
+        "created_by": "h-company",
+        "source": "official",
+        "description": "Throughput-optimized 35B MoE vision-language model (3B active) from H Company's Holo 3.1 family, built for computer-use and GUI-grounding agents.",
+        "status": "active",
+        "release_date": "2026-06-01",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 35,
+        "page_url": "https://www.baseten.co/library/holo-3-1-35b-a3b-throughput/",
+        "open_weight": true,
+        "tagline": "Throughput-optimized 35B MoE vision-language model (3B active) from H Company's Holo 3.1 family, built for computer-use and GUI-grounding agents.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ink-2",
+        "name": "Ink 2.0",
+        "created_by": "cartesia",
+        "source": "official",
+        "description": "Real-time speech-to-text model, built for the lowest word error rate and native turn detection in streaming voice agents.",
+        "status": "active",
+        "release_date": "2026-07-09",
+        "model_type": "transcription",
+        "page_url": "https://www.baseten.co/library/ink-2/",
+        "tagline": "Real-time speech-to-text model, built for the lowest word error rate and native turn detection in streaming voice agents.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "inkling-2-mini",
+        "name": "Inkling 2 Mini",
+        "created_by": "thinkingmachines",
+        "source": "official",
+        "description": "A compact, multimodal reasoning model from Thinking Machines Lab for coding, tool use, and long-context tasks.",
+        "status": "active",
+        "release_date": "2026-11-20",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 26.4,
+        "active_parameters": 3.4,
+        "page_url": "https://www.baseten.co/library/inkling-2-mini/",
+        "open_weight": true,
+        "tagline": "A compact, multimodal reasoning model from Thinking Machines Lab for coding, tool use, and long-context tasks.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small",
+        "created_by": "thinkingmachines",
+        "source": "official",
+        "description": "An efficient, open-weight model with native text and image input support.",
+        "status": "active",
+        "release_date": "2026-11-05",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 592,
+        "active_parameters": 16,
+        "page_url": "https://www.baseten.co/library/inkling-2-small/",
+        "open_weight": true,
+        "tagline": "An efficient, open-weight model with native text and image input support.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "inkling-small",
+        "name": "Inkling-Small",
+        "created_by": "thinkingmachines",
+        "source": "official",
+        "description": "An efficient, open-weight multimodal AI model. Enjoy faster inference, lower costs, and native text, image, and audio support at 1M tokens.",
+        "status": "active",
+        "release_date": null,
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 276,
+        "active_parameters": 12,
+        "page_url": "https://www.baseten.co/library/inkling-small/",
+        "open_weight": true,
+        "tagline": "An efficient, open-weight multimodal AI model.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "joey-1",
+        "name": "joey-1",
+        "created_by": "base-labs",
+        "source": "official",
+        "description": "A 2B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+        "status": "active",
+        "release_date": "2026-10-29",
+        "model_type": "classification",
+        "license": "mit",
+        "parameters": 2,
+        "page_url": "https://www.baseten.co/library/joey-1/",
+        "open_weight": true,
+        "tagline": "A 2B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.01
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "k2-horizon-09b",
+        "name": "K2-Horizon-0.9B",
+        "created_by": "institute-of-foundation-models-ifm",
+        "source": "official",
+        "description": "A compact open reasoning model with a 128K context window, designed for math, coding, science, and tool use.",
+        "status": "active",
+        "release_date": "2026-09-03",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 0.9,
+        "page_url": "https://www.baseten.co/library/k2-horizon-09b/",
+        "open_weight": true,
+        "tagline": "A compact open reasoning model with a 128K context window, designed for math, coding, science, and tool use.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "kimi-k26",
+        "name": "Kimi K2.6",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "kimi-k26",
+        "description": "Kimi K2.6 builds on Kimi K2.5 with increased agentic capabilities",
+        "status": "active",
+        "release_date": "2026-04-20",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 1000,
+        "active_parameters": 32,
+        "page_url": "https://www.baseten.co/library/kimi-k26/",
+        "open_weight": true,
+        "tagline": "Kimi K2.6 builds on Kimi K2.5 with increased agentic capabilities",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "kimi-k27-code",
+        "name": "Kimi K2.7 Code",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "kimi-k27",
+        "description": "Kimi K2.7 Code is Moonshot AI's open-source coding model built on K2.6, with +21.8% on Kimi Code Bench v2 and 30% lower reasoning-token usage.",
+        "status": "active",
+        "release_date": "2026-06-12",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 1000,
+        "active_parameters": 32,
+        "page_url": "https://www.baseten.co/library/kimi-k27-code/",
+        "open_weight": true,
+        "tagline": "Kimi K2.7 Code is Moonshot AI's open-source coding model built on K2.6, with +21.8% on Kimi Code Bench v2 and 30% lower reasoning-token usage.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "kimi-k3",
+        "description": "The open frontier model. 2.8T parameters, 1M-token context, top benchmarks scores.",
+        "status": "active",
+        "release_date": "2026-07-16",
+        "model_type": "chat",
+        "license": "Kimi K3 License",
+        "parameters": 2800,
+        "active_parameters": 104,
+        "page_url": "https://www.baseten.co/library/kimi-k3/",
+        "open_weight": true,
+        "tagline": "The open frontier model.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 3,
+          "output": 15,
+          "cached_input": 0.3
+        },
+        "last_updated": "2026-12-26",
+        "context_window": 1048576
+      },
+      {
+        "id": "kimi-k31-pro",
+        "name": "Kimi K3.1 Pro",
+        "created_by": "moonshot",
+        "source": "official",
+        "family": "kimi-k31",
+        "description": "A multimodal mixture-of-experts model for coding, research, and agentic workflows, with 2.8T total parameters, 104B active parameters, and a 1M-token context window.",
+        "status": "active",
+        "release_date": "2026-10-23",
+        "model_type": "chat",
+        "license": "Kimi K3.1 Pro License",
+        "parameters": 2800,
+        "active_parameters": 104,
+        "page_url": "https://www.baseten.co/library/kimi-k31-pro/",
+        "open_weight": true,
+        "tagline": "A multimodal mixture-of-experts model for coding, research, and agentic workflows, with 2.8T total parameters, 104B active parameters, and a 1M-token context window.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 2,
+          "output": 10,
+          "cached_input": 0.2
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "krea-3",
+        "name": "Krea 3",
+        "created_by": "krea",
+        "source": "official",
+        "description": "A fast image editor that combines up to eight references, makes precise scene-preserving changes, and generates images from prompts in native 2K.",
+        "status": "active",
+        "release_date": "2026-10-15",
+        "model_type": "image",
+        "page_url": "https://www.baseten.co/library/krea-3/",
+        "tagline": "A fast image editor that combines up to eight references, makes precise scene-preserving changes, and generates images from prompts in native 2K.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "laguna-m1",
+        "name": "Laguna M.1",
+        "created_by": "poolside",
+        "source": "official",
+        "description": "A 225B total parameter Mixture-of-Experts model with 23B activated parameters per token designed for agentic coding and long-horizon work.",
+        "status": "active",
+        "release_date": "2026-04-28",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 225,
+        "active_parameters": 23,
+        "page_url": "https://www.baseten.co/library/laguna-m1/",
+        "open_weight": true,
+        "tagline": "A 225B total parameter Mixture-of-Experts model with 23B activated parameters per token designed for agentic coding and long-horizon work.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ling-30-flash-vl",
+        "name": "Ling-3.0-flash-VL",
+        "created_by": "inclusionai",
+        "source": "official",
+        "description": "A 124B multimodal MoE model with 5.5B active parameters, image and video understanding, reasoning, and up to 1M-token context.",
+        "status": "active",
+        "release_date": "2026-09-10",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 124,
+        "active_parameters": 5.5,
+        "page_url": "https://www.baseten.co/library/ling-30-flash-vl/",
+        "open_weight": true,
+        "tagline": "A 124B multimodal MoE model with 5.5B active parameters, image and video understanding, reasoning, and up to 1M-token context.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ling-31-flash",
+        "name": "Ling-3.1-Flash",
+        "created_by": "inclusionai",
+        "source": "official",
+        "description": "A hybrid reasoning MoE model with 1M-token context and 25B active parameters, built for coding, agents, and complex real-world tasks.",
+        "status": "active",
+        "release_date": "2026-09-30",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 560,
+        "active_parameters": 25,
+        "page_url": "https://www.baseten.co/library/ling-31-flash/",
+        "open_weight": true,
+        "tagline": "A hybrid reasoning MoE model with 1M-token context and 25B active parameters, built for coding, agents, and complex real-world tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ling-32-flash",
+        "name": "Ling-3.2-flash",
+        "created_by": "inclusionai",
+        "source": "official",
+        "description": "Multimodal hybrid-linear MoE with 560B total parameters, 25B active per token, and a 1M-token context for coding agents and long-document work.",
+        "status": "active",
+        "release_date": "2026-12-07",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 560,
+        "active_parameters": 25,
+        "page_url": "https://www.baseten.co/library/ling-32-flash/",
+        "open_weight": true,
+        "tagline": "Multimodal hybrid-linear MoE with 560B total parameters, 25B active per token, and a 1M-token context for coding agents and long-document work.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "lingsante-31-air-vl",
+        "name": "LingSante-3.1-air-VL",
+        "created_by": "inclusionai",
+        "source": "official",
+        "description": "Multimodal medical MoE with 124B parameters, 5.5B active per token, and a 256K-token context for imaging reports, health assessment, medical search, and GUI agents.",
+        "status": "active",
+        "release_date": "2026-11-19",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 124,
+        "active_parameters": 5.5,
+        "page_url": "https://www.baseten.co/library/lingsante-31-air-vl/",
+        "open_weight": true,
+        "tagline": "Multimodal medical MoE with 124B parameters, 5.5B active per token, and a 256K-token context for imaging reports, health assessment, medical search, and GUI agents.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "live-1-realtime-diarization",
+        "name": "Live 1 Realtime Diarization",
+        "created_by": "pyannote",
+        "source": "official",
+        "description": "State of art real-time diarization from pyannote",
+        "status": "active",
+        "release_date": "2026-07-07",
+        "model_type": "other",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/live-1-realtime-diarization/",
+        "open_weight": false,
+        "tagline": "State of art real-time diarization from pyannote",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "llama-3-1-405b-instruct",
-        "name": "llama-3-1-405b-instruct",
+        "name": "Llama 3.1 405B Instruct",
         "created_by": "meta",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "llama-3",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "model_type": "chat",
         "parameters": 405,
@@ -19615,7 +21423,12 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/llama-3-1-405b-instruct/"
+        "page_url": "https://www.baseten.co/library/llama-3-1-405b-instruct/",
+        "description": "The best open source large language model",
+        "status": "active",
+        "release_date": "2024-07-23",
+        "license": "Llama 3.1",
+        "tagline": "The best open source large language model"
       },
       {
         "id": "llama-3-1-70b-instruct",
@@ -19688,15 +21501,16 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "llama-3-1-nemotron-ultra-253b",
-        "name": "llama-3-1-nemotron-ultra-253b",
-        "created_by": "meta",
+        "name": "Llama 3.1 Nemotron Ultra 253B",
+        "created_by": "nvidia",
         "source": "official",
         "family": "llama-3",
         "parameters": 253,
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -19707,34 +21521,47 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/llama-3-1-nemotron-ultra-253b/"
+        "page_url": "https://www.baseten.co/library/llama-3-1-nemotron-ultra-253b/",
+        "description": "A high-efficiency distill of Llama 3.2 405B with leading accuracy for reasoning, tool calling, chat, and instruction following.",
+        "status": "active",
+        "release_date": "2025-04-07",
+        "license": "Llama 3.1",
+        "tagline": "A high-efficiency distill of Llama 3.2 405B with leading accuracy for reasoning, tool calling, chat, and instruction following."
       },
       {
         "id": "llama-3-2-11b-vision-instruct",
-        "name": "llama-3-2-11b-vision-instruct",
+        "name": "Llama 3.2 11B Vision Instruct",
         "created_by": "meta",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "llama-3",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "model_type": "chat",
         "parameters": 11,
         "open_weight": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/llama-3-2-11b-vision-instruct/"
+        "page_url": "https://www.baseten.co/library/llama-3-2-11b-vision-instruct/",
+        "description": "A vision-capable chat LLM from Meta",
+        "status": "active",
+        "release_date": "2024-09-25",
+        "license": "Llama 3.2 Community License",
+        "tagline": "A vision-capable chat LLM from Meta"
       },
       {
         "id": "llama-3-2-90b-vision-instruct",
-        "name": "llama-3-2-90b-vision-instruct",
+        "name": "Llama 3.2 90B Vision Instruct",
         "created_by": "meta",
         "source": "official",
         "family": "llama-3",
@@ -19742,28 +21569,37 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/llama-3-2-90b-vision-instruct/"
+        "page_url": "https://www.baseten.co/library/llama-3-2-90b-vision-instruct/",
+        "description": "A SOTA vision-capable chat LLM from Meta",
+        "status": "active",
+        "release_date": "2024-09-25",
+        "license": "Llama 3.2 Community License",
+        "tagline": "A SOTA vision-capable chat LLM from Meta"
       },
       {
         "id": "llama-3-3-70b-instruct",
-        "name": "llama-3-3-70b-instruct",
+        "name": "Llama 3.3 70B Instruct",
         "created_by": "meta",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "llama-3",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "model_type": "chat",
         "parameters": 70,
@@ -19776,12 +21612,17 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/llama-3-3-70b-instruct/"
+        "page_url": "https://www.baseten.co/library/llama-3-3-70b-instruct/",
+        "description": "Meta's latest open source large language model",
+        "status": "active",
+        "release_date": "2024-12-06",
+        "license": "Llama 3.3 Community License",
+        "tagline": "Meta's latest open source large language model"
       },
       {
         "id": "llama-3-3-nemotron-49b-super-nvidia-nim",
-        "name": "llama-3-3-nemotron-49b-super-nvidia-nim",
-        "created_by": "meta",
+        "name": "Llama 3.3 Nemotron 49B Super - NVIDIA NIM",
+        "created_by": "nvidia",
         "source": "official",
         "family": "llama-3",
         "parameters": 49,
@@ -19799,61 +21640,107 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/llama-3-3-nemotron-49b-super-nvidia-nim/"
+        "page_url": "https://www.baseten.co/library/llama-3-3-nemotron-49b-super-nvidia-nim/",
+        "description": "A high-efficiency model with leading accuracy for reasoning, tool calling, chat, and instruction following.",
+        "status": "active",
+        "release_date": "2025-03-18",
+        "tagline": "A high-efficiency model with leading accuracy for reasoning, tool calling, chat, and instruction following."
       },
       {
         "id": "llama-4-maverick",
-        "name": "llama-4-maverick",
+        "name": "Llama 4 Maverick",
         "created_by": "meta",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "llama-4",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "model_type": "chat",
         "open_weight": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/llama-4-maverick/"
+        "page_url": "https://www.baseten.co/library/llama-4-maverick/",
+        "description": "A SOTA mixture-of-experts multi-modal LLM with 400 billion total parameters.",
+        "status": "active",
+        "release_date": "2025-04-05",
+        "license": "Llama 4 Community License",
+        "parameters": 400,
+        "tagline": "A SOTA mixture-of-experts multi-modal LLM with 400 billion total parameters."
       },
       {
         "id": "llama-4-scout",
-        "name": "llama-4-scout",
+        "name": "Llama 4 Scout",
         "created_by": "meta",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "llama-4",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "model_type": "chat",
         "open_weight": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/llama-4-scout/"
+        "page_url": "https://www.baseten.co/library/llama-4-scout/",
+        "description": "A SOTA mixture-of-experts multi-modal LLM with 109 billion total parameters.",
+        "status": "active",
+        "release_date": "2025-04-05",
+        "license": "Llama 4 Community License",
+        "parameters": 109,
+        "tagline": "A SOTA mixture-of-experts multi-modal LLM with 109 billion total parameters."
       },
       {
-        "id": "medgemma-2-26b-a4b-it",
-        "name": "medgemma-2-26b-a4b-it",
-        "created_by": "google",
+        "id": "magpie-tts",
+        "name": "Magpie TTS",
+        "created_by": "nvidia",
         "source": "official",
-        "parameters": 26,
-        "active_parameters": 4,
-        "page_url": "https://www.baseten.co/library/medgemma-2-26b-a4b-it/",
-        "open_weight": true,
+        "description": "NVIDIA's 357M-parameter multilingual text-to-speech model",
+        "status": "active",
+        "release_date": "2026-06-22",
+        "model_type": "tts",
+        "parameters": 0.357,
+        "page_url": "https://www.baseten.co/library/magpie-tts/",
+        "tagline": "NVIDIA's 357M-parameter multilingual text-to-speech model",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mai-thinking-1",
+        "name": "MAI-Thinking-1",
+        "created_by": "microsoft",
+        "source": "official",
+        "description": "MAI-Thinking-1 is Microsoft AI’s flagship reasoning model. It is a commercial grade model with clean data lineage and post-training customization options.",
+        "status": "active",
+        "release_date": "2026-06-02",
+        "model_type": "chat",
+        "page_url": "https://www.baseten.co/library/mai-thinking-1/",
+        "tagline": "MAI-Thinking-1 is Microsoft AI’s flagship reasoning model.",
         "capabilities": {
           "streaming": true
         },
@@ -19866,6 +21753,545 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mammoth-1",
+        "name": "mammoth-1",
+        "created_by": "base-labs",
+        "source": "official",
+        "description": "A 27B decision model from Base Labs that returns probabilities over predefined options without generating text, built for classification, routing, and scoring.",
+        "status": "active",
+        "release_date": "2026-10-21",
+        "model_type": "classification",
+        "license": "mit",
+        "parameters": 27,
+        "page_url": "https://www.baseten.co/library/mammoth-1/",
+        "open_weight": true,
+        "tagline": "A 27B decision model from Base Labs that returns probabilities over predefined options without generating text, built for classification, routing, and scoring.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.1
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mars6",
+        "name": "MARS6",
+        "created_by": "camb-ai",
+        "source": "official",
+        "description": "MARS6 is a frontier text-to-speech model by CAMB.AI with voice/prosody cloning capabilities in 10 languages. MARS6 must be licensed for commercial use, we can help!",
+        "status": "active",
+        "release_date": "2024-12-06",
+        "model_type": "tts",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/mars6/",
+        "open_weight": false,
+        "tagline": "MARS6 is a frontier text-to-speech model by CAMB.AI with voice/prosody cloning capabilities in 10 languages.",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mars8-flash",
+        "name": "MARS8-Flash",
+        "created_by": "camb-ai",
+        "source": "official",
+        "description": "MARS8-Flash is an ultra-low latency model designed for real-time conversational AI agents offering multilingual support.",
+        "status": "active",
+        "release_date": "2026-01-20",
+        "model_type": "tts",
+        "license": "proprietary",
+        "parameters": 0.6,
+        "page_url": "https://www.baseten.co/library/mars8-flash/",
+        "open_weight": false,
+        "tagline": "MARS8-Flash is an ultra-low latency model designed for real-time conversational AI agents offering multilingual support.",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "maya-2",
+        "name": "Maya 2",
+        "created_by": "maya-research",
+        "source": "official",
+        "description": "A real-time Hindi text-to-speech model for natural, low-latency conversational voice experiences.",
+        "status": "active",
+        "release_date": "2026-10-25",
+        "model_type": "tts",
+        "license": "proprietary",
+        "parameters": 2,
+        "page_url": "https://www.baseten.co/library/maya-2/",
+        "open_weight": false,
+        "tagline": "A real-time Hindi text-to-speech model for natural, low-latency conversational voice experiences.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "medgemma-2-26b-a4b-it",
+        "name": "MedGemma 2 26B A4B IT",
+        "created_by": "google",
+        "source": "official",
+        "parameters": 26,
+        "active_parameters": 4,
+        "page_url": "https://www.baseten.co/library/medgemma-2-26b-a4b-it/",
+        "open_weight": true,
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "description": "google/medgemma-2-26B-A4B-it",
+        "status": "active",
+        "release_date": "2026-12-03",
+        "model_type": "chat",
+        "license": "Health AI Developer Foundations (HAI-DEF) terms",
+        "tagline": "google/medgemma-2-26B-A4B-it"
+      },
+      {
+        "id": "mellum2-12b-a25b-instruct",
+        "name": "Mellum2 12B A2.5B Instruct",
+        "created_by": "jetbrains",
+        "source": "official",
+        "description": "A post-trained MoE assistant model (64 experts, 8 active/token), mixing sliding-window/full attention, 131,072-token context.",
+        "status": "active",
+        "release_date": "2026-06-01",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 12,
+        "page_url": "https://www.baseten.co/library/mellum2-12b-a25b-instruct/",
+        "open_weight": true,
+        "tagline": "A post-trained MoE assistant model (64 experts, 8 active/token), mixing sliding-window/full attention, 131,072-token context.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mellum21-12b-a25b-thinking",
+        "name": "Mellum2.1 12B A2.5B Thinking",
+        "created_by": "jetbrains",
+        "source": "official",
+        "description": "JetBrains’ 12B mixture-of-experts model for agentic coding, tool use, and reasoning, with a 131K-token context window",
+        "status": "active",
+        "release_date": "2026-10-08",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 12,
+        "active_parameters": 2.5,
+        "page_url": "https://www.baseten.co/library/mellum21-12b-a25b-thinking/",
+        "open_weight": true,
+        "tagline": "JetBrains’ 12B mixture-of-experts model for agentic coding, tool use, and reasoning, with a 131K-token context window",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mercury-25",
+        "name": "Mercury 2.5",
+        "created_by": "inception",
+        "source": "official",
+        "description": "Mercury 2.5 is the most capable diffusion LLM on the market.",
+        "status": "active",
+        "release_date": "2026-09-08",
+        "model_type": "chat",
+        "page_url": "https://www.baseten.co/library/mercury-25/",
+        "tagline": "Mercury 2.5 is the most capable diffusion LLM on the market.",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mercury-3",
+        "name": "Mercury 3",
+        "created_by": "inception",
+        "source": "official",
+        "description": "Mercury 3 is the most capable diffusion LLM released to date.",
+        "status": "active",
+        "release_date": "2026-10-19",
+        "model_type": "chat",
+        "page_url": "https://www.baseten.co/library/mercury-3/",
+        "tagline": "Mercury 3 is the most capable diffusion LLM released to date.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "json_mode": true,
+          "structured_output": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "context_window": 1000000,
+        "max_output_tokens": 131072,
+        "license": "proprietary",
+        "open_weight": false
+      },
+      {
+        "id": "mercury-decide",
+        "name": "Mercury-Decide",
+        "created_by": "inception",
+        "source": "official",
+        "description": "Fast structured decisions from Inception. Pass JSON state and a set of questions; Mercury-Decide returns choices, scores, and checks in one call.",
+        "status": "active",
+        "release_date": "2026-09-30",
+        "model_type": "classification",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/mercury-decide/",
+        "open_weight": false,
+        "tagline": "Fast structured decisions from Inception.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "context_window": 65536,
+        "max_output_tokens": 50000,
+        "capabilities": {
+          "streaming": true
+        }
+      },
+      {
+        "id": "mercury-voice",
+        "name": "Mercury Voice",
+        "created_by": "inception",
+        "source": "official",
+        "description": "A diffusion LLM for real-time voice agents, combining fast reasoning, tool calling, and low latency for natural conversations.⁠",
+        "status": "active",
+        "release_date": "2026-09-29",
+        "model_type": "chat",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/mercury-voice/",
+        "open_weight": false,
+        "tagline": "A diffusion LLM for real-time voice agents, combining fast reasoning, tool calling, and low latency for natural conversations.⁠",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mimo-v26-flash-mopd",
+        "name": "MiMo-V2.6-Flash-MOPD",
+        "created_by": "xiaomi",
+        "source": "official",
+        "family": "mimo",
+        "description": "Xiaomi’s omnimodal 309B MoE for coding and agents, with 15B active, 1M-token context, and MOPD training to reduce repeated tool calls.",
+        "status": "active",
+        "release_date": "2026-09-27",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 309,
+        "active_parameters": 15,
+        "page_url": "https://www.baseten.co/library/mimo-v26-flash-mopd/",
+        "open_weight": true,
+        "tagline": "Xiaomi’s omnimodal 309B MoE for coding and agents, with 15B active, 1M-token context, and MOPD training to reduce repeated tool calls.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mimo-v26-pro-mopd",
+        "name": "MiMo-V2.6-Pro-MOPD",
+        "created_by": "xiaomi",
+        "source": "official",
+        "family": "mimo",
+        "description": "Xiaomi’s flagship omnimodal MoE with 1.02T parameters, 42B active and 1M-token context, upgraded via MOPD for stronger agents and fewer repeated tool calls.",
+        "status": "active",
+        "release_date": "2026-09-27",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 1020,
+        "active_parameters": 42,
+        "page_url": "https://www.baseten.co/library/mimo-v26-pro-mopd/",
+        "open_weight": true,
+        "tagline": "Xiaomi’s flagship omnimodal MoE with 1.02T parameters, 42B active and 1M-token context, upgraded via MOPD for stronger agents and fewer repeated tool calls.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ming-image-0-1-design-layer",
+        "name": "Ming-Image-0.1-Design-Layer",
+        "created_by": "inclusionai",
+        "source": "official",
+        "description": "A 6B image-to-image model that decomposes flattened designs into independently editable RGBA layers using an image and layer plan.",
+        "status": "active",
+        "release_date": "2026-09-22",
+        "model_type": "image",
+        "license": "mit",
+        "parameters": 6,
+        "page_url": "https://www.baseten.co/library/ming-image-0-1-design-layer/",
+        "open_weight": true,
+        "tagline": "A 6B image-to-image model that decomposes flattened designs into independently editable RGBA layers using an image and layer plan.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ming-image-0-1-design",
+        "name": "Ming-Image-0.1-Design",
+        "created_by": "inclusionai",
+        "source": "official",
+        "description": "A 6B text-to-image model for UIs, infographics, posters, and other text-rich designs, with RGBA output and transparent backgrounds.",
+        "status": "active",
+        "release_date": "2026-09-22",
+        "model_type": "image",
+        "license": "mit",
+        "parameters": 6,
+        "page_url": "https://www.baseten.co/library/ming-image-0-1-design/",
+        "open_weight": true,
+        "tagline": "A 6B text-to-image model for UIs, infographics, posters, and other text-rich designs, with RGBA output and transparent backgrounds.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "minimax-m2-1",
+        "name": "MiniMax M2.1",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "An update to MiniMax M2 with improved coding and reasoning performance",
+        "status": "active",
+        "release_date": "2025-12-22",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 230,
+        "page_url": "https://www.baseten.co/library/minimax-m2-1/",
+        "open_weight": true,
+        "tagline": "An update to MiniMax M2 with improved coding and reasoning performance",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "minimax-m2-5",
+        "name": "MiniMax M2.5",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "MiniMax M2.5 delivers strong performance for coding and agentic tasks. The model is built with agentic task completion speed in mind.",
+        "status": "active",
+        "release_date": "2026-02-12",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 230,
+        "page_url": "https://www.baseten.co/library/minimax-m2-5/",
+        "open_weight": true,
+        "tagline": "MiniMax M2.5 delivers strong performance for coding and agentic tasks.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "minimax-m2",
+        "name": "MiniMax M2",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "A frontier open source model built for coding and agentic workflows",
+        "status": "active",
+        "release_date": "2025-10-27",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 230,
+        "page_url": "https://www.baseten.co/library/minimax-m2/",
+        "open_weight": true,
+        "tagline": "A frontier open source model built for coding and agentic workflows",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "context_window": 204800
+      },
+      {
+        "id": "minimax-m3",
+        "name": "MiniMax M3",
+        "created_by": "minimax",
+        "source": "official",
+        "family": "minimax",
+        "description": "MiniMax M3 delivers frontier performance for coding and agentic tasks. The model pairs a 1 million token context window with native multimodal input.",
+        "status": "active",
+        "release_date": "2026-06-01",
+        "model_type": "chat",
+        "license": "MiniMax Community License",
+        "parameters": 427,
+        "page_url": "https://www.baseten.co/library/minimax-m3/",
+        "open_weight": true,
+        "tagline": "MiniMax M3 delivers frontier performance for coding and agentic tasks.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true,
+          "tool_call": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "context_window": 1000000
       },
       {
         "id": "mistral-7b-instruct",
@@ -19892,36 +22318,106 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "mistral-large-3-2512",
-        "name": "mistral-large-3-2512",
+        "name": "Mistral Large 3 2512",
         "created_by": "mistral",
         "source": "official",
         "family": "mistral-large",
         "model_type": "chat",
         "open_weight": true,
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/mistral-large-3-2512/"
+        "page_url": "https://www.baseten.co/library/mistral-large-3-2512/",
+        "description": "A frontier multimodal model by Mistral AI",
+        "status": "active",
+        "release_date": "2025-12-02",
+        "license": "apache-2.0",
+        "parameters": 675,
+        "tagline": "A frontier multimodal model by Mistral AI"
       },
       {
         "id": "mistral-small-3-1",
-        "name": "mistral-small-3-1",
+        "name": "Mistral Small 3.1",
         "created_by": "mistral",
         "source": "official",
         "family": "mistral-small",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/mistral-small-3-1/",
+        "description": "A new multimodal LLM from Mistral",
+        "status": "active",
+        "release_date": "2025-03-17",
+        "license": "apache-2.0",
+        "parameters": 24,
+        "tagline": "A new multimodal LLM from Mistral"
+      },
+      {
+        "id": "mixedbread-embed-large-v1",
+        "name": "Mixedbread Embed Large V1",
+        "created_by": "mixedbread",
+        "source": "official",
+        "description": "A state-of-the-art text embedding model built on Bert with under 1 billion parameters.",
+        "status": "active",
+        "release_date": "2024-03-08",
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/mixedbread-embed-large-v1/",
+        "open_weight": true,
+        "tagline": "A state-of-the-art text embedding model built on Bert with under 1 billion parameters.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "mixtral-8x22b",
+        "name": "Mixtral 8x22B",
+        "created_by": "mistral",
+        "source": "official",
+        "family": "mixtral",
+        "description": "A new state-of-the-art Mixtral model that can be used for general chat applications",
+        "status": "active",
+        "release_date": "2024-04-17",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/mixtral-8x22b/",
+        "open_weight": true,
+        "tagline": "A new state-of-the-art Mixtral model that can be used for general chat applications",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -19931,61 +22427,164 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/mistral-small-3-1/"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "moss-transcribe-diarize",
+        "name": "MOSS Transcribe Diarize",
+        "created_by": "openmoss",
+        "source": "official",
+        "description": "MOSS-Transcribe-Diarize is an end-to-end audio model for long-form multi-speaker transcription, diarization, timestamps, and acoustic event awareness.",
+        "status": "active",
+        "release_date": "2026-07-09",
+        "model_type": "transcription",
+        "license": "apache-2.0",
+        "parameters": 0.9,
+        "page_url": "https://www.baseten.co/library/moss-transcribe-diarize/",
+        "open_weight": true,
+        "tagline": "MOSS-Transcribe-Diarize is an end-to-end audio model for long-form multi-speaker transcription, diarization, timestamps, and acoustic event awareness.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "muse-glimmer-30b",
+        "name": "Muse Glimmer 30b",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Muse Glimmer 30B is Meta’s multimodal agent model for multi-step reasoning, reliable tool use, coding, and autonomous tasks.",
+        "status": "active",
+        "release_date": "2026-08-10",
+        "model_type": "chat",
+        "license": "apache-2.0",
+        "parameters": 30,
+        "page_url": "https://www.baseten.co/library/muse-glimmer-30b/",
+        "open_weight": true,
+        "tagline": "Muse Glimmer 30B is Meta’s multimodal agent model for multi-step reasoning, reliable tool use, coding, and autonomous tasks.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "muse-spark-open",
+        "name": "Muse Spark Open",
+        "created_by": "meta",
+        "source": "official",
+        "description": "Meta's 816B open-weight MoE model for coding agents, with hybrid attention for high throughput and long context.",
+        "status": "active",
+        "release_date": "2026-10-15",
+        "model_type": "chat",
+        "license": "Muse Model License",
+        "parameters": 816,
+        "active_parameters": 42,
+        "page_url": "https://www.baseten.co/library/muse-spark-open/",
+        "open_weight": true,
+        "tagline": "Meta's 816B open-weight MoE model for coding agents, with hybrid attention for high throughput and long context.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 1.25,
+          "output": 4.25,
+          "cached_input": 0.15
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nemotron-3-5-content-safety",
-        "name": "nemotron-3-5-content-safety",
+        "name": "NVIDIA Nemotron 3.5 Content Safety",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-3-5-content-safety/"
+        "page_url": "https://www.baseten.co/library/nemotron-3-5-content-safety/",
+        "description": "Compact 4B multimodal safety/guardrail model (Gemma 3 base) that classifies prompts and responses as safe or unsafe across 23 categories and 12 languages.",
+        "status": "active",
+        "release_date": "2026-06-02",
+        "parameters": 4,
+        "tagline": "Compact 4B multimodal safety/guardrail model (Gemma 3 base) that classifies prompts and responses as safe or unsafe across 23 categories and 12 languages."
       },
       {
         "id": "nemotron-3-diarization",
-        "name": "nemotron-3-diarization",
+        "name": "Nemotron 3 Diarization",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
-        "model_type": "chat",
+        "model_type": "transcription",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-3-diarization/"
+        "page_url": "https://www.baseten.co/library/nemotron-3-diarization/",
+        "description": "An open-weight speaker diarization model that identifies who spoke when in real time, with accurate, low-latency tracking—even during overlapping speech.",
+        "status": "active",
+        "release_date": "2026-09-23",
+        "license": "OpenMDW-1.1",
+        "tagline": "An open-weight speaker diarization model that identifies who spoke when in real time, with accurate, low-latency tracking—even during overlapping speech."
       },
       {
         "id": "nemotron-3-embed-1b",
-        "name": "nemotron-3-embed-1b",
+        "name": "Nemotron 3 Embed 1B",
         "created_by": "nvidia",
         "source": "official",
         "parameters": 1,
         "open_weight": true,
         "model_type": "embed",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -19996,18 +22595,23 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-3-embed-1b/"
+        "page_url": "https://www.baseten.co/library/nemotron-3-embed-1b/",
+        "description": "Nemotron 3 Embed 1B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code.",
+        "status": "active",
+        "release_date": "2026-07-16",
+        "license": "OpenMDW-1.1",
+        "tagline": "Nemotron 3 Embed 1B is a compact embedding model built for fast, accurate retrieval across enterprise knowledge and code."
       },
       {
         "id": "nemotron-3-embed-8b",
-        "name": "nemotron-3-embed-8b",
+        "name": "Nemotron 3 Embed 8B",
         "created_by": "nvidia",
         "source": "official",
         "parameters": 8,
         "open_weight": true,
         "model_type": "embed",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -20018,7 +22622,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-3-embed-8b/"
+        "page_url": "https://www.baseten.co/library/nemotron-3-embed-8b/",
+        "description": "Nemotron 3 Embed 8B is a high-accuracy embedding model for semantic search, code retrieval, and AI agents across complex, large-scale datasets.",
+        "status": "active",
+        "release_date": "2026-07-16",
+        "license": "OpenMDW-1.1",
+        "tagline": "Nemotron 3 Embed 8B is a high-accuracy embedding model for semantic search, code retrieval, and AI agents across complex, large-scale datasets."
       },
       {
         "id": "nemotron-3-nano-omni",
@@ -20043,13 +22652,13 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "nemotron-35-decision",
-        "name": "nemotron-35-decision",
+        "name": "Nemotron 3.5 Decision",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
-        "model_type": "chat",
+        "model_type": "classification",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -20060,38 +22669,51 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-35-decision/"
+        "page_url": "https://www.baseten.co/library/nemotron-35-decision/",
+        "description": "NVIDIA's first decision model. It's open and built for fast, accurate choices from a defined set of options.",
+        "status": "active",
+        "release_date": "2026-12-15",
+        "license": "OpenMDW-1.1",
+        "parameters": 8,
+        "tagline": "NVIDIA's first decision model."
       },
       {
         "id": "nemotron-35-embed",
-        "name": "nemotron-35-embed",
+        "name": "Nemotron 3.5 Embed",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "model_type": "embed",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-35-embed/"
+        "page_url": "https://www.baseten.co/library/nemotron-35-embed/",
+        "description": "Nemotron 3.5 Embed makes enterprise text and visual content searchable, helping agents retrieve relevant information from documents, tables, charts, and diagrams.",
+        "status": "active",
+        "release_date": "2026-10-20",
+        "license": "OpenMDW-1.1",
+        "tagline": "Nemotron 3.5 Embed makes enterprise text and visual content searchable, helping agents retrieve relevant information from documents, tables, charts, and diagrams."
       },
       {
         "id": "nemotron-35-lightning",
-        "name": "nemotron-35-lightning",
+        "name": "Nemotron 3.5 Lightning",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -20102,60 +22724,121 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-35-lightning/"
+        "page_url": "https://www.baseten.co/library/nemotron-35-lightning/",
+        "description": "NVIDIA’s Nemotron 3.5 Lightning is a 30B MoE model built for high-throughput AI agents, offering lightning speed, 1M context window, and efficient reasoning.",
+        "status": "active",
+        "release_date": "2026-08-11",
+        "license": "OpenMDW-1.1",
+        "parameters": 30,
+        "active_parameters": 3,
+        "tagline": "NVIDIA’s Nemotron 3.5 Lightning is a 30B MoE model built for high-throughput AI agents, offering lightning speed, 1M context window, and efficient reasoning."
       },
       {
         "id": "nemotron-35-parse",
-        "name": "nemotron-35-parse",
+        "name": "Nemotron 3.5 Parse",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-35-parse/"
+        "page_url": "https://www.baseten.co/library/nemotron-35-parse/",
+        "description": "Nemotron 3.5 Parse turns document pages into structured, agent-ready content, extracting text, tables, charts, formulas, and layout from images and PDFs.",
+        "status": "active",
+        "release_date": "2026-10-17",
+        "license": "OpenMDW-1.1",
+        "tagline": "Nemotron 3.5 Parse turns document pages into structured, agent-ready content, extracting text, tables, charts, formulas, and layout from images and PDFs."
       },
       {
         "id": "nemotron-35-rerank",
-        "name": "nemotron-35-rerank",
+        "name": "Nemotron 3.5 Rerank",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "model_type": "rerank",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-35-rerank/"
+        "page_url": "https://www.baseten.co/library/nemotron-35-rerank/",
+        "description": "Nemotron 3.5 Rerank scores and reorders retrieved text and visual evidence, surfacing relevant context for agents while reducing noise and token use.",
+        "status": "active",
+        "release_date": "2026-10-20",
+        "license": "OpenMDW-1.1",
+        "tagline": "Nemotron 3.5 Rerank scores and reorders retrieved text and visual evidence, surfacing relevant context for agents while reducing noise and token use."
       },
       {
         "id": "nemotron-35-super-vl",
-        "name": "nemotron-35-super-vl",
+        "name": "Nemotron 3.5 Super VL",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26",
+        "page_url": "https://www.baseten.co/library/nemotron-35-super-vl/",
+        "description": "An open 120B-A12B MoE model built for agent workflows across text, images, and video.",
+        "status": "active",
+        "release_date": "2026-10-15",
+        "license": "OpenMDW-1.1",
+        "parameters": 120,
+        "active_parameters": 12,
+        "tagline": "An open 120B-A12B MoE model built for agent workflows across text, images, and video.",
+        "pricing": {
+          "input": 0.2,
+          "output": 0.5,
+          "cached_input": 0.04
+        }
+      },
+      {
+        "id": "nomic-embed-code",
+        "name": "Nomic Embed Code",
+        "created_by": "nomic-ai",
+        "source": "official",
+        "description": "SOTA text embedding model built for code.",
+        "status": "active",
+        "release_date": "2025-03-27",
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/nomic-embed-code/",
+        "open_weight": true,
+        "tagline": "SOTA text embedding model built for code.",
         "modalities": {
           "input": [
             "text"
@@ -20164,8 +22847,23 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nemotron-35-super-vl/"
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "nori-10",
+        "name": "Nori-1.0",
+        "created_by": "synthefy",
+        "source": "official",
+        "description": "Nori is Synthefy's foundation model for tabular data. No training, no tuning: point it at any dataset and get state-of-the-art predictions in seconds.",
+        "status": "active",
+        "release_date": "2026-06-12",
+        "model_type": "other",
+        "license": "apache-2.0",
+        "parameters": 0.03,
+        "page_url": "https://www.baseten.co/library/nori-10/",
+        "open_weight": true,
+        "tagline": "Nori is Synthefy's foundation model for tabular data.",
+        "last_updated": "2026-12-26"
       },
       {
         "id": "nvidia-nemotron-3-nano",
@@ -20188,68 +22886,119 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
+        "id": "nvidia-nemotron-35-asr",
+        "name": "NVIDIA Nemotron 3.5 ASR",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "Nemotron 3.5 ASR is a real-time speech recognition model built for high-quality transcription in both low-latency real-time and batch workloads.",
+        "status": "active",
+        "release_date": "2026-06-04",
+        "model_type": "transcription",
+        "license": "OpenMDW-1.1",
+        "parameters": 0.6,
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-asr/",
+        "open_weight": true,
+        "tagline": "Nemotron 3.5 ASR is a real-time speech recognition model built for high-quality transcription in both low-latency real-time and batch workloads.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "nvidia-nemotron-35-bolt-74b-a9b-24gb",
-        "name": "nvidia-nemotron-35-bolt-74b-a9b-24gb",
+        "name": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB",
         "created_by": "nvidia",
         "source": "official",
         "parameters": 74,
         "active_parameters": 9,
         "open_weight": true,
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-bolt-74b-a9b-24gb/"
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-bolt-74b-a9b-24gb/",
+        "description": "A vision-language model with 74B total parameters and 9B active, quantized for a 24GB memory target. Built for agent workflows using text, images, video, and tools.",
+        "status": "active",
+        "release_date": "2026-10-15",
+        "model_type": "chat",
+        "license": "OpenMDW-1.1",
+        "tagline": "A vision-language model with 74B total parameters and 9B active, quantized for a 24GB memory target."
       },
       {
         "id": "nvidia-nemotron-35-transcribe",
-        "name": "nvidia-nemotron-35-transcribe",
+        "name": "NVIDIA Nemotron 3.5 Transcribe",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "model_type": "transcription",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-transcribe/"
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-transcribe/",
+        "description": "A speech-understanding model that brings multilingual transcription, speaker attribution, translation, and audio understanding into one workflow for recorded audio.",
+        "status": "active",
+        "release_date": "2026-10-28",
+        "license": "OpenMDW-1.1",
+        "parameters": 30,
+        "active_parameters": 4,
+        "tagline": "A speech-understanding model that brings multilingual transcription, speaker attribution, translation, and audio understanding into one workflow for recorded audio."
       },
       {
         "id": "nvidia-nemotron-nano-12b-v2-vl",
-        "name": "nvidia-nemotron-nano-12b-v2-vl",
+        "name": "NVIDIA Nemotron Nano 12B V2 VL",
         "created_by": "nvidia",
         "source": "official",
         "parameters": 12,
         "open_weight": true,
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nvidia-nemotron-nano-12b-v2-vl/"
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-nano-12b-v2-vl/",
+        "description": "Open source vision language model by NVIDIA for document processing",
+        "status": "active",
+        "release_date": "2025-10-28",
+        "model_type": "chat",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "tagline": "Open source vision language model by NVIDIA for document processing"
       },
       {
         "id": "nvidia-nemotron-super",
@@ -20273,12 +23022,13 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "nvidia-nemotron-ultra",
-        "name": "nvidia-nemotron-ultra",
+        "name": "NVIDIA Nemotron 3 Ultra",
         "created_by": "nvidia",
         "source": "official",
         "open_weight": true,
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -20289,17 +23039,58 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/nvidia-nemotron-ultra/"
+        "page_url": "https://www.baseten.co/library/nvidia-nemotron-ultra/",
+        "description": "550B hybrid Mamba-Transformer MoE with 55B active params, latent MoE routing, multi-token prediction, and up to 1M token context",
+        "status": "active",
+        "release_date": "2026-06-04",
+        "model_type": "chat",
+        "license": "NVIDIA AI Foundation Models Community License Agreement",
+        "parameters": 550,
+        "active_parameters": 55,
+        "tagline": "550B hybrid Mamba-Transformer MoE with 55B active params, latent MoE routing, multi-token prediction, and up to 1M token context",
+        "pricing": {
+          "input": 0.6,
+          "output": 2.4,
+          "cached_input": 0.12
+        }
+      },
+      {
+        "id": "ornith-15-35b-a3b",
+        "name": "Ornith 1.5 35B-A3B",
+        "created_by": "ornith-ai",
+        "source": "official",
+        "description": "A 35B MoE reasoning model with 3B active parameters, optimized for agentic coding, tool use, and 256K-context workflows in FP8.",
+        "status": "active",
+        "release_date": "2026-08-18",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 35,
+        "active_parameters": 3,
+        "page_url": "https://www.baseten.co/library/ornith-15-35b-a3b/",
+        "open_weight": true,
+        "tagline": "A 35B MoE reasoning model with 3B active parameters, optimized for agentic coding, tool use, and 256K-context workflows in FP8.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "orpheus-3b-websockets",
-        "name": "orpheus-3b-websockets",
-        "created_by": "unknown",
+        "name": "Orpheus 3B WebSockets",
+        "created_by": "canopy-labs",
         "source": "official",
         "last_updated": "2026-12-26",
-        "capabilities": {
-          "streaming": true
-        },
         "model_type": "tts",
         "parameters": 3,
         "open_weight": true,
@@ -20308,31 +23099,106 @@ export const providers: ProviderWithModels[] = [
             "text"
           ],
           "output": [
-            "text"
+            "audio"
           ]
         },
-        "page_url": "https://www.baseten.co/library/orpheus-3b-websockets/"
+        "page_url": "https://www.baseten.co/library/orpheus-3b-websockets/",
+        "description": "State of the art, real time TTS streaming model",
+        "status": "active",
+        "release_date": "2025-03-18",
+        "tagline": "State of the art, real time TTS streaming model"
       },
       {
-        "id": "orpheus-v1",
-        "name": "orpheus-v1",
-        "created_by": "unknown",
+        "id": "orpheus-tts",
+        "name": "Orpheus TTS",
+        "created_by": "canopy-labs",
         "source": "official",
-        "open_weight": true,
+        "description": "An incredibly lifelike speech synthesis model by Canopy Labs.",
+        "status": "active",
+        "release_date": "2025-03-18",
         "model_type": "tts",
-        "capabilities": {
-          "streaming": true
-        },
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/orpheus-tts/",
+        "open_weight": true,
+        "tagline": "An incredibly lifelike speech synthesis model by Canopy Labs.",
         "modalities": {
           "input": [
             "text"
           ],
           "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "orpheus-v1",
+        "name": "Orpheus v1",
+        "created_by": "canopy-labs",
+        "source": "official",
+        "open_weight": false,
+        "model_type": "tts",
+        "modalities": {
+          "input": [
             "text"
+          ],
+          "output": [
+            "audio"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/orpheus-v1/"
+        "page_url": "https://www.baseten.co/library/orpheus-v1/",
+        "description": "A fast, expressive text-to-speech model with six distinct voices, low-latency audio, and bracketed controls for tone, style, and delivery.",
+        "status": "active",
+        "release_date": "2025-12-19",
+        "license": "proprietary",
+        "tagline": "A fast, expressive text-to-speech model with six distinct voices, low-latency audio, and bracketed controls for tone, style, and delivery."
+      },
+      {
+        "id": "parakeet-tdt-0-6b-v3",
+        "name": "Parakeet TDT 0.6B V3",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "Parakeet-tdt-0.6b-v3 is a 600-million-parameter multilingual automatic speech recognition (ASR) model designed for high-throughput speech-to-text transcription.",
+        "status": "active",
+        "release_date": "2025-08-14",
+        "model_type": "transcription",
+        "license": "CC BY 4.0",
+        "parameters": 0.6,
+        "page_url": "https://www.baseten.co/library/parakeet-tdt-0-6b-v3/",
+        "open_weight": true,
+        "tagline": "Parakeet-tdt-0.6b-v3 is a 600-million-parameter multilingual automatic speech recognition (ASR) model designed for high-throughput speech-to-text transcription.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "personaplex",
+        "name": "PersonaPlex 7B",
+        "created_by": "nvidia",
+        "source": "official",
+        "description": "Personaplex is a real-time speech-to-speech conversational model that jointly performs streaming speech understanding and speech generation",
+        "status": "active",
+        "release_date": null,
+        "model_type": "audio",
+        "parameters": 7,
+        "page_url": "https://www.baseten.co/library/personaplex/",
+        "tagline": "Personaplex is a real-time speech-to-speech conversational model that jointly performs streaming speech understanding and speech generation",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "phi-3-5-mini-instruct",
@@ -20398,8 +23264,138 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
+        "id": "phonellm-max-alpha-2",
+        "name": "PhoneLLM Max Alpha 2",
+        "created_by": "pipecat-ai",
+        "source": "official",
+        "description": "Pipecat’s larger voice-agent model, with reasoning, its 1M-token context window, and tool calling for multi-turn customer conversations.",
+        "status": "active",
+        "release_date": "2026-10-15",
+        "model_type": "chat",
+        "license": "OpenMDW-1.1",
+        "page_url": "https://www.baseten.co/library/phonellm-max-alpha-2/",
+        "open_weight": true,
+        "tagline": "Pipecat’s larger voice-agent model, with reasoning, its 1M-token context window, and tool calling for multi-turn customer conversations.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "phonellm-mini-alpha-2",
+        "name": "PhoneLLM Mini Alpha 2",
+        "created_by": "pipecat-ai",
+        "source": "official",
+        "description": "Pipecat’s compact voice-agent model, built for fast responses, accurate tool calling, and context-aware customer-support conversations.",
+        "status": "active",
+        "release_date": "2026-10-15",
+        "model_type": "chat",
+        "license": "BSD 2 clause",
+        "page_url": "https://www.baseten.co/library/phonellm-mini-alpha-2/",
+        "open_weight": true,
+        "tagline": "Pipecat’s compact voice-agent model, built for fast responses, accurate tool calling, and context-aware customer-support conversations.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "pipecat-phonellm-alpha-1",
+        "name": "Pipecat PhoneLLM Alpha 1",
+        "created_by": "pipecat-ai",
+        "source": "official",
+        "description": "A low-latency, open-weights LLM tuned for multi-turn voice agents, accurate tool calling, and conversational customer-support workflows.",
+        "status": "active",
+        "release_date": "2026-10-15",
+        "model_type": "chat",
+        "license": "BSD 2 clause",
+        "parameters": 30,
+        "active_parameters": 3.5,
+        "page_url": "https://www.baseten.co/library/pipecat-phonellm-alpha-1/",
+        "open_weight": true,
+        "tagline": "A low-latency, open-weights LLM tuned for multi-turn voice agents, accurate tool calling, and conversational customer-support workflows.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "policylm-17b",
+        "name": "PolicyLM-1.7B",
+        "created_by": "musubi",
+        "source": "official",
+        "description": "PolicyLM is a 1.7B-parameter guard classifier for content moderation.",
+        "status": "active",
+        "release_date": "2026-10-06",
+        "model_type": "moderation",
+        "license": "apache-2.0",
+        "parameters": 1.7,
+        "page_url": "https://www.baseten.co/library/policylm-17b/",
+        "open_weight": true,
+        "tagline": "PolicyLM is a 1.7B-parameter guard classifier for content moderation.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "precision-2",
+        "name": "Precision 2",
+        "created_by": "pyannote",
+        "source": "official",
+        "description": "Higher accuracy, advanced controls, and enterprise-grade tooling for production teams.",
+        "status": "active",
+        "release_date": "2025-09-02",
+        "model_type": "other",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/precision-2/",
+        "open_weight": false,
+        "tagline": "Higher accuracy, advanced controls, and enterprise-grade tooling for production teams.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "qwen-3-235b",
-        "name": "qwen-3-235b",
+        "name": "Qwen 3 235B",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen",
@@ -20407,7 +23403,8 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
@@ -20418,7 +23415,12 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/qwen-3-235b/"
+        "page_url": "https://www.baseten.co/library/qwen-3-235b/",
+        "description": "A frontier reasoning model by Qwen",
+        "status": "active",
+        "release_date": "2025-04-29",
+        "license": "apache-2.0",
+        "tagline": "A frontier reasoning model by Qwen"
       },
       {
         "id": "qwen-3-32b",
@@ -20453,7 +23455,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "qwen-3-4b",
-        "name": "qwen-3-4b",
+        "name": "Qwen 3 4B",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen",
@@ -20462,11 +23464,11 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
+          "fine_tuning": true,
           "reasoning": true,
           "tool_call": true,
           "structured_output": true,
           "batch": true,
-          "fine_tuning": true,
           "json_mode": true
         },
         "modalities": {
@@ -20479,60 +23481,123 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-12-26",
         "page_url": "https://www.baseten.co/library/qwen-3-4b/",
-        "context_window": 256000,
-        "license": "apache-2.0"
+        "description": "A highly efficient dense small model by Qwen",
+        "status": "active",
+        "release_date": "2025-04-29",
+        "license": "apache-2.0",
+        "tagline": "A highly efficient dense small model by Qwen",
+        "context_window": 256000
       },
       {
         "id": "qwen-image-2512",
-        "name": "qwen-image-2512",
+        "name": "Qwen Image 2512",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen",
-        "model_type": "chat",
+        "model_type": "image",
         "alias": "qwen-image",
         "open_weight": true,
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
             "text"
           ],
           "output": [
-            "text"
+            "image"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/qwen-image-2512/"
+        "page_url": "https://www.baseten.co/library/qwen-image-2512/",
+        "description": "20B parameter image generation model from the Qwen family.",
+        "status": "active",
+        "release_date": "2025-12-31",
+        "license": "apache-2.0",
+        "parameters": 20,
+        "tagline": "20B parameter image generation model from the Qwen family."
       },
       {
         "id": "qwen-image",
-        "name": "qwen-image",
+        "name": "Qwen Image",
         "created_by": "qwen",
         "source": "official",
         "last_updated": "2026-12-26",
         "family": "qwen",
         "capabilities": {
+          "fine_tuning": true,
           "streaming": true,
-          "tool_call": true,
-          "fine_tuning": true
+          "tool_call": true
         },
-        "model_type": "chat",
+        "model_type": "image",
         "open_weight": true,
         "modalities": {
           "input": [
             "text"
           ],
           "output": [
-            "text"
+            "image"
           ]
         },
         "snapshots": [
           "qwen-image-2512"
         ],
         "page_url": "https://www.baseten.co/library/qwen-image/",
-        "max_output_tokens": 1,
-        "license": "apache-2.0"
+        "description": "Ultra-realistic text-to-image model by Qwen",
+        "status": "active",
+        "release_date": "2025-08-04",
+        "license": "apache-2.0",
+        "parameters": 20,
+        "tagline": "Ultra-realistic text-to-image model by Qwen",
+        "max_output_tokens": 1
+      },
+      {
+        "id": "qwen3-06b-embedding",
+        "name": "Qwen3 0.6B Embedding",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "A small and performant embedding model",
+        "status": "active",
+        "release_date": "2025-06-05",
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/qwen3-06b-embedding/",
+        "open_weight": true,
+        "tagline": "A small and performant embedding model",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen3-06b-reranker",
+        "name": "Qwen3 0.6B Reranker",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "A small and performant reranker model",
+        "status": "active",
+        "release_date": "2025-06-05",
+        "model_type": "rerank",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/qwen3-06b-reranker/",
+        "open_weight": true,
+        "tagline": "A small and performant reranker model",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3-235b-a22b-instruct-2507",
@@ -20567,6 +23632,54 @@ export const providers: ProviderWithModels[] = [
         "license": "apache-2.0"
       },
       {
+        "id": "qwen3-4b-embedding",
+        "name": "Qwen3 4B Embedding",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "A performant 4B embedding model",
+        "status": "active",
+        "release_date": "2025-06-05",
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/qwen3-4b-embedding/",
+        "open_weight": true,
+        "tagline": "A performant 4B embedding model",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen3-4b-reranker",
+        "name": "Qwen3 4B Reranker",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "A performant 4B reranker model",
+        "status": "active",
+        "release_date": "2025-06-05",
+        "model_type": "rerank",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/qwen3-4b-reranker/",
+        "open_weight": true,
+        "tagline": "A performant 4B reranker model",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "qwen3-5-122b-a10b-latency",
         "name": "qwen3-5-122b-a10b-latency",
         "created_by": "qwen",
@@ -20592,7 +23705,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "qwen3-5-122b-a10b",
-        "name": "qwen3-5-122b-a10b",
+        "name": "Qwen3.5 122B-A10B",
         "created_by": "qwen",
         "source": "official",
         "last_updated": "2026-12-26",
@@ -20602,17 +23715,25 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/qwen3-5-122b-a10b/"
+        "page_url": "https://www.baseten.co/library/qwen3-5-122b-a10b/",
+        "description": "Fast 122B MoE model (10B active) from the Qwen3.5 family, optimized for latency.",
+        "status": "active",
+        "release_date": "2026-02-24",
+        "license": "qwen license",
+        "tagline": "Fast 122B MoE model (10B active) from the Qwen3.5 family, optimized for latency."
       },
       {
         "id": "qwen3-5-35b-a3b-latency",
@@ -20640,7 +23761,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "qwen3-5-35b-a3b",
-        "name": "qwen3-5-35b-a3b",
+        "name": "Qwen3.5 35B-A3B",
         "created_by": "qwen",
         "source": "official",
         "last_updated": "2026-12-26",
@@ -20650,21 +23771,29 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/qwen3-5-35b-a3b/"
+        "page_url": "https://www.baseten.co/library/qwen3-5-35b-a3b/",
+        "description": "Fast 35B MoE model (3B active) from the Qwen3.5 family, optimized for latency.",
+        "status": "active",
+        "release_date": "2026-02-24",
+        "license": "qwen license",
+        "tagline": "Fast 35B MoE model (3B active) from the Qwen3.5 family, optimized for latency."
       },
       {
         "id": "qwen3-5-4b",
-        "name": "qwen3-5-4b",
+        "name": "Qwen3.5 4B",
         "created_by": "qwen",
         "source": "official",
         "last_updated": "2026-12-26",
@@ -20673,17 +23802,25 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/qwen3-5-4b/"
+        "page_url": "https://www.baseten.co/library/qwen3-5-4b/",
+        "description": "Fast 4B parameter model from the Qwen3.5 family, optimized for latency.",
+        "status": "active",
+        "release_date": "2026-03-02",
+        "license": "qwen license",
+        "tagline": "Fast 4B parameter model from the Qwen3.5 family, optimized for latency."
       },
       {
         "id": "qwen3-5-9b-latency",
@@ -20710,7 +23847,7 @@ export const providers: ProviderWithModels[] = [
       },
       {
         "id": "qwen3-5-9b",
-        "name": "qwen3-5-9b",
+        "name": "Qwen3.5 9B",
         "created_by": "qwen",
         "source": "official",
         "last_updated": "2026-12-26",
@@ -20719,21 +23856,29 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/qwen3-5-9b/"
+        "page_url": "https://www.baseten.co/library/qwen3-5-9b/",
+        "description": "Fast 9B parameter model from the Qwen3.5 family, optimized for latency.",
+        "status": "active",
+        "release_date": "2026-03-02",
+        "license": "qwen license",
+        "tagline": "Fast 9B parameter model from the Qwen3.5 family, optimized for latency."
       },
       {
         "id": "qwen3-6-27b",
-        "name": "qwen3-6-27b",
+        "name": "Qwen3.6 27B",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen3",
@@ -20741,22 +23886,30 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/qwen3-6-27b/"
+        "page_url": "https://www.baseten.co/library/qwen3-6-27b/",
+        "description": "Fast 27B dense model from the Qwen3.6 family, optimized for latency with multi-token prediction.",
+        "status": "active",
+        "release_date": "2026-04-22",
+        "license": "apache-2.0",
+        "tagline": "Fast 27B dense model from the Qwen3.6 family, optimized for latency with multi-token prediction."
       },
       {
         "id": "qwen3-6-35b-a3b",
-        "name": "qwen3-6-35b-a3b",
+        "name": "Qwen3.6 35B-A3B",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen3",
@@ -20765,18 +23918,83 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/qwen3-6-35b-a3b/"
+        "page_url": "https://www.baseten.co/library/qwen3-6-35b-a3b/",
+        "description": "Fast 35B MoE model (3B active) from the Qwen3.6 family, optimized for latency with multi-token prediction.",
+        "status": "active",
+        "release_date": "2026-04-16",
+        "license": "apache-2.0",
+        "tagline": "Fast 35B MoE model (3B active) from the Qwen3.6 family, optimized for latency with multi-token prediction."
+      },
+      {
+        "id": "qwen3-8b-embedding",
+        "name": "Qwen3 8B Embedding",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "Leading open-source model for embeddings",
+        "status": "active",
+        "release_date": null,
+        "model_type": "embed",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/qwen3-8b-embedding/",
+        "open_weight": true,
+        "tagline": "Leading open-source model for embeddings",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen3-8b-reranker",
+        "name": "Qwen3 8B Reranker",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "A performant reranker model",
+        "status": "active",
+        "release_date": null,
+        "model_type": "rerank",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/qwen3-8b-reranker/",
+        "open_weight": true,
+        "tagline": "A performant reranker model",
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "qwen3-asr-1-7b",
+        "name": "Qwen 3 ASR 1.7B",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "SOTA Multilingual ASR model from Alibaba. See below for diarization add-on.",
+        "status": "active",
+        "release_date": "2026-01-28",
+        "model_type": "transcription",
+        "license": "apache-2.0",
+        "parameters": 1.7,
+        "page_url": "https://www.baseten.co/library/qwen3-asr-1-7b/",
+        "open_weight": true,
+        "tagline": "SOTA Multilingual ASR model from Alibaba.",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "qwen3-coder-30b",
@@ -20920,8 +24138,33 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
+        "id": "qwen3-tts-12hz",
+        "name": "Qwen3 TTS 12Hz",
+        "created_by": "qwen",
+        "source": "official",
+        "family": "qwen3",
+        "description": "A multilingual streaming TTS model for fast, high-fidelity speech synthesis and voice cloning from a three-second audio sample.⁠",
+        "status": "active",
+        "release_date": "2026-01-22",
+        "model_type": "tts",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/qwen3-tts-12hz/",
+        "open_weight": true,
+        "tagline": "A multilingual streaming TTS model for fast, high-fidelity speech synthesis and voice cloning from a three-second audio sample.⁠",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "qwen3-vl-235b",
-        "name": "qwen3-vl-235b",
+        "name": "Qwen3 VL 235B",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen3",
@@ -20929,22 +24172,31 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/qwen3-vl-235b/"
+        "page_url": "https://www.baseten.co/library/qwen3-vl-235b/",
+        "description": "Frontier vision language model by Qwen",
+        "status": "active",
+        "release_date": "2025-09-23",
+        "license": "apache-2.0",
+        "tagline": "Frontier vision language model by Qwen"
       },
       {
         "id": "qwen38-27b",
-        "name": "qwen38-27b",
+        "name": "Qwen3.8-27B",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen38",
@@ -20952,44 +24204,63 @@ export const providers: ProviderWithModels[] = [
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/qwen38-27b/"
+        "page_url": "https://www.baseten.co/library/qwen38-27b/",
+        "description": "Multimodal model with 256K context, supporting text, images, video, reasoning, tool use, and structured outputs.",
+        "status": "active",
+        "release_date": "2026-08-14",
+        "license": "apache-2.0",
+        "tagline": "Multimodal model with 256K context, supporting text, images, video, reasoning, tool use, and structured outputs."
       },
       {
         "id": "qwen38-flash-next",
-        "name": "qwen38-flash-next",
+        "name": "Qwen3.8-Flash-Next",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen38",
         "open_weight": true,
         "model_type": "chat",
         "capabilities": {
-          "streaming": true
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/qwen38-flash-next/"
+        "page_url": "https://www.baseten.co/library/qwen38-flash-next/",
+        "description": "Qwen's 125B sparse MoE vision-language model (6B active) for coding, reasoning, and agents. Text/image in; text out; 262K native context.",
+        "status": "active",
+        "release_date": "2026-08-26",
+        "license": "qwen-community-1.0",
+        "parameters": 125,
+        "active_parameters": 6,
+        "tagline": "Qwen's 125B sparse MoE vision-language model (6B active) for coding, reasoning, and agents."
       },
       {
         "id": "qwen4-35b-a3b",
-        "name": "qwen4-35b-a3b",
+        "name": "Qwen4-35B-A3B",
         "created_by": "qwen",
         "source": "official",
         "family": "qwen4",
@@ -20999,6 +24270,7 @@ export const providers: ProviderWithModels[] = [
         "model_type": "chat",
         "capabilities": {
           "streaming": true,
+          "vision": true,
           "fine_tuning": true,
           "reasoning": true,
           "tool_call": true,
@@ -21007,7 +24279,9 @@ export const providers: ProviderWithModels[] = [
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -21015,8 +24289,225 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-12-26",
         "page_url": "https://www.baseten.co/library/qwen4-35b-a3b/",
-        "context_window": 1000000,
-        "license": "apache-2.0"
+        "description": "Multimodal MoE with 35B parameters, 3B active per token, and a native 1M-token context, built for efficient long-horizon agentic work.",
+        "status": "active",
+        "release_date": "2026-12-08",
+        "license": "apache-2.0",
+        "tagline": "Multimodal MoE with 35B parameters, 3B active per token, and a native 1M-token context, built for efficient long-horizon agentic work.",
+        "context_window": 1000000
+      },
+      {
+        "id": "rime-mist-v3",
+        "name": "Rime Mist v3",
+        "created_by": "rime",
+        "source": "official",
+        "description": "Rime Mist v3 is an updated inference engine for the Mist text-to-speech model.",
+        "status": "active",
+        "release_date": "2026-04-06",
+        "model_type": "tts",
+        "page_url": "https://www.baseten.co/library/rime-mist-v3/",
+        "tagline": "Rime Mist v3 is an updated inference engine for the Mist text-to-speech model.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "rmbg",
+        "name": "Image Background Removal (RMBG)",
+        "created_by": "bria",
+        "source": "official",
+        "description": "Removes backgrounds from product/people images. One API call in, transparent PNG out.",
+        "status": "active",
+        "release_date": "2024-11-13",
+        "model_type": "image",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/rmbg/",
+        "open_weight": false,
+        "tagline": "Removes backgrounds from product/people images.",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "rumble-2-flash",
+        "name": "Rumble 2 Flash",
+        "created_by": "reson8",
+        "source": "official",
+        "description": "State of art multilingual transcription model, with best-in-class performance in noisy environments",
+        "status": "active",
+        "release_date": "2026-11-03",
+        "model_type": "transcription",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/rumble-2-flash/",
+        "open_weight": true,
+        "tagline": "State of art multilingual transcription model, with best-in-class performance in noisy environments",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "sdxl-lightning",
+        "name": "SDXL Lightning",
+        "created_by": "bytedance",
+        "source": "official",
+        "description": "A variant of Stable Diffusion XL that generates 1024x1024 px images in 4 UNet steps, enabling near real-time image creation.",
+        "status": "active",
+        "release_date": "2024-02-21",
+        "model_type": "image",
+        "license": "OpenRAIL++M",
+        "page_url": "https://www.baseten.co/library/sdxl-lightning/",
+        "open_weight": true,
+        "tagline": "A variant of Stable Diffusion XL that generates 1024x1024 px images in 4 UNet steps, enabling near real-time image creation.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "shieldstral-1-3b",
+        "name": "Mistral Shieldstral 1.0 3B",
+        "created_by": "mistral",
+        "source": "official",
+        "description": "Mistral's 3B policy-adaptive multimodal safety classifier: moderates text and images against natural-language policies via a single scored yes/no verdict.",
+        "status": "active",
+        "release_date": "2026-08-04",
+        "model_type": "moderation",
+        "license": "apache-2.0",
+        "parameters": 3,
+        "page_url": "https://www.baseten.co/library/shieldstral-1-3b/",
+        "open_weight": true,
+        "tagline": "Mistral's 3B policy-adaptive multimodal safety classifier: moderates text and images against natural-language policies via a single scored yes/no verdict.",
+        "capabilities": {
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "sid-1",
+        "name": "SID-1",
+        "created_by": "sid-ai",
+        "source": "official",
+        "description": "Agentic search model that returns ranked list of relevant documents. 2x higher recall than rerankers. 20x faster and 100x cheaper than frontier models.",
+        "status": "active",
+        "release_date": "2025-12-04",
+        "model_type": "rerank",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/sid-1/",
+        "open_weight": false,
+        "tagline": "Agentic search model that returns ranked list of relevant documents.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "sid-2",
+        "name": "SID-2",
+        "created_by": "sid-ai",
+        "source": "official",
+        "description": "Agentic search model that finds and ranks relevant documents. 2x faster than SID-1. 8x faster and 20x cheaper than frontier models at equivalent accuracy.",
+        "status": "active",
+        "release_date": "2026-11-17",
+        "model_type": "rerank",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/sid-2/",
+        "open_weight": false,
+        "tagline": "Agentic search model that finds and ranks relevant documents.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.25,
+          "output": 1,
+          "cached_input": 0.025
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "sonic-36",
+        "name": "Sonic 3.6",
+        "created_by": "cartesia",
+        "source": "official",
+        "description": "Real-time text-to-speech model, built on State Space Models (SSMs) for streaming speech generation.",
+        "status": "active",
+        "release_date": "2026-08-27",
+        "model_type": "tts",
+        "page_url": "https://www.baseten.co/library/sonic-36/",
+        "tagline": "Real-time text-to-speech model, built on State Space Models (SSMs) for streaming speech generation.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "speech-28-turbo",
+        "name": "Speech 2.8 Turbo",
+        "created_by": "minimax",
+        "source": "official",
+        "description": "MiniMax Speech 2.8 Turbo delivers lifelike, studio-clear AI voices with native sound tags, 10-second voice cloning, and stronger cross-lingual speech worldwide.",
+        "status": "active",
+        "release_date": "2026-01-23",
+        "model_type": "tts",
+        "page_url": "https://www.baseten.co/library/speech-28-turbo/",
+        "tagline": "MiniMax Speech 2.8 Turbo delivers lifelike, studio-clear AI voices with native sound tags, 10-second voice cloning, and stronger cross-lingual speech worldwide.",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "stable-video-diffusion",
@@ -21037,6 +24528,90 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-12-26",
         "status": "deprecated"
+      },
+      {
+        "id": "subconscious-glm-52",
+        "name": "Subconscious GLM 5.2",
+        "created_by": "subconscious",
+        "source": "official",
+        "description": "Subconscious GLM 5.2 is a long-context language model optimized for fast, efficient, multi-step agent workloads.",
+        "status": "active",
+        "release_date": "2026-06-22",
+        "model_type": "chat",
+        "license": "mit",
+        "parameters": 753,
+        "active_parameters": 40,
+        "page_url": "https://www.baseten.co/library/subconscious-glm-52/",
+        "open_weight": true,
+        "tagline": "Subconscious GLM 5.2 is a long-context language model optimized for fast, efficient, multi-step agent workloads.",
+        "capabilities": {
+          "streaming": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "subq-snap-13",
+        "name": "SubQ Snap 1.3",
+        "created_by": "subquadratic",
+        "source": "official",
+        "description": "SubQ Snap 1.3 is a multimodal decision model for routing, ranking, and classification, delivering structured answers from up to 384K tokens of context.",
+        "status": "active",
+        "release_date": "2026-10-22",
+        "model_type": "classification",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/subq-snap-13/",
+        "open_weight": false,
+        "tagline": "SubQ Snap 1.3 is a multimodal decision model for routing, ranking, and classification, delivering structured answers from up to 384K tokens of context.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "ultramarine-1-flash",
+        "name": "Ultramarine 1 Flash",
+        "created_by": "paper-instruments",
+        "source": "official",
+        "description": "An agentic reasoning model for professional work across finance, law, consulting, and operations.",
+        "status": "active",
+        "release_date": "2026-10-14",
+        "model_type": "chat",
+        "license": "Modified MIT License",
+        "parameters": 320,
+        "active_parameters": 18,
+        "page_url": "https://www.baseten.co/library/ultramarine-1-flash/",
+        "open_weight": true,
+        "tagline": "An agentic reasoning model for professional work across finance, law, consulting, and operations.",
+        "capabilities": {
+          "streaming": true,
+          "vision": true,
+          "fine_tuning": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       },
       {
         "id": "ultravox-v0-6-70b",
@@ -21061,50 +24636,82 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
+        "id": "voxcpm2",
+        "name": "VoxCPM2",
+        "created_by": "openbmb",
+        "source": "official",
+        "description": "High-fidelity, tokenizer-free voice-cloning model from the VoxCPM family",
+        "status": "active",
+        "release_date": "2026-04-06",
+        "model_type": "tts",
+        "license": "apache-2.0",
+        "parameters": 2,
+        "page_url": "https://www.baseten.co/library/voxcpm2/",
+        "open_weight": true,
+        "tagline": "High-fidelity, tokenizer-free voice-cloning model from the VoxCPM family",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
         "id": "voxtral-mini-3b",
-        "name": "voxtral-mini-3b",
-        "created_by": "unknown",
+        "name": "Voxtral Mini 3B",
+        "created_by": "mistral",
         "source": "official",
         "family": "voxtral",
         "parameters": 3,
         "open_weight": true,
-        "model_type": "audio",
+        "model_type": "transcription",
         "capabilities": {
-          "streaming": true
+          "fine_tuning": true
         },
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
         "last_updated": "2026-12-26",
-        "page_url": "https://www.baseten.co/library/voxtral-mini-3b/"
+        "page_url": "https://www.baseten.co/library/voxtral-mini-3b/",
+        "description": "Voxtral Mini is an enhancement of Ministral 3B. It excels at speech transcription, translation and audio understanding.",
+        "status": "active",
+        "release_date": "2025-07-15",
+        "license": "apache-2.0",
+        "tagline": "Voxtral Mini is an enhancement of Ministral 3B."
       },
       {
         "id": "voxtral-mini-4b-realtime-2602",
-        "name": "voxtral-mini-4b-realtime-2602",
-        "created_by": "unknown",
+        "name": "Voxtral Mini 4B Realtime 2602",
+        "created_by": "mistral",
         "source": "official",
         "last_updated": "2026-12-26",
-        "capabilities": {
-          "streaming": true
-        },
-        "model_type": "audio",
+        "model_type": "transcription",
         "family": "voxtral",
         "parameters": 4,
         "open_weight": true,
         "modalities": {
           "input": [
-            "text"
+            "audio"
           ],
           "output": [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/voxtral-mini-4b-realtime-2602/"
+        "page_url": "https://www.baseten.co/library/voxtral-mini-4b-realtime-2602/",
+        "description": "SOTA streaming ASR model developed by Mistral",
+        "status": "active",
+        "release_date": "2026-02-04",
+        "tagline": "SOTA streaming ASR model developed by Mistral"
       },
       {
         "id": "voxtral-small-24b",
@@ -21130,17 +24737,16 @@ export const providers: ProviderWithModels[] = [
         "status": "deprecated"
       },
       {
-        "id": "whisper-large-turbo",
-        "name": "whisper-large-turbo",
-        "created_by": "openai",
+        "id": "voyage-4-large",
+        "name": "Voyage 4 Large",
+        "created_by": "voyage",
         "source": "official",
-        "last_updated": "2026-12-26",
-        "family": "whisper",
-        "capabilities": {
-          "streaming": true
-        },
-        "model_type": "transcription",
-        "open_weight": true,
+        "description": "General-purpose multilingual text embedding model with 32K context, approaching voyage-3-large's retrieval quality at mid-sized model efficiency.",
+        "status": "active",
+        "release_date": "2026-01-15",
+        "model_type": "embed",
+        "page_url": "https://www.baseten.co/library/voyage-4-large/",
+        "tagline": "General-purpose multilingual text embedding model with 32K context, approaching voyage-3-large's retrieval quality at mid-sized model efficiency.",
         "modalities": {
           "input": [
             "text"
@@ -21149,7 +24755,83 @@ export const providers: ProviderWithModels[] = [
             "text"
           ]
         },
-        "page_url": "https://www.baseten.co/library/whisper-large-turbo/"
+        "last_updated": "2026-12-26",
+        "context_window": 32000
+      },
+      {
+        "id": "vrmbg",
+        "name": "Video Background Removal (VRMBG)",
+        "created_by": "bria",
+        "source": "official",
+        "description": "Automatically remove backgrounds from videos -perfect for creating clean, professional content without a green screen.",
+        "status": "active",
+        "release_date": "2026-06-10",
+        "model_type": "video",
+        "license": "proprietary",
+        "page_url": "https://www.baseten.co/library/vrmbg/",
+        "open_weight": false,
+        "tagline": "Automatically remove backgrounds from videos -perfect for creating clean, professional content without a green screen.",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "wan-2-2-t2v",
+        "name": "Wan 2.2 T2V",
+        "created_by": "wan-ai",
+        "source": "official",
+        "family": "wan",
+        "description": "14B parameter text-to-video generation model from Wan AI.",
+        "status": "active",
+        "release_date": "2025-07-28",
+        "model_type": "video",
+        "license": "apache-2.0",
+        "parameters": 14,
+        "page_url": "https://www.baseten.co/library/wan-2-2-t2v/",
+        "open_weight": true,
+        "tagline": "14B parameter text-to-video generation model from Wan AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "whisper-large-turbo",
+        "name": "Whisper Large V3 Turbo",
+        "created_by": "openai",
+        "source": "official",
+        "last_updated": "2026-12-26",
+        "family": "whisper",
+        "capabilities": {
+          "fine_tuning": true
+        },
+        "model_type": "transcription",
+        "open_weight": true,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "page_url": "https://www.baseten.co/library/whisper-large-turbo/",
+        "description": "The most performant Whisper Large V3 Turbo implementation, achieving 2400x real-time factor (1 hour of audio transcribed in 1.5 seconds).",
+        "status": "active",
+        "release_date": "2024-10-01",
+        "license": "mit",
+        "tagline": "The most performant Whisper Large V3 Turbo implementation, achieving 2400x real-time factor (1 hour of audio transcribed in 1.5 seconds)."
       },
       {
         "id": "whisper-large-v2",
@@ -21194,6 +24876,96 @@ export const providers: ProviderWithModels[] = [
         },
         "last_updated": "2026-12-26",
         "status": "deprecated"
+      },
+      {
+        "id": "whisper",
+        "name": "Whisper Large V3",
+        "created_by": "openai",
+        "source": "official",
+        "family": "whisper",
+        "description": "The most performant Whisper Large V3 implementation, achieving 1800x real-time factor (1 hour of audio transcribed in 2 seconds).",
+        "status": "active",
+        "release_date": "2023-11-06",
+        "model_type": "transcription",
+        "license": "mit",
+        "page_url": "https://www.baseten.co/library/whisper/",
+        "open_weight": true,
+        "tagline": "The most performant Whisper Large V3 implementation, achieving 1800x real-time factor (1 hour of audio transcribed in 2 seconds).",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "zenctrl-pro",
+        "name": "ZenCtrl Pro",
+        "created_by": "fotographer-ai",
+        "source": "official",
+        "description": "High quality image-to-image model",
+        "status": "active",
+        "release_date": "2025-05-06",
+        "model_type": "image",
+        "page_url": "https://www.baseten.co/library/zenctrl-pro/",
+        "tagline": "High quality image-to-image model",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "zerank-1-small",
+        "name": "Zerank 1 Small",
+        "created_by": "zeroentropy",
+        "source": "official",
+        "description": "A SOTA open-source reranking model",
+        "status": "active",
+        "release_date": "2025-07-10",
+        "model_type": "rerank",
+        "license": "apache-2.0",
+        "page_url": "https://www.baseten.co/library/zerank-1-small/",
+        "open_weight": true,
+        "tagline": "A SOTA open-source reranking model",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
+      },
+      {
+        "id": "zerank-2",
+        "name": "Zerank 2",
+        "created_by": "zeroentropy",
+        "source": "official",
+        "description": "Zerank 2 is our state-of-the-art reranker. Get dramatically more accurate retrieval with one line of code.",
+        "status": "active",
+        "release_date": "2025-11-18",
+        "model_type": "rerank",
+        "page_url": "https://www.baseten.co/library/zerank-2/",
+        "tagline": "Zerank 2 is our state-of-the-art reranker.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-26"
       }
     ]
   },

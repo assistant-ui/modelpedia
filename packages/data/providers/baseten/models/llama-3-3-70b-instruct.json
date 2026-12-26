@@ -1,22 +1,28 @@
 {
   "id": "llama-3-3-70b-instruct",
-  "name": "llama-3-3-70b-instruct",
+  "name": "Llama 3.3 70B Instruct",
   "created_by": "meta",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "llama-3",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "_generated": {
-    "name": "8ffd82a6",
+    "name": "b221ba60",
     "family": "a8d1600e",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "model_type": "d669f408",
     "parameters": "7cbbc409",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
-    "page_url": "090114a8"
+    "page_url": "090114a8",
+    "description": "e641e923",
+    "status": "379ac110",
+    "release_date": "725ace28",
+    "license": "6cd19aa8",
+    "tagline": "e641e923"
   },
   "model_type": "chat",
   "parameters": 70,
@@ -25,5 +31,10 @@
     "input": ["text"],
     "output": ["text"]
   },
-  "page_url": "https://www.baseten.co/library/llama-3-3-70b-instruct/"
+  "page_url": "https://www.baseten.co/library/llama-3-3-70b-instruct/",
+  "description": "Meta's latest open source large language model",
+  "status": "active",
+  "release_date": "2024-12-06",
+  "license": "Llama 3.3 Community License",
+  "tagline": "Meta's latest open source large language model"
 }

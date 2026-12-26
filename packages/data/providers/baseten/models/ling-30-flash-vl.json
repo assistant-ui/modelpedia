@@ -1,0 +1,41 @@
+{
+  "id": "ling-30-flash-vl",
+  "name": "Ling-3.0-flash-VL",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "A 124B multimodal MoE model with 5.5B active parameters, image and video understanding, reasoning, and up to 1M-token context.",
+  "status": "active",
+  "release_date": "2026-09-10",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 124,
+  "active_parameters": 5.5,
+  "page_url": "https://www.baseten.co/library/ling-30-flash-vl/",
+  "open_weight": true,
+  "tagline": "A 124B multimodal MoE model with 5.5B active parameters, image and video understanding, reasoning, and up to 1M-token context.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "96e42561",
+    "description": "a25db904",
+    "status": "379ac110",
+    "release_date": "b057cbf8",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "c8ffe9a5",
+    "active_parameters": "ad9995c0",
+    "page_url": "07f28946",
+    "open_weight": "b326b506",
+    "tagline": "a25db904",
+    "capabilities": "91e36286",
+    "modalities": "3ad4060a"
+  },
+  "last_updated": "2026-12-26"
+}

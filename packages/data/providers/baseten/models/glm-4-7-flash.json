@@ -1,0 +1,38 @@
+{
+  "id": "glm-4-7-flash",
+  "name": "GLM 4.7 Flash",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-4",
+  "description": "Fast and efficient Flash variant of the GLM-4.7 model family from Zhipu AI, optimized for low-latency inference on 2xH100.",
+  "status": "active",
+  "release_date": "2026-01-19",
+  "model_type": "chat",
+  "license": "mit",
+  "page_url": "https://www.baseten.co/library/glm-4-7-flash/",
+  "open_weight": true,
+  "tagline": "Fast and efficient Flash variant of the GLM-4.7 model family from Zhipu AI, optimized for low-latency inference on 2xH100.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "3e2a7b0f",
+    "family": "b85f9b4b",
+    "description": "6313a645",
+    "status": "379ac110",
+    "release_date": "aaadbdbb",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "page_url": "e84500c1",
+    "open_weight": "b326b506",
+    "tagline": "6313a645",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

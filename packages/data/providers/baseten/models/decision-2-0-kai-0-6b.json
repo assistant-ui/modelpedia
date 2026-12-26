@@ -1,0 +1,33 @@
+{
+  "id": "decision-2-0-kai-0-6b",
+  "name": "Decision 2.0 Kai 0.6B",
+  "created_by": "vllm-semantic-router",
+  "source": "official",
+  "description": "A compact model for classification, yes/no decisions, and scoring via the SystemOne API, with probability-based outputs.",
+  "status": "active",
+  "release_date": "2026-10-02",
+  "model_type": "classification",
+  "license": "apache-2.0",
+  "parameters": 0.6,
+  "page_url": "https://www.baseten.co/library/decision-2-0-kai-0-6b/",
+  "open_weight": true,
+  "tagline": "A compact model for classification, yes/no decisions, and scoring via the SystemOne API, with probability-based outputs.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "2cf47cfe",
+    "description": "de9a7790",
+    "status": "379ac110",
+    "release_date": "8d21ace3",
+    "model_type": "b815fc69",
+    "license": "60245731",
+    "parameters": "e95e1ca2",
+    "page_url": "4cadf502",
+    "open_weight": "b326b506",
+    "tagline": "de9a7790",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

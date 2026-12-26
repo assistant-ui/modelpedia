@@ -1,0 +1,31 @@
+{
+  "id": "gradium-tts",
+  "name": "Gradium Text-to-Speech",
+  "created_by": "gradium",
+  "source": "official",
+  "description": "Gradium TTS is a proprietary text-to-speech model that converts text input into audio output.",
+  "status": "active",
+  "release_date": "2026-07-30",
+  "model_type": "tts",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/gradium-tts/",
+  "open_weight": false,
+  "tagline": "Gradium TTS is a proprietary text-to-speech model that converts text input into audio output.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["audio"]
+  },
+  "_generated": {
+    "name": "49e4e153",
+    "description": "13d74adf",
+    "status": "379ac110",
+    "release_date": "6a999b3f",
+    "model_type": "4e16a2cf",
+    "license": "9186c466",
+    "page_url": "b579b249",
+    "open_weight": "68934a3e",
+    "tagline": "13d74adf",
+    "modalities": "601e776d"
+  },
+  "last_updated": "2026-12-26"
+}

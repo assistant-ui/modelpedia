@@ -1,27 +1,48 @@
 {
   "id": "deepseek-v4-pro-0813",
-  "name": "deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "5d47bedd",
+    "name": "6854b582",
     "family": "4b81b92d",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "0a2927f2"
+    "page_url": "0a2927f2",
+    "description": "d27ae1bf",
+    "status": "379ac110",
+    "release_date": "2a7fa61f",
+    "license": "3c4c3ba5",
+    "parameters": "9e984c10",
+    "active_parameters": "f457c545",
+    "tagline": "d27ae1bf",
+    "pricing": "abeaf7de"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/deepseek-v4-pro-0813/"
+  "page_url": "https://www.baseten.co/library/deepseek-v4-pro-0813/",
+  "description": "DeepSeek V4 Pro 0813 is the latest 1.6T-parameter open frontier model from DeepSeek AI",
+  "status": "active",
+  "release_date": "2026-08-13",
+  "license": "mit",
+  "parameters": 1600,
+  "active_parameters": 49,
+  "tagline": "DeepSeek V4 Pro 0813 is the latest 1.6T-parameter open frontier model from DeepSeek AI",
+  "pricing": {
+    "input": 1.32,
+    "output": 3.96,
+    "cached_input": 0.132
+  }
 }

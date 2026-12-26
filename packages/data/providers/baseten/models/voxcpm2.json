@@ -1,0 +1,33 @@
+{
+  "id": "voxcpm2",
+  "name": "VoxCPM2",
+  "created_by": "openbmb",
+  "source": "official",
+  "description": "High-fidelity, tokenizer-free voice-cloning model from the VoxCPM family",
+  "status": "active",
+  "release_date": "2026-04-06",
+  "model_type": "tts",
+  "license": "apache-2.0",
+  "parameters": 2,
+  "page_url": "https://www.baseten.co/library/voxcpm2/",
+  "open_weight": true,
+  "tagline": "High-fidelity, tokenizer-free voice-cloning model from the VoxCPM family",
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["audio"]
+  },
+  "_generated": {
+    "name": "c093aaad",
+    "description": "d7ff5829",
+    "status": "379ac110",
+    "release_date": "8450b0e1",
+    "model_type": "4e16a2cf",
+    "license": "60245731",
+    "parameters": "c81e728d",
+    "page_url": "b2a3e088",
+    "open_weight": "b326b506",
+    "tagline": "d7ff5829",
+    "modalities": "ff1356fe"
+  },
+  "last_updated": "2026-12-26"
+}

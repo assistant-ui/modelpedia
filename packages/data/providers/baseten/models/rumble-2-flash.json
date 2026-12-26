@@ -1,0 +1,31 @@
+{
+  "id": "rumble-2-flash",
+  "name": "Rumble 2 Flash",
+  "created_by": "reson8",
+  "source": "official",
+  "description": "State of art multilingual transcription model, with best-in-class performance in noisy environments",
+  "status": "active",
+  "release_date": "2026-11-03",
+  "model_type": "transcription",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/rumble-2-flash/",
+  "open_weight": true,
+  "tagline": "State of art multilingual transcription model, with best-in-class performance in noisy environments",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "f7521f4b",
+    "description": "4f9105d8",
+    "status": "379ac110",
+    "release_date": "762307b9",
+    "model_type": "5e12d29a",
+    "license": "60245731",
+    "page_url": "ed5ab292",
+    "open_weight": "b326b506",
+    "tagline": "4f9105d8",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

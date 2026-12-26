@@ -1,0 +1,33 @@
+{
+  "id": "d3-mini",
+  "name": "D3-mini",
+  "created_by": "vllm-semantic-router",
+  "source": "official",
+  "description": "A compact multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, without generating text.",
+  "status": "active",
+  "release_date": "2026-10-10",
+  "model_type": "classification",
+  "license": "apache-2.0",
+  "parameters": 4,
+  "page_url": "https://www.baseten.co/library/d3-mini/",
+  "open_weight": true,
+  "tagline": "A compact multimodal decision model for classification, yes/no checks, and scoring across text, images, and video, without generating text.",
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "2706a9e4",
+    "description": "b70befb3",
+    "status": "379ac110",
+    "release_date": "5af61e22",
+    "model_type": "b815fc69",
+    "license": "60245731",
+    "parameters": "a87ff679",
+    "page_url": "7be0405b",
+    "open_weight": "b326b506",
+    "tagline": "b70befb3",
+    "modalities": "3ad4060a"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,6 +1,6 @@
 {
   "id": "qwen3-5-122b-a10b",
-  "name": "qwen3-5-122b-a10b",
+  "name": "Qwen3.5 122B-A10B",
   "created_by": "qwen",
   "source": "official",
   "last_updated": "2026-12-26",
@@ -10,22 +10,34 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "c4738965",
+    "name": "b5b969a2",
     "family": "48c385a0",
     "parameters": "a0a080f4",
     "active_parameters": "d3d94468",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "c43ecf08"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "c43ecf08",
+    "description": "c49567c3",
+    "status": "379ac110",
+    "release_date": "2ad07f55",
+    "license": "1ae367cd",
+    "tagline": "c49567c3"
   },
-  "page_url": "https://www.baseten.co/library/qwen3-5-122b-a10b/"
+  "page_url": "https://www.baseten.co/library/qwen3-5-122b-a10b/",
+  "description": "Fast 122B MoE model (10B active) from the Qwen3.5 family, optimized for latency.",
+  "status": "active",
+  "release_date": "2026-02-24",
+  "license": "qwen license",
+  "tagline": "Fast 122B MoE model (10B active) from the Qwen3.5 family, optimized for latency."
 }

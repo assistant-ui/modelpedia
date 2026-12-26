@@ -1,0 +1,33 @@
+{
+  "id": "parakeet-tdt-0-6b-v3",
+  "name": "Parakeet TDT 0.6B V3",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "Parakeet-tdt-0.6b-v3 is a 600-million-parameter multilingual automatic speech recognition (ASR) model designed for high-throughput speech-to-text transcription.",
+  "status": "active",
+  "release_date": "2025-08-14",
+  "model_type": "transcription",
+  "license": "CC BY 4.0",
+  "parameters": 0.6,
+  "page_url": "https://www.baseten.co/library/parakeet-tdt-0-6b-v3/",
+  "open_weight": true,
+  "tagline": "Parakeet-tdt-0.6b-v3 is a 600-million-parameter multilingual automatic speech recognition (ASR) model designed for high-throughput speech-to-text transcription.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "cd7e96df",
+    "description": "680c5aca",
+    "status": "379ac110",
+    "release_date": "3c37f85f",
+    "model_type": "5e12d29a",
+    "license": "0819f97c",
+    "parameters": "e95e1ca2",
+    "page_url": "59c72c8e",
+    "open_weight": "b326b506",
+    "tagline": "680c5aca",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,28 +1,39 @@
 {
   "id": "qwen-image",
-  "name": "qwen-image",
+  "name": "Qwen Image",
   "created_by": "qwen",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "qwen",
   "capabilities": {
-    "streaming": true
+    "fine_tuning": true
   },
   "_generated": {
-    "name": "6d5e0f81",
+    "name": "3d8b818b",
     "family": "a3af76f3",
-    "capabilities": "0fa77dc6",
-    "model_type": "d669f408",
+    "model_type": "db8857fe",
     "open_weight": "b326b506",
-    "modalities": "68e53d93",
-    "page_url": "0e854201"
+    "modalities": "814867b9",
+    "page_url": "0e854201",
+    "description": "2da89b1a",
+    "status": "379ac110",
+    "release_date": "7a0b28c5",
+    "license": "60245731",
+    "parameters": "98f13708",
+    "tagline": "2da89b1a"
   },
-  "model_type": "chat",
+  "model_type": "image",
   "open_weight": true,
   "modalities": {
     "input": ["text"],
-    "output": ["text"]
+    "output": ["image"]
   },
   "snapshots": ["qwen-image-2512"],
-  "page_url": "https://www.baseten.co/library/qwen-image/"
+  "page_url": "https://www.baseten.co/library/qwen-image/",
+  "description": "Ultra-realistic text-to-image model by Qwen",
+  "status": "active",
+  "release_date": "2025-08-04",
+  "license": "apache-2.0",
+  "parameters": 20,
+  "tagline": "Ultra-realistic text-to-image model by Qwen"
 }

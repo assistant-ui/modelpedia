@@ -1,0 +1,37 @@
+{
+  "id": "sid-2",
+  "name": "SID-2",
+  "created_by": "sid-ai",
+  "source": "official",
+  "description": "Agentic search model that finds and ranks relevant documents. 2x faster than SID-1. 8x faster and 20x cheaper than frontier models at equivalent accuracy.",
+  "status": "active",
+  "release_date": "2026-11-17",
+  "model_type": "rerank",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/sid-2/",
+  "open_weight": false,
+  "tagline": "Agentic search model that finds and ranks relevant documents.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.25,
+    "output": 1,
+    "cached_input": 0.025
+  },
+  "_generated": {
+    "name": "382538e8",
+    "description": "5633178a",
+    "status": "379ac110",
+    "release_date": "e8e85b8a",
+    "model_type": "477930e6",
+    "license": "9186c466",
+    "page_url": "5f7b2823",
+    "open_weight": "68934a3e",
+    "tagline": "8d86532b",
+    "modalities": "68e53d93",
+    "pricing": "fdd8a89e"
+  },
+  "last_updated": "2026-12-26"
+}

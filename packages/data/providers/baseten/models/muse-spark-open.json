@@ -1,0 +1,47 @@
+{
+  "id": "muse-spark-open",
+  "name": "Muse Spark Open",
+  "created_by": "meta",
+  "source": "official",
+  "description": "Meta's 816B open-weight MoE model for coding agents, with hybrid attention for high throughput and long context.",
+  "status": "active",
+  "release_date": "2026-10-15",
+  "model_type": "chat",
+  "license": "Muse Model License",
+  "parameters": 816,
+  "active_parameters": 42,
+  "page_url": "https://www.baseten.co/library/muse-spark-open/",
+  "open_weight": true,
+  "tagline": "Meta's 816B open-weight MoE model for coding agents, with hybrid attention for high throughput and long context.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image", "audio", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.25,
+    "output": 4.25,
+    "cached_input": 0.15
+  },
+  "_generated": {
+    "name": "37a63bfb",
+    "description": "57ee2717",
+    "status": "379ac110",
+    "release_date": "b3e9e1a3",
+    "model_type": "d669f408",
+    "license": "47018092",
+    "parameters": "43fa7f58",
+    "active_parameters": "a1d0c6e8",
+    "page_url": "137ffde1",
+    "open_weight": "b326b506",
+    "tagline": "57ee2717",
+    "capabilities": "91e36286",
+    "modalities": "0843b982",
+    "pricing": "a0f59bdb"
+  },
+  "last_updated": "2026-12-26"
+}

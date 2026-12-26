@@ -1,0 +1,31 @@
+{
+  "id": "apt-1",
+  "name": "APT-1 (Agentic Pretrained Transformer)",
+  "created_by": "scaled-cognition",
+  "source": "official",
+  "description": "Action-prediction model for enterprise CX, delivering deterministic, hallucination-free agents that verify actions and enforce policy architecturally.",
+  "status": "active",
+  "release_date": "2025-02-12",
+  "model_type": "chat",
+  "page_url": "https://www.baseten.co/library/apt-1/",
+  "tagline": "Action-prediction model for enterprise CX, delivering deterministic, hallucination-free agents that verify actions and enforce policy architecturally.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "eeda7652",
+    "description": "8ab847a6",
+    "status": "379ac110",
+    "release_date": "fbc10550",
+    "model_type": "d669f408",
+    "page_url": "8fea554b",
+    "tagline": "8ab847a6",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

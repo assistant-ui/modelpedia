@@ -1,0 +1,26 @@
+{
+  "id": "bionemo-openfold3",
+  "name": "BioNeMo OpenFold3",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA NIM for OpenFold3 diffusion-based structure prediction.",
+  "status": "active",
+  "release_date": "2025-10-28",
+  "model_type": "other",
+  "license": "NVIDIA AI Foundation Models Community License Agreement",
+  "page_url": "https://www.baseten.co/library/bionemo-openfold3/",
+  "open_weight": true,
+  "tagline": "NVIDIA NIM for OpenFold3 diffusion-based structure prediction.",
+  "_generated": {
+    "name": "7a22b05e",
+    "description": "dad9edec",
+    "status": "379ac110",
+    "release_date": "9606ea78",
+    "model_type": "ddb0b7bc",
+    "license": "f771ba67",
+    "page_url": "f79d83ad",
+    "open_weight": "b326b506",
+    "tagline": "dad9edec"
+  },
+  "last_updated": "2026-12-26"
+}

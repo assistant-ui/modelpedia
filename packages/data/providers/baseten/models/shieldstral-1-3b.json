@@ -1,0 +1,38 @@
+{
+  "id": "shieldstral-1-3b",
+  "name": "Mistral Shieldstral 1.0 3B",
+  "created_by": "mistral",
+  "source": "official",
+  "description": "Mistral's 3B policy-adaptive multimodal safety classifier: moderates text and images against natural-language policies via a single scored yes/no verdict.",
+  "status": "active",
+  "release_date": "2026-08-04",
+  "model_type": "moderation",
+  "license": "apache-2.0",
+  "parameters": 3,
+  "page_url": "https://www.baseten.co/library/shieldstral-1-3b/",
+  "open_weight": true,
+  "tagline": "Mistral's 3B policy-adaptive multimodal safety classifier: moderates text and images against natural-language policies via a single scored yes/no verdict.",
+  "capabilities": {
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "02f3f225",
+    "description": "629fd537",
+    "status": "379ac110",
+    "release_date": "eb29ce77",
+    "model_type": "1e7a7b87",
+    "license": "60245731",
+    "parameters": "eccbc87e",
+    "page_url": "94672f92",
+    "open_weight": "b326b506",
+    "tagline": "629fd537",
+    "capabilities": "ea60b262",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

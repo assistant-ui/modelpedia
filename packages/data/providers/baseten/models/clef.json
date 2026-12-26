@@ -1,0 +1,33 @@
+{
+  "id": "clef",
+  "name": "Clef",
+  "created_by": "cloudflare",
+  "source": "official",
+  "description": "Cloudflare’s 27B multimodal decision model returns classification, yes/no, and scoring probabilities from text, images, and video in one forward pass.",
+  "status": "active",
+  "release_date": "2026-10-01",
+  "model_type": "classification",
+  "license": "apache-2.0",
+  "parameters": 27,
+  "page_url": "https://www.baseten.co/library/clef/",
+  "open_weight": true,
+  "tagline": "Cloudflare’s 27B multimodal decision model returns classification, yes/no, and scoring probabilities from text, images, and video in one forward pass.",
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9ac59f64",
+    "description": "a98d9a67",
+    "status": "379ac110",
+    "release_date": "00dfb29f",
+    "model_type": "b815fc69",
+    "license": "60245731",
+    "parameters": "02e74f10",
+    "page_url": "21b0303b",
+    "open_weight": "b326b506",
+    "tagline": "a98d9a67",
+    "modalities": "3ad4060a"
+  },
+  "last_updated": "2026-12-26"
+}

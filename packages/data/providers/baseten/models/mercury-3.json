@@ -1,0 +1,31 @@
+{
+  "id": "mercury-3",
+  "name": "Mercury 3",
+  "created_by": "inception",
+  "source": "official",
+  "description": "Mercury 3 is the most capable diffusion LLM released to date.",
+  "status": "active",
+  "release_date": "2026-10-19",
+  "model_type": "chat",
+  "page_url": "https://www.baseten.co/library/mercury-3/",
+  "tagline": "Mercury 3 is the most capable diffusion LLM released to date.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "13c22f2c",
+    "description": "cf73f72e",
+    "status": "379ac110",
+    "release_date": "24f81a75",
+    "model_type": "d669f408",
+    "page_url": "7397bd47",
+    "tagline": "cf73f72e",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

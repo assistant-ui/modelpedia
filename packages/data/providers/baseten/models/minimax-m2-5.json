@@ -1,0 +1,40 @@
+{
+  "id": "minimax-m2-5",
+  "name": "MiniMax M2.5",
+  "created_by": "minimax",
+  "source": "official",
+  "family": "minimax",
+  "description": "MiniMax M2.5 delivers strong performance for coding and agentic tasks. The model is built with agentic task completion speed in mind.",
+  "status": "active",
+  "release_date": "2026-02-12",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 230,
+  "page_url": "https://www.baseten.co/library/minimax-m2-5/",
+  "open_weight": true,
+  "tagline": "MiniMax M2.5 delivers strong performance for coding and agentic tasks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "fbc8323f",
+    "family": "c85916f0",
+    "description": "76e622f1",
+    "status": "379ac110",
+    "release_date": "4c1b6684",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "6da9003b",
+    "page_url": "2dc197e9",
+    "open_weight": "b326b506",
+    "tagline": "849361f5",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

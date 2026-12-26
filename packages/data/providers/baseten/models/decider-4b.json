@@ -1,0 +1,33 @@
+{
+  "id": "decider-4b",
+  "name": "Decider-4B",
+  "created_by": "mapika",
+  "source": "official",
+  "description": "A 4B text decision model for classification, routing, yes/no checks, and scoring, returning probabilities over defined options without generating text.",
+  "status": "active",
+  "release_date": "2026-09-22",
+  "model_type": "classification",
+  "license": "apache-2.0",
+  "parameters": 4,
+  "page_url": "https://www.baseten.co/library/decider-4b/",
+  "open_weight": true,
+  "tagline": "A 4B text decision model for classification, routing, yes/no checks, and scoring, returning probabilities over defined options without generating text.",
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "40b6744e",
+    "description": "03ffcc55",
+    "status": "379ac110",
+    "release_date": "a771be49",
+    "model_type": "b815fc69",
+    "license": "60245731",
+    "parameters": "a87ff679",
+    "page_url": "5cdaa20c",
+    "open_weight": "b326b506",
+    "tagline": "03ffcc55",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ling-31-flash",
+  "name": "Ling-3.1-Flash",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "A hybrid reasoning MoE model with 1M-token context and 25B active parameters, built for coding, agents, and complex real-world tasks.",
+  "status": "active",
+  "release_date": "2026-09-30",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 560,
+  "active_parameters": 25,
+  "page_url": "https://www.baseten.co/library/ling-31-flash/",
+  "open_weight": true,
+  "tagline": "A hybrid reasoning MoE model with 1M-token context and 25B active parameters, built for coding, agents, and complex real-world tasks.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "6fde04c4",
+    "description": "aa677709",
+    "status": "379ac110",
+    "release_date": "3bb8d4f3",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "a9a6653e",
+    "active_parameters": "8e296a06",
+    "page_url": "6da78bc7",
+    "open_weight": "b326b506",
+    "tagline": "aa677709",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

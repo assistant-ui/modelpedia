@@ -1,0 +1,41 @@
+{
+  "id": "ornith-15-35b-a3b",
+  "name": "Ornith 1.5 35B-A3B",
+  "created_by": "ornith-ai",
+  "source": "official",
+  "description": "A 35B MoE reasoning model with 3B active parameters, optimized for agentic coding, tool use, and 256K-context workflows in FP8.",
+  "status": "active",
+  "release_date": "2026-08-18",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 35,
+  "active_parameters": 3,
+  "page_url": "https://www.baseten.co/library/ornith-15-35b-a3b/",
+  "open_weight": true,
+  "tagline": "A 35B MoE reasoning model with 3B active parameters, optimized for agentic coding, tool use, and 256K-context workflows in FP8.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "997ea9a2",
+    "description": "96e916d3",
+    "status": "379ac110",
+    "release_date": "d4b26be2",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "1c383cd3",
+    "active_parameters": "eccbc87e",
+    "page_url": "4b559a86",
+    "open_weight": "b326b506",
+    "tagline": "96e916d3",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

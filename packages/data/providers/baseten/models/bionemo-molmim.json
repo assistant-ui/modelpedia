@@ -1,0 +1,26 @@
+{
+  "id": "bionemo-molmim",
+  "name": "BioNeMo MolMIM",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA NIM for MolMIM molecule generation, embedding, and property optimization.",
+  "status": "active",
+  "release_date": "2024-03-18",
+  "model_type": "other",
+  "license": "NVIDIA AI Foundation Models Community License Agreement",
+  "page_url": "https://www.baseten.co/library/bionemo-molmim/",
+  "open_weight": true,
+  "tagline": "NVIDIA NIM for MolMIM molecule generation, embedding, and property optimization.",
+  "_generated": {
+    "name": "81383de2",
+    "description": "17870641",
+    "status": "379ac110",
+    "release_date": "1b78647a",
+    "model_type": "ddb0b7bc",
+    "license": "f771ba67",
+    "page_url": "35cbcf13",
+    "open_weight": "b326b506",
+    "tagline": "17870641"
+  },
+  "last_updated": "2026-12-26"
+}

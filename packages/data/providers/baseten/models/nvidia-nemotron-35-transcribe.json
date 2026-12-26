@@ -1,25 +1,38 @@
 {
   "id": "nvidia-nemotron-35-transcribe",
-  "name": "nvidia-nemotron-35-transcribe",
+  "name": "NVIDIA Nemotron 3.5 Transcribe",
   "created_by": "nvidia",
   "source": "official",
   "open_weight": true,
   "model_type": "transcription",
   "capabilities": {
-    "streaming": true
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["audio"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "8a8b846b",
+    "name": "c950b155",
     "open_weight": "b326b506",
     "model_type": "5e12d29a",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "d8567b95"
+    "modalities": "b8e84832",
+    "page_url": "d8567b95",
+    "description": "f1f1551f",
+    "status": "379ac110",
+    "release_date": "cbc52969",
+    "license": "91fd94e8",
+    "parameters": "34173cb3",
+    "active_parameters": "a87ff679",
+    "tagline": "f1f1551f"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-transcribe/"
+  "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-transcribe/",
+  "description": "A speech-understanding model that brings multilingual transcription, speaker attribution, translation, and audio understanding into one workflow for recorded audio.",
+  "status": "active",
+  "release_date": "2026-10-28",
+  "license": "OpenMDW-1.1",
+  "parameters": 30,
+  "active_parameters": 4,
+  "tagline": "A speech-understanding model that brings multilingual transcription, speaker attribution, translation, and audio understanding into one workflow for recorded audio."
 }

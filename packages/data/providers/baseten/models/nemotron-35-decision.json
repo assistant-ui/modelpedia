@@ -1,25 +1,36 @@
 {
   "id": "nemotron-35-decision",
-  "name": "nemotron-35-decision",
+  "name": "Nemotron 3.5 Decision",
   "created_by": "nvidia",
   "source": "official",
   "open_weight": true,
-  "model_type": "chat",
+  "model_type": "classification",
   "capabilities": {
-    "streaming": true
+    "fine_tuning": true
   },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "746819ac",
+    "name": "b94f9eab",
     "open_weight": "b326b506",
-    "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "model_type": "b815fc69",
     "modalities": "68e53d93",
-    "page_url": "353f2ae6"
+    "page_url": "353f2ae6",
+    "description": "997d53cc",
+    "status": "379ac110",
+    "release_date": "c9809fea",
+    "license": "91fd94e8",
+    "parameters": "c9f0f895",
+    "tagline": "038042bf"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nemotron-35-decision/"
+  "page_url": "https://www.baseten.co/library/nemotron-35-decision/",
+  "description": "NVIDIA's first decision model. It's open and built for fast, accurate choices from a defined set of options.",
+  "status": "active",
+  "release_date": "2026-12-15",
+  "license": "OpenMDW-1.1",
+  "parameters": 8,
+  "tagline": "NVIDIA's first decision model."
 }

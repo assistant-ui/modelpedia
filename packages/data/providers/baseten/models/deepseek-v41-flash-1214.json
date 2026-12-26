@@ -1,27 +1,47 @@
 {
   "id": "deepseek-v41-flash-1214",
-  "name": "deepseek-v41-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "0c3dcb84",
+    "name": "be4d8bf1",
     "family": "4b81b92d",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "eef9ada5"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "eef9ada5",
+    "description": "4b60f2ff",
+    "status": "379ac110",
+    "release_date": "4d1909a7",
+    "license": "3c4c3ba5",
+    "parameters": "94c7bb58",
+    "tagline": "4b60f2ff",
+    "pricing": "49294088"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214/"
+  "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214/",
+  "description": "Multimodal MoE with 552B backbone parameters, 8B active during prefill and 16B during decoding, and a 1M-token context, built for faster agentic task completion.",
+  "status": "active",
+  "release_date": "2026-12-14",
+  "license": "mit",
+  "parameters": 552,
+  "tagline": "Multimodal MoE with 552B backbone parameters, 8B active during prefill and 16B during decoding, and a 1M-token context, built for faster agentic task completion.",
+  "pricing": {
+    "input": 0.25,
+    "output": 1,
+    "cached_input": 0.005
+  }
 }

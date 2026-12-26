@@ -1,0 +1,41 @@
+{
+  "id": "lingsante-31-air-vl",
+  "name": "LingSante-3.1-air-VL",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "Multimodal medical MoE with 124B parameters, 5.5B active per token, and a 256K-token context for imaging reports, health assessment, medical search, and GUI agents.",
+  "status": "active",
+  "release_date": "2026-11-19",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 124,
+  "active_parameters": 5.5,
+  "page_url": "https://www.baseten.co/library/lingsante-31-air-vl/",
+  "open_weight": true,
+  "tagline": "Multimodal medical MoE with 124B parameters, 5.5B active per token, and a 256K-token context for imaging reports, health assessment, medical search, and GUI agents.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "2b2758de",
+    "description": "abffaf32",
+    "status": "379ac110",
+    "release_date": "8ca45baf",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "c8ffe9a5",
+    "active_parameters": "ad9995c0",
+    "page_url": "583e7438",
+    "open_weight": "b326b506",
+    "tagline": "abffaf32",
+    "capabilities": "91e36286",
+    "modalities": "6399757e"
+  },
+  "last_updated": "2026-12-26"
+}

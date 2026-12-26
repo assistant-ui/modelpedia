@@ -1,28 +1,39 @@
 {
   "id": "qwen-image-2512",
-  "name": "qwen-image-2512",
+  "name": "Qwen Image 2512",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen",
-  "model_type": "chat",
+  "model_type": "image",
   "alias": "qwen-image",
   "open_weight": true,
   "capabilities": {
-    "streaming": true
+    "fine_tuning": true
   },
   "modalities": {
     "input": ["text"],
-    "output": ["text"]
+    "output": ["image"]
   },
   "_generated": {
-    "name": "f82ca114",
+    "name": "f6339ca8",
     "family": "a3af76f3",
-    "model_type": "d669f408",
+    "model_type": "db8857fe",
     "open_weight": "b326b506",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "6d78ea0a"
+    "modalities": "814867b9",
+    "page_url": "6d78ea0a",
+    "description": "8e6ef9b8",
+    "status": "379ac110",
+    "release_date": "89918172",
+    "license": "60245731",
+    "parameters": "98f13708",
+    "tagline": "8e6ef9b8"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/qwen-image-2512/"
+  "page_url": "https://www.baseten.co/library/qwen-image-2512/",
+  "description": "20B parameter image generation model from the Qwen family.",
+  "status": "active",
+  "release_date": "2025-12-31",
+  "license": "apache-2.0",
+  "parameters": 20,
+  "tagline": "20B parameter image generation model from the Qwen family."
 }

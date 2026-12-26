@@ -1,0 +1,40 @@
+{
+  "id": "pipecat-phonellm-alpha-1",
+  "name": "Pipecat PhoneLLM Alpha 1",
+  "created_by": "pipecat-ai",
+  "source": "official",
+  "description": "A low-latency, open-weights LLM tuned for multi-turn voice agents, accurate tool calling, and conversational customer-support workflows.",
+  "status": "active",
+  "release_date": "2026-10-15",
+  "model_type": "chat",
+  "license": "BSD 2 clause",
+  "parameters": 30,
+  "active_parameters": 3.5,
+  "page_url": "https://www.baseten.co/library/pipecat-phonellm-alpha-1/",
+  "open_weight": true,
+  "tagline": "A low-latency, open-weights LLM tuned for multi-turn voice agents, accurate tool calling, and conversational customer-support workflows.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "256f3196",
+    "description": "d40b2ba4",
+    "status": "379ac110",
+    "release_date": "b3e9e1a3",
+    "model_type": "d669f408",
+    "license": "08d88137",
+    "parameters": "34173cb3",
+    "active_parameters": "804066a6",
+    "page_url": "e1d68f0c",
+    "open_weight": "b326b506",
+    "tagline": "d40b2ba4",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

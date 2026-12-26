@@ -1,0 +1,33 @@
+{
+  "id": "moss-transcribe-diarize",
+  "name": "MOSS Transcribe Diarize",
+  "created_by": "openmoss",
+  "source": "official",
+  "description": "MOSS-Transcribe-Diarize is an end-to-end audio model for long-form multi-speaker transcription, diarization, timestamps, and acoustic event awareness.",
+  "status": "active",
+  "release_date": "2026-07-09",
+  "model_type": "transcription",
+  "license": "apache-2.0",
+  "parameters": 0.9,
+  "page_url": "https://www.baseten.co/library/moss-transcribe-diarize/",
+  "open_weight": true,
+  "tagline": "MOSS-Transcribe-Diarize is an end-to-end audio model for long-form multi-speaker transcription, diarization, timestamps, and acoustic event awareness.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "05e15600",
+    "description": "3ed2c251",
+    "status": "379ac110",
+    "release_date": "a6aab5b2",
+    "model_type": "5e12d29a",
+    "license": "60245731",
+    "parameters": "a894124c",
+    "page_url": "65e69ffc",
+    "open_weight": "b326b506",
+    "tagline": "3ed2c251",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

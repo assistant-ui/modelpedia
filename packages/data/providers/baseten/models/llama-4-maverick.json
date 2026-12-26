@@ -1,27 +1,41 @@
 {
   "id": "llama-4-maverick",
-  "name": "llama-4-maverick",
+  "name": "Llama 4 Maverick",
   "created_by": "meta",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "llama-4",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "_generated": {
-    "name": "7bdf891b",
+    "name": "44672f7d",
     "family": "3169363f",
-    "capabilities": "0fa77dc6",
+    "capabilities": "91e36286",
     "model_type": "d669f408",
     "open_weight": "b326b506",
-    "modalities": "68e53d93",
-    "page_url": "3c97bdb7"
+    "modalities": "6399757e",
+    "page_url": "3c97bdb7",
+    "description": "213eff7c",
+    "status": "379ac110",
+    "release_date": "bcf0d019",
+    "license": "f2741585",
+    "parameters": "18d80423",
+    "tagline": "213eff7c"
   },
   "model_type": "chat",
   "open_weight": true,
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
-  "page_url": "https://www.baseten.co/library/llama-4-maverick/"
+  "page_url": "https://www.baseten.co/library/llama-4-maverick/",
+  "description": "A SOTA mixture-of-experts multi-modal LLM with 400 billion total parameters.",
+  "status": "active",
+  "release_date": "2025-04-05",
+  "license": "Llama 4 Community License",
+  "parameters": 400,
+  "tagline": "A SOTA mixture-of-experts multi-modal LLM with 400 billion total parameters."
 }

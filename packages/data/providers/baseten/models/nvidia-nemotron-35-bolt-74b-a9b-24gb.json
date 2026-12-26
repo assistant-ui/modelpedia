@@ -1,27 +1,41 @@
 {
   "id": "nvidia-nemotron-35-bolt-74b-a9b-24gb",
-  "name": "nvidia-nemotron-35-bolt-74b-a9b-24gb",
+  "name": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB",
   "created_by": "nvidia",
   "source": "official",
   "parameters": 74,
   "active_parameters": 9,
   "open_weight": true,
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image", "video"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "ef5fa012",
+    "name": "61c22f2b",
     "parameters": "ad61ab14",
     "active_parameters": "45c48cce",
     "open_weight": "b326b506",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "23e175cf"
+    "capabilities": "91e36286",
+    "modalities": "3ad4060a",
+    "page_url": "23e175cf",
+    "description": "3a9c5823",
+    "status": "379ac110",
+    "release_date": "b3e9e1a3",
+    "model_type": "d669f408",
+    "license": "91fd94e8",
+    "tagline": "7a926a06"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-bolt-74b-a9b-24gb/"
+  "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-bolt-74b-a9b-24gb/",
+  "description": "A vision-language model with 74B total parameters and 9B active, quantized for a 24GB memory target. Built for agent workflows using text, images, video, and tools.",
+  "status": "active",
+  "release_date": "2026-10-15",
+  "model_type": "chat",
+  "license": "OpenMDW-1.1",
+  "tagline": "A vision-language model with 74B total parameters and 9B active, quantized for a 24GB memory target."
 }

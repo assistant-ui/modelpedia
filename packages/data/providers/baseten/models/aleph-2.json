@@ -1,0 +1,31 @@
+{
+  "id": "aleph-2",
+  "name": "Aleph 2.0",
+  "created_by": "runway",
+  "source": "official",
+  "description": "A video editing model that applies precise changes across clips while preserving motion, lighting, backgrounds, and details.",
+  "status": "active",
+  "release_date": "2026-05-21",
+  "model_type": "video",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/aleph-2/",
+  "open_weight": false,
+  "tagline": "A video editing model that applies precise changes across clips while preserving motion, lighting, backgrounds, and details.",
+  "modalities": {
+    "input": ["video", "image", "text"],
+    "output": ["video"]
+  },
+  "_generated": {
+    "name": "8114bc74",
+    "description": "1d1a0986",
+    "status": "379ac110",
+    "release_date": "0ad37620",
+    "model_type": "4d1b75ca",
+    "license": "9186c466",
+    "page_url": "705476ef",
+    "open_weight": "68934a3e",
+    "tagline": "1d1a0986",
+    "modalities": "e99e83be"
+  },
+  "last_updated": "2026-12-26"
+}

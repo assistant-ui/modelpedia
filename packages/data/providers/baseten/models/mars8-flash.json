@@ -1,0 +1,33 @@
+{
+  "id": "mars8-flash",
+  "name": "MARS8-Flash",
+  "created_by": "camb-ai",
+  "source": "official",
+  "description": "MARS8-Flash is an ultra-low latency model designed for real-time conversational AI agents offering multilingual support.",
+  "status": "active",
+  "release_date": "2026-01-20",
+  "model_type": "tts",
+  "license": "proprietary",
+  "parameters": 0.6,
+  "page_url": "https://www.baseten.co/library/mars8-flash/",
+  "open_weight": false,
+  "tagline": "MARS8-Flash is an ultra-low latency model designed for real-time conversational AI agents offering multilingual support.",
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["audio"]
+  },
+  "_generated": {
+    "name": "6997a1c4",
+    "description": "ab97dd49",
+    "status": "379ac110",
+    "release_date": "76120ca1",
+    "model_type": "4e16a2cf",
+    "license": "9186c466",
+    "parameters": "e95e1ca2",
+    "page_url": "0af88b69",
+    "open_weight": "68934a3e",
+    "tagline": "ab97dd49",
+    "modalities": "ff1356fe"
+  },
+  "last_updated": "2026-12-26"
+}

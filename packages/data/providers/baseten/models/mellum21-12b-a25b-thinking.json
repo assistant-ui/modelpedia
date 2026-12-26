@@ -1,0 +1,40 @@
+{
+  "id": "mellum21-12b-a25b-thinking",
+  "name": "Mellum2.1 12B A2.5B Thinking",
+  "created_by": "jetbrains",
+  "source": "official",
+  "description": "JetBrains’ 12B mixture-of-experts model for agentic coding, tool use, and reasoning, with a 131K-token context window",
+  "status": "active",
+  "release_date": "2026-10-08",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 12,
+  "active_parameters": 2.5,
+  "page_url": "https://www.baseten.co/library/mellum21-12b-a25b-thinking/",
+  "open_weight": true,
+  "tagline": "JetBrains’ 12B mixture-of-experts model for agentic coding, tool use, and reasoning, with a 131K-token context window",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "cc036895",
+    "description": "58866456",
+    "status": "379ac110",
+    "release_date": "f309a958",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "c20ad4d7",
+    "active_parameters": "8221435b",
+    "page_url": "ead77289",
+    "open_weight": "b326b506",
+    "tagline": "58866456",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

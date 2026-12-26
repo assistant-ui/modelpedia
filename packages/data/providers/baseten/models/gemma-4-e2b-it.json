@@ -1,27 +1,41 @@
 {
   "id": "gemma-4-e2b-it",
-  "name": "gemma-4-e2b-it",
+  "name": "Gemma 4 E2B IT",
   "created_by": "google",
   "source": "official",
   "family": "gemma-4",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image", "audio"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "0e70692f",
+    "name": "b452d430",
     "family": "811b6704",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "f8be3336"
+    "capabilities": "91e36286",
+    "modalities": "05efe8aa",
+    "page_url": "f8be3336",
+    "description": "5fcfaa1e",
+    "status": "379ac110",
+    "release_date": "3c0c39b4",
+    "license": "a44d03a9",
+    "parameters": "c81e728d",
+    "tagline": "5fcfaa1e"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/gemma-4-e2b-it/"
+  "page_url": "https://www.baseten.co/library/gemma-4-e2b-it/",
+  "description": "Compact 2B instruct model from Google Gemma 4 family with multimodal vision capabilities.",
+  "status": "active",
+  "release_date": "2026-03-31",
+  "license": "Gemma",
+  "parameters": 2,
+  "tagline": "Compact 2B instruct model from Google Gemma 4 family with multimodal vision capabilities."
 }

@@ -1,0 +1,46 @@
+{
+  "id": "beam",
+  "name": "Beam",
+  "created_by": "reflection",
+  "source": "official",
+  "description": "Reflection’s open-weight, text-only MoE model with 501B total and 23B active parameters, built for efficient coding, reasoning, and agentic workloads.⁠",
+  "status": "active",
+  "release_date": "2026-10-16",
+  "model_type": "chat",
+  "license": "apache-2.0",
+  "parameters": 501,
+  "active_parameters": 23,
+  "page_url": "https://www.baseten.co/library/beam/",
+  "open_weight": true,
+  "tagline": "Reflection’s open-weight, text-only MoE model with 501B total and 23B active parameters, built for efficient coding, reasoning, and agentic workloads.⁠",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.4,
+    "output": 1.2,
+    "cached_input": 0.04
+  },
+  "_generated": {
+    "name": "5e51e893",
+    "description": "31f8a41f",
+    "status": "379ac110",
+    "release_date": "a343464b",
+    "model_type": "d669f408",
+    "license": "60245731",
+    "parameters": "5b69b9cb",
+    "active_parameters": "37693cfc",
+    "page_url": "cec245e9",
+    "open_weight": "b326b506",
+    "tagline": "31f8a41f",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93",
+    "pricing": "77aac1ad"
+  },
+  "last_updated": "2026-12-26"
+}

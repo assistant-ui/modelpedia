@@ -1,27 +1,43 @@
 {
   "id": "qwen38-flash-next",
-  "name": "qwen38-flash-next",
+  "name": "Qwen3.8-Flash-Next",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen38",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "495033c4",
+    "name": "298a4715",
     "family": "a87f888b",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "c0b24242"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "c0b24242",
+    "description": "7fe53b80",
+    "status": "379ac110",
+    "release_date": "7d843204",
+    "license": "8c5ff5a3",
+    "parameters": "3def184a",
+    "active_parameters": "1679091c",
+    "tagline": "9441306d"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/qwen38-flash-next/"
+  "page_url": "https://www.baseten.co/library/qwen38-flash-next/",
+  "description": "Qwen's 125B sparse MoE vision-language model (6B active) for coding, reasoning, and agents. Text/image in; text out; 262K native context.",
+  "status": "active",
+  "release_date": "2026-08-26",
+  "license": "qwen-community-1.0",
+  "parameters": 125,
+  "active_parameters": 6,
+  "tagline": "Qwen's 125B sparse MoE vision-language model (6B active) for coding, reasoning, and agents."
 }

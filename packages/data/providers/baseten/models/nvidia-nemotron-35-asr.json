@@ -1,0 +1,33 @@
+{
+  "id": "nvidia-nemotron-35-asr",
+  "name": "NVIDIA Nemotron 3.5 ASR",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "Nemotron 3.5 ASR is a real-time speech recognition model built for high-quality transcription in both low-latency real-time and batch workloads.",
+  "status": "active",
+  "release_date": "2026-06-04",
+  "model_type": "transcription",
+  "license": "OpenMDW-1.1",
+  "parameters": 0.6,
+  "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-asr/",
+  "open_weight": true,
+  "tagline": "Nemotron 3.5 ASR is a real-time speech recognition model built for high-quality transcription in both low-latency real-time and batch workloads.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "3fd7bff4",
+    "description": "fb14b0b6",
+    "status": "379ac110",
+    "release_date": "054ba895",
+    "model_type": "5e12d29a",
+    "license": "91fd94e8",
+    "parameters": "e95e1ca2",
+    "page_url": "c0b67cf8",
+    "open_weight": "b326b506",
+    "tagline": "fb14b0b6",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "live-1-realtime-diarization",
+  "name": "Live 1 Realtime Diarization",
+  "created_by": "pyannote",
+  "source": "official",
+  "description": "State of art real-time diarization from pyannote",
+  "status": "active",
+  "release_date": "2026-07-07",
+  "model_type": "other",
+  "license": "proprietary",
+  "page_url": "https://www.baseten.co/library/live-1-realtime-diarization/",
+  "open_weight": false,
+  "tagline": "State of art real-time diarization from pyannote",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b27af000",
+    "description": "d7f47276",
+    "status": "379ac110",
+    "release_date": "4e163554",
+    "model_type": "ddb0b7bc",
+    "license": "9186c466",
+    "page_url": "90dddecd",
+    "open_weight": "68934a3e",
+    "tagline": "d7f47276",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

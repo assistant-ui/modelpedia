@@ -1,0 +1,33 @@
+{
+  "id": "whisper",
+  "name": "Whisper Large V3",
+  "created_by": "openai",
+  "source": "official",
+  "family": "whisper",
+  "description": "The most performant Whisper Large V3 implementation, achieving 1800x real-time factor (1 hour of audio transcribed in 2 seconds).",
+  "status": "active",
+  "release_date": "2023-11-06",
+  "model_type": "transcription",
+  "license": "mit",
+  "page_url": "https://www.baseten.co/library/whisper/",
+  "open_weight": true,
+  "tagline": "The most performant Whisper Large V3 implementation, achieving 1800x real-time factor (1 hour of audio transcribed in 2 seconds).",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "da1a0244",
+    "family": "7fbc43e3",
+    "description": "7f68c5da",
+    "status": "379ac110",
+    "release_date": "93ad16ba",
+    "model_type": "5e12d29a",
+    "license": "3c4c3ba5",
+    "page_url": "0b965f24",
+    "open_weight": "b326b506",
+    "tagline": "7f68c5da",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

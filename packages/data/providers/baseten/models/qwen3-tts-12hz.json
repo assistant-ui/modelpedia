@@ -1,0 +1,33 @@
+{
+  "id": "qwen3-tts-12hz",
+  "name": "Qwen3 TTS 12Hz",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen3",
+  "description": "A multilingual streaming TTS model for fast, high-fidelity speech synthesis and voice cloning from a three-second audio sample.⁠",
+  "status": "active",
+  "release_date": "2026-01-22",
+  "model_type": "tts",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/qwen3-tts-12hz/",
+  "open_weight": true,
+  "tagline": "A multilingual streaming TTS model for fast, high-fidelity speech synthesis and voice cloning from a three-second audio sample.⁠",
+  "modalities": {
+    "input": ["text", "audio"],
+    "output": ["audio"]
+  },
+  "_generated": {
+    "name": "d15fed74",
+    "family": "48c385a0",
+    "description": "ee6dcd0b",
+    "status": "379ac110",
+    "release_date": "048fc0b5",
+    "model_type": "4e16a2cf",
+    "license": "60245731",
+    "page_url": "b840da31",
+    "open_weight": "b326b506",
+    "tagline": "ee6dcd0b",
+    "modalities": "ff1356fe"
+  },
+  "last_updated": "2026-12-26"
+}

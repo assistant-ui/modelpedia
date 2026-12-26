@@ -1,0 +1,29 @@
+{
+  "id": "personaplex",
+  "name": "PersonaPlex 7B",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "Personaplex is a real-time speech-to-speech conversational model that jointly performs streaming speech understanding and speech generation",
+  "status": "active",
+  "release_date": null,
+  "model_type": "audio",
+  "parameters": 7,
+  "page_url": "https://www.baseten.co/library/personaplex/",
+  "tagline": "Personaplex is a real-time speech-to-speech conversational model that jointly performs streaming speech understanding and speech generation",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["audio"]
+  },
+  "_generated": {
+    "name": "b47128f5",
+    "description": "67bf5ee3",
+    "status": "379ac110",
+    "release_date": "37a6259c",
+    "model_type": "9f84c007",
+    "parameters": "8f14e45f",
+    "page_url": "095f8ce8",
+    "tagline": "67bf5ee3",
+    "modalities": "4ff1a0a7"
+  },
+  "last_updated": "2026-12-26"
+}

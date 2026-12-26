@@ -1,0 +1,27 @@
+{
+  "id": "baseten-diarized-transcription",
+  "name": "Baseten Diarized Transcription",
+  "created_by": "baseten",
+  "source": "official",
+  "description": "Our offerings for speaker-attributed transcripts for your batch and real-time use cases.",
+  "status": "active",
+  "release_date": "2026-11-04",
+  "model_type": "transcription",
+  "page_url": "https://www.baseten.co/library/baseten-diarized-transcription/",
+  "tagline": "Our offerings for speaker-attributed transcripts for your batch and real-time use cases.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "5eab1c48",
+    "description": "0f2f59bd",
+    "status": "379ac110",
+    "release_date": "382007fc",
+    "model_type": "5e12d29a",
+    "page_url": "bbbbc0f6",
+    "tagline": "0f2f59bd",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

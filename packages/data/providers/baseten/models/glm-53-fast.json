@@ -1,0 +1,43 @@
+{
+  "id": "glm-53-fast",
+  "name": "GLM-5.3 Fast",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-53",
+  "description": "A speed-optimized GLM-5.3 Model API built for real-time workloads",
+  "status": "active",
+  "release_date": "2026-08-14",
+  "model_type": "chat",
+  "parameters": 753,
+  "active_parameters": 40,
+  "page_url": "https://www.baseten.co/library/glm-53-fast/",
+  "tagline": "A speed-optimized GLM-5.3 Model API built for real-time workloads",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 2.1,
+    "output": 6.6,
+    "cached_input": 0.21
+  },
+  "_generated": {
+    "name": "42e62bca",
+    "family": "97e0a5ca",
+    "description": "9aa9ee83",
+    "status": "379ac110",
+    "release_date": "16d713cd",
+    "model_type": "d669f408",
+    "parameters": "6f2268bd",
+    "active_parameters": "d645920e",
+    "page_url": "c9b647d8",
+    "tagline": "9aa9ee83",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "pricing": "38d6f168"
+  },
+  "last_updated": "2026-12-26"
+}

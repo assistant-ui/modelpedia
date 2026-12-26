@@ -1,25 +1,34 @@
 {
   "id": "nemotron-35-embed",
-  "name": "nemotron-35-embed",
+  "name": "Nemotron 3.5 Embed",
   "created_by": "nvidia",
   "source": "official",
   "open_weight": true,
   "model_type": "embed",
   "capabilities": {
-    "streaming": true
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "1dec0796",
+    "name": "a87ffde2",
     "open_weight": "b326b506",
     "model_type": "764cb3de",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "4361f564"
+    "modalities": "6399757e",
+    "page_url": "4361f564",
+    "description": "fb828ea8",
+    "status": "379ac110",
+    "release_date": "d322d85c",
+    "license": "91fd94e8",
+    "tagline": "fb828ea8"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nemotron-35-embed/"
+  "page_url": "https://www.baseten.co/library/nemotron-35-embed/",
+  "description": "Nemotron 3.5 Embed makes enterprise text and visual content searchable, helping agents retrieve relevant information from documents, tables, charts, and diagrams.",
+  "status": "active",
+  "release_date": "2026-10-20",
+  "license": "OpenMDW-1.1",
+  "tagline": "Nemotron 3.5 Embed makes enterprise text and visual content searchable, helping agents retrieve relevant information from documents, tables, charts, and diagrams."
 }

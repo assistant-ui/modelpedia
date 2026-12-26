@@ -1,0 +1,37 @@
+{
+  "id": "mammoth-1",
+  "name": "mammoth-1",
+  "created_by": "base-labs",
+  "source": "official",
+  "description": "A 27B decision model from Base Labs that returns probabilities over predefined options without generating text, built for classification, routing, and scoring.",
+  "status": "active",
+  "release_date": "2026-10-21",
+  "model_type": "classification",
+  "license": "mit",
+  "parameters": 27,
+  "page_url": "https://www.baseten.co/library/mammoth-1/",
+  "open_weight": true,
+  "tagline": "A 27B decision model from Base Labs that returns probabilities over predefined options without generating text, built for classification, routing, and scoring.",
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.1
+  },
+  "_generated": {
+    "name": "b9985fc3",
+    "description": "b6fdd87f",
+    "status": "379ac110",
+    "release_date": "2ba1fb27",
+    "model_type": "b815fc69",
+    "license": "3c4c3ba5",
+    "parameters": "02e74f10",
+    "page_url": "cc8cf369",
+    "open_weight": "b326b506",
+    "tagline": "b6fdd87f",
+    "modalities": "6399757e",
+    "pricing": "7f90fb03"
+  },
+  "last_updated": "2026-12-26"
+}

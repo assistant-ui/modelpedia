@@ -1,0 +1,43 @@
+{
+  "id": "mimo-v26-flash-mopd",
+  "name": "MiMo-V2.6-Flash-MOPD",
+  "created_by": "xiaomi",
+  "source": "official",
+  "family": "mimo",
+  "description": "Xiaomi’s omnimodal 309B MoE for coding and agents, with 15B active, 1M-token context, and MOPD training to reduce repeated tool calls.",
+  "status": "active",
+  "release_date": "2026-09-27",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 309,
+  "active_parameters": 15,
+  "page_url": "https://www.baseten.co/library/mimo-v26-flash-mopd/",
+  "open_weight": true,
+  "tagline": "Xiaomi’s omnimodal 309B MoE for coding and agents, with 15B active, 1M-token context, and MOPD training to reduce repeated tool calls.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text", "image", "audio", "video"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "d265d347",
+    "family": "1a23786e",
+    "description": "ef6df048",
+    "status": "379ac110",
+    "release_date": "449bd886",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "eddea82a",
+    "active_parameters": "9bf31c7f",
+    "page_url": "802e7a36",
+    "open_weight": "b326b506",
+    "tagline": "ef6df048",
+    "capabilities": "91e36286",
+    "modalities": "0843b982"
+  },
+  "last_updated": "2026-12-26"
+}

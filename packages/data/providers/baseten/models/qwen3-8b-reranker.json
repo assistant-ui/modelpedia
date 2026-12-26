@@ -1,0 +1,28 @@
+{
+  "id": "qwen3-8b-reranker",
+  "name": "Qwen3 8B Reranker",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen3",
+  "description": "A performant reranker model",
+  "status": "active",
+  "release_date": null,
+  "model_type": "rerank",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/qwen3-8b-reranker/",
+  "open_weight": true,
+  "tagline": "A performant reranker model",
+  "_generated": {
+    "name": "226bf632",
+    "family": "48c385a0",
+    "description": "7dbe564e",
+    "status": "379ac110",
+    "release_date": "37a6259c",
+    "model_type": "477930e6",
+    "license": "60245731",
+    "page_url": "8c3ee1c1",
+    "open_weight": "b326b506",
+    "tagline": "7dbe564e"
+  },
+  "last_updated": "2026-12-26"
+}

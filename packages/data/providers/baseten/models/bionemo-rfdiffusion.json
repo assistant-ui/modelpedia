@@ -1,0 +1,26 @@
+{
+  "id": "bionemo-rfdiffusion",
+  "name": "BioNeMo RFdiffusion",
+  "created_by": "nvidia",
+  "source": "official",
+  "description": "NVIDIA NIM for RFdiffusion de novo protein backbone design.",
+  "status": "active",
+  "release_date": "2023-03-30",
+  "model_type": "other",
+  "license": "NVIDIA AI Foundation Models Community License Agreement",
+  "page_url": "https://www.baseten.co/library/bionemo-rfdiffusion/",
+  "open_weight": true,
+  "tagline": "NVIDIA NIM for RFdiffusion de novo protein backbone design.",
+  "_generated": {
+    "name": "0b692e48",
+    "description": "7eab08d7",
+    "status": "379ac110",
+    "release_date": "0fe584e6",
+    "model_type": "ddb0b7bc",
+    "license": "f771ba67",
+    "page_url": "7ad828ba",
+    "open_weight": "b326b506",
+    "tagline": "7eab08d7"
+  },
+  "last_updated": "2026-12-26"
+}

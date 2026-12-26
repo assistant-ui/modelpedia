@@ -1,0 +1,31 @@
+{
+  "id": "mixedbread-embed-large-v1",
+  "name": "Mixedbread Embed Large V1",
+  "created_by": "mixedbread",
+  "source": "official",
+  "description": "A state-of-the-art text embedding model built on Bert with under 1 billion parameters.",
+  "status": "active",
+  "release_date": "2024-03-08",
+  "model_type": "embed",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/mixedbread-embed-large-v1/",
+  "open_weight": true,
+  "tagline": "A state-of-the-art text embedding model built on Bert with under 1 billion parameters.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "c2b212f0",
+    "description": "d2e45817",
+    "status": "379ac110",
+    "release_date": "64b7361c",
+    "model_type": "764cb3de",
+    "license": "60245731",
+    "page_url": "788085ba",
+    "open_weight": "b326b506",
+    "tagline": "d2e45817",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

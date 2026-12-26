@@ -1,29 +1,47 @@
 {
   "id": "gpt-oss-120b",
-  "name": "gpt-oss-120b",
+  "name": "GPT OSS 120B",
   "created_by": "openai",
   "source": "official",
   "last_updated": "2026-12-26",
   "family": "gpt-oss",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "_generated": {
-    "name": "e8458743",
+    "name": "7beed575",
     "family": "82d0cb0b",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "model_type": "d669f408",
-    "parameters": "da4fb5c6",
+    "parameters": "eb160de1",
     "open_weight": "b326b506",
     "modalities": "68e53d93",
-    "page_url": "6fff1af2"
+    "page_url": "6fff1af2",
+    "description": "a944f8cf",
+    "status": "379ac110",
+    "release_date": "67086b15",
+    "license": "60245731",
+    "active_parameters": "43ff194f",
+    "tagline": "a944f8cf",
+    "pricing": "dcd14f44"
   },
   "model_type": "chat",
-  "parameters": 120,
+  "parameters": 117,
   "open_weight": true,
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
-  "page_url": "https://www.baseten.co/library/gpt-oss-120b/"
+  "page_url": "https://www.baseten.co/library/gpt-oss-120b/",
+  "description": "120B MoE open model by OpenAI",
+  "status": "active",
+  "release_date": "2025-08-05",
+  "license": "apache-2.0",
+  "active_parameters": 5.1,
+  "tagline": "120B MoE open model by OpenAI",
+  "pricing": {
+    "input": 0.1,
+    "output": 0.5
+  }
 }

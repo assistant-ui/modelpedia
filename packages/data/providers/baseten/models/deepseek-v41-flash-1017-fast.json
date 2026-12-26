@@ -1,27 +1,47 @@
 {
   "id": "deepseek-v41-flash-1017-fast",
-  "name": "deepseek-v41-flash-1017-fast",
+  "name": "DeepSeek V4.1 Flash 1017 Fast",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "969b38eb",
+    "name": "ca70ef3d",
     "family": "4b81b92d",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "fa40283b"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "fa40283b",
+    "description": "424fecb4",
+    "status": "379ac110",
+    "release_date": "149591c4",
+    "license": "3c4c3ba5",
+    "parameters": "94c7bb58",
+    "tagline": "0a1a1ab8",
+    "pricing": "ca9e0c24"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017-fast/"
+  "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1017-fast/",
+  "description": "Multimodal MoE with a 1M-token context, built for faster coding agents and interactive workflows. The Fast API reports 611 tokens/s, about 2× standard speed.",
+  "status": "active",
+  "release_date": "2026-10-17",
+  "license": "mit",
+  "parameters": 552,
+  "tagline": "Multimodal MoE with a 1M-token context, built for faster coding agents and interactive workflows.",
+  "pricing": {
+    "input": 0.6,
+    "output": 2.4,
+    "cached_input": 0.014
+  }
 }

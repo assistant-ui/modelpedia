@@ -1,0 +1,40 @@
+{
+  "id": "glm-4-5-air",
+  "name": "GLM-4.5 Air",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-4",
+  "description": "Frontier open model with reasoning, coding, and agentic capabilities",
+  "status": "active",
+  "release_date": "2025-07-28",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 106,
+  "page_url": "https://www.baseten.co/library/glm-4-5-air/",
+  "open_weight": true,
+  "tagline": "Frontier open model with reasoning, coding, and agentic capabilities",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "bc872371",
+    "family": "b85f9b4b",
+    "description": "13796b5a",
+    "status": "379ac110",
+    "release_date": "8ef4ed35",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "f0935e4c",
+    "page_url": "91d6435a",
+    "open_weight": "b326b506",
+    "tagline": "13796b5a",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

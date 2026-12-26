@@ -1,0 +1,31 @@
+{
+  "id": "embeddinggemma",
+  "name": "EmbeddingGemma",
+  "created_by": "google",
+  "source": "official",
+  "family": "embed",
+  "description": "A 300-million-parameter embedding model by Google with leading size-adjusted performance",
+  "status": "active",
+  "release_date": "2025-09-04",
+  "model_type": "embed",
+  "parameters": 0.3,
+  "page_url": "https://www.baseten.co/library/embeddinggemma/",
+  "tagline": "A 300-million-parameter embedding model by Google with leading size-adjusted performance",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "bef6c9c3",
+    "family": "764cb3de",
+    "description": "5229b03e",
+    "status": "379ac110",
+    "release_date": "d9b57e93",
+    "model_type": "764cb3de",
+    "parameters": "e85b79ab",
+    "page_url": "4a6e1a8c",
+    "tagline": "5229b03e",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

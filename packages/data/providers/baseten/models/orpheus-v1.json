@@ -1,25 +1,31 @@
 {
   "id": "orpheus-v1",
-  "name": "orpheus-v1",
-  "created_by": "unknown",
+  "name": "Orpheus v1",
+  "created_by": "canopy-labs",
   "source": "official",
-  "open_weight": true,
+  "open_weight": false,
   "model_type": "tts",
-  "capabilities": {
-    "streaming": true
-  },
   "modalities": {
     "input": ["text"],
-    "output": ["text"]
+    "output": ["audio"]
   },
   "_generated": {
-    "name": "4e6e1502",
-    "open_weight": "b326b506",
+    "name": "4f57547f",
+    "open_weight": "68934a3e",
     "model_type": "4e16a2cf",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "b3beef49"
+    "modalities": "601e776d",
+    "page_url": "b3beef49",
+    "description": "5cc8c865",
+    "status": "379ac110",
+    "release_date": "69dd313f",
+    "license": "9186c466",
+    "tagline": "5cc8c865"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/orpheus-v1/"
+  "page_url": "https://www.baseten.co/library/orpheus-v1/",
+  "description": "A fast, expressive text-to-speech model with six distinct voices, low-latency audio, and bracketed controls for tone, style, and delivery.",
+  "status": "active",
+  "release_date": "2025-12-19",
+  "license": "proprietary",
+  "tagline": "A fast, expressive text-to-speech model with six distinct voices, low-latency audio, and bracketed controls for tone, style, and delivery."
 }

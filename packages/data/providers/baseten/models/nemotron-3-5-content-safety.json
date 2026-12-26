@@ -1,25 +1,36 @@
 {
   "id": "nemotron-3-5-content-safety",
-  "name": "nemotron-3-5-content-safety",
+  "name": "NVIDIA Nemotron 3.5 Content Safety",
   "created_by": "nvidia",
   "source": "official",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "51835835",
+    "name": "135126e3",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "d3678a49"
+    "capabilities": "8a3b232e",
+    "modalities": "6399757e",
+    "page_url": "d3678a49",
+    "description": "b5a8be9f",
+    "status": "379ac110",
+    "release_date": "61fd683f",
+    "parameters": "a87ff679",
+    "tagline": "b5a8be9f"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nemotron-3-5-content-safety/"
+  "page_url": "https://www.baseten.co/library/nemotron-3-5-content-safety/",
+  "description": "Compact 4B multimodal safety/guardrail model (Gemma 3 base) that classifies prompts and responses as safe or unsafe across 23 categories and 12 languages.",
+  "status": "active",
+  "release_date": "2026-06-02",
+  "parameters": 4,
+  "tagline": "Compact 4B multimodal safety/guardrail model (Gemma 3 base) that classifies prompts and responses as safe or unsafe across 23 categories and 12 languages."
 }

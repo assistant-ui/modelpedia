@@ -1,0 +1,31 @@
+{
+  "id": "mercury-25",
+  "name": "Mercury 2.5",
+  "created_by": "inception",
+  "source": "official",
+  "description": "Mercury 2.5 is the most capable diffusion LLM on the market.",
+  "status": "active",
+  "release_date": "2026-09-08",
+  "model_type": "chat",
+  "page_url": "https://www.baseten.co/library/mercury-25/",
+  "tagline": "Mercury 2.5 is the most capable diffusion LLM on the market.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9d9d0244",
+    "description": "916f52e0",
+    "status": "379ac110",
+    "release_date": "f070775f",
+    "model_type": "d669f408",
+    "page_url": "9f140610",
+    "tagline": "916f52e0",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

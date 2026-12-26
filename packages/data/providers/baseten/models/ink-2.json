@@ -1,0 +1,27 @@
+{
+  "id": "ink-2",
+  "name": "Ink 2.0",
+  "created_by": "cartesia",
+  "source": "official",
+  "description": "Real-time speech-to-text model, built for the lowest word error rate and native turn detection in streaming voice agents.",
+  "status": "active",
+  "release_date": "2026-07-09",
+  "model_type": "transcription",
+  "page_url": "https://www.baseten.co/library/ink-2/",
+  "tagline": "Real-time speech-to-text model, built for the lowest word error rate and native turn detection in streaming voice agents.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "2dd195b0",
+    "description": "d8249d67",
+    "status": "379ac110",
+    "release_date": "a6aab5b2",
+    "model_type": "5e12d29a",
+    "page_url": "8dc5401f",
+    "tagline": "d8249d67",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

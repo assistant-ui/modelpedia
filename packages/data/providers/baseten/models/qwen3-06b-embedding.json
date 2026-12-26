@@ -1,0 +1,33 @@
+{
+  "id": "qwen3-06b-embedding",
+  "name": "Qwen3 0.6B Embedding",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen3",
+  "description": "A small and performant embedding model",
+  "status": "active",
+  "release_date": "2025-06-05",
+  "model_type": "embed",
+  "license": "apache-2.0",
+  "page_url": "https://www.baseten.co/library/qwen3-06b-embedding/",
+  "open_weight": true,
+  "tagline": "A small and performant embedding model",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "148de35b",
+    "family": "48c385a0",
+    "description": "abbdbfdd",
+    "status": "379ac110",
+    "release_date": "f6aec5de",
+    "model_type": "764cb3de",
+    "license": "60245731",
+    "page_url": "cbdae13c",
+    "open_weight": "b326b506",
+    "tagline": "abbdbfdd",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

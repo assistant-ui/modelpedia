@@ -1,27 +1,47 @@
 {
   "id": "deepseek-v41-flash-1214-fast",
-  "name": "deepseek-v41-flash-1214-fast",
+  "name": "DeepSeek V4.1 Flash 1214 Fast",
   "created_by": "deepseek",
   "source": "official",
   "family": "deepseek",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "6c54dd65",
+    "name": "d179659c",
     "family": "4b81b92d",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93",
-    "page_url": "9423a167"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "page_url": "9423a167",
+    "description": "965b2214",
+    "status": "379ac110",
+    "release_date": "4d1909a7",
+    "license": "3c4c3ba5",
+    "parameters": "94c7bb58",
+    "tagline": "965b2214",
+    "pricing": "e548d9d1"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214-fast/"
+  "page_url": "https://www.baseten.co/library/deepseek-v41-flash-1214-fast/",
+  "description": "DeepSeek's latest V4.1 Flash checkpoint on a high-throughput endpoint, built for coding agents and computer-use agents where wall-clock time matters.",
+  "status": "active",
+  "release_date": "2026-12-14",
+  "license": "mit",
+  "parameters": 552,
+  "tagline": "DeepSeek's latest V4.1 Flash checkpoint on a high-throughput endpoint, built for coding agents and computer-use agents where wall-clock time matters.",
+  "pricing": {
+    "input": 0.5,
+    "output": 2,
+    "cached_input": 0.01
+  }
 }

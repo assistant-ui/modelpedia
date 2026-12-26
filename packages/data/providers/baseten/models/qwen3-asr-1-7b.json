@@ -1,0 +1,35 @@
+{
+  "id": "qwen3-asr-1-7b",
+  "name": "Qwen 3 ASR 1.7B",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen3",
+  "description": "SOTA Multilingual ASR model from Alibaba. See below for diarization add-on.",
+  "status": "active",
+  "release_date": "2026-01-28",
+  "model_type": "transcription",
+  "license": "apache-2.0",
+  "parameters": 1.7,
+  "page_url": "https://www.baseten.co/library/qwen3-asr-1-7b/",
+  "open_weight": true,
+  "tagline": "SOTA Multilingual ASR model from Alibaba.",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "b5e950c3",
+    "family": "48c385a0",
+    "description": "d2023d75",
+    "status": "379ac110",
+    "release_date": "7b38667e",
+    "model_type": "5e12d29a",
+    "license": "60245731",
+    "parameters": "7fd3cdaa",
+    "page_url": "d6a52ed2",
+    "open_weight": "b326b506",
+    "tagline": "8e1967e1",
+    "modalities": "b8e84832"
+  },
+  "last_updated": "2026-12-26"
+}

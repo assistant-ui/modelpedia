@@ -1,0 +1,36 @@
+{
+  "id": "phonellm-max-alpha-2",
+  "name": "PhoneLLM Max Alpha 2",
+  "created_by": "pipecat-ai",
+  "source": "official",
+  "description": "Pipecat’s larger voice-agent model, with reasoning, its 1M-token context window, and tool calling for multi-turn customer conversations.",
+  "status": "active",
+  "release_date": "2026-10-15",
+  "model_type": "chat",
+  "license": "OpenMDW-1.1",
+  "page_url": "https://www.baseten.co/library/phonellm-max-alpha-2/",
+  "open_weight": true,
+  "tagline": "Pipecat’s larger voice-agent model, with reasoning, its 1M-token context window, and tool calling for multi-turn customer conversations.",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "9425f9ce",
+    "description": "eb4cc51c",
+    "status": "379ac110",
+    "release_date": "b3e9e1a3",
+    "model_type": "d669f408",
+    "license": "91fd94e8",
+    "page_url": "b1437a21",
+    "open_weight": "b326b506",
+    "tagline": "eb4cc51c",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

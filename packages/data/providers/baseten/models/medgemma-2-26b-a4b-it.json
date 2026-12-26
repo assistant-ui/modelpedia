@@ -1,6 +1,6 @@
 {
   "id": "medgemma-2-26b-a4b-it",
-  "name": "medgemma-2-26b-a4b-it",
+  "name": "MedGemma 2 26B A4B IT",
   "created_by": "google",
   "source": "official",
   "parameters": 26,
@@ -8,20 +8,34 @@
   "page_url": "https://www.baseten.co/library/medgemma-2-26b-a4b-it/",
   "open_weight": true,
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "vision": true,
+    "fine_tuning": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "403d221f",
+    "name": "270543af",
     "parameters": "4e732ced",
     "active_parameters": "a87ff679",
     "page_url": "92736114",
     "open_weight": "b326b506",
-    "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "capabilities": "91e36286",
+    "modalities": "6399757e",
+    "description": "5c514554",
+    "status": "379ac110",
+    "release_date": "a85c1c12",
+    "model_type": "d669f408",
+    "license": "532acb05",
+    "tagline": "5c514554"
   },
-  "last_updated": "2026-12-26"
+  "last_updated": "2026-12-26",
+  "description": "google/medgemma-2-26B-A4B-it",
+  "status": "active",
+  "release_date": "2026-12-03",
+  "model_type": "chat",
+  "license": "Health AI Developer Foundations (HAI-DEF) terms",
+  "tagline": "google/medgemma-2-26B-A4B-it"
 }

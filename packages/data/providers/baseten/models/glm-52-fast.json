@@ -1,0 +1,48 @@
+{
+  "id": "glm-52-fast",
+  "name": "GLM-5.2 Fast",
+  "created_by": "zai",
+  "source": "official",
+  "family": "glm-52",
+  "description": "A speed-optimized GLM-5.2 Model API built for real-time workloads",
+  "status": "active",
+  "release_date": "2026-06-16",
+  "model_type": "chat",
+  "license": "mit",
+  "parameters": 753,
+  "active_parameters": 40,
+  "page_url": "https://www.baseten.co/library/glm-52-fast/",
+  "open_weight": true,
+  "tagline": "A speed-optimized GLM-5.2 Model API built for real-time workloads",
+  "capabilities": {
+    "streaming": true,
+    "fine_tuning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 2.1,
+    "output": 6.6,
+    "cached_input": 0.21
+  },
+  "_generated": {
+    "name": "22cae925",
+    "family": "e0a863a6",
+    "description": "88b84a92",
+    "status": "379ac110",
+    "release_date": "3eed1aa6",
+    "model_type": "d669f408",
+    "license": "3c4c3ba5",
+    "parameters": "6f2268bd",
+    "active_parameters": "d645920e",
+    "page_url": "27d638a1",
+    "open_weight": "b326b506",
+    "tagline": "88b84a92",
+    "capabilities": "9c665f5d",
+    "modalities": "68e53d93",
+    "pricing": "38d6f168"
+  },
+  "last_updated": "2026-12-26"
+}

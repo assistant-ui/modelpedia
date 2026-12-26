@@ -1,6 +1,6 @@
 {
   "id": "qwen-3-4b",
-  "name": "qwen-3-4b",
+  "name": "Qwen 3 4B",
   "created_by": "qwen",
   "source": "official",
   "family": "qwen",
@@ -8,22 +8,33 @@
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "10314cce",
+    "name": "c4d02e2b",
     "family": "a3af76f3",
     "parameters": "a87ff679",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "328aeb3b"
+    "page_url": "328aeb3b",
+    "description": "d5d3d9b0",
+    "status": "379ac110",
+    "release_date": "8e2eb0db",
+    "license": "60245731",
+    "tagline": "d5d3d9b0"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/qwen-3-4b/"
+  "page_url": "https://www.baseten.co/library/qwen-3-4b/",
+  "description": "A highly efficient dense small model by Qwen",
+  "status": "active",
+  "release_date": "2025-04-29",
+  "license": "apache-2.0",
+  "tagline": "A highly efficient dense small model by Qwen"
 }

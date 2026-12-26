@@ -1,25 +1,40 @@
 {
   "id": "nemotron-35-lightning",
-  "name": "nemotron-35-lightning",
+  "name": "Nemotron 3.5 Lightning",
   "created_by": "nvidia",
   "source": "official",
   "open_weight": true,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "fine_tuning": true
   },
   "modalities": {
     "input": ["text"],
     "output": ["text"]
   },
   "_generated": {
-    "name": "242b695e",
+    "name": "c30a9480",
     "open_weight": "b326b506",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "capabilities": "9c665f5d",
     "modalities": "68e53d93",
-    "page_url": "f5f480bf"
+    "page_url": "f5f480bf",
+    "description": "042be24a",
+    "status": "379ac110",
+    "release_date": "c2572fd1",
+    "license": "91fd94e8",
+    "parameters": "34173cb3",
+    "active_parameters": "eccbc87e",
+    "tagline": "042be24a"
   },
   "last_updated": "2026-12-26",
-  "page_url": "https://www.baseten.co/library/nemotron-35-lightning/"
+  "page_url": "https://www.baseten.co/library/nemotron-35-lightning/",
+  "description": "NVIDIA’s Nemotron 3.5 Lightning is a 30B MoE model built for high-throughput AI agents, offering lightning speed, 1M context window, and efficient reasoning.",
+  "status": "active",
+  "release_date": "2026-08-11",
+  "license": "OpenMDW-1.1",
+  "parameters": 30,
+  "active_parameters": 3,
+  "tagline": "NVIDIA’s Nemotron 3.5 Lightning is a 30B MoE model built for high-throughput AI agents, offering lightning speed, 1M context window, and efficient reasoning."
 }
