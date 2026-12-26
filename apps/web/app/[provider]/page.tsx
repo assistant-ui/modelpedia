@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProviderDetailHeader } from "@/components/pages/provider/header";
 import { ModelList } from "@/components/shared/model-list";
-import { getProvider, providers } from "@/lib/data";
+import { getProvider, getReleaseDate, providers } from "@/lib/data";
 import { sortModels } from "@/lib/sort";
 
 type Params = { provider: string };
@@ -51,6 +51,7 @@ export default async function ProviderDetailPage({
 
   const allProviderModels = sortModels(
     provider.models.map((m) => ({ ...m, provider: provider.id })),
+    getReleaseDate,
   );
 
   const models = family

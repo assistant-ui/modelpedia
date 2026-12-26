@@ -59,6 +59,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm validate
       - run: pnpm --filter @modelpedia/data test
+      - run: pnpm --filter @modelpedia/web test
 
   validate-changes:
     runs-on: ubuntu-latest
