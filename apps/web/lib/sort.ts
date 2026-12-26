@@ -39,6 +39,12 @@ const TYPE_PRIORITY: Record<string, number> = {
   other: 6,
 };
 
+/**
+ * Rank live models first, then by type, then newest first.
+ *
+ * Numbers in a name are often not versions (`mistral-7b`, `command-a-05-2026`),
+ * so they only break ties and order the models nobody publishes a date for.
+ */
 export function sortModels<
   T extends {
     id: string;
@@ -47,7 +53,8 @@ export function sortModels<
     family?: string;
     model_type?: string;
   },
->(models: T[]): T[] {
+>(models: T[], releaseDate: (model: T) => string | undefined): T[] {
+  const dates = new Map(models.map((m) => [m, releaseDate(m) ?? ""]));
   return [...models].sort((a, b) => {
     const aD = a.status === "deprecated" ? 1 : 0;
     const bD = b.status === "deprecated" ? 1 : 0;
@@ -56,6 +63,10 @@ export function sortModels<
     const aT = TYPE_PRIORITY[a.model_type ?? ""] ?? 6;
     const bT = TYPE_PRIORITY[b.model_type ?? ""] ?? 6;
     if (aT !== bT) return aT - bT;
+
+    const aR = dates.get(a) ?? "";
+    const bR = dates.get(b) ?? "";
+    if (aR !== bR) return aR < bR ? 1 : -1;
 
     const afv = extractVersion(a.family);
     const bfv = extractVersion(b.family);
