@@ -3,7 +3,7 @@
   "name": "whisper-large-turbo",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "family": "whisper",
   "capabilities": {
     "streaming": true
@@ -15,11 +15,13 @@
     "capabilities": "0fa77dc6",
     "model_type": "5e12d29a",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "8be9aeb3"
   },
   "open_weight": true,
   "modalities": {
     "input": ["text"],
     "output": ["text"]
-  }
+  },
+  "page_url": "https://www.baseten.co/library/whisper-large-turbo/"
 }

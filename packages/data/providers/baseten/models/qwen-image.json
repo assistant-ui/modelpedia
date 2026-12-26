@@ -3,7 +3,7 @@
   "name": "qwen-image",
   "created_by": "qwen",
   "source": "official",
-  "last_updated": "2026-03-26",
+  "last_updated": "2026-12-26",
   "family": "qwen",
   "capabilities": {
     "streaming": true
@@ -14,7 +14,8 @@
     "capabilities": "0fa77dc6",
     "model_type": "d669f408",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "0e854201"
   },
   "model_type": "chat",
   "open_weight": true,
@@ -22,5 +23,6 @@
     "input": ["text"],
     "output": ["text"]
   },
-  "snapshots": ["qwen-image-2512"]
+  "snapshots": ["qwen-image-2512"],
+  "page_url": "https://www.baseten.co/library/qwen-image/"
 }

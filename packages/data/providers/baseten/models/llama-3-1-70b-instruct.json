@@ -21,7 +21,9 @@
     "open_weight": "b326b506",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-11-03"
+  "last_updated": "2026-12-26",
+  "status": "deprecated"
 }

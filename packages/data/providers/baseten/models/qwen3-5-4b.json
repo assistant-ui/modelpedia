@@ -3,7 +3,7 @@
   "name": "qwen3-5-4b",
   "created_by": "qwen",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "family": "qwen3",
   "parameters": 4,
   "open_weight": true,
@@ -22,6 +22,8 @@
     "open_weight": "b326b506",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
-  }
+    "modalities": "68e53d93",
+    "page_url": "864fd4b2"
+  },
+  "page_url": "https://www.baseten.co/library/qwen3-5-4b/"
 }

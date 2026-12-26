@@ -154,7 +154,6 @@ function writeSeenManifests(): Map<string, number> {
  * retire perfectly live models.
  */
 const PARTIAL_WRITERS = new Set([
-  "baseten", // chat models only, out of a larger catalog
   "bytedance", // the Seed page showcases current models, not the catalog
   "deepinfra", // skips models it already knows are deprecated
   "huggingface", // filters the trending list to chat/instruct

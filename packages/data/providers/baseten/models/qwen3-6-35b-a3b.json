@@ -23,7 +23,9 @@
     "open_weight": "b326b506",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "47ca4f99"
   },
-  "last_updated": "2026-11-03"
+  "last_updated": "2026-12-26",
+  "page_url": "https://www.baseten.co/library/qwen3-6-35b-a3b/"
 }

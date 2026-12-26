@@ -60,15 +60,15 @@
     }
   },
   "baseten": {
-    "models": 127,
-    "active": 127,
+    "models": 98,
+    "active": 61,
     "fields": {
       "pricing": 0,
-      "context_window": 12,
+      "context_window": 11,
       "release_date": 0,
-      "description": 4,
-      "capabilities": 127,
-      "modalities": 127
+      "description": 5,
+      "capabilities": 98,
+      "modalities": 98
     }
   },
   "black-forest-labs": {
@@ -132,15 +132,15 @@
     }
   },
   "cohere": {
-    "models": 48,
+    "models": 46,
     "active": 43,
     "fields": {
       "pricing": 10,
-      "context_window": 37,
+      "context_window": 35,
       "release_date": 0,
-      "description": 48,
-      "capabilities": 40,
-      "modalities": 48
+      "description": 46,
+      "capabilities": 38,
+      "modalities": 46
     }
   },
   "deepinfra": {
@@ -156,15 +156,15 @@
     }
   },
   "deepseek": {
-    "models": 35,
+    "models": 34,
     "active": 4,
     "fields": {
       "pricing": 16,
       "context_window": 17,
       "release_date": 33,
-      "description": 9,
-      "capabilities": 35,
-      "modalities": 35
+      "description": 8,
+      "capabilities": 34,
+      "modalities": 34
     }
   },
   "fal": {
@@ -192,15 +192,15 @@
     }
   },
   "google": {
-    "models": 107,
+    "models": 106,
     "active": 47,
     "fields": {
       "pricing": 52,
-      "context_window": 70,
+      "context_window": 69,
       "release_date": 82,
-      "description": 63,
-      "capabilities": 90,
-      "modalities": 107
+      "description": 62,
+      "capabilities": 89,
+      "modalities": 106
     }
   },
   "grok-build": {
@@ -276,15 +276,15 @@
     }
   },
   "minimax": {
-    "models": 39,
-    "active": 30,
+    "models": 43,
+    "active": 34,
     "fields": {
-      "pricing": 27,
+      "pricing": 30,
       "context_window": 11,
       "release_date": 0,
-      "description": 33,
-      "capabilities": 39,
-      "modalities": 39
+      "description": 37,
+      "capabilities": 43,
+      "modalities": 43
     }
   },
   "mistral": {
@@ -516,15 +516,15 @@
     }
   },
   "together": {
-    "models": 116,
+    "models": 31,
     "active": 31,
     "fields": {
-      "pricing": 96,
-      "context_window": 69,
+      "pricing": 23,
+      "context_window": 23,
       "release_date": 0,
-      "description": 24,
-      "capabilities": 108,
-      "modalities": 78
+      "description": 16,
+      "capabilities": 23,
+      "modalities": 31
     }
   },
   "vercel": {
@@ -540,15 +540,15 @@
     }
   },
   "vertex": {
-    "models": 113,
+    "models": 112,
     "active": 53,
     "fields": {
       "pricing": 53,
-      "context_window": 73,
+      "context_window": 72,
       "release_date": 82,
-      "description": 66,
-      "capabilities": 96,
-      "modalities": 113
+      "description": 65,
+      "capabilities": 95,
+      "modalities": 112
     }
   },
   "voyage": {
@@ -600,15 +600,15 @@
     }
   },
   "zai": {
-    "models": 42,
+    "models": 38,
     "active": 28,
     "fields": {
       "pricing": 25,
-      "context_window": 22,
+      "context_window": 19,
       "release_date": 0,
-      "description": 35,
-      "capabilities": 30,
-      "modalities": 42
+      "description": 31,
+      "capabilities": 26,
+      "modalities": 38
     }
   }
 }

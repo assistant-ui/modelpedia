@@ -1,0 +1,27 @@
+{
+  "id": "whisper",
+  "name": "whisper",
+  "created_by": "openai",
+  "source": "official",
+  "family": "whisper",
+  "page_url": "https://www.baseten.co/library/whisper/",
+  "open_weight": true,
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "7fbc43e3",
+    "family": "7fbc43e3",
+    "page_url": "0b965f24",
+    "open_weight": "b326b506",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-26"
+}

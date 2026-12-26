@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { parseTables } from "./fetch-alibaba.ts";
+import { parseLibrarySlugs } from "./fetch-baseten.ts";
 import {
   parseDeprecations as parseCerebrasDeprecations,
   parseOverview,
@@ -8,6 +9,7 @@ import {
   parseChangelog,
   parsePricingPage as parseDeepSeek,
 } from "./fetch-deepseek.ts";
+import { parseCatalog as parseMinimax } from "./fetch-minimax.ts";
 import {
   parseModelList,
   parsePricingPage as parseMoonshot,
@@ -290,5 +292,36 @@ describe("alibaba tables", () => {
       expect(table.rows[0].cells).toEqual(expected.cells);
       expect(table.rows[0].ids).toEqual(expected.ids);
     }
+  });
+});
+
+describe("baseten", () => {
+  test("takes model pages only, not authors, posts or sections", () => {
+    expect(
+      parseLibrarySlugs(`<loc>https://www.baseten.co/library/kimi-k3/</loc>
+<loc>https://www.baseten.co/library/publisher/mistral-ai/</loc>
+<loc>https://www.baseten.co/library/tag/llms/</loc>
+<loc>https://www.baseten.co/library/model-apis/</loc>
+<loc>https://www.baseten.co/author/philip-kiely/</loc>
+<loc>https://www.baseten.co/blog/gpt-2-to-kimi-k3-explained/</loc>
+{\\"url\\":\\"/library/voxtral-mini-3b/\\"}`),
+    ).toEqual(["kimi-k3", "voxtral-mini-3b"]);
+  });
+});
+
+describe("minimax", () => {
+  test("splits a row that covers several models", () => {
+    const models = parseMinimax(
+      `## Available Models
+
+### Video Models
+
+| Model | Description |
+| :- | :- |
+| [T2V-01 / T2V-01-Director](https://platform.minimax.io/docs/t2v.md) | Legacy text-to-video models. |
+`,
+      "",
+    );
+    expect(models.map((m) => m.name)).toEqual(["T2V-01", "T2V-01-Director"]);
   });
 });

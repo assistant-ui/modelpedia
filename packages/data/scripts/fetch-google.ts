@@ -55,7 +55,8 @@ async function fetchModelSlugs(): Promise<string[]> {
     ...new Set(
       [...md.matchAll(/\/docs\/models\/([a-z][a-z0-9._-]+)/g)]
         .map((m) => m[1])
-        .filter((s) => s !== "all" && !s.startsWith("_")),
+        // "imagen" is the page of the whole Imagen family, not a model.
+        .filter((s) => s !== "all" && s !== "imagen" && !s.startsWith("_")),
     ),
   ];
   assertParsed(slugs.length, "google (model slugs)");

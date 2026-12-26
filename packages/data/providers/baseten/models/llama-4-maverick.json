@@ -3,7 +3,7 @@
   "name": "llama-4-maverick",
   "created_by": "meta",
   "source": "official",
-  "last_updated": "2026-03-23",
+  "last_updated": "2026-12-26",
   "family": "llama-4",
   "capabilities": {
     "streaming": true
@@ -14,12 +14,14 @@
     "capabilities": "0fa77dc6",
     "model_type": "d669f408",
     "open_weight": "b326b506",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "3c97bdb7"
   },
   "model_type": "chat",
   "open_weight": true,
   "modalities": {
     "input": ["text"],
     "output": ["text"]
-  }
+  },
+  "page_url": "https://www.baseten.co/library/llama-4-maverick/"
 }

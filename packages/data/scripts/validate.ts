@@ -76,6 +76,9 @@ function validateModel(filePath: string, _providerId: string): Result {
   // --- Required fields (errors) ---
   if (typeof data.id !== "string" || !data.id) {
     errors.push("id: required, must be a non-empty string");
+  } else if (/[\s()]|-\/|\/-/.test(data.id)) {
+    // Two table cells or names read as one, e.g. "t2v-01-/-t2v-01-director"
+    errors.push(`id: "${data.id}" is not a model id`);
   }
   if (typeof data.name !== "string" || !data.name) {
     errors.push("name: required, must be a non-empty string");

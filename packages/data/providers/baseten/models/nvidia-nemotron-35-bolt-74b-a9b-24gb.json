@@ -19,7 +19,9 @@
     "active_parameters": "45c48cce",
     "open_weight": "b326b506",
     "capabilities": "0fa77dc6",
-    "modalities": "68e53d93"
+    "modalities": "68e53d93",
+    "page_url": "23e175cf"
   },
-  "last_updated": "2026-11-03"
+  "last_updated": "2026-12-26",
+  "page_url": "https://www.baseten.co/library/nvidia-nemotron-35-bolt-74b-a9b-24gb/"
 }

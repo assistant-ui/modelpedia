@@ -1,20 +1,46 @@
 import { fetchText } from "./parse.ts";
 import {
+  assertParsed,
   inferFamily,
   inferParameters,
   type ModelEntry,
   readSources,
   runGenerate,
-  upsertWithSnapshot,
+  upsertModel,
 } from "./shared.ts";
 
 /**
- * Fetch Baseten models from their library page.
- * No API key needed.
+ * Fetch Baseten models by their library pages, `/library/<slug>/`.
+ *
+ * The sitemap lists almost all of them and the library page has the rest. That
+ * page also links blog posts, authors and customer sites,
+ * so matching model-like words in it made models of "philip-kiely" and
+ * "gpt-2-to-kimi-k3-explained". No API key needed.
  */
 
 const sources = readSources("baseten");
+const SITEMAP_URL = sources.sitemap as string;
 const LIBRARY_URL = sources.docs as string;
+
+/** Pages under /library/ that are not models. */
+const LIBRARY_SECTIONS = new Set([
+  "catalog",
+  "model-apis",
+  "partner-models",
+  "publisher",
+  "tag",
+]);
+
+const FAMILIES =
+  /llama|qwen|deepseek|nemotron|nvidia|mistral|gemma|phi|gpt|whisper|voxtral|ultravox|orpheus|stable/;
+
+/** Read the slugs of the library model pages a document links to. */
+export function parseLibrarySlugs(text: string): string[] {
+  const slugs = [
+    ...text.matchAll(/\/library\/([a-z0-9][a-z0-9_-]*)\/?(?=["'\\<])/g),
+  ].map((match) => match[1]);
+  return [...new Set(slugs)].filter((slug) => !LIBRARY_SECTIONS.has(slug));
+}
 
 const CREATOR_MAP: Record<string, string> = {
   llama: "meta",
@@ -40,31 +66,13 @@ function extractCreator(name: string): string {
 async function main() {
   console.log("Fetching Baseten models...");
 
-  const html = await fetchText(LIBRARY_URL);
-
-  // Extract model names from the page content
-  const modelNames = [
-    ...new Set(
-      [
-        ...html.matchAll(
-          /((?:llama|qwen|deepseek|nemotron|nvidia|mistral|gemma|phi|gpt|whisper|voxtral|ultravox|orpheus|flux|stable)[\w.-]+(?:-[\w.-]+)*)/gi,
-        ),
-      ]
-        .map((m) => m[1].toLowerCase())
-        .filter(
-          (n) =>
-            n.length > 5 &&
-            !n.includes("http") &&
-            !n.includes("class") &&
-            !n.includes("style") &&
-            !n.includes(".png") &&
-            !n.includes(".jpg") &&
-            !n.includes(".jpeg") &&
-            !n.includes(".svg") &&
-            !n.includes("logo"),
-        ),
-    ),
-  ];
+  const pages = await Promise.all([
+    fetchText(SITEMAP_URL),
+    fetchText(LIBRARY_URL),
+  ]);
+  const slugs = parseLibrarySlugs(pages.join("\n"));
+  assertParsed(slugs.length, "baseten (sitemap)");
+  const modelNames = slugs.filter((slug) => FAMILIES.test(slug));
 
   // Filter to chat/LLM models
   const chatModels = modelNames.filter((n) => {
@@ -77,7 +85,7 @@ async function main() {
   });
 
   console.log(
-    `Found ${chatModels.length} chat models (from ${modelNames.length} total)`,
+    `Found ${chatModels.length} chat models (from ${slugs.length} library models)`,
   );
 
   let written = 0;
@@ -89,6 +97,7 @@ async function main() {
       name,
       created_by: extractCreator(name),
       family: inferFamily(name),
+      page_url: `${LIBRARY_URL}${name}/`,
       capabilities: { streaming: true },
       modalities: { input: ["text"], output: ["text"] },
       open_weight: true,
@@ -96,14 +105,16 @@ async function main() {
       active_parameters: params?.active_parameters,
     };
 
-    written += upsertWithSnapshot("baseten", entry);
+    written += upsertModel("baseten", entry) ? 1 : 0;
   }
 
   console.log(`Wrote ${written} models`);
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
