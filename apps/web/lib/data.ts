@@ -14,6 +14,7 @@ import {
   getPriceChanges,
   priceHistory,
 } from "@modelpedia/data";
+import { createReleaseDateLookup } from "./release-dates";
 import { normalizeModelId } from "./search";
 
 export type {
@@ -41,6 +42,7 @@ export function getModel(provider: string, id: string): Model | undefined {
   );
 }
 export const getProvider = _getProvider;
+export const getReleaseDate = createReleaseDateLookup(allModels);
 export {
   getActiveModels,
   getAllProviders,
