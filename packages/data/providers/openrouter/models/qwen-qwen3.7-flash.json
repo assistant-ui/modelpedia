@@ -7,7 +7,7 @@
   "description": "Qwen3.7 Flash is a vision-language reasoning model from Alibaba.",
   "release_date": "2026-07-27",
   "context_window": 1000000,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 131072,
   "model_type": "chat",
   "tagline": "Qwen3.7 Flash is a vision-language reasoning model from Alibaba.",
   "capabilities": {
@@ -32,7 +32,7 @@
     "description": "7f39442b",
     "release_date": "04fb3b2f",
     "context_window": "8155bc54",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "f7de594e",
     "model_type": "d669f408",
     "tagline": "7f39442b",
     "capabilities": "03fbefb4",
@@ -40,5 +40,5 @@
     "pricing": "9baf0b82",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-07-30"
+  "last_updated": "2026-12-26"
 }
