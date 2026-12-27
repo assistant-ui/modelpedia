@@ -1,0 +1,43 @@
+{
+  "id": "qwen/qwen3-coder-next:tee",
+  "name": "Qwen: Qwen3 Coder Next (TEE)",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen3",
+  "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows.",
+  "release_date": "2026-02-04",
+  "context_window": 262144,
+  "max_output_tokens": 65536,
+  "model_type": "code",
+  "tagline": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.11,
+    "output": 0.8,
+    "cached_input": 0.05
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "6d397d8e",
+    "family": "48c385a0",
+    "description": "4bfbd122",
+    "release_date": "7e13f8bd",
+    "context_window": "4a1d32eb",
+    "max_output_tokens": "297ce0b3",
+    "model_type": "b6cc3ff4",
+    "tagline": "4bfbd122",
+    "capabilities": "6c9aa67e",
+    "modalities": "68e53d93",
+    "pricing": "ba553325",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-27"
+}

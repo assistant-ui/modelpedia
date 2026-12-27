@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "count": 539,
   "ids": [
     "alibaba-happywan",
@@ -58,7 +58,6 @@
     "anthropic-claude-opus-4.6",
     "anthropic-claude-opus-4.7",
     "anthropic-claude-opus-4.8",
-    "anthropic-claude-opus-4.8-fast",
     "anthropic-claude-opus-5",
     "anthropic-claude-opus-5-fast",
     "anthropic-claude-opus-5.5",
@@ -330,6 +329,7 @@
     "morph-morph-v3-fast",
     "morph-morph-v3-large",
     "nace-ai-drex-max-v2",
+    "nace-ai-drex-max-v2.5",
     "nvidia-nemotron-3-super-120b-a12b",
     "nvidia-nemotron-3-ultra-550b-a55b",
     "nvidia-nemotron-3.5-lightning",
