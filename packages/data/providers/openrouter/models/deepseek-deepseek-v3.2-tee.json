@@ -1,0 +1,44 @@
+{
+  "id": "deepseek/deepseek-v3.2:tee",
+  "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+  "created_by": "deepseek",
+  "source": "official",
+  "family": "deepseek",
+  "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance.",
+  "release_date": "2025-12-01",
+  "context_window": 163840,
+  "max_output_tokens": 65536,
+  "model_type": "chat",
+  "tagline": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1.42,
+    "output": 4.7,
+    "cached_input": 0.298
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "07fbd626",
+    "family": "4b81b92d",
+    "description": "fe1de924",
+    "release_date": "0452719b",
+    "context_window": "7edab444",
+    "max_output_tokens": "297ce0b3",
+    "model_type": "d669f408",
+    "tagline": "fe1de924",
+    "capabilities": "03fbefb4",
+    "modalities": "68e53d93",
+    "pricing": "6046e6eb",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-27"
+}
