@@ -4,7 +4,7 @@
   "created_by": "fal",
   "source": "official",
   "description": "Lucy-5B is a model that can create 5-second I2V videos in under 5 seconds, achieving >1x RTF end-to-end",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-08-28",
   "model_type": "video",
   "page_url": "https://fal.run/fal-ai/decart/lucy-5b/image-to-video",
@@ -21,7 +21,7 @@
   "_generated": {
     "name": "c3767720",
     "description": "1b943573",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "9e3c5ae9",
     "model_type": "4d1b75ca",
     "page_url": "8dc208d3",
@@ -31,5 +31,5 @@
     "endpoints": "7a78c070",
     "last_seen_at": "b518349f"
   },
-  "last_updated": "2026-11-28"
+  "last_updated": "2026-12-28"
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "count": 27,
+  "date": "2026-12-28",
+  "count": 26,
   "ids": [
     "ibm-granite-granite-4.2-8b",
     "meta-llama-llama-3.1-70b-instruct",
@@ -21,7 +21,6 @@
     "qwen-qwen3-coder-480b-a35b-instruct",
     "qwen-qwen3-coder-next",
     "qwen-qwen3-next-80b-a3b-instruct",
-    "qwen-qwen3.8-2.4t-a95b",
     "zai-org-glm-4.6",
     "zai-org-glm-4.7",
     "zai-org-glm-4.7-flash",
