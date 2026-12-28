@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "count": 1502,
+  "date": "2026-12-28",
+  "count": 1497,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -173,10 +173,6 @@
     "clarityai-crystal-upscaler",
     "clarityai-crystal-video-upscaler",
     "comfy-org-tatami-image-to-material",
-    "decart-lucy-2-5-realtime",
-    "decart-lucy-2-6-realtime",
-    "decart-lucy-restyle",
-    "decart-lucy2-vton-realtime",
     "descript-lipsync-v2.5",
     "elevenlabs-music-v2",
     "elevenlabs-music-v2.5",
@@ -226,7 +222,6 @@
     "fal-ai-creatify-aurora",
     "fal-ai-creative-upscaler",
     "fal-ai-ddcolor",
-    "fal-ai-decart-lucy-5b-image-to-video",
     "fal-ai-deepfilternet3",
     "fal-ai-demucs",
     "fal-ai-depth-anything-video",

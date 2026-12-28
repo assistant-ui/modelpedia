@@ -4,7 +4,7 @@
   "created_by": "decart",
   "source": "official",
   "description": "Real-time, prompt-driven video editing over WebRTC.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-11-05",
   "model_type": "other",
   "page_url": "https://fal.run/decart/lucy-2-6/realtime",
@@ -13,12 +13,12 @@
   "_generated": {
     "name": "6e709457",
     "description": "792d72ea",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "0a938750",
     "model_type": "ddb0b7bc",
     "page_url": "4c67b68f",
     "tagline": "792d72ea",
     "last_seen_at": "b518349f"
   },
-  "last_updated": "2026-11-28"
+  "last_updated": "2026-12-28"
 }

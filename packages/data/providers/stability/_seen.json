@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "count": 100,
   "ids": [
-    "ar-stablelm-2-chat",
+    "ar-stablelm-2-chat-gguf",
     "codellama13b_instruct_260k_synthesis",
     "control-lora",
     "japanese-instructblip-alpha",
