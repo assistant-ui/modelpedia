@@ -1,0 +1,46 @@
+{
+  "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+  "name": "SOV-Omni-1-Mini",
+  "created_by": "salesforce-sovereign-intelligence",
+  "source": "official",
+  "description": "Salesforce's open-weight, audio-native 31B model for voice agents: hears speech directly and answers with text or tool calls.",
+  "status": "active",
+  "context_window": 32768,
+  "model_type": "chat",
+  "reasoning_tokens": true,
+  "open_weight": true,
+  "tagline": "Salesforce's open-weight, audio-native 31B model for voice agents: hears speech directly and answers with text or tool calls.",
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "json_mode": true,
+    "reasoning": true,
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.2,
+    "output": 0.4
+  },
+  "tools": ["function_calling"],
+  "endpoints": ["chat_completions"],
+  "_generated": {
+    "name": "35c78af5",
+    "description": "93e6b131",
+    "status": "379ac110",
+    "context_window": "f4376436",
+    "model_type": "d669f408",
+    "reasoning_tokens": "b326b506",
+    "open_weight": "b326b506",
+    "tagline": "93e6b131",
+    "capabilities": "a17ad43b",
+    "modalities": "68e53d93",
+    "pricing": "4dbcdee2",
+    "tools": "f0c1dc7e",
+    "endpoints": "d8fa1080"
+  },
+  "last_updated": "2026-12-29"
+}

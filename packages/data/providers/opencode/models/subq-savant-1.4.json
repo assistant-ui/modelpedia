@@ -1,6 +1,6 @@
 {
   "id": "subq-savant-1.4",
-  "name": "subq-savant-1.4",
+  "name": "SubQ Savant 1.4",
   "created_by": "unknown",
   "source": "official",
   "status": "active",
@@ -8,9 +8,15 @@
     "streaming": true
   },
   "_generated": {
-    "name": "9e93e142",
+    "name": "008686fb",
     "status": "379ac110",
-    "capabilities": "0fa77dc6"
+    "capabilities": "0fa77dc6",
+    "pricing": "82b07600"
   },
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-29",
+  "pricing": {
+    "input": 0.1,
+    "output": 0.5,
+    "cached_input": 0.01
+  }
 }

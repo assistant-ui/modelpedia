@@ -14,7 +14,9 @@
     "model_type": "ddb0b7bc",
     "license": "9186c466",
     "pricing": "76411944",
-    "open_weight": "68934a3e"
+    "open_weight": "68934a3e",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-10-29"
+  "last_updated": "2026-12-29",
+  "status": "deprecated"
 }

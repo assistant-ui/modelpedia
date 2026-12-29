@@ -1,0 +1,18 @@
+{
+  "id": "fireworks/hy4p1-flash",
+  "name": "hy4p1-flash",
+  "created_by": "fireworks",
+  "source": "official",
+  "context_window": 524000,
+  "page_url": "https://fireworks.ai/models/fireworks/hy4p1-flash",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "1be55ee1",
+    "context_window": "07ef5620",
+    "page_url": "6ae2926f",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-29"
+}

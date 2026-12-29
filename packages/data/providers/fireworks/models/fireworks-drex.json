@@ -1,0 +1,18 @@
+{
+  "id": "fireworks/drex",
+  "name": "drex",
+  "created_by": "fireworks",
+  "source": "official",
+  "context_window": 262000,
+  "page_url": "https://fireworks.ai/models/fireworks/drex",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "02dd8d2a",
+    "context_window": "4ed74017",
+    "page_url": "a961b0cf",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-29"
+}

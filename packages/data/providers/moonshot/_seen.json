@@ -1,5 +1,10 @@
 {
-  "date": "2026-11-22",
-  "count": 3,
-  "ids": ["kimi-k3", "kimi-k3.1-pro", "kimi-k3.1-pro-highspeed"]
+  "date": "2026-12-29",
+  "count": 4,
+  "ids": [
+    "kimi-k3",
+    "kimi-k3.1-pro",
+    "kimi-k3.1-pro-highspeed",
+    "kimi-k3.2-flash"
+  ]
 }

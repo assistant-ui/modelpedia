@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "count": 222,
+  "date": "2026-12-29",
+  "count": 221,
   "ids": [
     "ace-step-acestep-v15-xl-sft",
     "anthropic-claude-fable-5",
@@ -89,7 +89,6 @@
     "google-veo-3.1",
     "google-veo-3.1-fast",
     "hexgrad-kokoro-82m",
-    "inclusionai-ling-3.2-flash",
     "inclusionai-ling-3.3-flash",
     "inclusionai-ming-image-0.2-design",
     "intfloat-e5-base-v2",
@@ -192,6 +191,7 @@
     "radixark-daisyrose-27b",
     "resembleai-chatterbox-multilingual",
     "resembleai-chatterbox-turbo",
+    "salesforce-sovereign-intelligence-sov-omni-1-mini",
     "sentence-transformers-all-minilm-l12-v2",
     "sentence-transformers-all-minilm-l6-v2",
     "sentence-transformers-all-mpnet-base-v2",
@@ -202,7 +202,6 @@
     "sesame-csm-1b",
     "shibing624-text2vec-base-chinese",
     "tencent-hy4",
-    "tencent-hy4-flash",
     "tencent-hy4.1-flash",
     "thenlper-gte-base",
     "thenlper-gte-large",

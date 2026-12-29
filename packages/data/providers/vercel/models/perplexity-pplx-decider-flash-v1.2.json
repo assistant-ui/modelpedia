@@ -16,7 +16,9 @@
     "name": "20cf49a6",
     "context_window": "b23f4471",
     "capabilities": "8a3b232e",
-    "pricing": "2811ebe9"
+    "pricing": "2811ebe9",
+    "status": "2e2f74dc"
   },
-  "last_updated": "2026-10-17"
+  "last_updated": "2026-12-29",
+  "status": "deprecated"
 }

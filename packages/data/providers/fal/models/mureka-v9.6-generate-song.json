@@ -1,0 +1,28 @@
+{
+  "id": "mureka/v9.6/generate/song",
+  "name": "Mureka 9.6 Song Generation",
+  "created_by": "mureka",
+  "source": "official",
+  "description": "Generates up to three song variations from a text prompt or supplied lyrics, with controls for musical style, vocals, reference audio, melody and target duration.",
+  "status": "active",
+  "release_date": "2026-12-24",
+  "model_type": "other",
+  "page_url": "https://fal.run/mureka/v9.6/generate/song",
+  "tagline": "Generates up to three song variations from a text prompt or supplied lyrics, with controls for musical style, vocals, reference audio, melody and target duration.",
+  "capabilities": {
+    "streaming": true
+  },
+  "last_seen_at": "2026-12-29",
+  "_generated": {
+    "name": "489a1550",
+    "description": "7f615723",
+    "status": "379ac110",
+    "release_date": "e0612a2d",
+    "model_type": "ddb0b7bc",
+    "page_url": "60338186",
+    "tagline": "7f615723",
+    "capabilities": "0fa77dc6",
+    "last_seen_at": "5c031f45"
+  },
+  "last_updated": "2026-12-29"
+}

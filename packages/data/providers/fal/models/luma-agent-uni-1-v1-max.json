@@ -4,7 +4,7 @@
   "created_by": "luma",
   "source": "official",
   "description": "Luma Uni-1 Max generates a single image at the model's highest fidelity, delivering richer detail and stronger prompt adherence than the base tier for hero-quality stills.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-06-09",
   "model_type": "image",
   "page_url": "https://fal.run/luma/agent/uni-1/v1/max",
@@ -21,7 +21,7 @@
   "_generated": {
     "name": "27c49c70",
     "description": "5237080f",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "fcf93e36",
     "model_type": "db8857fe",
     "page_url": "87bc26c3",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "d322d85c"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-29"
 }

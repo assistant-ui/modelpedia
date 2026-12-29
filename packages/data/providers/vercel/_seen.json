@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "count": 538,
+  "date": "2026-12-29",
+  "count": 539,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -161,6 +161,8 @@
     "elevenlabs-music-v2.5",
     "elevenlabs-scribe-v2",
     "elevenlabs-scribe-v2-realtime",
+    "elevenlabs-scribe-v3",
+    "elevenlabs-scribe-v3-live",
     "elevenlabs-sound-effects-v2",
     "elorian-glimpse",
     "exa-search",
@@ -424,7 +426,6 @@
     "parallel-parallel-decisions-fast",
     "parallel-search",
     "particle-particle-1",
-    "perplexity-pplx-decider-flash-v1.2",
     "perplexity-pplx-decider-flash-v1.3",
     "perplexity-pplx-decider-v1.2",
     "perplexity-pplx-decider-v1.3",

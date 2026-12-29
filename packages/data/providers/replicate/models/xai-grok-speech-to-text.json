@@ -1,0 +1,23 @@
+{
+  "id": "xai/grok-speech-to-text",
+  "name": "Grok Speech To Text",
+  "created_by": "xai",
+  "source": "official",
+  "status": "active",
+  "model_type": "transcription",
+  "page_url": "https://replicate.com/xai/grok-speech-to-text",
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "endpoints": ["audio_transcriptions"],
+  "_generated": {
+    "name": "c71a5217",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "page_url": "0f6a62f5",
+    "modalities": "b8e84832",
+    "endpoints": "30248ee0"
+  },
+  "last_updated": "2026-12-29"
+}
