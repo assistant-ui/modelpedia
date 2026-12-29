@@ -1,0 +1,47 @@
+{
+  "id": "inclusionai/ling-3.3-flash",
+  "name": "Ling 3.3 Flash",
+  "created_by": "inclusionai",
+  "source": "official",
+  "description": "Ling-3.3-flash is a native multimodal model developed by Baile, featuring a hybrid linear MoE architecture with approximately 560B total parameters and about 25B activations per token.",
+  "status": "active",
+  "release_date": "2026-12-26",
+  "context_window": 1000000,
+  "max_output_tokens": 262144,
+  "model_type": "chat",
+  "tagline": "Ling-3.3-flash is a native multimodal model developed by Baile, featuring a hybrid linear MoE architecture with approximately 560B total parameters and about 25B activations per token.",
+  "capabilities": {
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true,
+    "structured_output": true,
+    "streaming": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.35,
+    "output": 1.35
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "1857574d",
+    "description": "08aa785e",
+    "status": "379ac110",
+    "release_date": "732a5831",
+    "context_window": "8155bc54",
+    "max_output_tokens": "4a1d32eb",
+    "model_type": "d669f408",
+    "tagline": "08aa785e",
+    "capabilities": "04ba30b2",
+    "modalities": "6399757e",
+    "pricing": "6c826b90",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2026-12-29"
+}

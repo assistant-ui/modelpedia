@@ -4,7 +4,7 @@
   "created_by": "luma",
   "source": "official",
   "description": "Luma Uni-1 Max Edit applies text-guided edits to a source image at maximum fidelity, holding the original structure while honoring reference images for precise, high-detail revisions.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2026-06-09",
   "model_type": "image",
   "page_url": "https://fal.run/luma/agent/uni-1/v1/max/edit",
@@ -21,7 +21,7 @@
   "_generated": {
     "name": "e019b293",
     "description": "bb307255",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "fcf93e36",
     "model_type": "db8857fe",
     "page_url": "2ac12fa8",
@@ -31,5 +31,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "d322d85c"
   },
-  "last_updated": "2026-10-21"
+  "last_updated": "2026-12-29"
 }

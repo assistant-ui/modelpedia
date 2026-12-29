@@ -3,7 +3,7 @@
   "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B",
   "created_by": "nvidia",
   "source": "official",
-  "description": "Nemotron 3 Ultra is built for, frontier reasoning, orchestration, coding agents, deep research, and complex enterprise workflows. It delivers up to 5x faster inference and up to 30% lower cost for agentic workloads while supporting up to 1M token context.",
+  "description": "Nemotron 3 Ultra is built for frontier reasoning, orchestration, coding agents, deep research, and complex enterprise workflows. It delivers up to 5x faster inference and up to 30% lower cost for agentic workloads. The model supports up to 1M tokens of context and is served here with a 256K context window.",
   "status": "active",
   "context_window": 262144,
   "model_type": "chat",
@@ -31,7 +31,7 @@
   "endpoints": ["chat_completions"],
   "_generated": {
     "name": "29d099e0",
-    "description": "f43184f1",
+    "description": "f6116f9a",
     "status": "379ac110",
     "context_window": "4a1d32eb",
     "model_type": "d669f408",
@@ -45,6 +45,6 @@
     "endpoints": "d8fa1080",
     "quantization": "0e8a48ee"
   },
-  "last_updated": "2026-09-26",
+  "last_updated": "2026-12-29",
   "quantization": "fp4"
 }

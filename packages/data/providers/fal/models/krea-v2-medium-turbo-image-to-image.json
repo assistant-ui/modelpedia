@@ -1,0 +1,35 @@
+{
+  "id": "krea/v2/medium/turbo/image-to-image",
+  "name": "Krea 2 Medium Turbo Image to Image",
+  "created_by": "krea",
+  "source": "official",
+  "description": "Transform a starting image with a text prompt extremely fast using Krea 2 Medium Turbo, with adjustable strength, aspect ratio, creativity, seed controls, and optional style references.",
+  "status": "active",
+  "release_date": "2026-12-29",
+  "model_type": "image",
+  "page_url": "https://fal.run/krea/v2/medium/turbo/image-to-image",
+  "tagline": "Transform a starting image with a text prompt extremely fast using Krea 2 Medium Turbo, with adjustable strength, aspect ratio, creativity, seed controls, and optional style references.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-29",
+  "_generated": {
+    "name": "176d387c",
+    "description": "f10f852d",
+    "status": "379ac110",
+    "release_date": "5c031f45",
+    "model_type": "db8857fe",
+    "page_url": "4744f269",
+    "tagline": "f10f852d",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "5c031f45"
+  },
+  "last_updated": "2026-12-29"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "elevenlabs/scribe-v3",
+  "name": "scribe-v3",
+  "created_by": "elevenlabs",
+  "source": "official",
+  "model_type": "transcription",
+  "capabilities": {
+    "streaming": true
+  },
+  "_generated": {
+    "name": "12fa5502",
+    "model_type": "5e12d29a",
+    "capabilities": "0fa77dc6"
+  },
+  "last_updated": "2026-12-29"
+}

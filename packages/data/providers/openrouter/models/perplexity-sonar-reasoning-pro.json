@@ -3,7 +3,7 @@
   "name": "Perplexity: Sonar Reasoning Pro",
   "created_by": "perplexity",
   "source": "official",
-  "last_updated": "2026-08-30",
+  "last_updated": "2026-12-29",
   "description": "Note: Sonar Pro pricing includes Perplexity search pricing.",
   "context_window": 128000,
   "modalities": {
@@ -11,7 +11,9 @@
     "output": ["text"]
   },
   "capabilities": {
-    "reasoning": true
+    "reasoning": true,
+    "structured_output": true,
+    "json_mode": true
   },
   "pricing": {
     "input": 2,
@@ -22,7 +24,7 @@
     "description": "f488229b",
     "context_window": "34434798",
     "modalities": "6399757e",
-    "capabilities": "7107421f",
+    "capabilities": "c4f12d2e",
     "pricing": "9d7f5a51",
     "model_type": "17475f7f",
     "family": "8b8f2acb",

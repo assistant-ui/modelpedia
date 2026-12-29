@@ -1,0 +1,24 @@
+{
+  "id": "mureka/v9.6/stream",
+  "name": "Mureka 9.6 Song Streaming (Alternate Route)",
+  "created_by": "mureka",
+  "source": "official",
+  "description": "Streams a song from a text prompt or supplied lyrics through the default Mureka 9.6 streaming route, with controls for vocals, melody and target duration.",
+  "status": "active",
+  "release_date": "2026-12-24",
+  "model_type": "other",
+  "page_url": "https://fal.run/mureka/v9.6/stream",
+  "tagline": "Streams a song from a text prompt or supplied lyrics through the default Mureka 9.6 streaming route, with controls for vocals, melody and target duration.",
+  "last_seen_at": "2026-12-29",
+  "_generated": {
+    "name": "8eb031c3",
+    "description": "e3cea930",
+    "status": "379ac110",
+    "release_date": "e0612a2d",
+    "model_type": "ddb0b7bc",
+    "page_url": "ff21f49c",
+    "tagline": "e3cea930",
+    "last_seen_at": "5c031f45"
+  },
+  "last_updated": "2026-12-29"
+}

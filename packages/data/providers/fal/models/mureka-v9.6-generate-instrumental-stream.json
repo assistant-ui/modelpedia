@@ -1,0 +1,24 @@
+{
+  "id": "mureka/v9.6/generate/instrumental/stream",
+  "name": "Mureka 9.6 Instrumental Streaming",
+  "created_by": "mureka",
+  "source": "official",
+  "description": "Streams an instrumental track without vocals as it is generated from a text description or a previously uploaded instrumental reference.",
+  "status": "active",
+  "release_date": "2026-12-24",
+  "model_type": "other",
+  "page_url": "https://fal.run/mureka/v9.6/generate/instrumental/stream",
+  "tagline": "Streams an instrumental track without vocals as it is generated from a text description or a previously uploaded instrumental reference.",
+  "last_seen_at": "2026-12-28",
+  "_generated": {
+    "name": "1216acde",
+    "description": "b4fc09bc",
+    "status": "379ac110",
+    "release_date": "e0612a2d",
+    "model_type": "ddb0b7bc",
+    "page_url": "0841c03d",
+    "tagline": "b4fc09bc",
+    "last_seen_at": "ae7cf542"
+  },
+  "last_updated": "2026-12-29"
+}

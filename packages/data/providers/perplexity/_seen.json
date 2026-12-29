@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "count": 70,
+  "date": "2026-12-29",
+  "count": 69,
   "ids": [
     "anthropic-claude-fable-5-2",
     "anthropic-claude-haiku-4-5",
@@ -55,7 +55,6 @@
     "perplexity-kimi-k3",
     "perplexity-nemotron-3.5-super-120b-a12b",
     "perplexity-sonar",
-    "pplx-decider-flash-v1.2",
     "pplx-decider-flash-v1.3",
     "pplx-decider-v1.2",
     "pplx-decider-v1.3",
