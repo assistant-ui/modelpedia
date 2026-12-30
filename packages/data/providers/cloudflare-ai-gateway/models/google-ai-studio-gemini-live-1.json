@@ -1,0 +1,23 @@
+{
+  "id": "google-ai-studio/gemini-live-1",
+  "name": "Gemini Live 1",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemini-1",
+  "status": "active",
+  "context_window": 131072,
+  "model_type": "chat",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "7eb95e68",
+    "family": "fc829fe9",
+    "status": "379ac110",
+    "context_window": "f7de594e",
+    "model_type": "d669f408",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2026-12-30"
+}

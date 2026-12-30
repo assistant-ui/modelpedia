@@ -24,7 +24,7 @@
   },
   "pricing": {
     "input": 0.35,
-    "output": 1.35
+    "output": 1.4
   },
   "endpoints": ["chat_completions"],
   "tools": ["function_calling"],
@@ -39,9 +39,9 @@
     "tagline": "08aa785e",
     "capabilities": "04ba30b2",
     "modalities": "6399757e",
-    "pricing": "6c826b90",
+    "pricing": "adcc5f70",
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-29"
+  "last_updated": "2026-12-30"
 }

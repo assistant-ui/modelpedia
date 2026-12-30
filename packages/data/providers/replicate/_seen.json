@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "count": 391,
+  "date": "2026-12-30",
+  "count": 394,
   "ids": [
     "0xdino-cyberrealistic-pony-semireal-v6",
     "0xdino-cyberrealistic-pony-v18",
@@ -32,6 +32,7 @@
     "appmeloncreator-platmoji-beta",
     "arielreplicate-robust_video_matting",
     "arsocekaj-anime-sdxl-v17",
+    "asyasyarif-amazon-chronos-3-base",
     "asyasyarif-yolo-world-m",
     "barakplasma-jev-omni",
     "beautyyuyanli-multilingual-e5-large",
@@ -316,7 +317,9 @@
     "recraft-ai-recraft-creative-upscale",
     "recraft-ai-recraft-crisp-upscale",
     "recraft-ai-recraft-v4-pro",
+    "recraft-ai-recraft-v4-styles",
     "recraft-ai-recraft-v4-styles-pro-svg",
+    "recraft-ai-recraft-v4-styles-svg",
     "replicate-flux-3-klein-image-lora",
     "replicate-ideogram-v4.6-community-lora",
     "replicate-ltxvideo-2.3-lora",

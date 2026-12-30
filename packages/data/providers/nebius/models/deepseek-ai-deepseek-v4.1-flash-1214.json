@@ -1,0 +1,50 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "created_by": "deepseek",
+  "source": "official",
+  "description": "DeepSeek V4.1 Flash 1214 supports reasoning, coding and tool use.",
+  "status": "active",
+  "context_window": 1073152,
+  "model_type": "chat",
+  "parameters": 763,
+  "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "tagline": "DeepSeek V4.1 Flash 1214 supports reasoning, coding and tool use.",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true,
+    "vision": true,
+    "structured_output": true,
+    "json_mode": true
+  },
+  "modalities": {
+    "input": ["text", "image"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+  },
+  "endpoints": ["chat_completions"],
+  "tools": ["function_calling"],
+  "quantization": "fp4",
+  "_generated": {
+    "name": "be4d8bf1",
+    "description": "aa28c872",
+    "status": "379ac110",
+    "context_window": "aa85a045",
+    "model_type": "d669f408",
+    "parameters": "eefc9e10",
+    "page_url": "e0f29d32",
+    "tagline": "aa28c872",
+    "capabilities": "917a955d",
+    "modalities": "6399757e",
+    "pricing": "a9b69dbc",
+    "endpoints": "d8fa1080",
+    "tools": "f0c1dc7e",
+    "quantization": "0e8a48ee"
+  },
+  "last_updated": "2026-12-30"
+}

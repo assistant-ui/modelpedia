@@ -6,7 +6,7 @@
   "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
   "release_date": "2026-11-09",
   "context_window": 1048576,
-  "max_output_tokens": 943718,
+  "max_output_tokens": 40960,
   "tagline": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
   "capabilities": {
     "tool_call": true,
@@ -19,8 +19,8 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.15,
-    "output": 0.5,
+    "input": 0.19,
+    "output": 1.5,
     "cached_input": 0.03
   },
   "tools": ["function_calling"],
@@ -29,12 +29,12 @@
     "description": "b8f5e252",
     "release_date": "01461164",
     "context_window": "7d28a051",
-    "max_output_tokens": "7843f47e",
+    "max_output_tokens": "a422a18c",
     "tagline": "b8f5e252",
     "capabilities": "03fbefb4",
     "modalities": "6399757e",
-    "pricing": "bd8fa987",
+    "pricing": "190f6549",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-30"
 }

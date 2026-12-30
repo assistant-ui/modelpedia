@@ -1,0 +1,14 @@
+{
+  "id": "meta/muse-video-2.0",
+  "name": "Muse Video 2",
+  "created_by": "meta",
+  "source": "official",
+  "status": "active",
+  "model_type": "video",
+  "_generated": {
+    "name": "234e14b9",
+    "status": "379ac110",
+    "model_type": "4d1b75ca"
+  },
+  "last_updated": "2026-12-30"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "seedworld-1.0-preview",
+  "name": "SeedWorld 1.0 Preview",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "State-of-the-art world simulation with precise control over space, motion, and events.",
+  "status": "active",
+  "model_type": "chat",
+  "page_url": "https://seed.bytedance.com/en/seedworld",
+  "tagline": "State-of-the-art world simulation with precise control over space, motion, and events.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "endpoints": ["chat_completions"],
+  "_generated": {
+    "name": "459d958d",
+    "description": "c2d32dcd",
+    "status": "379ac110",
+    "model_type": "d669f408",
+    "page_url": "5572a747",
+    "tagline": "c2d32dcd",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "endpoints": "d8fa1080"
+  },
+  "last_updated": "2026-12-30"
+}
