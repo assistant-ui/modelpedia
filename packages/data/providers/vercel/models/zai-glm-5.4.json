@@ -13,8 +13,8 @@
     "reasoning": true
   },
   "pricing": {
-    "input": 1.26,
-    "output": 3.96
+    "input": 1.19,
+    "output": 3.74
   },
   "modalities": {
     "input": ["text"],
@@ -27,9 +27,9 @@
     "context_window": "8155bc54",
     "model_type": "d669f408",
     "capabilities": "a19166f1",
-    "pricing": "7af2419b",
+    "pricing": "c3a8fb3c",
     "modalities": "68e53d93",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-28"
+  "last_updated": "2026-12-30"
 }

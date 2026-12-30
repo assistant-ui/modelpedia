@@ -26439,6 +26439,32 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-10-29"
       },
       {
+        "id": "seedworld-1.0-preview",
+        "name": "SeedWorld 1.0 Preview",
+        "created_by": "bytedance",
+        "source": "official",
+        "description": "State-of-the-art world simulation with precise control over space, motion, and events.",
+        "status": "active",
+        "model_type": "chat",
+        "page_url": "https://seed.bytedance.com/en/seedworld",
+        "tagline": "State-of-the-art world simulation with precise control over space, motion, and events.",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "last_updated": "2026-12-30"
+      },
+      {
         "id": "ui-tars-1.5",
         "name": "UI-TARS-1.5",
         "created_by": "bytedance",
@@ -29101,6 +29127,36 @@ export const providers: ProviderWithModels[] = [
         }
       },
       {
+        "id": "google-ai-studio/gemini-live-1",
+        "name": "Gemini Live 1",
+        "created_by": "google",
+        "source": "official",
+        "family": "gemini-1",
+        "status": "active",
+        "context_window": 131072,
+        "model_type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "last_updated": "2026-12-30",
+        "description": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model. It runs on both the Live Interactions API (WebRTC and WebSocket) and the existing Live API (`BidiGenerateContent` WebSocket).",
+        "tagline": "Gemini Live 1 (`gemini-live-1`) is Google's production real-time conversational audio and video model.",
+        "max_output_tokens": 65536,
+        "license": "proprietary",
+        "open_weight": false,
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true
+        }
+      },
+      {
         "id": "google-ai-studio/gemini-omni-1.1-flash",
         "name": "Gemini Omni Flash 1.1",
         "created_by": "google",
@@ -30054,6 +30110,15 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-11-21"
       },
       {
+        "id": "meta/muse-video-2.0",
+        "name": "Muse Video 2",
+        "created_by": "meta",
+        "source": "official",
+        "status": "active",
+        "model_type": "video",
+        "last_updated": "2026-12-30"
+      },
+      {
         "id": "meta/muse-wonder-1.0",
         "name": "Muse Wonder 1.0",
         "created_by": "meta",
@@ -30128,6 +30193,15 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "video",
         "last_updated": "2026-11-21"
+      },
+      {
+        "id": "minimax/hailuo-02",
+        "name": "MiniMax Hailuo 02",
+        "created_by": "minimax",
+        "source": "official",
+        "status": "active",
+        "model_type": "video",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "minimax/hailuo-2.3-fast",
@@ -31928,6 +32002,15 @@ export const providers: ProviderWithModels[] = [
         "status": "active",
         "model_type": "image",
         "last_updated": "2026-11-21"
+      },
+      {
+        "id": "pruna/p-image-ideogram",
+        "name": "P-Image-Ideogram",
+        "created_by": "pruna",
+        "source": "official",
+        "status": "active",
+        "model_type": "image",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "pruna/p-image-try-on",
@@ -46964,6 +47047,32 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-29"
       },
       {
+        "id": "salesforce-sovereign-intelligence/SOV-Transcribe-1",
+        "name": "SOV-Transcribe-1",
+        "created_by": "salesforce-sovereign-intelligence",
+        "source": "official",
+        "description": "SOV-Transcribe-1 is Salesforce's open-weight speech recognition model: a Whisper large-v3 audio encoder with a Gemma 4 26B-A4B MoE decoder. It transcribes English, French, German, Spanish, Italian, Portuguese and Dutch, up to 30 minutes per request, and follows natural-language instructions for transcript style and keywords.",
+        "status": "active",
+        "model_type": "transcription",
+        "open_weight": true,
+        "tagline": "SOV-Transcribe-1 is Salesforce's open-weight speech recognition model: a Whisper large-v3 audio encoder with a Gemma 4 26B-A4B MoE decoder.",
+        "capabilities": {
+          "streaming": true
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "endpoints": [
+          "audio_transcriptions"
+        ],
+        "last_updated": "2026-12-30"
+      },
+      {
         "id": "Sao10K/L3-8B-Lunaris-v1-Turbo",
         "name": "L3-8B-Lunaris-v1-Turbo",
         "created_by": "sao10k",
@@ -55977,8 +56086,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-07-25",
-        "last_updated": "2026-07-25"
+        "last_seen_at": "2026-12-30",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "fal-ai/bria/eraser",
@@ -94362,8 +94471,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-10",
-        "last_updated": "2026-11-11"
+        "last_seen_at": "2026-12-30",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "openai/gpt-image-2.6/flare/text-to-image",
@@ -94421,8 +94530,8 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "last_seen_at": "2026-11-19",
-        "last_updated": "2026-11-20"
+        "last_seen_at": "2026-12-30",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "openai/gpt-image-2.6/sunburst/text-to-image",
@@ -96233,6 +96342,57 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-24"
       },
       {
+        "id": "speridlabs/mundus-dev/fast",
+        "name": "Mundus Dev Fast",
+        "created_by": "speridlabs",
+        "source": "official",
+        "description": "Build a 3D world from text, up to four photos, or a 360° panorama.",
+        "status": "active",
+        "release_date": "2026-12-29",
+        "model_type": "other",
+        "page_url": "https://fal.run/speridlabs/mundus-dev/fast",
+        "tagline": "Build a 3D world from text, up to four photos, or a 360° panorama.",
+        "capabilities": {
+          "vision": true
+        },
+        "last_seen_at": "2026-12-29",
+        "last_updated": "2026-12-30"
+      },
+      {
+        "id": "speridlabs/mundus-dev",
+        "name": "Mundus Dev",
+        "created_by": "speridlabs",
+        "source": "official",
+        "description": "Generate a 3D Gaussian splat world from a prompt, up to four photos, or both.",
+        "status": "active",
+        "release_date": "2026-12-29",
+        "model_type": "other",
+        "page_url": "https://fal.run/speridlabs/mundus-dev",
+        "tagline": "Generate a 3D Gaussian splat world from a prompt, up to four photos, or both.",
+        "capabilities": {
+          "vision": true
+        },
+        "last_seen_at": "2026-12-29",
+        "last_updated": "2026-12-30"
+      },
+      {
+        "id": "speridlabs/mundus-pro",
+        "name": "Mundus Pro",
+        "created_by": "speridlabs",
+        "source": "official",
+        "description": "Turn text, up to ten photos, or both into a 3D world.",
+        "status": "active",
+        "release_date": "2026-12-29",
+        "model_type": "other",
+        "page_url": "https://fal.run/speridlabs/mundus-pro",
+        "tagline": "Turn text, up to ten photos, or both into a 3D world.",
+        "capabilities": {
+          "vision": true
+        },
+        "last_seen_at": "2026-12-29",
+        "last_updated": "2026-12-30"
+      },
+      {
         "id": "tbc/mischief-1/image-to-video",
         "name": "Mischief 1",
         "created_by": "tbc",
@@ -96757,8 +96917,8 @@ export const providers: ProviderWithModels[] = [
         "capabilities": {
           "vision": true
         },
-        "last_seen_at": "2026-12-11",
-        "last_updated": "2026-12-12"
+        "last_seen_at": "2026-12-29",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "tripo3d/h3.5/text-to-3d",
@@ -96771,8 +96931,8 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://fal.run/tripo3d/h3.5/text-to-3d",
         "tagline": "Tripo H3.5 generates detailed 3D models from text descriptions, with geometric surface detail, crisp edges, clean surfaces, and distinct structural features.",
-        "last_seen_at": "2026-12-04",
-        "last_updated": "2026-12-05"
+        "last_seen_at": "2026-12-29",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "tripo3d/p1/image-to-3d",
@@ -134468,6 +134628,49 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-26"
       },
       {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "created_by": "deepseek",
+        "source": "official",
+        "description": "DeepSeek V4.1 Flash 1214 supports reasoning, coding and tool use.",
+        "status": "active",
+        "context_window": 1073152,
+        "model_type": "chat",
+        "parameters": 763,
+        "page_url": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tagline": "DeepSeek V4.1 Flash 1214 supports reasoning, coding and tool use.",
+        "capabilities": {
+          "streaming": true,
+          "tool_call": true,
+          "reasoning": true,
+          "vision": true,
+          "structured_output": true,
+          "json_mode": true
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.006
+        },
+        "endpoints": [
+          "chat_completions"
+        ],
+        "tools": [
+          "function_calling"
+        ],
+        "quantization": "fp4",
+        "last_updated": "2026-12-30"
+      },
+      {
         "id": "deepseek/deepseek-v4-flash-0731",
         "name": "DeepSeek: DeepSeek V4 Flash 0731",
         "created_by": "deepseek",
@@ -138061,7 +138264,7 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.35,
-          "output": 1.35
+          "output": 1.4
         },
         "endpoints": [
           "chat_completions"
@@ -138069,7 +138272,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "inclusionai/ring-2.6-1t",
@@ -180842,14 +181045,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.015,
-          "output": 0.06,
-          "cached_input": 0
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.006
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "~deepseek/deepseek-pro-latest",
@@ -182413,14 +182616,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.5,
-          "output": 1.337,
+          "input": 0.467,
+          "output": 1.366,
           "cached_input": 0.015
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-28"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "amazon/ergo-1.0:tee",
@@ -184198,7 +184401,7 @@ export const providers: ProviderWithModels[] = [
         "name": "Anthropic: Claude Sonnet 4.5",
         "created_by": "anthropic",
         "source": "official",
-        "last_updated": "2026-03-24",
+        "last_updated": "2026-12-30",
         "family": "claude-sonnet",
         "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows.",
         "context_window": 1000000,
@@ -184228,7 +184431,9 @@ export const providers: ProviderWithModels[] = [
         "tagline": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows.",
         "tools": [
           "function_calling"
-        ]
+        ],
+        "status": "deprecated",
+        "deprecation_date": "2027-03-30"
       },
       {
         "id": "anthropic/claude-sonnet-4.6:batch",
@@ -186699,7 +186904,7 @@ export const providers: ProviderWithModels[] = [
         "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
         "release_date": "2026-12-14",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 384000,
         "model_type": "chat",
         "tagline": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
         "capabilities": {
@@ -186718,11 +186923,11 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.038,
-          "output": 0.135,
+          "input": 0.05,
+          "output": 0.15,
           "cached_input": 0.002
         },
-        "last_updated": "2026-12-29",
+        "last_updated": "2026-12-30",
         "tools": [
           "function_calling"
         ]
@@ -186792,14 +186997,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.015,
-          "output": 0.06,
-          "cached_input": 0
+          "input": 0.3,
+          "output": 1.2,
+          "cached_input": 0.006
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -189833,11 +190038,11 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.09,
-          "output": 0.15,
-          "cached_input": 0.045
+          "input": 0.079,
+          "output": 0.132,
+          "cached_input": 0.039
         },
-        "last_updated": "2026-12-29",
+        "last_updated": "2026-12-30",
         "tools": [
           "function_calling"
         ]
@@ -207489,14 +207694,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.02,
-          "output": 0.15,
+          "input": 0.06,
+          "output": 0.36,
           "cached_input": 0.003
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-29",
+        "last_updated": "2026-12-30",
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -208963,7 +209168,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost.",
         "release_date": "2026-11-16",
         "context_window": 1048576,
-        "max_output_tokens": 471859,
+        "max_output_tokens": 943718,
         "tagline": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost.",
         "capabilities": {
           "tool_call": true,
@@ -208981,14 +209186,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.035,
-          "output": 0.141,
-          "cached_input": 0.002
+          "input": 0.05,
+          "output": 0.2,
+          "cached_input": 0.003
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-24"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "tencent/hy4-preview",
@@ -209401,7 +209606,7 @@ export const providers: ProviderWithModels[] = [
         "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
         "release_date": "2026-11-09",
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 40960,
         "tagline": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total.",
         "capabilities": {
           "tool_call": true,
@@ -209419,14 +209624,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.19,
+          "output": 1.5,
           "cached_input": 0.03
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-16"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "thinkingmachines/inkling:batch",
@@ -211844,14 +212049,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.62,
-          "output": 2.42,
-          "cached_input": 0.14
+          "input": 0.065,
+          "output": 5.2,
+          "cached_input": 0.055
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-13"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "z-ai/glm-5.3:batch",
@@ -212213,14 +212418,14 @@ export const providers: ProviderWithModels[] = [
           ]
         },
         "pricing": {
-          "input": 0.45,
-          "output": 2,
+          "input": 0.077,
+          "output": 1.554,
           "cached_input": 0.077
         },
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-26"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "z-ai/glm-5.4",
@@ -228231,6 +228436,16 @@ export const providers: ProviderWithModels[] = [
         "last_updated": "2026-12-26"
       },
       {
+        "id": "asyasyarif/amazon-chronos-3-base",
+        "name": "Amazon Chronos 3 Base",
+        "created_by": "asyasyarif",
+        "source": "official",
+        "status": "active",
+        "model_type": "other",
+        "page_url": "https://replicate.com/asyasyarif/amazon-chronos-3-base",
+        "last_updated": "2026-12-30"
+      },
+      {
         "id": "asyasyarif/yolo-world-m",
         "name": "Yolo World M",
         "created_by": "asyasyarif",
@@ -233686,6 +233901,26 @@ export const providers: ProviderWithModels[] = [
         "model_type": "other",
         "page_url": "https://replicate.com/recraft-ai/recraft-v4-styles-pro-svg",
         "last_updated": "2026-12-26"
+      },
+      {
+        "id": "recraft-ai/recraft-v4-styles-svg",
+        "name": "Recraft V4 Styles Svg",
+        "created_by": "recraft-ai",
+        "source": "official",
+        "status": "active",
+        "model_type": "other",
+        "page_url": "https://replicate.com/recraft-ai/recraft-v4-styles-svg",
+        "last_updated": "2026-12-30"
+      },
+      {
+        "id": "recraft-ai/recraft-v4-styles",
+        "name": "Recraft V4 Styles",
+        "created_by": "recraft-ai",
+        "source": "official",
+        "status": "active",
+        "model_type": "other",
+        "page_url": "https://replicate.com/recraft-ai/recraft-v4-styles",
+        "last_updated": "2026-12-30"
       },
       {
         "id": "replicate/flux-3-klein-image-lora",
@@ -239589,9 +239824,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 228,
+        "huggingface_downloads": 227,
         "last_modified": "2023-11-08",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "control-lora",
@@ -239687,9 +239922,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 256,
+        "huggingface_downloads": 252,
         "last_modified": "2023-11-17",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stable-clip-vit-l-16",
@@ -239720,9 +239955,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 53,
+        "huggingface_downloads": 54,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stable-diffusion-xl",
@@ -239885,9 +240120,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 394,
+        "huggingface_downloads": 396,
         "last_modified": "2024-04-26",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-3b-4e1t-instruct",
@@ -239918,9 +240153,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 369,
+        "huggingface_downloads": 374,
         "last_modified": "2024-04-26",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-base-alpha-7b",
@@ -239951,9 +240186,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 550,
+        "huggingface_downloads": 552,
         "last_modified": "2023-08-22",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-base-beta-70b",
@@ -239984,9 +240219,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 710,
+        "huggingface_downloads": 704,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-base-beta-7b",
@@ -240017,9 +240252,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 745,
+        "huggingface_downloads": 738,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-28"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-base-gamma-7b",
@@ -240050,9 +240285,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 462,
+        "huggingface_downloads": 465,
         "last_modified": "2024-01-25",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-base-ja_vocab-beta-7b",
@@ -240083,9 +240318,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 722,
+        "huggingface_downloads": 721,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b-v2",
@@ -240116,9 +240351,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 336,
+        "huggingface_downloads": 340,
         "last_modified": "2023-10-06",
-        "last_updated": "2026-12-28"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-instruct-alpha-7b",
@@ -240182,9 +240417,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 725,
+        "huggingface_downloads": 724,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-instruct-beta-7b",
@@ -240248,9 +240483,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 448,
+        "huggingface_downloads": 444,
         "last_modified": "2024-01-24",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "japanese-stablelm-instruct-ja_vocab-beta-7b",
@@ -240281,9 +240516,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 706,
+        "huggingface_downloads": 710,
         "last_modified": "2023-12-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "SAME-L",
@@ -240313,9 +240548,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 3236,
+        "huggingface_downloads": 3180,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "SAME-S",
@@ -240345,9 +240580,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1535,
+        "huggingface_downloads": 1486,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sd-turbo",
@@ -240375,9 +240610,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 378975,
+        "huggingface_downloads": 380108,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sd-vae-ft-ema-original",
@@ -240424,9 +240659,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-ema",
         "open_weight": true,
         "tagline": "Sd Vae Ft Ema is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 19241,
+        "huggingface_downloads": 18919,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sd-vae-ft-mse-original",
@@ -240473,9 +240708,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-vae-ft-mse",
         "open_weight": true,
         "tagline": "Sd Vae Ft Mse is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 463589,
+        "huggingface_downloads": 472794,
         "last_modified": "2023-06-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sd-x2-latent-upscaler",
@@ -240490,9 +240725,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sd-x2-latent-upscaler",
         "open_weight": true,
         "tagline": "Sd X2 Latent Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 2135,
+        "huggingface_downloads": 2097,
         "last_modified": "2023-06-05",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sdxl-turbo-ryzen-ai",
@@ -240554,9 +240789,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 747,
+        "huggingface_downloads": 749,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sdxl-turbo",
@@ -240586,9 +240821,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 521445,
+        "huggingface_downloads": 520337,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sdxl-vae",
@@ -240603,9 +240838,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sdxl-vae",
         "open_weight": true,
         "tagline": "Sdxl Vae is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 217588,
+        "huggingface_downloads": 216350,
         "last_modified": "2023-08-04",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sp4d",
@@ -240620,9 +240855,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sp4d",
         "open_weight": true,
         "tagline": "Sp4d is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 88,
+        "huggingface_downloads": 94,
         "last_modified": "2025-11-05",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-3-medium-base",
@@ -240637,9 +240872,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 11242,
+        "huggingface_downloads": 11208,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-3-medium",
@@ -240654,9 +240889,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-medium",
         "open_weight": true,
         "tagline": "Stable Audio 3 Medium is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 87600,
+        "huggingface_downloads": 88150,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-3-optimized",
@@ -240671,9 +240906,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-optimized",
         "open_weight": true,
         "tagline": "Stable Audio 3 Optimized is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 83818,
+        "huggingface_downloads": 85586,
         "last_modified": "2026-10-30",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-3-small-music-base",
@@ -240688,9 +240923,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 1774,
+        "huggingface_downloads": 1777,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-3-small-music",
@@ -240705,9 +240940,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-music",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Music is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 25523,
+        "huggingface_downloads": 25371,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-3-small-sfx-base",
@@ -240722,9 +240957,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx-base",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx Base is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 3112,
+        "huggingface_downloads": 3124,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-3-small-sfx",
@@ -240739,9 +240974,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
         "open_weight": true,
         "tagline": "Stable Audio 3 Small Sfx is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 69153,
+        "huggingface_downloads": 69978,
         "last_modified": "2026-10-06",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-open-1.0",
@@ -240763,9 +240998,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 20881,
+        "huggingface_downloads": 20122,
         "last_modified": "2025-06-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-audio-open-small",
@@ -240787,9 +241022,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 21499,
+        "huggingface_downloads": 19692,
         "last_modified": "2026-11-05",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-cascade-prior",
@@ -240819,9 +241054,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 186,
+        "huggingface_downloads": 188,
         "last_modified": "2024-03-14",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-cascade",
@@ -240851,9 +241086,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 12193,
+        "huggingface_downloads": 11326,
         "last_modified": "2024-03-16",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-code-3b",
@@ -240884,9 +241119,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 19351,
+        "huggingface_downloads": 19052,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-code-instruct-3b",
@@ -240917,9 +241152,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 2112,
+        "huggingface_downloads": 2162,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-codec-speech-16k-base",
@@ -240965,9 +241200,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 43,
+        "huggingface_downloads": 77,
         "last_modified": "2025-01-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3-medium-amdnpu",
@@ -240997,9 +241232,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 105,
+        "huggingface_downloads": 107,
         "last_modified": "2026-11-30",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3-medium-diffusers",
@@ -241029,9 +241264,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 17257,
+        "huggingface_downloads": 17218,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3-medium-tensorrt",
@@ -241093,9 +241328,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 2335,
+        "huggingface_downloads": 2373,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3-medium_amdgpu",
@@ -241221,9 +241456,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 358,
+        "huggingface_downloads": 363,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-canny",
@@ -241253,9 +241488,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 555,
+        "huggingface_downloads": 559,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3.5-large-controlnet-depth",
@@ -241285,9 +241520,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 351,
+        "huggingface_downloads": 355,
         "last_modified": "2024-11-28",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3.5-large-tensorrt",
@@ -241349,9 +241584,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 1723,
+        "huggingface_downloads": 1608,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3.5-large",
@@ -241381,9 +241616,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 23743,
+        "huggingface_downloads": 22432,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-3.5-medium-tensorrt",
@@ -241445,9 +241680,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 120268,
+        "huggingface_downloads": 121309,
         "last_modified": "2026-12-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-x4-upscaler",
@@ -241462,9 +241697,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler",
         "open_weight": true,
         "tagline": "Stable Diffusion X4 Upscaler is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 6532,
+        "huggingface_downloads": 6658,
         "last_modified": "2023-07-05",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-xl-1.0-tensorrt",
@@ -241494,9 +241729,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 3000,
+        "huggingface_downloads": 3009,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-xl-base-0.9",
@@ -241526,9 +241761,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 373,
+        "huggingface_downloads": 384,
         "last_modified": "2023-07-12",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-xl-base-1.0",
@@ -241558,9 +241793,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 5054042,
+        "huggingface_downloads": 5067167,
         "last_modified": "2023-10-30",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-xl-refiner-0.9",
@@ -241591,9 +241826,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 102,
+        "huggingface_downloads": 107,
         "last_modified": "2023-07-12",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-diffusion-xl-refiner-1.0",
@@ -241624,9 +241859,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "images"
         ],
-        "huggingface_downloads": 163770,
+        "huggingface_downloads": 165883,
         "last_modified": "2023-09-25",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-fast-3d",
@@ -241645,9 +241880,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 1865491,
+        "huggingface_downloads": 1868013,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-point-aware-3d",
@@ -241666,9 +241901,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 4919,
+        "huggingface_downloads": 4899,
         "last_modified": "2025-04-08",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt-1-1-tensorrt",
@@ -241699,9 +241934,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 53,
+        "huggingface_downloads": 54,
         "last_modified": "2025-10-20",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt-1-1",
@@ -241732,9 +241967,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 2576,
+        "huggingface_downloads": 2565,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-video-diffusion-img2vid-xt",
@@ -241765,9 +242000,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 81440,
+        "huggingface_downloads": 79689,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-video-diffusion-img2vid",
@@ -241798,9 +242033,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 48793,
+        "huggingface_downloads": 51019,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-virtual-camera",
@@ -241831,9 +242066,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "video"
         ],
-        "huggingface_downloads": 4332,
+        "huggingface_downloads": 4867,
         "last_modified": "2025-06-03",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stable-zero123",
@@ -241879,9 +242114,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 598,
+        "huggingface_downloads": 596,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "StableBeluga-7B",
@@ -241910,9 +242145,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 686,
+        "huggingface_downloads": 682,
         "last_modified": "2023-08-29",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "StableBeluga1-Delta",
@@ -241942,9 +242177,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 239,
+        "huggingface_downloads": 240,
         "last_modified": "2023-07-27",
-        "last_updated": "2026-12-28"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "StableBeluga2",
@@ -241972,9 +242207,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 923,
+        "huggingface_downloads": 925,
         "last_modified": "2023-09-18",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablecode-completion-alpha-3b-4k",
@@ -242005,9 +242240,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 917,
+        "huggingface_downloads": 913,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-28"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablecode-completion-alpha-3b",
@@ -242038,9 +242273,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 715,
+        "huggingface_downloads": 708,
         "last_modified": "2023-08-08",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablecode-instruct-alpha-3b",
@@ -242108,9 +242343,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 685,
+        "huggingface_downloads": 690,
         "last_modified": "2024-04-20",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-2-12b-chat",
@@ -242145,9 +242380,9 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "huggingface_downloads": 937,
+        "huggingface_downloads": 938,
         "last_modified": "2024-05-20",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-2-12b",
@@ -242178,9 +242413,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 718,
+        "huggingface_downloads": 721,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-2-1_6b-chat",
@@ -242211,9 +242446,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1459,
+        "huggingface_downloads": 1479,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-2-1_6b",
@@ -242244,9 +242479,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 9250,
+        "huggingface_downloads": 8901,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-2-zephyr-1_6b",
@@ -242277,9 +242512,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 5558,
+        "huggingface_downloads": 5644,
         "last_modified": "2024-06-03",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-3b-4e1t",
@@ -242310,9 +242545,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 7867,
+        "huggingface_downloads": 7859,
         "last_modified": "2024-03-07",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-base-alpha-3b-v2",
@@ -242343,9 +242578,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 289,
+        "huggingface_downloads": 293,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-base-alpha-3b",
@@ -242376,9 +242611,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 2362,
+        "huggingface_downloads": 2324,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-base-alpha-7b-v2",
@@ -242409,9 +242644,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 305,
+        "huggingface_downloads": 311,
         "last_modified": "2023-09-11",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-base-alpha-7b",
@@ -242442,9 +242677,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 944,
+        "huggingface_downloads": 940,
         "last_modified": "2023-10-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-tuned-alpha-3b",
@@ -242475,9 +242710,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1788,
+        "huggingface_downloads": 1583,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-tuned-alpha-7b",
@@ -242508,9 +242743,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 1075,
+        "huggingface_downloads": 1066,
         "last_modified": "2023-04-19",
-        "last_updated": "2026-12-28"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "stablelm-zephyr-3b",
@@ -242541,9 +242776,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 10150,
+        "huggingface_downloads": 9978,
         "last_modified": "2024-07-10",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sv3d",
@@ -242591,9 +242826,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sv4d",
         "open_weight": true,
         "tagline": "Sv4d is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 14,
+        "huggingface_downloads": 13,
         "last_modified": "2024-08-03",
-        "last_updated": "2026-12-26"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "sv4d2.0",
@@ -242608,9 +242843,9 @@ export const providers: ProviderWithModels[] = [
         "page_url": "https://huggingface.co/stabilityai/sv4d2.0",
         "open_weight": true,
         "tagline": "Sv4d2.0 is a Stability AI model published on the official Stability AI Hugging Face organization.",
-        "huggingface_downloads": 6894,
+        "huggingface_downloads": 7165,
         "last_modified": "2025-04-04",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "tiny-random-stablelm-2",
@@ -242638,9 +242873,9 @@ export const providers: ProviderWithModels[] = [
         "endpoints": [
           "chat_completions"
         ],
-        "huggingface_downloads": 3581,
+        "huggingface_downloads": 3540,
         "last_modified": "2024-03-31",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "TripoSR",
@@ -242659,9 +242894,9 @@ export const providers: ProviderWithModels[] = [
           "vision": true,
           "fine_tuning": true
         },
-        "huggingface_downloads": 608907,
+        "huggingface_downloads": 600622,
         "last_modified": "2024-08-09",
-        "last_updated": "2026-12-29"
+        "last_updated": "2026-12-30"
       }
     ]
   },
@@ -246246,8 +246481,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "pricing": {
-          "input": 0.06,
-          "output": 0.36
+          "input": 0.05,
+          "output": 0.29
         },
         "modalities": {
           "input": [
@@ -246260,7 +246495,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-04",
+        "last_updated": "2026-12-30",
         "license": "apache-2.0",
         "open_weight": true
       },
@@ -249455,7 +249690,7 @@ export const providers: ProviderWithModels[] = [
         },
         "pricing": {
           "input": 0.05,
-          "output": 0.23
+          "output": 0.11
         },
         "modalities": {
           "input": [
@@ -249468,7 +249703,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-27"
+        "last_updated": "2026-12-30"
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-1214-fast",
@@ -265075,7 +265310,7 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "pricing": {
-          "input": 0.32,
+          "input": 0.34,
           "output": 1.76
         },
         "modalities": {
@@ -265089,7 +265324,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-26",
+        "last_updated": "2026-12-30",
         "description": "GLM-5.3 is Z.ai's flagship model, delivering comprehensive advancements in complex software engineering and agent capabilities. It uses the same base model as GLM-5.2, with all improvements driven by post-training. Compared with GLM-5.2, it delivers significantly stronger performance in complex programming and long-horizon tasks:",
         "tagline": "GLM-5.3 is Z.ai's latest flagship model, delivering major advances in complex software engineering and agent tasks.",
         "max_output_tokens": 128000,
@@ -265115,8 +265350,8 @@ export const providers: ProviderWithModels[] = [
           "json_mode": true
         },
         "pricing": {
-          "input": 1.26,
-          "output": 3.96
+          "input": 1.19,
+          "output": 3.74
         },
         "modalities": {
           "input": [
@@ -265129,7 +265364,7 @@ export const providers: ProviderWithModels[] = [
         "tools": [
           "function_calling"
         ],
-        "last_updated": "2026-12-28",
+        "last_updated": "2026-12-30",
         "description": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models. It marks the start of Generalized Coding, where code becomes the foundation for solving a much wider range of tasks and unlocking new capabilities:",
         "tagline": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
         "license": "mit",

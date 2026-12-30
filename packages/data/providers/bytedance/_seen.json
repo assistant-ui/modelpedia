@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "count": 25,
+  "date": "2026-12-30",
+  "count": 26,
   "ids": [
     "depth-anything-3",
     "protenix",
@@ -26,6 +26,7 @@
     "seedream-5.0-lite",
     "seedream-5.0-pro",
     "seedream-5.5",
-    "seeduplex"
+    "seeduplex",
+    "seedworld-1.0-preview"
   ]
 }

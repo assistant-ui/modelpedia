@@ -1,0 +1,31 @@
+{
+  "id": "salesforce-sovereign-intelligence/SOV-Transcribe-1",
+  "name": "SOV-Transcribe-1",
+  "created_by": "salesforce-sovereign-intelligence",
+  "source": "official",
+  "description": "SOV-Transcribe-1 is Salesforce's open-weight speech recognition model: a Whisper large-v3 audio encoder with a Gemma 4 26B-A4B MoE decoder. It transcribes English, French, German, Spanish, Italian, Portuguese and Dutch, up to 30 minutes per request, and follows natural-language instructions for transcript style and keywords.",
+  "status": "active",
+  "model_type": "transcription",
+  "open_weight": true,
+  "tagline": "SOV-Transcribe-1 is Salesforce's open-weight speech recognition model: a Whisper large-v3 audio encoder with a Gemma 4 26B-A4B MoE decoder.",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["audio"],
+    "output": ["text"]
+  },
+  "endpoints": ["audio_transcriptions"],
+  "_generated": {
+    "name": "78725d85",
+    "description": "52e61b15",
+    "status": "379ac110",
+    "model_type": "5e12d29a",
+    "open_weight": "b326b506",
+    "tagline": "a2e0fb11",
+    "capabilities": "0fa77dc6",
+    "modalities": "b8e84832",
+    "endpoints": "30248ee0"
+  },
+  "last_updated": "2026-12-30"
+}
