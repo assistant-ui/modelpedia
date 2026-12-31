@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "count": 1500,
+  "date": "2026-12-31",
+  "count": 1503,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -30,6 +30,8 @@
     "alibaba-qwen-audio-3.1-tts-plus",
     "alibaba-qwen-image-3-edit",
     "alibaba-qwen-image-3-text-to-image",
+    "alibaba-qwen-image-3.5-edit",
+    "alibaba-qwen-image-3.5-text-to-image",
     "alibaba-wan-3.0-image-to-video",
     "alibaba-wan-3.0-prime-image-to-video",
     "alibaba-wan-3.0-prime-reference-to-video",
@@ -1121,6 +1123,7 @@
     "google-gemini-omni-flash-v1.2-text-to-video",
     "google-gemini-omni-flash-v1.2-upscale",
     "google-lyria-3.5",
+    "google-lyria-4",
     "google-nano-banana-2.1",
     "google-nano-banana-2.1-edit",
     "google-nano-banana-3",

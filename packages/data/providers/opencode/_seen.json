@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "count": 163,
+  "date": "2026-12-31",
+  "count": 164,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -25,6 +25,7 @@
     "codestral-embed",
     "cohere-embed-v5-fast",
     "cohere-embed-v5-pro",
+    "crux-alpha-free",
     "deepseek-v4-pro",
     "deepseek-v4.1-flash",
     "deepseek-v4.1-flash-fast",

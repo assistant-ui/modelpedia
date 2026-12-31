@@ -1,0 +1,37 @@
+{
+  "id": "alibaba/qwen-image-3.5/text-to-image",
+  "name": "Qwen Image 3.5",
+  "created_by": "alibaba",
+  "source": "official",
+  "family": "qwen",
+  "description": "Qwen Image 3.5 generates images from text prompts at resolutions up to 4.2 megapixels.",
+  "status": "active",
+  "release_date": "2026-12-23",
+  "model_type": "image",
+  "page_url": "https://fal.run/alibaba/qwen-image-3.5/text-to-image",
+  "tagline": "Qwen Image 3.5 generates images from text prompts at resolutions up to 4.2 megapixels.",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "last_seen_at": "2026-12-30",
+  "_generated": {
+    "name": "77d28c2a",
+    "family": "a3af76f3",
+    "description": "6f665a7f",
+    "status": "379ac110",
+    "release_date": "68a8fcf7",
+    "model_type": "db8857fe",
+    "page_url": "132bd788",
+    "tagline": "6f665a7f",
+    "capabilities": "d3117eb0",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc",
+    "last_seen_at": "3ab2108d"
+  },
+  "last_updated": "2026-12-31"
+}

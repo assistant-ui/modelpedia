@@ -1,0 +1,24 @@
+{
+  "id": "google/lyria-4",
+  "name": "Lyria 4",
+  "created_by": "google",
+  "source": "official",
+  "description": "Google DeepMind’s Lyria 4 generates songs and instrumental tracks from text prompts.",
+  "status": "active",
+  "release_date": "2026-12-16",
+  "model_type": "other",
+  "page_url": "https://fal.run/google/lyria-4",
+  "tagline": "Google DeepMind’s Lyria 4 generates songs and instrumental tracks from text prompts.",
+  "last_seen_at": "2026-12-30",
+  "_generated": {
+    "name": "f8b63c61",
+    "description": "8b394b23",
+    "status": "379ac110",
+    "release_date": "bd509c56",
+    "model_type": "ddb0b7bc",
+    "page_url": "a913c92e",
+    "tagline": "8b394b23",
+    "last_seen_at": "3ab2108d"
+  },
+  "last_updated": "2026-12-31"
+}

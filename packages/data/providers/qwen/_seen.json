@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "count": 254,
+  "date": "2026-12-31",
+  "count": 259,
   "ids": [
     "cosyvoice-v2",
     "cosyvoice-v3-flash",
@@ -57,6 +57,10 @@
     "qwen-audio-3.1-tts-next",
     "qwen-audio-3.1-tts-plus",
     "qwen-audio-3.1-understanding",
+    "qwen-audio-4-asr",
+    "qwen-audio-4-asr-streaming",
+    "qwen-audio-4-live",
+    "qwen-audio-4-tts",
     "qwen-deep-research",
     "qwen-doc-turbo",
     "qwen-flash",
@@ -68,6 +72,7 @@
     "qwen-image-2.1-turbo",
     "qwen-image-3.0",
     "qwen-image-3.0-pro",
+    "qwen-image-3.5",
     "qwen-image-edit",
     "qwen-image-edit-max",
     "qwen-image-edit-plus",

@@ -1,0 +1,22 @@
+{
+  "id": "asyasyarif/qwen3-omni-30b-a3b-instruct",
+  "name": "Qwen3 Omni 30b A3b Instruct",
+  "created_by": "asyasyarif",
+  "source": "official",
+  "family": "qwen3",
+  "status": "active",
+  "model_type": "other",
+  "parameters": 30,
+  "active_parameters": 3,
+  "page_url": "https://replicate.com/asyasyarif/qwen3-omni-30b-a3b-instruct",
+  "_generated": {
+    "name": "1b19dccd",
+    "family": "48c385a0",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "parameters": "34173cb3",
+    "active_parameters": "eccbc87e",
+    "page_url": "6ab03ef9"
+  },
+  "last_updated": "2026-12-31"
+}

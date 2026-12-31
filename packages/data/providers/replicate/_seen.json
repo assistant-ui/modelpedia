@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "count": 394,
+  "date": "2026-12-31",
+  "count": 397,
   "ids": [
     "0xdino-cyberrealistic-pony-semireal-v6",
     "0xdino-cyberrealistic-pony-v18",
@@ -33,6 +33,7 @@
     "arielreplicate-robust_video_matting",
     "arsocekaj-anime-sdxl-v17",
     "asyasyarif-amazon-chronos-3-base",
+    "asyasyarif-qwen3-omni-30b-a3b-instruct",
     "asyasyarif-yolo-world-m",
     "barakplasma-jev-omni",
     "beautyyuyanli-multilingual-e5-large",
@@ -47,6 +48,7 @@
     "black-forest-labs-flux-3",
     "black-forest-labs-flux-3-image",
     "black-forest-labs-flux-3.1-image",
+    "black-forest-labs-flux-3.1-video",
     "black-forest-labs-flux-canny-pro",
     "black-forest-labs-flux-depth-pro",
     "black-forest-labs-flux-dev",
@@ -114,6 +116,7 @@
     "elevenlabs-scribe-v2",
     "elevenlabs-v3",
     "falcons-ai-nsfw_image_detection",
+    "feanorlabs-kirinki-global",
     "ferogabor1999-oss-kiki",
     "fictions-ai-autocaption",
     "fishwowater-trellis2",
