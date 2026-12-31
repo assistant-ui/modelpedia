@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-30",
-  "count": 18,
+  "date": "2026-12-31",
+  "count": 19,
   "ids": [
     "deepseek-ai-deepseek-v4-pro-0813",
     "deepseek-ai-deepseek-v4.1-flash-1017",
     "deepseek-ai-deepseek-v4.1-flash-1017-fast",
     "deepseek-ai-deepseek-v4.1-flash-1214",
+    "deepseek-ai-deepseek-v4.1-flash-1214-fast",
     "meta-models-muse-spark-open",
     "moonshotai-kimi-k3",
     "moonshotai-kimi-k3.1-pro",

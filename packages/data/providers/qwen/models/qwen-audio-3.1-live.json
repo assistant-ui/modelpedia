@@ -10,7 +10,8 @@
   "open_weight": true,
   "capabilities": {
     "streaming": true,
-    "fine_tuning": true
+    "fine_tuning": true,
+    "tool_call": true
   },
   "modalities": {
     "input": ["text"],
@@ -23,8 +24,10 @@
     "license": "60245731",
     "page_url": "b8963b70",
     "open_weight": "b326b506",
-    "capabilities": "9c665f5d",
-    "modalities": "68e53d93"
+    "capabilities": "7c09924d",
+    "modalities": "68e53d93",
+    "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-11-27"
+  "last_updated": "2026-12-31",
+  "tools": ["function_calling"]
 }
