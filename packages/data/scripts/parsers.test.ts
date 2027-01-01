@@ -23,6 +23,7 @@ import { extractCreator, parseLibrary } from "./fetch-ollama.ts";
 import { parseSunsets } from "./fetch-perplexity.ts";
 import { parseTokenTable } from "./fetch-stepfun.ts";
 import { parseCatalog as parseTogether } from "./fetch-together.ts";
+import { parseTextPricing as parseXai } from "./fetch-xai.ts";
 import { buildPriceHistory } from "./price-history.ts";
 import { isRelisted } from "./shared.ts";
 
@@ -421,6 +422,36 @@ describe("grok-build", () => {
       { id: "muse-ember-1.1", input: 0, cacheWrite: undefined, output: 0 },
       { id: "claude-opus-4.7-fast", vendor: "Anthropic", older: true },
     ]);
+  });
+});
+
+describe("xai", () => {
+  test("reads a long-context row as a price of the same model, beta or not", () => {
+    const models = parseXai(`### Text API Pricing
+
+| Model | Context | Input / 1M tokens | Cached input / 1M tokens | Output / 1M tokens |
+| --- | --- | --- | --- | --- |
+| grok-5-beta (Beta) (< 256k prompt tokens) | 576k | $1.00 (list price $2.00) | $0.10 (list price $0.20) | $3.00 (list price $6.00) |
+| grok-5-beta (Beta) (≥ 256k prompt tokens) | 576k | $2.00 (list price $4.00) | $0.20 (list price $0.40) | $6.00 (list price $12.00) |
+| grok-4.7 (< 200k prompt tokens) | 500k | $2.00 | $0.50 | $6.00 |
+| grok-4.7 (≥ 200k prompt tokens) | 500k | $4.00 | $1.00 | $12.00 |
+`);
+    expect([...models.keys()]).toEqual(["grok-5-beta", "grok-4.7"]);
+    expect(models.get("grok-5-beta")).toMatchObject({
+      context_window: 576_000,
+      pricing: { input: 1, cached_input: 0.1, output: 3 },
+      pricing_notes: [
+        "Base rate applies < 256k prompt tokens.",
+        "≥ 256k prompt tokens: $2 input / $6 output per 1M tokens.",
+      ],
+    });
+    expect(models.get("grok-4.7")).toMatchObject({
+      pricing: { input: 2, cached_input: 0.5, output: 6 },
+      pricing_notes: [
+        "Base rate applies < 200k prompt tokens.",
+        "≥ 200k prompt tokens: $4 input / $12 output per 1M tokens.",
+      ],
+    });
   });
 });
 
