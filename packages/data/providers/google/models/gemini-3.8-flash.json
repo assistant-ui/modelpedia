@@ -24,11 +24,11 @@
     "output": ["text"]
   },
   "pricing": {
-    "input": 0.75,
-    "output": 3.75,
-    "cached_input": 0.075,
-    "batch_input": 0.375,
-    "batch_output": 1.875,
+    "input": 1.5,
+    "output": 7.5,
+    "cached_input": 0.15,
+    "batch_input": 0.75,
+    "batch_output": 3.75,
     "tiers": [
       {
         "label": "Text tokens",
@@ -37,11 +37,11 @@
         "rows": [
           {
             "label": "Standard",
-            "values": [0.75, 0.075, 3.75]
+            "values": [1.5, 0.15, 7.5]
           },
           {
             "label": "Batch",
-            "values": [0.375, null, 1.875]
+            "values": [0.75, null, 3.75]
           }
         ]
       }
@@ -61,7 +61,7 @@
     "model_type": "d669f408",
     "capabilities": "fdff467b",
     "modalities": "c569b149",
-    "pricing": "135ec167",
+    "pricing": "c1ab0be2",
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
@@ -69,7 +69,7 @@
     "tagline": "31d9f568",
     "release_date": "731c4a12"
   },
-  "last_updated": "2026-12-26",
+  "last_updated": "2027-01-01",
   "description": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Flash.",
   "tagline": "Gemini 3.8 Flash is our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows—all with the speed and cost efficiency of Fl",
   "release_date": "2026-09-02"

@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "count": 14,
+  "date": "2027-01-01",
+  "count": 15,
   "ids": [
     "grok-4.20-0309-non-reasoning",
     "grok-4.20-0309-reasoning",
@@ -9,6 +9,7 @@
     "grok-4.5",
     "grok-4.6",
     "grok-4.7",
+    "grok-5-beta",
     "grok-imagine-image",
     "grok-imagine-image-2.0",
     "grok-imagine-video",

@@ -24,11 +24,11 @@
     "output": ["audio"]
   },
   "pricing": {
-    "input": 0.5,
-    "output": 6,
+    "input": 1,
+    "output": 12,
     "cached_input": 0.125,
-    "batch_input": 0.25,
-    "batch_output": 3,
+    "batch_input": 0.5,
+    "batch_output": 6,
     "tiers": [
       {
         "label": "Text tokens",
@@ -37,11 +37,11 @@
         "rows": [
           {
             "label": "Standard",
-            "values": [0.5, null, 6]
+            "values": [1, null, 12]
           },
           {
             "label": "Batch",
-            "values": [0.25, null, 3]
+            "values": [0.5, null, 6]
           }
         ]
       }
@@ -61,7 +61,7 @@
     "model_type": "4e16a2cf",
     "capabilities": "47f1f394",
     "modalities": "601e776d",
-    "pricing": "36aa9b8a",
+    "pricing": "3b0125ff",
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
@@ -69,7 +69,7 @@
     "tagline": "eb051e0c",
     "release_date": "a771be49"
   },
-  "last_updated": "2026-12-26",
+  "last_updated": "2027-01-01",
   "description": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production workloads.",
   "tagline": "Gemini 3.8 Flash-Lite TTS (`gemini-3.8-flash-lite-tts`) is Google's fast, cost-efficient workhorse text-to-speech model built to replace `gemini-3.1-flash-tts-preview` for high-throughput production w",
   "release_date": "2026-09-22"

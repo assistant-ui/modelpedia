@@ -5,7 +5,7 @@
   "source": "official",
   "family": "qwen",
   "description": "Qwen-MT is a large language model optimized for machine translation, built upon the foundation of the Tongyi Qianwen model.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-09-03",
   "context_window": 16384,
   "max_output_tokens": 8192,
@@ -27,7 +27,7 @@
     "name": "12c27cc4",
     "family": "a3af76f3",
     "description": "83c4342e",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "80e5c530",
     "context_window": "c76fe1d8",
     "max_output_tokens": "77441296",
@@ -38,5 +38,5 @@
     "pricing": "8d7e8aed",
     "endpoints": "d8fa1080"
   },
-  "last_updated": "2026-11-27"
+  "last_updated": "2027-01-01"
 }

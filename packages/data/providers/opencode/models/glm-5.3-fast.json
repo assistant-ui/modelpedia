@@ -4,7 +4,7 @@
   "created_by": "zai",
   "source": "official",
   "family": "glm-5.3",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "capabilities": {
     "streaming": true
@@ -16,13 +16,13 @@
   "_generated": {
     "name": "14e8a94c",
     "family": "9f217d9a",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "pricing": "3658f178"
   },
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "pricing": {
     "input": 2.8,
     "output": 8.8,

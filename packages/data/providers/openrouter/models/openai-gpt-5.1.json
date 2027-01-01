@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-5.1",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-07-17",
+  "last_updated": "2027-01-01",
   "family": "gpt-5.1",
   "description": "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5.",
   "context_window": 400000,
@@ -35,10 +35,14 @@
     "model_type": "d669f408",
     "release_date": "c4b1d0fd",
     "tagline": "b2c5dc69",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc",
+    "deprecation_date": "94273062"
   },
   "model_type": "chat",
   "release_date": "2025-11-13",
   "tagline": "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "status": "deprecated",
+  "deprecation_date": "2027-04-01"
 }

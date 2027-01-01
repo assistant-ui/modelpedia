@@ -4,7 +4,7 @@
   "created_by": "zai",
   "source": "official",
   "family": "glm-4.5",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2025-10-13",
   "context_window": 131072,
   "max_output_tokens": 98304,
@@ -27,7 +27,7 @@
   "_generated": {
     "name": "c8f0f6b6",
     "family": "e8ea1e1e",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "a69d3e71",
     "context_window": "f7de594e",
     "max_output_tokens": "79cef9cc",
@@ -38,5 +38,5 @@
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-09-01"
+  "last_updated": "2027-01-01"
 }

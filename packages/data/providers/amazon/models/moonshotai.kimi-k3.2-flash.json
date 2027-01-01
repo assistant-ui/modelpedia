@@ -1,0 +1,29 @@
+{
+  "id": "moonshotai.kimi-k3.2-flash",
+  "name": "Kimi K3.2 Flash",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "moonshot",
+  "release_date": "2026-12-30",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-2-flash",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "44f7b9e1",
+    "family": "9126e350",
+    "release_date": "3ab2108d",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "page_url": "cc69f828",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2027-01-01"
+}

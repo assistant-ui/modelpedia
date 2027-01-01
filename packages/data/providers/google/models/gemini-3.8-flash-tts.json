@@ -24,11 +24,11 @@
     "output": ["audio"]
   },
   "pricing": {
-    "input": 0.5,
-    "output": 9,
+    "input": 1,
+    "output": 18,
     "cached_input": 0.125,
-    "batch_input": 0.25,
-    "batch_output": 4.5,
+    "batch_input": 0.5,
+    "batch_output": 9,
     "tiers": [
       {
         "label": "Text tokens",
@@ -37,11 +37,11 @@
         "rows": [
           {
             "label": "Standard",
-            "values": [0.5, null, 9]
+            "values": [1, null, 18]
           },
           {
             "label": "Batch",
-            "values": [0.25, null, 4.5]
+            "values": [0.5, null, 9]
           }
         ]
       }
@@ -61,7 +61,7 @@
     "model_type": "4e16a2cf",
     "capabilities": "47f1f394",
     "modalities": "601e776d",
-    "pricing": "47ef928b",
+    "pricing": "a0d721cd",
     "open_weight": "68934a3e",
     "tools": "f0c1dc7e",
     "endpoints": "20e16908",
@@ -69,7 +69,7 @@
     "tagline": "fa3400a8",
     "release_date": "a771be49"
   },
-  "last_updated": "2026-12-26",
+  "last_updated": "2027-01-01",
   "description": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-solid long-form multi-turn stability.",
   "tagline": "Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) is Google's flagship creative text-to-speech model, engineered for studio-grade voice fidelity, expressive acting, authentic regional accents, and rock-so",
   "release_date": "2026-09-22"

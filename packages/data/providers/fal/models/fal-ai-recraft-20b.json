@@ -4,7 +4,7 @@
   "created_by": "fal",
   "source": "official",
   "description": "Recraft 20b is a new and affordable text-to-image model.",
-  "status": "active",
+  "status": "deprecated",
   "release_date": "2024-12-16",
   "model_type": "image",
   "parameters": 20,
@@ -22,7 +22,7 @@
   "_generated": {
     "name": "0693f8f9",
     "description": "21154c79",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "release_date": "a968b91a",
     "model_type": "db8857fe",
     "parameters": "98f13708",
@@ -33,5 +33,5 @@
     "endpoints": "9a7c17cc",
     "last_seen_at": "68a8fcf7"
   },
-  "last_updated": "2026-12-23"
+  "last_updated": "2027-01-01"
 }
