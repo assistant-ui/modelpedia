@@ -69,11 +69,16 @@ function parseUsd(cell: string): number | undefined {
 /**
  * Split a pricing-table model cell into its id and any tier qualifier.
  * "grok-4.5 (< 200k prompt tokens)" → { id: "grok-4.5", tier: "< 200k prompt tokens" }
+ * A "(Beta)" label marks the release stage and is neither id nor tier.
  */
 function splitModelCell(cell: string): { id: string; tier?: string } {
-  const m = cell.trim().match(/^`?([^\s(`]+)`?\s*(?:\(([^)]*)\))?$/);
+  const m = cell.trim().match(/^`?([^\s(`]+)`?((?:\s*\([^)]*\))*)$/);
   if (!m) return { id: cell.trim() };
-  return { id: m[1], tier: m[2]?.trim() };
+  const tier = [...m[2].matchAll(/\(([^)]*)\)/g)]
+    .map(([, label]) => label.trim())
+    .filter((label) => !/^beta$/i.test(label))
+    .join(", ");
+  return { id: m[1], tier: tier || undefined };
 }
 
 /** Lines of the section introduced by `heading`, up to the next heading. */
@@ -97,7 +102,7 @@ function section(md: string, heading: string | RegExp): string[] {
  * that differ only by the parenthetical threshold; the lower tier is the
  * headline price and the upper one becomes a note.
  */
-function parseTextPricing(md: string): Map<string, DocsModel> {
+export function parseTextPricing(md: string): Map<string, DocsModel> {
   const out = new Map<string, DocsModel>();
   const rows = parseMarkdownTable(section(md, "### Text API Pricing"));
   if (rows.length === 0) return out;
@@ -339,7 +344,9 @@ async function main() {
   runGenerate();
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
