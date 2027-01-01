@@ -1,0 +1,31 @@
+{
+  "id": "fireworks/nemotron-3p5-super-vl",
+  "name": "nemotron-3p5-super-vl",
+  "created_by": "fireworks",
+  "source": "official",
+  "context_window": 1040000,
+  "page_url": "https://fireworks.ai/models/fireworks/nemotron-3p5-super-vl",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.2,
+    "output": 0.5,
+    "cached_input": 0.04
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "433c5e50",
+    "context_window": "1bf8ad8b",
+    "page_url": "89906869",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "c447ed81",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2027-01-01"
+}

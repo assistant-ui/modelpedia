@@ -1,0 +1,37 @@
+{
+  "id": "grok-5-beta",
+  "name": "Grok 5 Beta",
+  "created_by": "xai",
+  "source": "official",
+  "family": "grok-5",
+  "status": "active",
+  "page_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 1,
+    "output": 3,
+    "cached_input": 0.1
+  },
+  "tools": ["function_calling"],
+  "_generated": {
+    "name": "5b8c5c0f",
+    "family": "9e91b099",
+    "status": "379ac110",
+    "page_url": "7e62c043",
+    "model_type": "d669f408",
+    "capabilities": "a281e83a",
+    "modalities": "68e53d93",
+    "pricing": "055450c1",
+    "tools": "f0c1dc7e"
+  },
+  "last_updated": "2027-01-01"
+}

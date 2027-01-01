@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "count": 1503,
+  "date": "2027-01-01",
+  "count": 1499,
   "ids": [
     "alibaba-abot-world-0",
     "alibaba-happy-horse-image-to-video",
@@ -888,7 +888,6 @@
     "fal-ai-qwen-image-layered",
     "fal-ai-qwen-image-layered-lora",
     "fal-ai-recast-pro",
-    "fal-ai-recraft-20b",
     "fal-ai-recraft-upscale-creative",
     "fal-ai-recraft-upscale-crisp",
     "fal-ai-recraft-v3-create-style",
@@ -1236,10 +1235,7 @@
     "meshy-t3-preview-text-to-3d",
     "meshy-v6-lite-retexture",
     "meshy-v6-retexture",
-    "meshy-v7-image-to-3d",
-    "meshy-v7-multi-image-to-3d",
     "meshy-v7-retexture",
-    "meshy-v7-text-to-3d",
     "meshy-v7.1-image-to-3d",
     "meshy-v7.1-multi-image-to-3d",
     "meshy-v7.1-text-to-3d",

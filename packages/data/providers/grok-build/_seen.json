@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "count": 63,
+  "date": "2027-01-01",
+  "count": 65,
   "ids": [
     "amazon-ergo",
     "claude-4-sonnet",
@@ -60,6 +60,8 @@
     "grok-4.7-500k",
     "grok-4.7-500k-fast",
     "grok-4.7-fast",
+    "grok-5-beta",
+    "grok-5-beta-576k",
     "kimi-k2.7-code",
     "kimi-k3",
     "muse-ember-1.1",

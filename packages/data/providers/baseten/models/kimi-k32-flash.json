@@ -1,0 +1,40 @@
+{
+  "id": "kimi-k32-flash",
+  "name": "Kimi K3.2 Flash",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k32",
+  "description": "Moonshot AI's first Flash model: a fast Kimi with a 1M-token context and native image and video input, built for high-volume extraction.",
+  "status": "active",
+  "release_date": null,
+  "model_type": "chat",
+  "page_url": "https://www.baseten.co/library/kimi-k32-flash/",
+  "tagline": "Moonshot AI's first Flash model: a fast Kimi with a 1M-token context and native image and video input, built for high-volume extraction.",
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text", "image", "video"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+  },
+  "_generated": {
+    "name": "44f7b9e1",
+    "family": "d3b9ea18",
+    "description": "331d38e4",
+    "status": "379ac110",
+    "release_date": "37a6259c",
+    "model_type": "d669f408",
+    "page_url": "f756fab5",
+    "tagline": "331d38e4",
+    "capabilities": "8a3b232e",
+    "modalities": "3ad4060a",
+    "pricing": "a9b69dbc"
+  },
+  "last_updated": "2027-01-01"
+}

@@ -8,7 +8,12 @@
   },
   "_generated": {
     "name": "8721a258",
-    "capabilities": "0fa77dc6"
+    "capabilities": "0fa77dc6",
+    "pricing": "279488b2"
   },
-  "last_updated": "2026-12-03"
+  "last_updated": "2027-01-01",
+  "pricing": {
+    "input": 15,
+    "output": 0
+  }
 }

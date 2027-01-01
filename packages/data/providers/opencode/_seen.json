@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "count": 164,
+  "date": "2027-01-01",
+  "count": 162,
   "ids": [
     "amazon-ergo-1.0",
     "beam-contributor",
@@ -53,7 +53,6 @@
     "gemini-omni-1.2-flash",
     "gemini-transcribe-1",
     "glm-5.3",
-    "glm-5.3-fast",
     "glm-5.3-flash",
     "glm-5.4",
     "gpt-5",
@@ -110,7 +109,6 @@
     "kimi-k2.6",
     "kimi-k3",
     "kimi-k3.1-pro",
-    "kimi-k3.1-pro-fast",
     "kimi-k3.2-flash",
     "kokoro-82m",
     "longcat-2.5",

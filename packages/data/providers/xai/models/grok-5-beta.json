@@ -1,0 +1,40 @@
+{
+  "id": "grok-5-beta",
+  "name": "grok-5-beta",
+  "created_by": "xai",
+  "source": "official",
+  "family": "grok-5",
+  "status": "active",
+  "context_window": 576000,
+  "model_type": "chat",
+  "license": "proprietary",
+  "page_url": "https://docs.x.ai/developers/models",
+  "pricing": {
+    "input": 1,
+    "output": 3,
+    "cached_input": 0.1
+  },
+  "open_weight": false,
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing_notes": [
+    "Base rate applies < 256k prompt tokens.",
+    "≥ 256k prompt tokens: $2 input / $6 output per 1M tokens."
+  ],
+  "_generated": {
+    "name": "c569aa5f",
+    "family": "9e91b099",
+    "status": "379ac110",
+    "context_window": "7694af55",
+    "model_type": "d669f408",
+    "license": "9186c466",
+    "page_url": "053acbe7",
+    "pricing": "055450c1",
+    "open_weight": "68934a3e",
+    "modalities": "68e53d93",
+    "pricing_notes": "9dbcdaef"
+  },
+  "last_updated": "2027-01-01"
+}

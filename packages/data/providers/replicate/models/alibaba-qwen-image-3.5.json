@@ -1,0 +1,29 @@
+{
+  "id": "alibaba/qwen-image-3.5",
+  "name": "Qwen Image 3.5",
+  "created_by": "alibaba",
+  "source": "official",
+  "family": "qwen",
+  "status": "active",
+  "model_type": "image",
+  "page_url": "https://replicate.com/alibaba/qwen-image-3.5",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["image"]
+  },
+  "endpoints": ["images"],
+  "_generated": {
+    "name": "77d28c2a",
+    "family": "a3af76f3",
+    "status": "379ac110",
+    "model_type": "db8857fe",
+    "page_url": "ee13bd48",
+    "capabilities": "d3117eb0",
+    "modalities": "814867b9",
+    "endpoints": "9a7c17cc"
+  },
+  "last_updated": "2027-01-01"
+}

@@ -3,7 +3,7 @@
   "name": "OpenAI: GPT-5.4 Nano",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2026-03-24",
+  "last_updated": "2027-01-01",
   "family": "gpt-5.4",
   "description": "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks.",
   "context_window": 400000,
@@ -35,10 +35,14 @@
     "model_type": "d669f408",
     "release_date": "56d4bd95",
     "tagline": "511f781c",
-    "tools": "f0c1dc7e"
+    "tools": "f0c1dc7e",
+    "status": "2e2f74dc",
+    "deprecation_date": "94273062"
   },
   "model_type": "chat",
   "release_date": "2026-03-17",
   "tagline": "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks.",
-  "tools": ["function_calling"]
+  "tools": ["function_calling"],
+  "status": "deprecated",
+  "deprecation_date": "2027-04-01"
 }

@@ -6,8 +6,8 @@
   "family": "glm",
   "description": "This model always redirects to the latest GLM model from Z.ai.",
   "release_date": "2026-08-19",
-  "context_window": 1048576,
-  "max_output_tokens": 943718,
+  "context_window": 262144,
+  "max_output_tokens": 131072,
   "model_type": "chat",
   "tagline": "This model always redirects to the latest GLM model from Z.ai.",
   "capabilities": {
@@ -17,13 +17,13 @@
     "json_mode": true
   },
   "modalities": {
-    "input": ["text"],
+    "input": ["text", "image", "video"],
     "output": ["text"]
   },
   "pricing": {
-    "input": 1.8,
-    "output": 5.75,
-    "cached_input": 0.45
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.26
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -31,14 +31,14 @@
     "family": "cb6bfc11",
     "description": "23c5ed12",
     "release_date": "e97f480b",
-    "context_window": "7d28a051",
-    "max_output_tokens": "7843f47e",
+    "context_window": "4a1d32eb",
+    "max_output_tokens": "f7de594e",
     "model_type": "d669f408",
     "tagline": "23c5ed12",
     "capabilities": "03fbefb4",
-    "modalities": "68e53d93",
-    "pricing": "f285733c",
+    "modalities": "3ad4060a",
+    "pricing": "fbb9d87e",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-22"
+  "last_updated": "2027-01-01"
 }

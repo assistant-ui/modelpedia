@@ -4,7 +4,7 @@
   "created_by": "moonshot",
   "source": "official",
   "family": "kimi-k3.1",
-  "status": "active",
+  "status": "deprecated",
   "model_type": "chat",
   "capabilities": {
     "streaming": true
@@ -16,13 +16,13 @@
   "_generated": {
     "name": "9489f15d",
     "family": "90fce409",
-    "status": "379ac110",
+    "status": "2e2f74dc",
     "model_type": "d669f408",
     "capabilities": "0fa77dc6",
     "modalities": "68e53d93",
     "pricing": "802061be"
   },
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "pricing": {
     "input": 4,
     "output": 20,

@@ -9,17 +9,17 @@
     "streaming": true
   },
   "pricing": {
-    "input": 0.5,
-    "output": 6
+    "input": 1,
+    "output": 12
   },
   "_generated": {
     "name": "72843016",
     "family": "d937426a",
     "model_type": "4e16a2cf",
     "capabilities": "0fa77dc6",
-    "pricing": "6495e615",
+    "pricing": "fb66bf75",
     "context_window": "486c0401"
   },
-  "last_updated": "2026-10-02",
+  "last_updated": "2027-01-01",
   "context_window": 8200
 }

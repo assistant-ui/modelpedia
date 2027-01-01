@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "count": 537,
+  "date": "2027-01-01",
+  "count": 536,
   "ids": [
     "alibaba-happywan",
     "alibaba-happywan-prime",
@@ -296,7 +296,6 @@
     "minimax-minimax-m3",
     "minimax-minimax-m3.1-flash",
     "minimax-minimax-m4",
-    "mistral-codestral",
     "mistral-codestral-embed",
     "mistral-ministral-14b",
     "mistral-ministral-3b",
