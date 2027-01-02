@@ -1,0 +1,28 @@
+{
+  "id": "river/river-1-base",
+  "name": "river-1-base",
+  "created_by": "river",
+  "source": "official",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.5,
+    "output": 2.5
+  },
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "_generated": {
+    "name": "02e378ea",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "pricing": "61cb081d",
+    "modalities": "68e53d93"
+  },
+  "last_updated": "2027-01-02"
+}
