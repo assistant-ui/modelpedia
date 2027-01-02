@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "count": 500,
+  "date": "2027-01-02",
+  "count": 502,
   "ids": [
     "-anthropic-claude-fable-latest",
     "-anthropic-claude-haiku-latest",
@@ -433,6 +433,7 @@
     "relace-relace-apply-3",
     "relace-relace-search",
     "ricursiveai-ripple-65b-preview",
+    "river-river-1-base",
     "sakana-fugu-max",
     "sakana-fugu-ultra",
     "sakana-fugu-ultra-v2",
@@ -464,6 +465,7 @@
     "tngtech-deepseek-r1t2-chimera",
     "typesafe-jev-router",
     "upstage-solar-mini-4-5",
+    "upstage-solar-mini4",
     "upstage-solar-pro-4-contributor",
     "upstage-solar-pro4",
     "writer-palmyra-x5",

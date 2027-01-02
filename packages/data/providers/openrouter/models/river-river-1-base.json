@@ -1,0 +1,31 @@
+{
+  "id": "river/river-1-base",
+  "name": "River: River-1 Base",
+  "created_by": "river",
+  "source": "official",
+  "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model.",
+  "release_date": "2027-01-01",
+  "context_window": 1048576,
+  "max_output_tokens": 131072,
+  "tagline": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model.",
+  "modalities": {
+    "input": ["text"],
+    "output": ["text"]
+  },
+  "pricing": {
+    "input": 0.5,
+    "output": 2.5,
+    "cached_input": 0.05
+  },
+  "_generated": {
+    "name": "7776a8fb",
+    "description": "2cb1e8f7",
+    "release_date": "08e451f7",
+    "context_window": "7d28a051",
+    "max_output_tokens": "f7de594e",
+    "tagline": "2cb1e8f7",
+    "modalities": "68e53d93",
+    "pricing": "02c061ae"
+  },
+  "last_updated": "2027-01-02"
+}

@@ -22,7 +22,8 @@
   },
   "pricing": {
     "input": 0.75,
-    "output": 3.75
+    "output": 3.75,
+    "cached_input": 0.075
   },
   "tools": ["function_calling"],
   "_generated": {
@@ -36,10 +37,10 @@
     "tagline": "cbb3a008",
     "capabilities": "03fbefb4",
     "modalities": "6399757e",
-    "pricing": "a9310148",
+    "pricing": "ba418c83",
     "tools": "f0c1dc7e",
     "status": "379ac110"
   },
-  "last_updated": "2026-12-26",
+  "last_updated": "2027-01-02",
   "status": "active"
 }
